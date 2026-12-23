@@ -243,10 +243,12 @@ function QuizControls({ state, game, view, run }: { state: ControllerState; game
       {/* CHOICE formats — host reference list. Points are assigned with the winner buttons. */}
       {formatKind === 'choice' && view.choices && (
         <>
-          {!revealed && <p className="text-sm font-semibold text-white/55">{allPlaying ? 'Read the question aloud. The answer stays hidden on the TV and player phones until the timer ends or you reveal it.' : 'Ask the question. The answer stays hidden on the TV until you pick who got it right.'}</p>}
+          {!revealed && <p className="text-sm font-semibold text-white/55">{allPlaying ? 'Read the question aloud. The answer stays hidden everywhere until the timer ends or you reveal it.' : 'Ask the question. The answer stays hidden on the TV until you pick who got it right.'}</p>}
           <div className="grid gap-2">
             {view.choices.map((choice, i) => {
-              const isCorrect = choice === view.secret?.correctAnswer;
+              // All Playing hides the answer on every screen, including the host phone, until reveal.
+              const showCorrect = revealed || !allPlaying;
+              const isCorrect = showCorrect && choice === view.secret?.correctAnswer;
               const isTeamAnswer = view.teamAnswer === choice;
               return (
                 <div
