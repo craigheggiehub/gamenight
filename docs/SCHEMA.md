@@ -189,7 +189,7 @@ Each pack is `{ "pack": string, "version": string, "items": ContentItem[] }` (a 
 | Field | Required | Notes |
 | --- | --- | --- |
 | `id` | yes | unique across all packs (prefix by game, e.g. `q-…`, `rc-…`) |
-| `gameType` | yes | content pool: `quiz-night`, `reverse-charades`, `telephone-charades`, `sound-effects-charades`, `human-sculptures`, `blankety-blank`, `five-second-challenge`, `categories`, `odd-one-out`, `emoji-decoder`, `guess-the-year`, `fact-or-fiction`, `higher-or-lower` (Final Showdown is derived) |
+| `gameType` | yes | content pool: `quiz-night`, `christmas-quiz`, `reverse-charades`, `christmas-charades`, `telephone-charades`, `sound-effects-charades`, `human-sculptures`, `blankety-blank`, `five-second-challenge`, `categories`, `odd-one-out`, `emoji-decoder`, `guess-the-year`, `fact-or-fiction`, `higher-or-lower` (Final Showdown is derived) |
 | `category` | yes | e.g. Science, Geography, Film and TV |
 | `difficulty` | yes | `easy` · `medium` · `hard` |
 | `prompt` | yes | the question / statement / acting prompt |

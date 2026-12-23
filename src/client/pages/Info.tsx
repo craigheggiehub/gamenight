@@ -31,7 +31,7 @@ export function InfoPage() {
         <HeliosBrand className="mt-3" />
         <p className="mt-2 font-bold text-white/80">One Phone. One Screen. Endless Fun.</p>
         <p className="mt-2 text-sm leading-relaxed text-white/60">
-          A free party quiz and gameshow app for game nights at home. 14 games, live scoring, a big TV screen and no accounts.
+          A free party quiz and gameshow app for game nights at home. 16 games, live scoring, a big TV screen and no accounts.
         </p>
       </Card>
 

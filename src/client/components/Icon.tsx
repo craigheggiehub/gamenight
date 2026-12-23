@@ -412,6 +412,7 @@ const GAME_ICONS: Record<string, IconName> = {
   '👥': 'users',
   '🏅': 'trophy',
   '✨': 'sparkles',
+  '🎄': 'sparkles',
   '🎲': 'sparkles',
   '🙋': 'user',
   '📝': 'write',
@@ -434,7 +435,8 @@ const GAME_ICONS: Record<string, IconName> = {
 
 export function GameIcon({ icon, className }: { icon?: string; className?: string }) {
   const clean = (icon ?? '').replace(/\uFE0F/g, '');
-  const name = GAME_ICONS[clean] ?? GAME_ICONS[icon ?? ''] ?? 'gamepad';
+  const mapped = GAME_ICONS[clean] ?? GAME_ICONS[icon ?? ''];
+  const name: IconName = mapped ?? (clean in ICONS ? (clean as IconName) : 'gamepad');
   return <Icon name={name} className={cn('h-[1.15em] w-[1.15em]', className)} />;
 }
 

@@ -174,7 +174,7 @@ export function createTelephoneModule(meta: GameMeta): GameModule {
           s.promptOnController = onController;
           rt.showPrivate(
             playMode === 'all-playing' && onController ? { kind: 'host' } : { kind: 'player', id: first.playerId },
-            `🤫 Your secret prompt — ${first.name}`,
+            `Your secret prompt — ${first.name}`,
             item.prompt,
             onController
               ? `Pass the phone to ${first.name} only. Act it out for ${chain[1]?.name ?? 'the next player'} without words. Then hide the prompt and return the phone to the host.`

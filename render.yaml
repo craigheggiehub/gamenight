@@ -12,3 +12,12 @@ services:
         value: production
       - key: HOST
         value: 0.0.0.0
+      # Free Render instances use ephemeral storage. To keep sessions across
+      # restarts on a paid instance, attach a disk:
+      #   disk:
+      #     name: game-night-data
+      #     mountPath: /var/data
+      #     sizeGB: 1
+      # then add GAME_NIGHT_DB=/var/data/game-night.db and set the value below to "true".
+      - key: GAME_NIGHT_PERSISTENT
+        value: "false"

@@ -17,11 +17,11 @@ Updated: 23 December 2026.
 
 **Real-time & permissions**
 - WebSocket hub with role auth, per-role state snapshots, action acks, idempotent action IDs, timer action interception, private reveal delivery only to matching player devices, ordered broadcasts, presence.
-- Allowlist-based `publicView` for all 14 games; public state excludes pair code, keys, score events, reveals, settings, secrets, host-only flags.
+- Allowlist-based `publicView` for all 16 games; public state excludes pair code, keys, score events, reveals, settings, secrets, host-only flags.
 - Pass-and-play overlay on the host phone: confirm → prompt → hide → "return the phone", hides on background/focus loss, no URL/history storage.
 
-**Games (14 playable modules, 4,219 validated content items; 3,976 general + 243 child)**
-- Quiz Night (MC, True/False, Who Am I clues with 15/10/5 scoring, Higher or Lower, Closest Answer with lock and award/closest; auto or manual scoring), Reverse Charades, Sound Effects Charades, Human Sculptures, Telephone Charades, Blankety Blank (majority, panel, verified-with-survey), 5 Second Challenge, Rapid Categories, Odd One Out, Emoji Decoder, Guess the Year, Fact or Fiction, Higher or Lower, Final Showdown (wagers, lock, reveal, per-team settlement).
+**Games (16 playable modules, 4,363 validated content items; 4,120 general + 243 child)**
+- Quiz Night (MC, True/False, Who Am I clues with 15/10/5 scoring, Higher or Lower, Closest Answer with lock and award/closest; auto or manual scoring), Christmas Quiz (72 festive multiple-choice questions), Reverse Charades, Christmas Charades, Sound Effects Charades, Human Sculptures, Telephone Charades, Blankety Blank (majority, panel, verified-with-survey), 5 Second Challenge, Rapid Categories, Odd One Out, Emoji Decoder, Guess the Year, Fact or Fiction, Higher or Lower, Final Showdown (wagers, lock, reveal, per-team settlement).
 - Fair turn planning (rotate from random start; shuffled cycles without boundary repeats), repetition avoidance with exhaustion notice, difficulty/family/physical filters, per-game config defaults and plan configs.
 - Smart Game Night: 30/45/60/90-minute plans, 4–8 stages, optional shuffled middle, stage transitions, playlist-complete flow, cross-game championship.
 
@@ -46,8 +46,8 @@ Updated: 23 December 2026.
 | --- | --- |
 | `npm run typecheck` | passed |
 | `npm run build` | passed (Vite production bundle built) |
-| `npm test` | 6 files, **68 tests passed** |
-| `npm run validate:content` | 4,219 accepted, 0 rejected |
+| `npm test` | 11 files, **85 tests passed** |
+| `npm run validate:content` | 4,363 accepted, 0 rejected |
 | `npm run dev` | server on 8790 + web on 5183, `/api/health` and web HTTP 200 |
 | Browser smoke (Chromium, manual) | Home → wizard → 4 teams + 2 players → TV pairing in second tab → Quiz Night question/answer/reveal sync with running timers → TV reload restores reveal → Reverse Charades pass-and-play privacy incl. no prompt in TV page text while acting |
 
@@ -55,7 +55,7 @@ Two bugs were found during the browser smoke test and fixed: config sheet crash 
 
 ## Partially completed
 
-- **Content library**: 4,219 items (3,976 general + 243 child items across ages 5–7, 8–10 and 11–13); no picture/audio rounds; Blankety Verified mode has no bundled survey data.
+- **Content library**: 4,363 items (4,120 general + 243 child items across ages 5–7, 8–10 and 11–13); no picture/audio rounds; Blankety Verified mode has no bundled survey data.
 - **Child players**: players default to Adult and can be edited to Child with an age group (5–7, 8–10 or 11–13); games prefer age-tailored child questions and prompts, with family-friendly fallback.
 - **Accessibility**: reduced motion, high contrast, larger text, extended timers, keyboard-focus styling and labelling exist; no formal WCAG 2.2 AA / screen-reader audit.
 - **PWA**: built but install/offline behaviour not verified in a production build on real devices.
@@ -70,7 +70,7 @@ Two bugs were found during the browser smoke test and fixed: config sheet crash 
 ## Next development priorities
 
 1. **Browser E2E suite** (Playwright) covering the acceptance journey on mobile and TV viewports, including the `/join` page and champion screen.
-2. **Content review** of the 4,219 items (independent fact-check and pruning of weaker prompts, including the child packs), sourced survey data for Blankety Verified, then picture/audio round support if licensed media is available.
+2. **Content review** of the 4,363 items (independent fact-check and pruning of weaker prompts, including the child packs), sourced survey data for Blankety Verified, then picture/audio round support if licensed media is available.
 3. **Casting**: Cast receiver page (public-display client) + Chrome sender; document Apple TV workaround testing on real hardware.
 4. **Real-device testing pass** (Android Chrome, iOS Safari, Fire TV / Android TV browser) and accessibility audit fixes.
 5. **PostgreSQL `Store` implementation** and optional Redis fan-out for multi-instance deployments.

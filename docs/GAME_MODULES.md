@@ -76,7 +76,7 @@ Model your game as explicit phases (`instance.phase`) and validate the phase in 
 
 | Module | Phases | Actions |
 | --- | --- | --- |
-| `choice-quiz` (Quiz Night + 5 pick-one games) | `intro` → `question` → (`clue_revealed` stays `question` with a counter) → `revealed` (verdict / closest award) → next turn or `game_complete` | `start`, `next_clue`, `answer{choice}`, `submit_guess{teamId,value}`, `lock_guesses`, `reveal{skip?}`, `verdict{result}`, `award_closest`, `next` |
+| `choice-quiz` (Quiz Night + 6 pick-one quiz games) | `intro` → `question` → (`clue_revealed` stays `question` with a counter) → `revealed` (verdict / closest award) → next turn or `game_complete` | `start`, `next_clue`, `answer{choice}`, `submit_guess{teamId,value}`, `lock_guesses`, `reveal{skip?}`, `verdict{result}`, `award_closest`, `next` |
 | `charades` (Reverse, Sound Effects, Human Sculptures) | `intro` → `handoff` → `ready` (prompt hidden) → `acting` → `result`; sculptures: `prep` → `guess` → `result` | `start`, `set_guesser{playerId|null}`, `open_prompt`, `close_prompt`, `begin_turn`, `correct`, `undo_correct`, `finish`, `end_prep`, `finish_guess{guesserTeamId}`, `next` |
 | `telephone` | `intro` → `handoff` → (open/close prompt) → `acting` (actor i) → `final_guess` → `result` | `start`, `open_prompt`, `close_prompt`, `next_actor`, `finish_guess{guess}`, `verdict{correct}`, `next` |
 | `blankety` | `intro` → `submitting` (majority/verified; panel: panel teams) → `challenger` (panel) → `revealed` | `start`, `submit_answer{teamId,text}`, `reveal_answers`, `next` |
@@ -142,7 +142,7 @@ Content lives in `content/*.json` as `{ "pack", "version", "items": [...] }`. Th
 npm run validate:content      # per-pack and per-game counts; non-zero exit on any invalid item
 ```
 
-Current packs (4,219 items total: 3,976 general + 243 child items, checked by `npm run validate:content`):
+Current packs (4,363 items total: 4,120 general + 243 child items, checked by `npm run validate:content`):
 
 | Pack | Items | Breakdown |
 | --- | --- | --- |
@@ -152,6 +152,8 @@ Current packs (4,219 items total: 3,976 general + 243 child items, checked by `n
 | `charades.json` | 510 | Original Reverse Charades 210, Sound Effects 120, Human Sculptures 100, Telephone 80 |
 | `charades-reverse-expand.json` | 220 | +220 Reverse Charades |
 | `charades-more-expand.json` | 330 | +130 Sound Effects, +110 Human Sculptures, +90 Telephone |
+| `christmas.json` | 72 | Random Christmas prompts for Christmas Charades |
+| `christmas-quiz.json` | 72 | Festive multiple-choice questions for Christmas Quiz |
 | `wordplay.json` | 200 | Original Blankety Blank statements |
 | `wordplay-expand.json` | 210 | +210 Blankety Blank statements |
 | `quickfire.json` | 292 | Original 5 Second Challenge 140, Categories 152 |

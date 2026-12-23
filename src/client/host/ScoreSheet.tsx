@@ -350,7 +350,7 @@ export function ScoreSheet({
 
             {target === 'teams' ? (
               teams.length === 0 ? (
-                <EmptyState icon="👥" title="No teams yet" text="Add teams first, then come back to award points." />
+                <EmptyState icon="users" title="No teams yet" text="Add teams first, then come back to award points." />
               ) : (
                 <div className="grid gap-2 sm:grid-cols-2">
                   {teams.map((t) => {
@@ -395,7 +395,7 @@ export function ScoreSheet({
                 </div>
               )
             ) : players.length === 0 ? (
-              <EmptyState icon="🙋" title="No players yet" text="Add players in the Teams tab, or ask them to join on their phone. Then you can award personal bonus points here." />
+              <EmptyState icon="user" title="No players yet" text="Add players in the Teams tab, or ask them to join on their phone. Then you can award personal bonus points here." />
             ) : (
               <div className="grid gap-2 sm:grid-cols-2">
                 {players.map((p) => {

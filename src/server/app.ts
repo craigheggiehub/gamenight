@@ -39,8 +39,43 @@ function defaultContentDir(): string {
   return process.env.CONTENT_DIR || path.resolve(process.cwd(), 'content');
 }
 
-function defaultDbPath(): string {
-  return process.env.GAME_NIGHT_DB || path.resolve(process.cwd(), 'data', 'game-night.db');
+function isPersistentStorage(dbPath: string): boolean {
+  if (dbPath === ':memory:') return false;
+  const explicit = (process.env.GAME_NIGHT_PERSISTENT ?? '').trim().toLowerCase();
+  if (['true', '1', 'yes'].includes(explicit)) return true;
+  if (['false', '0', 'no'].includes(explicit)) return false;
+  return true;
+}
+
+function createRateLimiter() {
+  const buckets = new Map<string, { count: number; resetAt: number }>();
+  const cleanup = () => {
+    const now = Date.now();
+    for (const [key, bucket] of buckets) {
+      if (bucket.resetAt <= now) buckets.delete(key);
+    }
+  };
+  const limit = (name: string, max: number, windowMs: number) => {
+    return (req: Request, res: Response, next: NextFunction) => {
+      const now = Date.now();
+      const ip = req.ip || req.socket.remoteAddress || 'unknown';
+      const key = `${name}:${ip}`;
+      const bucket = buckets.get(key);
+      if (!bucket || bucket.resetAt <= now) {
+        buckets.set(key, { count: 1, resetAt: now + windowMs });
+        next();
+        return;
+      }
+      if (bucket.count >= max) {
+        res.setHeader('Retry-After', String(Math.max(1, Math.ceil((bucket.resetAt - now) / 1000))));
+        res.status(429).json({ error: 'Too many requests. Wait a minute and try again.' });
+        return;
+      }
+      bucket.count++;
+      next();
+    };
+  };
+  return { limit, cleanup, buckets };
 }
 
 function contentCountFor(content: ContentStore, contentTypes: string[]): number {
@@ -52,17 +87,32 @@ export function createApp(opts: AppOptions = {}): GameNightApp {
   assertCatalogMatchesRegistry();
   const content = new ContentStore();
   content.loadFromDir(opts.contentDir ?? defaultContentDir());
-  const store = new Store(opts.dbPath ?? ':memory:');
+  const dbPath = opts.dbPath ?? ':memory:';
+  const persistentStorage = isPersistentStorage(dbPath);
+  const store = new Store(dbPath);
   const adminData = store.loadAdminContent();
   content.setAdminData(adminData.items, adminData.overrides);
 
   const engine = new SessionEngine({ store, content, rng: opts.rng, now: opts.now });
   // Re-arm timers and load any persisted sessions (session recovery after restart).
   for (const id of store.listSessionIds()) engine.get(id);
+  engine.cleanupOldSessions();
+  const sessionCleanupTimer = setInterval(() => {
+    try {
+      engine.cleanupOldSessions();
+    } catch (err) {
+      console.error('[cleanup] session cleanup failed', err);
+    }
+  }, 60 * 60 * 1000);
+  sessionCleanupTimer.unref?.();
+  const rateLimiter = createRateLimiter();
+  const rateCleanupTimer = setInterval(() => rateLimiter.cleanup(), 10 * 60 * 1000);
+  rateCleanupTimer.unref?.();
   const hub = new RealtimeHub(engine, store);
 
   const app = express();
   app.disable('x-powered-by');
+  app.set('trust proxy', 1);
   app.use(express.json({ limit: '2mb' }));
 
   const adminKey = opts.adminKey ?? process.env.ADMIN_KEY ?? '';
@@ -73,7 +123,13 @@ export function createApp(opts: AppOptions = {}): GameNightApp {
   };
 
   app.get('/api/health', (_req, res) => {
-    res.json({ ok: true, name: 'Game Night', time: Date.now() });
+    res.json({
+      ok: true,
+      name: 'Game Night',
+      time: Date.now(),
+      persistentStorage,
+      commit: process.env.RENDER_GIT_COMMIT || process.env.GIT_COMMIT || null,
+    });
   });
 
   app.get('/api/games', (_req, res) => {
@@ -98,7 +154,7 @@ export function createApp(opts: AppOptions = {}): GameNightApp {
     res.json(response);
   });
 
-  app.post('/api/sessions', (req, res) => {
+  app.post('/api/sessions', rateLimiter.limit('create', 30, 10 * 60 * 1000), (req, res) => {
     try {
       const body = req.body ?? {};
       const { session, controllerKey } = engine.createSession({
@@ -112,7 +168,7 @@ export function createApp(opts: AppOptions = {}): GameNightApp {
     }
   });
 
-  app.post('/api/sessions/recover', (req, res) => {
+  app.post('/api/sessions/recover', rateLimiter.limit('recover', 30, 10 * 60 * 1000), (req, res) => {
     const code = typeof req.body?.code === 'string' ? req.body.code : '';
     const result = engine.recoverController(code);
     if (!result) {
@@ -142,7 +198,7 @@ export function createApp(opts: AppOptions = {}): GameNightApp {
     res.json(info);
   });
 
-  app.post('/api/sessions/join', (req, res) => {
+  app.post('/api/sessions/join', rateLimiter.limit('join', 100, 10 * 60 * 1000), (req, res) => {
     try {
       const body = req.body ?? {};
       const name = cleanText(body.name, 24);
@@ -165,7 +221,7 @@ export function createApp(opts: AppOptions = {}): GameNightApp {
     }
   });
 
-  app.post('/api/sessions/leave', (req, res) => {
+  app.post('/api/sessions/leave', rateLimiter.limit('leave', 100, 60 * 1000), (req, res) => {
     const sessionId = typeof req.body?.sessionId === 'string' ? req.body.sessionId : '';
     const playerId = typeof req.body?.playerId === 'string' ? req.body.playerId : '';
     const playerToken = typeof req.body?.playerToken === 'string' ? req.body.playerToken : '';
@@ -202,7 +258,14 @@ export function createApp(opts: AppOptions = {}): GameNightApp {
   };
 
   app.get('/api/admin/content', requireAdmin, (_req, res) => {
-    res.json({ items: content.allItems(), overrides: content.getOverrides(), stats: content.stats() });
+    const overrides = content.getOverrides();
+    const deactivatedIds = new Set(overrides.filter((o) => o.deactivated).map((o) => o.id));
+    res.json({
+      items: content.allItems(),
+      deactivatedItems: content.allItemsIncludingDeactivated().filter((i) => deactivatedIds.has(i.id)),
+      overrides,
+      stats: content.stats(),
+    });
   });
 
   app.post('/api/admin/content/validate', requireAdmin, (req, res) => {
@@ -240,7 +303,7 @@ export function createApp(opts: AppOptions = {}): GameNightApp {
 
   app.post('/api/admin/content/override', requireAdmin, (req, res) => {
     const id = cleanText(req.body?.id, 80);
-    if (!id || !content.get(id)) {
+    if (!id || !content.getAny(id)) {
       res.status(404).json({ error: 'Content item not found.' });
       return;
     }
@@ -279,7 +342,7 @@ export function createApp(opts: AppOptions = {}): GameNightApp {
       }),
     );
     app.use((req, res, next) => {
-      if (req.method !== 'GET') return next();
+      if (req.method !== 'GET' && req.method !== 'HEAD') return next();
       if (req.path.startsWith('/api') || req.path.startsWith('/ws')) return next();
       res.setHeader('Cache-Control', 'no-cache');
       res.sendFile(path.join(staticDir, 'index.html'));
@@ -319,6 +382,9 @@ export function createApp(opts: AppOptions = {}): GameNightApp {
     },
     close() {
       return new Promise((resolve) => {
+        clearInterval(sessionCleanupTimer);
+        clearInterval(rateCleanupTimer);
+        rateLimiter.buckets.clear();
         hub.closeAll();
         engine.dispose();
         wss.close();

@@ -127,7 +127,7 @@ export function createFiveSecondModule(meta: GameMeta): GameModule {
       prompt: stage === 'ready' ? null : item.prompt,
       success: stage === 'result' ? s.success : null,
       points: stage === 'result' ? s.points : undefined,
-      message: stage === 'ready' ? `${team?.name ?? 'Team'}, get ready…` : stage === 'playing' ? 'Name three things!' : s.success ? 'Three answers! 🎉' : s.scored ? 'Missed it!' : "Time's up!",
+      message: stage === 'ready' ? `${team?.name ?? 'Team'}, get ready…` : stage === 'playing' ? 'Name three things!' : s.success ? 'Three answers!' : s.scored ? 'Missed it!' : "Time's up!",
       poolExhausted: !!s.poolExhausted,
     };
     if (forController) view.judged = !!s.scored;

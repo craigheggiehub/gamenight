@@ -70,3 +70,15 @@ export function leaveSession(sessionId: string, playerId: string, playerToken: s
 export function fetchGames(): Promise<GameLibraryResponse> {
   return request('/api/games');
 }
+
+export interface ServerHealth {
+  ok: boolean;
+  name: string;
+  time: number;
+  persistentStorage?: boolean;
+  commit?: string | null;
+}
+
+export function fetchServerHealth(): Promise<ServerHealth> {
+  return request('/api/health');
+}

@@ -50,7 +50,7 @@ export function validateContentItem(item: unknown, index?: number): ValidationIs
     if (it.format === 'higher-or-lower' && typeof it.prompt === 'string' && /\([^)]*\d[^)]*\)/.test(it.prompt)) {
       add('prompt', 'higher-or-lower prompt must not give the comparison value in brackets — it gives the answer away');
     }
-    if (it.gameType === 'quiz-night' && it.format === 'multiple-choice' && typeof it.prompt === 'string' && typeof it.correctAnswer === 'string') {
+    if ((it.gameType === 'quiz-night' || it.gameType === 'christmas-quiz') && it.format === 'multiple-choice' && typeof it.prompt === 'string' && typeof it.correctAnswer === 'string') {
       const promptText = it.prompt.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
       const answerText = it.correctAnswer.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
       if (answerText.length >= 4) {
@@ -78,7 +78,7 @@ export function validateContentItem(item: unknown, index?: number): ValidationIs
     if (typeof it.survey.source !== 'string' || !it.survey.source.trim()) add('survey.source', 'survey needs a source for provenance');
   }
   if (typeof it.explanation !== 'string' || !it.explanation.trim()) {
-    if (it.gameType === 'quiz-night' || it.gameType === 'fact-or-fiction' || it.gameType === 'guess-the-year' || it.gameType === 'odd-one-out') {
+    if (it.gameType === 'quiz-night' || it.gameType === 'christmas-quiz' || it.gameType === 'fact-or-fiction' || it.gameType === 'guess-the-year' || it.gameType === 'odd-one-out') {
       add('explanation', 'factual quiz content needs an explanation');
     }
   }
@@ -170,14 +170,23 @@ export class ContentStore {
     }));
   }
 
-  allItems(): ContentItem[] {
+  private mergedItems(includeDeactivated: boolean): ContentItem[] {
     const merged = new Map<string, ContentItem>();
     for (const item of [...this.baseItems, ...this.derivedFinal]) merged.set(item.id, item);
     for (const [id, item] of this.adminItems) merged.set(id, item);
     for (const [id, ov] of this.overrides) {
-      if (ov.deactivated) merged.delete(id);
+      if (ov.deactivated && !includeDeactivated) merged.delete(id);
     }
     return [...merged.values()];
+  }
+
+  allItems(): ContentItem[] {
+    return this.mergedItems(false);
+  }
+
+  /** Every loaded item, including hidden ones. Used only by the admin console. */
+  allItemsIncludingDeactivated(): ContentItem[] {
+    return this.mergedItems(true);
   }
 
   byType(gameType: string): ContentItem[] {
@@ -210,6 +219,11 @@ export class ContentStore {
 
   get(id: string): ContentItem | undefined {
     return this.allItems().find((i) => i.id === id);
+  }
+
+  /** Lookup that still finds a hidden item, so an admin override can restore it. */
+  getAny(id: string): ContentItem | undefined {
+    return this.allItemsIncludingDeactivated().find((i) => i.id === id);
   }
 
   getOverrides(): ContentOverride[] {

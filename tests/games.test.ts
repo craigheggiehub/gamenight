@@ -780,6 +780,93 @@ describe('Smart Game Night', () => {
   });
 });
 
+describe('Christmas Charades', () => {
+  it('plays Christmas Charades with secret random Christmas prompts', () => {
+    const { engine } = makeEngine();
+    const fx = setupSession(engine, { teams: ['Alpha', 'Beta'], playersPerTeam: 2 });
+    act(engine, fx.sessionId, { type: 'start_game', gameId: 'christmas-charades', config: { rounds: 2, timerSeconds: 30 } });
+    gact(engine, fx.sessionId, { type: 'start' });
+    const prompts: string[] = [];
+    for (let r = 0; r < 2; r++) {
+      const c = ctrl(engine, fx.sessionId);
+      const view = c.game!.view as any;
+      expect(view.kind).toBe('charade');
+      expect(view.variant).toBe('christmas-charades');
+      expect(view.stage).toBe('handoff');
+      const prompt: string = view.prompt;
+      expect(typeof prompt).toBe('string');
+      expect(prompt.length).toBeGreaterThan(3);
+      prompts.push(prompt);
+      expect(JSON.stringify(pub(engine, fx.sessionId))).not.toContain(prompt);
+      expect(c.privateReveal).toBeNull();
+
+      gact(engine, fx.sessionId, { type: 'open_prompt' });
+      expect(ctrl(engine, fx.sessionId).privateReveal!.prompt).toBe(prompt);
+      expect(JSON.stringify(pub(engine, fx.sessionId))).not.toContain(prompt);
+      gact(engine, fx.sessionId, { type: 'close_prompt' });
+      gact(engine, fx.sessionId, { type: 'begin_turn' });
+      const acting = ctrl(engine, fx.sessionId).game!.view as any;
+      expect(acting.stage).toBe('acting');
+      expect(acting.message).toBe('Act it out!');
+      gact(engine, fx.sessionId, { type: 'correct' });
+      gact(engine, fx.sessionId, { type: 'correct' });
+      gact(engine, fx.sessionId, { type: 'finish' });
+      const result = ctrl(engine, fx.sessionId).game!.view as any;
+      expect(result.stage).toBe('result');
+      expect(result.revealedPrompt).toBe(prompt);
+      expect(result.points).toBe(2);
+      gact(engine, fx.sessionId, { type: 'next' });
+    }
+    expect(new Set(prompts).size).toBe(2);
+    expect(ctrl(engine, fx.sessionId).game!.phase).toBe('game_complete');
+  });
+});
+
+describe('Christmas Quiz', () => {
+  it('plays a complete game with hidden answers, explanation and championship points', () => {
+    const { engine } = makeEngine();
+    const fx = setupSession(engine, { teams: ['Alpha', 'Beta'], playersPerTeam: 0 });
+    act(engine, fx.sessionId, { type: 'start_game', gameId: 'christmas-quiz', config: { rounds: 2, timerSeconds: 30 } });
+    gact(engine, fx.sessionId, { type: 'start' });
+    let view = ctrl(engine, fx.sessionId).game!.view as any;
+    expect(view.kind).toBe('choice-quiz');
+    expect(view.title).toBe('Christmas Quiz');
+    expect(view.format).toBe('multiple-choice');
+    expect(view.choices).toHaveLength(4);
+    expect(view.choices).toContain(view.secret.correctAnswer);
+    expect(view.secret.explanation.length).toBeGreaterThan(10);
+    const hiddenPub = pub(engine, fx.sessionId);
+    const hiddenView = hiddenPub.game!.view as any;
+    expect(hiddenView.revealed).toBe(false);
+    expect(hiddenView.correctAnswer).toBeUndefined();
+    expect(hiddenView.explanation).toBeUndefined();
+    expect(JSON.stringify(hiddenPub)).not.toContain('"secret"');
+    expect(JSON.stringify(hiddenPub)).not.toContain(view.secret.explanation);
+
+    const firstTeam = ctrl(engine, fx.sessionId).game!.activeTeamId!;
+    gact(engine, fx.sessionId, { type: 'answer', choice: view.secret.correctAnswer });
+    expect(total(engine, fx.sessionId, firstTeam)).toBe(10);
+    const revealed = pub(engine, fx.sessionId).game!.view as any;
+    expect(revealed.revealed).toBe(true);
+    expect(revealed.correctAnswer).toBe(view.secret.correctAnswer);
+    expect(revealed.explanation).toBe(view.secret.explanation);
+    gact(engine, fx.sessionId, { type: 'next' });
+
+    view = ctrl(engine, fx.sessionId).game!.view as any;
+    const secondTeam = ctrl(engine, fx.sessionId).game!.activeTeamId!;
+    const wrong = view.choices.find((choice: string) => choice !== view.secret.correctAnswer);
+    gact(engine, fx.sessionId, { type: 'answer', choice: wrong });
+    expect(total(engine, fx.sessionId, secondTeam)).toBe(0);
+    expect((ctrl(engine, fx.sessionId).game!.view as any).verdict).toBe('wrong');
+    gact(engine, fx.sessionId, { type: 'next' });
+
+    const done = ctrl(engine, fx.sessionId);
+    expect(done.game!.phase).toBe('game_complete');
+    expect(done.game!.result!.winnerTeamIds).toEqual([firstTeam]);
+    expect(done.session.gameHistory[0].gameId).toBe('christmas-quiz');
+  });
+});
+
 describe('catalog and content', () => {
   it('every advertised game has a module and playable content', () => {
     for (const meta of GAME_CATALOG) {

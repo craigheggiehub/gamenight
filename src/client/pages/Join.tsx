@@ -26,7 +26,9 @@ function PlayerAllPlayingCard({ game, offset, teams }: { game: NonNullable<Playe
         </div>
         <div className="mt-1 text-xl font-extrabold">{game.name}</div>
         <div className="mt-1 text-sm text-white/60">
-          {game.phase === 'game_complete' ? 'Game finished — waiting for the host.' : 'Watch the TV and get ready. Your phone will show the question when it is time.'}
+          {game.phase === 'game_complete'
+            ? 'Game finished — waiting for the host.'
+            : 'Watch the TV or listen to the host. This game runs on the host phone; your phone shows scores and any private prompts.'}
         </div>
       </Card>
     );

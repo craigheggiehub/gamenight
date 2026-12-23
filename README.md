@@ -53,12 +53,14 @@ Want the content admin API? Start with an admin key: `ADMIN_KEY=choose-a-long-ke
 
 ## What is included
 
-### Games (14 registered modules, all playable)
+### Games (16 registered modules, all playable)
 
 | Game | Category | Content | How points work |
 | --- | --- | --- | --- |
 | **Quiz Night** | Quiz | 755 questions: Multiple Choice, True/False, Who Am I? (clues), Higher or Lower, Closest Answer | 10 per correct answer; Who Am I? 15/10/5 by clues; Closest Answer 10 to closest; host can score manually |
+| **Christmas Quiz** | Quiz | 72 festive multiple-choice questions | 10 per correct answer |
 | **Reverse Charades** | Acting | 454 prompts | +1 per correct guess, team rotation |
+| **Christmas Charades** | Acting | 72 random festive prompts | +1 per correct guess, team rotation |
 | **Sound Effects Charades** | Acting | 268 prompts | +1 per correct guess |
 | **Human Sculptures** | Acting | 225 prompts | +3 guessing team, +1 sculpting team |
 | **Telephone Charades** | Acting | 188 prompts | +5 for a correct final guess |
@@ -72,7 +74,7 @@ Want the content admin API? Start with an admin key: `ADMIN_KEY=choose-a-long-ke
 | **Higher or Lower** | Quiz | 196 questions | 10 per correct answer |
 | **Final Showdown** | Quiz | Derived at runtime from the hardest Quiz Night multiple-choice questions | Wager round: teams risk points before the question is shown; correct wins the wager, wrong loses it |
 
-Content totals: **4,219 items** across 16 JSON packs in `content/` (validated by `npm run validate:content`), plus the derived Final Showdown pool. This includes **243 child items** (81 for each age group 5–7, 8–10 and 11–13) in three child packs. British English, answers with explanations, no invented popularity percentages.
+Content totals: **4,363 items** across 18 JSON packs in `content/` (validated by `npm run validate:content`), plus the derived Final Showdown pool. This includes **72 Christmas Quiz questions** and **243 child items** (81 for each age group 5–7, 8–10 and 11–13) in three child packs. British English, answers with explanations, no invented popularity percentages.
 
 ### Platform features
 
@@ -86,21 +88,21 @@ Content totals: **4,219 items** across 16 JSON packs in `content/` (validated by
 - **Fair turns**: rotation with a random starting point, or shuffled cycles with no team acting twice at a cycle boundary.
 - **Smart Game Night**: playlist by duration with introductions, transitions and a Final Showdown, optional randomised middle order.
 - **Timers**: start, pause, resume, +15 s extend, automatic expiry, recovery across refresh/reconnect/server restart. A refresh never adds time.
-- **Reconnect & recovery**: controller key stored in `localStorage`; TV reconnects with a short-lived display token (falls back to re-pairing); one-time recovery code (10 minutes) moves host control to another phone and invalidates the old controller immediately.
+- **Reconnect & recovery**: controller key stored in `localStorage`; TV reconnects with a short-lived display token (falls back to re-pairing); a one-time recovery code is created with every session, lasts for the night (24 hours), is shown in Setup and the host panel, and moves host control to another phone while invalidating the old controller immediately. The host can make a new code at any time.
 - **PWA**: installable manifest + icon, service worker caches the app shell in production and never caches `/api` or `/ws`.
 - **Child players**: every new player is an **Adult** by default. Tap a player in the host Teams tab (or pick Child on the join page) to change them to a **Child** and quickly choose an age group: 5–7, 8–10 or 11–13. When a child is in the session, games prefer questions and prompts written for the youngest child's age group; if a format or category has no matching child items, the game falls back to family-friendly general content. Child-only items never appear in an adult-only session.
 - **Show lights and clips**: gameshow stage lighting with chased marquee bulbs around the TV and front-page hero, sweeping spotlights, a slowly turning sunburst, and coloured full-screen flashes for reveals, correct answers, wrong answers and scores. Three short silent clips in `public/videos/` (H.264 MP4, 1280×720): a **show opener** when a game gets ready (6 s), a **winner** clip when a round or the night ends (5 s), and a playful **wooden spoon** clip for the lowest-scoring team or teams (4.6 s). The TV plays them full-screen with captions and a Skip button, and they are skipped when Reduced motion is on (app setting or system setting).
 - **Sound and music**: original synthesised sound effects (no audio files): welcome, select, click, countdown start cue, warning beep, ticks, time-up buzzer, correct, wrong, score, round, reveal, winner and a wooden-spoon trombone. A gameshow **intro theme** loops while the "Get Ready" card is shown and stops when the game starts; a **champion fanfare** plays when the night ends. Countdown cues play on both the TV and the host phone: a short rising cue when a countdown starts, a beep at 10 seconds, ticks for the last five seconds (sharper for the last three) and a buzzer at zero. The TV shows a **"Tap for intro music & timer sounds"** button until the browser allows audio.
 - **Sound controls**: a speaker button in the host header, the TV display corner and Home opens a sound panel with separate toggles for **sound effects** and **intro music**, a **volume** slider, test buttons and stop-music. Settings are saved per device. The panel also lives in Home → Settings.
 - **Accessibility & settings**: reduced motion, high contrast, larger / extra-large text, extended timers (+50%, except the fixed 5-second round), keyboard focus rings, ARIA labels/live regions, colour + icon team identity.
-- **Content administration**: `ADMIN_KEY`-protected API (validate, import, upsert, override/deactivate, export) and an `/admin` page for paste-JSON validate/import/export and stats.
+- **Content administration**: `ADMIN_KEY`-protected API (validate, import, upsert, override/deactivate, export) and an `/admin` page for paste-JSON validate/import/export, stats, and a content review list with Flag, Hide and Restore controls.
 
 ---
 
 ## Project layout
 
 ```
-content/                  16 JSON content packs (4,219 items, including 3 child packs)
+content/                  18 JSON content packs (4,363 items, including 3 child packs)
 docs/                     architecture, schema, permissions, game modules, testing, deployment, progress, limitations
 public/                   manifest.webmanifest, icon.svg, sw.js (service worker), videos/ (3 short show clips)
 scripts/validate-content.ts
@@ -121,7 +123,8 @@ src/
     display/DisplayViews  TV screens for every game, welcome, podium, champion
     lib/                  socket hooks, prefs, sound synth + music, timer sounds, countdown, storage, REST client
     components/           ui primitives, QR code, error boundary
-tests/                    68 automated tests (unit, integration, WebSocket, full acceptance night)
+tests/                    85 automated tests (unit, integration, WebSocket, full acceptance night)
+e2e/                      Playwright mobile smoke test (setup -> choose game -> dialog menu -> start)
 ```
 
 ---
@@ -134,6 +137,7 @@ tests/                    68 automated tests (unit, integration, WebSocket, full
 | `npm run build` | Typecheck, then build the web app into `dist/` |
 | `npm start` | Serve the built app + API + WS from one Node process |
 | `npm test` | Run all automated tests (Vitest) |
+| `npm run test:e2e` | Run the small Playwright mobile smoke test (needs Chromium, or set `PLAYWRIGHT_CHANNEL=msedge`) |
 | `npm run typecheck` | `tsc --noEmit` |
 | `npm run validate:content` | Validate every content pack and print per-game counts |
 
@@ -145,17 +149,18 @@ Verified by running:
 
 - `npm run typecheck` → passes.
 - `npm run build` → passes (TypeScript + Vite production bundle).
-- `npm test` → **6 test files, 68 tests passed** (teams/scoring, privacy, all games, timers, HTTP/WS realtime, full acceptance night with four teams, six games and a TV connection).
-- `npm run validate:content` → 4,219 items accepted, 0 rejected.
+- `npm test` → **11 test files, 85 tests passed** (teams/scoring, privacy, all games, timers, play modes, player points, child players, admin overrides, HTTP/WS realtime, full acceptance night with four teams, six games and a TV connection).
+- `npm run test:e2e` → one Playwright mobile smoke test passed on a 390×844 viewport (Edge/Chromium): setup, recovery code shown, game dialog fits the phone screen with the Start Game footer visible, and the game starts.
+- `npm run validate:content` → 4,363 items accepted, 0 rejected.
 - `npm run dev` started both processes; HTTP 200 from the web app and `/api/health`.
 - **Manual browser smoke test** (desktop Chromium, 23 Dec 2026): created a session through the wizard, added four teams and two players, paired a second browser tab as the TV via the QR link, opened Quiz Night from the library, answered a question and saw the reveal, explanation and +10 sync on both screens; reloaded the TV mid-reveal and the state was restored; ran Reverse Charades pass-and-play (confirm → prompt → hide → return phone → acting) and confirmed the secret prompt never appeared in the TV page text while the turn was running.
 - **Manual browser check of the UX update** (desktop Chromium, 23 Dec 2026): front page and Info page render (creator link points to `https://heggie.netlify.app`); TV opened via the short `/d/<CODE>/<PAIR>` link shows the join QR code and short `/j/<CODE>` link; `/j/<CODE>` pre-fills the code, finds the session and a player joined a team (player view shows their team score); host ⚡ Points panel opened, gave +1 to The Quizmasters and the sheet showed the updated score with undo; no console errors.
 
 Not verified yet — see [docs/KNOWN_LIMITATIONS.md](docs/KNOWN_LIMITATIONS.md):
 
-- No committed browser end-to-end suite (Playwright/Cypress); the browser check above was manual. Games other than Quiz Night and Reverse Charades were verified through the automated engine, WebSocket and acceptance tests, not by clicking every screen in a browser.
+- Only one browser smoke test is committed (the mobile setup-to-start flow). Games other than Quiz Night and Reverse Charades were verified through the automated engine, WebSocket and acceptance tests, not by clicking every screen in a browser.
 - Real TV hardware, Google Cast receivers and AirPlay were not tested. There is no Cast receiver app; the TV browser (or casting/mirroring the **TV-safe screen** tab opened from the host panel) is the supported display. Mirroring the host screen itself is **not** secure because it shows host secrets.
-- Content volume is 4,219 items (3,976 general + 243 child items, up from 517 and 1,842); there are no picture or audio rounds yet.
+- Content volume is 4,363 items (4,120 general + 243 child items, up from 517 and 1,842); there are no picture or audio rounds yet.
 - Blankety Blank's *Verified* mode has no bundled survey data (nothing is faked); it needs an imported, sourced survey pack.
 - Mobile Safari / Android Chrome on physical phones were not tested in this environment; layout was checked at a 390×844 viewport.
 

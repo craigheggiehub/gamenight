@@ -57,7 +57,7 @@ export function TvTimer({ timer, offset, size = 'lg' }: { timer: TimerState; off
         </svg>
         <div className="absolute inset-0 flex flex-col items-center justify-center">
           <span className={cn('tv-title tabular-nums', urgent ? 'text-rose-300' : paused ? 'text-amber-200' : 'text-white', size === 'md' ? 'text-3xl' : 'text-4xl sm:text-5xl')}>
-            {paused ? '⏸' : formatClock(cd.seconds)}
+            {paused ? <span className="text-2xl">Paused</span> : formatClock(cd.seconds)}
           </span>
           {timer.label && (
             <span className="mt-0.5 max-w-[90%] truncate text-[0.55rem] font-extrabold tracking-[0.2em] text-white/45 uppercase">
@@ -551,7 +551,7 @@ export function CharadeTv({ state, game, view, offset }: { state: PublicState; g
     <div className="flex min-h-0 flex-1 flex-col">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex flex-wrap items-center gap-2">
-          <TvChip className="border-pink-300/40 bg-pink-500/15 text-pink-100">{variant === 'reverse-charades' ? 'Reverse Charades' : variant === 'sound-effects-charades' ? 'Sound Effects Charades' : 'Human Sculptures'}</TvChip>
+          <TvChip className="border-pink-300/40 bg-pink-500/15 text-pink-100">{variant === 'reverse-charades' ? 'Reverse Charades' : variant === 'christmas-charades' ? 'Christmas Charades' : variant === 'sound-effects-charades' ? 'Sound Effects Charades' : 'Human Sculptures'}</TvChip>
           {team && <TeamChip team={team} />}
           {view.variation && <TvChip className="border-amber-300/40 bg-amber-400/15 text-amber-100">Variation: {view.variation}</TvChip>}
         </div>
@@ -566,7 +566,7 @@ export function CharadeTv({ state, game, view, offset }: { state: PublicState; g
             </div>
             <h1 className="tv-title text-5xl sm:text-6xl xl:text-7xl">{team?.name ?? 'Team'}, get ready…</h1>
             <p className="text-xl font-bold text-white/65 sm:text-2xl">
-              {variant === 'human-sculptures' ? 'The sculpting team is planning their pose.' : variant === 'sound-effects-charades' ? 'The performer is checking the secret sound.' : 'The acting team is checking the secret prompt.'}
+              {variant === 'human-sculptures' ? 'The sculpting team is planning their pose.' : variant === 'sound-effects-charades' ? 'The performer is checking the secret sound.' : variant === 'christmas-charades' ? 'The acting team is checking the secret Christmas prompt.' : 'The acting team is checking the secret prompt.'}
             </p>
             <p className="anim-pulse-soft text-sm font-extrabold tracking-[0.3em] text-white/40 uppercase sm:text-base">No secrets on the big screen</p>
           </>

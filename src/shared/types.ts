@@ -235,7 +235,7 @@ export interface ChoiceQuizControllerView extends ChoiceQuizView {
   teamAnswer?: string | null;
 }
 
-export type CharadeVariant = 'reverse-charades' | 'sound-effects-charades' | 'human-sculptures';
+export type CharadeVariant = 'reverse-charades' | 'sound-effects-charades' | 'human-sculptures' | 'christmas-charades';
 
 export interface CharadeView {
   kind: 'charade';
@@ -690,9 +690,9 @@ export const PLAY_MODE_INFO: Record<PlayMode, { label: string; short: string; de
     description: 'One quizmaster phone runs the game. Answers stay hidden on the TV and player phones until you reveal them. Tap the team or player who got it right to award points.',
   },
   'all-playing': {
-    label: 'All Playing',
-    short: 'All Playing',
-    description: 'Everyone plays. Questions show on the TV and joined player phones. Answers stay hidden until the timer runs out or you tap reveal, then assign points to a team or a player.',
+    label: 'TV + scoreboard',
+    short: 'TV + scoreboard',
+    description: 'Questions and prompts show on the TV or shared screen when available. Joined phones show scores and private prompts. The host phone still scores answers and runs the game.',
   },
 };
 

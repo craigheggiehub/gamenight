@@ -20,6 +20,7 @@ interface CharadeConfig {
 
 const DEFAULTS: Record<CharadeVariant, { timerSeconds: number; prepSeconds: number; guessSeconds: number; pointsPerCorrect: number }> = {
   'reverse-charades': { timerSeconds: 60, prepSeconds: 0, guessSeconds: 0, pointsPerCorrect: 1 },
+  'christmas-charades': { timerSeconds: 60, prepSeconds: 0, guessSeconds: 0, pointsPerCorrect: 1 },
   'sound-effects-charades': { timerSeconds: 45, prepSeconds: 0, guessSeconds: 0, pointsPerCorrect: 1 },
   'human-sculptures': { timerSeconds: 0, prepSeconds: 30, guessSeconds: 30, pointsPerCorrect: 1 },
 };
@@ -77,16 +78,16 @@ export function createCharadeModule(opts: CharadeOptions): GameModule {
     const s = rt.instance.state;
     const team = rt.team(rt.instance.activeTeamId ?? '');
     const item = s.item as ContentItem;
-    if (variant === 'reverse-charades') {
+    if (variant === 'reverse-charades' || variant === 'christmas-charades') {
       const guesser = s.guesserName ? `Guessing player: ${s.guesserName}. ` : '';
       return {
-        title: `🤫 Secret prompt — ${team?.name ?? 'Acting team'}`,
+        title: `Secret ${variant === 'christmas-charades' ? 'Christmas ' : ''}prompt — ${team?.name ?? 'Acting team'}`,
         note: `${guesser}Make sure the guesser cannot see this screen. Act it out together — no words.`,
       };
     }
     if (variant === 'sound-effects-charades') {
       return {
-        title: `🔊 Secret prompt — ${team?.name ?? 'Performer'}`,
+        title: `Secret prompt — ${team?.name ?? 'Performer'}`,
         note: `${item.variation ? `Variation: ${item.variation}. ` : ''}Make sounds only. No words, no gestures.`,
       };
     }
@@ -411,7 +412,7 @@ export function createCharadeModule(opts: CharadeOptions): GameModule {
       guesserName: s.guesserName ?? null,
       guesserPlayerId: s.guesserPlayerId ?? null,
       guessedByTeamId: s.guessedByTeamId ?? null,
-      note: variant === 'reverse-charades' ? 'The guessing player must not see the prompt.' : undefined,
+      note: variant === 'reverse-charades' || variant === 'christmas-charades' ? 'The guessing player must not see the prompt.' : undefined,
     };
   }
 

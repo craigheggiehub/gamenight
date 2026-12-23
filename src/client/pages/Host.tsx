@@ -55,7 +55,7 @@ function RecoverForm({ onRecovered }: { onRecovered: (creds: ControllerCreds) =>
     <Card className="space-y-3">
       <div>
         <h2 className="flex items-center gap-2 text-lg font-extrabold"><Icon name="key" className="h-5 w-5 text-amber-200" /> Recover host control</h2>
-        <p className="mt-1 text-sm text-white/60">Enter the 8-character recovery code from the old host phone (Night tab → Create recovery code). The session code alone cannot take over as host.</p>
+        <p className="mt-1 text-sm text-white/60">Enter the 8-character recovery code from the old host phone (shown under Host recovery and on the Scoreboard tab). The session code alone cannot take over as host.</p>
       </div>
       <form
         className="flex gap-2"
@@ -310,7 +310,7 @@ export function HostPage() {
         </Link>
         <Card className="space-y-1 text-sm text-white/65">
           <div className="font-extrabold text-white">Hosting on another phone already?</div>
-          <p>Enter the recovery code from that phone below to move host control here.</p>
+          <p>Enter the recovery code shown on that phone under Host recovery or on the Scoreboard tab to move host control here.</p>
         </Card>
         <RecoverForm
           onRecovered={(c) => {
@@ -341,7 +341,7 @@ export function HostPage() {
         <Card className="border-amber-300/30 bg-amber-400/10">
           <h2 className="text-lg font-extrabold">Host control is not available on this phone</h2>
           <p className="mt-1 text-sm text-white/75">{error}</p>
-          <p className="mt-2 text-sm text-white/60">If you still have the session open on another phone, create a recovery code there and enter it below to take over.</p>
+          <p className="mt-2 text-sm text-white/60">If you still have the session open on another phone, copy the recovery code shown there under Host recovery or on the Scoreboard tab, then enter it below to take over.</p>
         </Card>
         <RecoverForm
           onRecovered={(c) => {

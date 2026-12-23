@@ -129,7 +129,7 @@ function PairingScreen({ onConnect, initialCode }: { onConnect: (code: string, p
           ← Game Night home
         </Link>
         <Link to="/info" className="btn btn-ghost btn-sm">
-          ℹ️ Info
+          <Icon name="info" className="h-4 w-4" /> Info
         </Link>
       </div>
     </main>
@@ -290,7 +290,7 @@ export function DisplayPage() {
       enqueueClip({
         kind: 'open',
         kicker: 'A Helios production',
-        title: `${g.icon} ${g.name}`,
+        title: g.name,
         sub: state.plan?.title ?? state.name,
         durationMs: CLIP_DURATION_MS.open,
       });

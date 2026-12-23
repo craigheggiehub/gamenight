@@ -26,7 +26,8 @@ The service worker (`/sw.js`) is registered only in the production build. It cac
 | `GAME_NIGHT_PORT` | `8790` | API/WS/web port. Wins over `PORT` when both are set. |
 | `PORT` | — | Honoured when `GAME_NIGHT_PORT` is unset (common on cloud hosts). |
 | `HOST` | `127.0.0.1` | Bind address. Set `0.0.0.0` inside a container or when exposing directly. |
-| `GAME_NIGHT_DB` | `data/game-night.db` | SQLite database file. Created automatically (directory included). |
+| `GAME_NIGHT_DB` | `data/game-night.db` | SQLite database file. Created automatically (directory included). On Render with a persistent disk, set this to `/var/data/game-night.db`. |
+| `GAME_NIGHT_PERSISTENT` | inferred (`true` unless `:memory:`) | Set to `false` on an ephemeral host so `/api/health` and the app show a storage warning. Set to `true` when a persistent disk is attached. |
 | `CONTENT_DIR` | `content` next to the working directory | Folder of `*.json` content packs loaded at startup. |
 | `ADMIN_KEY` | unset (admin API disabled) | Shared secret for `/api/admin/*`; send as `x-admin-key` header or `?key=`. Use a long random value; never commit it. |
 | `GAME_NIGHT_WEB_PORT` | `5183` | Dev-only: Vite port (`npm run dev`). |
@@ -102,7 +103,29 @@ WantedBy=multi-user.target
 - All state is in one SQLite file (`GAME_NIGHT_DB`) in WAL mode. Back up by copying the `.db` file while stopped, or use `sqlite3 game-night.db ".backup 'backup.db'"` (or `VACUUM INTO`) online.
 - On startup every persisted session is loaded and its timer is re-armed from the stored absolute deadline. A session interrupted by a restart continues where it left off; measures that came due while the server was down expire on load.
 - Run **one** Node process per database. There is no multi-instance WebSocket fan-out. For a bigger deployment, put sticky sessions in front of multiple instances with a shared PostgreSQL store, or keep one process (a single Node process comfortably handles many living-room sessions).
-- Session documents grow with the score history and used-content ids; this is small (kilobytes per session). Old sessions can be deleted from `sessions` (and mirror rows) when no longer needed.
+- Session documents grow with the score history and used-content ids; this is small (kilobytes per session). Inactive sessions (no changes for 24 hours) are removed automatically at startup and hourly, including their teams, players, scores, devices and events.
+
+### Render storage
+
+Render's free web instance has ephemeral storage and sleeps when idle. The Blueprint sets `GAME_NIGHT_PERSISTENT=false`, so `/api/health` reports `persistentStorage: false` and the app shows a "Demo storage" warning before a game starts. A restart, redeploy or sleep still wipes sessions, scores and recovery codes on the free plan.
+
+To keep a game night on Render, use a paid instance with a persistent disk:
+
+1. Add a disk mounted at `/var/data` (size 1 GB is plenty).
+2. Set `GAME_NIGHT_DB=/var/data/game-night.db`.
+3. Set `GAME_NIGHT_PERSISTENT=true`.
+4. Redeploy and check `GET /api/health` returns `"persistentStorage": true`.
+
+A rendered `render.yaml` can include:
+
+```yaml
+disk:
+  name: game-night-data
+  mountPath: /var/data
+  sizeGB: 1
+```
+
+For a multi-instance or managed setup, move the small `Store` interface to PostgreSQL instead.
 
 ## 4. Security checklist for production
 
@@ -111,7 +134,7 @@ WantedBy=multi-user.target
 - Treat the controller phone as the host: the controller key is in its browser `localStorage`. Use the recovery code flow to move control, and clear browser data on a lost phone.
 - Session codes are 6 characters and pair codes are 4 digits — they are pairing conveniences, not admin passwords. The host key, recovery code and device tokens are the real secrets (random, hashed at rest).
 - The service worker never caches API or WebSocket traffic.
-- Request bodies are limited to 2 MB (REST) and WebSocket frames to 64 KB.
+- Request bodies are limited to 2 MB (REST) and WebSocket frames to 64 KB. In-memory rate limits cover session create (30 per 10 min per IP), join (100 per 10 min), recover (30 per 10 min) and leave (100 per min). WebSocket pairing attempts are still limited only by payload size and validation.
 - Content imported through the admin API is validated structurally, but the admin key holder is trusted for factual accuracy. Review drafts before import.
 
 ## 5. Casting to a television — what works and what does not

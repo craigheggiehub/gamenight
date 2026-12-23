@@ -44,7 +44,7 @@ describe('HTTP API', () => {
 
     const games = await getJson(`${base}/api/games`);
     expect(games.status).toBe(200);
-    expect(games.body.games.length).toBe(14);
+    expect(games.body.games.length).toBe(16);
     for (const g of games.body.games) {
       expect(g.contentCount, `${g.id} has no content`).toBeGreaterThan(0);
       expect(g.howToPlay.length).toBeGreaterThanOrEqual(3);

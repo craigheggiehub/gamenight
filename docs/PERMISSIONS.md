@@ -13,7 +13,7 @@ Game Night has three visibility levels. This document states exactly what each r
 | **Player device (optional)** | `/join` | `sessionId` + `playerId` + `playerToken` from `POST /api/sessions/join` | WebSocket `/ws` role `player` |
 | **Content admin** | `/admin` | `ADMIN_KEY` (header `x-admin-key`), disabled with 403 when unset | REST only |
 
-Recovery: `POST /api/sessions/recover` with a one-time 8-character recovery code (10-minute expiry, created by the controller via `create_recovery`) returns a **new** `controllerKey` for the same session and immediately invalidates the old one. A public session code can never be used to gain host control.
+Recovery: `POST /api/sessions/recover` with a one-time 8-character recovery code returns a **new** `controllerKey` for the same session and immediately invalidates the old one. A code is created automatically when the session starts, lasts 24 hours, and can be replaced at any time by the controller via `create_recovery`. A public session code can never be used to gain host control.
 
 ## 2. What each role receives
 

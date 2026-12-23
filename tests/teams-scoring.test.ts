@@ -237,7 +237,7 @@ describe('persistence and session recovery', () => {
     const { session } = engine.createSession({ format: 'teams' });
     act(engine, session.id, { type: 'create_recovery' });
     const code = ctrl(engine, session.id).session.recovery!.code;
-    now += 11 * 60 * 1000;
+    now += 25 * 60 * 60 * 1000;
     expect(engine.recoverController(code)).toBeNull();
     expect(ctrl(engine, session.id).session.recovery).toBeNull();
   });

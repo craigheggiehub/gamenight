@@ -1,6 +1,6 @@
-import { useState, type CSSProperties } from 'react';
+import { useEffect, useState, type CSSProperties } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { createSession, recoverSession } from '../lib/api';
+import { createSession, fetchServerHealth, recoverSession } from '../lib/api';
 import { usePrefs } from '../lib/prefs';
 import { loadCreds, saveCreds } from '../lib/storage';
 import { Aurora, Button, Card, Modal, Toggle } from '../components/ui';
@@ -37,7 +37,7 @@ function SettingsModal({ open, onClose }: { open: boolean; onClose: () => void }
 }
 
 const FEATURES: { icon: IconName; title: string; text: string }[] = [
-  { icon: 'gamepad', title: '14 party games', text: 'Quiz, charades, Blankety Blank, 5 Second Challenge, Final Showdown and more.' },
+  { icon: 'gamepad', title: '16 party games', text: 'Quiz, Christmas Quiz, charades, Blankety Blank, 5 Second Challenge, Final Showdown and more.' },
   { icon: 'phone', title: 'Phone = secret screen', text: 'Hidden answers and secret prompts stay on the host phone.' },
   { icon: 'tv', title: 'TV = public screen', text: 'The TV only gets public information, so nobody sees answers early.' },
   { icon: 'sparkles', title: 'Works without a TV', text: 'Play host-only, read questions aloud, or cast the TV-safe screen.' },
@@ -120,6 +120,19 @@ export function HomePage() {
   const [recoverCode, setRecoverCode] = useState('');
   const [busy, setBusy] = useState<'quick' | 'recover' | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const [storageWarning, setStorageWarning] = useState(false);
+
+  useEffect(() => {
+    let cancelled = false;
+    fetchServerHealth()
+      .then((health) => {
+        if (!cancelled) setStorageWarning(health.persistentStorage === false);
+      })
+      .catch(() => undefined);
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const quickPlay = async () => {
     setError(null);
@@ -178,6 +191,13 @@ export function HomePage() {
           </button>
         </div>
       </nav>
+
+      {storageWarning && (
+        <div role="status" className="mt-4 flex items-start gap-2 rounded-2xl border border-amber-300/35 bg-amber-400/12 px-4 py-3 text-sm text-amber-100">
+          <Icon name="warning" className="mt-0.5 h-4 w-4 shrink-0 text-amber-300" />
+          <span><b className="font-extrabold">Demo storage:</b> sessions, scores and recovery codes can be lost if the server restarts, redeploys or sleeps. For a full game night, use a server with persistent storage.</span>
+        </div>
+      )}
 
       <section className="helios-hero relative mt-7 overflow-hidden rounded-[2rem] border border-amber-300/25 px-3 pt-8 pb-8 text-center">
         <div className="helios-hero-rays" aria-hidden="true" />
@@ -295,7 +315,7 @@ export function HomePage() {
         </button>
         {recoverOpen && (
           <Card className="anim-rise mt-3 text-left">
-            <p className="mb-2 text-sm text-white/70">Enter the 8-character recovery code shown on the host phone to move host control to this device.</p>
+            <p className="mb-2 text-sm text-white/70">Enter the 8-character recovery code shown on the host phone under Host recovery (and on the Scoreboard tab) to move host control to this device.</p>
             <div className="flex gap-2">
               <input
                 className="input uppercase"

@@ -9,25 +9,20 @@ import {
   type Action,
   type ChildAgeGroup,
   type ContentItem,
-  type PlayerKind,
   type ControllerState,
-  type ControllerGameView,
   type GameAction,
   type GameHistoryEntry,
   type GameplayFormat,
   type GameResult,
   type Player,
+  type PlayerKind,
   type PlayerState,
   type PlayMode,
   type PrivateTarget,
-  type PublicGameView,
   type PublicPlayer,
   type PublicState,
-  type PublicTeam,
   type ScoreEvent,
   type ScoreEventKind,
-  type SessionSettings,
-  type SessionStatus,
   type Team,
 } from '../../shared/types';
 import { GAME_CATALOG, GAME_MAP, buildNightPlan } from '../../shared/gameCatalog';
@@ -36,11 +31,26 @@ import type { Store } from '../db';
 import { cleanText, newId, newToken, pairCode as makePairCode, recoveryCode as makeRecoveryCode, safeEqual, sessionCode as makeSessionCode, sha256 } from '../security';
 import { GAME_MODULES } from '../games';
 import { childAgeBand, planTurns, roundPointsFor } from '../games/helpers';
-import { GameError, type GameInstance, type GameRuntime, type InternalSession, type ViewRuntime } from './types';
-
-const MAX_TEAMS = 16;
-const MAX_PLAYERS = 60;
-const PHYSICAL_RANK: Record<string, number> = { none: 0, low: 1, medium: 2, high: 3 };
+import { GameError, type GameInstance, type GameRuntime, type InternalSession } from './types';
+import {
+  DEFAULT_SESSION_TTL_MS,
+  MAX_PLAYERS,
+  MAX_TEAMS,
+  PHYSICAL_RANK,
+  RECOVERY_TTL_MS,
+  applySettingsPatch,
+  applyTimerAction,
+  computeChampion,
+  hexColor,
+  newGameInstance,
+} from './sessionHelpers';
+import {
+  buildControllerSessionState,
+  buildPlayerSessionState,
+  buildPublicSessionState,
+  publicPlayersFor,
+  revealTargetsPlayer,
+} from './sessionProjections';
 
 export interface ActionResult {
   ok: true;
@@ -52,26 +62,6 @@ export interface EngineOptions {
   content: ContentStore;
   now?: () => number;
   rng?: () => number;
-}
-
-function hexColor(value: unknown): string | null {
-  return typeof value === 'string' && /^#[0-9a-fA-F]{6}$/.test(value) ? value.toUpperCase() : null;
-}
-
-function newGameInstance(gameId: string, index: number, now: number): GameInstance {
-  return {
-    id: newId('game'),
-    gameId,
-    index,
-    phase: 'intro',
-    round: 0,
-    totalRounds: 1,
-    activeTeamId: null,
-    timer: { status: 'idle', durationMs: 0 },
-    state: {},
-    config: {},
-    startedAt: now,
-  };
 }
 
 export class SessionEngine {
@@ -157,7 +147,7 @@ export class SessionEngine {
       gameCounters: {},
       plan: null,
       privateReveal: null,
-      recovery: null,
+      recovery: { code: makeRecoveryCode(), expiresAt: now + RECOVERY_TTL_MS },
       champion: null,
       recentActionIds: [],
       revision: 0,
@@ -175,6 +165,24 @@ export class SessionEngine {
     const session = this.get(sessionId);
     if (!session) return null;
     return safeEqual(sha256(key), session.controllerKeyHash) ? session : null;
+  }
+
+  /** Deletes sessions that have not changed for maxAgeMs (default 24 hours). */
+  cleanupOldSessions(maxAgeMs: number = DEFAULT_SESSION_TTL_MS): number {
+    const cutoff = this.now() - maxAgeMs;
+    const ids = new Set<string>([...this.store.listSessionIds(), ...this.sessions.keys()]);
+    let removed = 0;
+    for (const id of ids) {
+      const session = this.sessions.get(id) ?? this.store.loadSession(id);
+      if (!session || session.updatedAt >= cutoff) continue;
+      const timer = this.timers.get(id);
+      if (timer) clearTimeout(timer);
+      this.timers.delete(id);
+      this.sessions.delete(id);
+      this.store.deleteSession(id);
+      removed++;
+    }
+    return removed;
   }
 
   recoverController(codeInput: string): { session: InternalSession; controllerKey: string } | null {
@@ -488,21 +496,6 @@ export class SessionEngine {
     }
   }
 
-  private computeChampion(session: InternalSession): { teamIds: string[]; decidedBy: 'native' | 'championship' } {
-    const teams = session.teams;
-    const mode = session.settings.scoringMode;
-    if (teams.length === 0) return { teamIds: [], decidedBy: mode };
-    const metric = (t: Team) => (mode === 'championship' ? t.championshipScore : t.totalScore);
-    const best = Math.max(...teams.map(metric));
-    let candidates = teams.filter((t) => metric(t) === best);
-    // In championship mode, the native score breaks a tie on championship points.
-    if (mode === 'championship' && candidates.length > 1) {
-      const bestTotal = Math.max(...candidates.map((t) => t.totalScore));
-      candidates = candidates.filter((t) => t.totalScore === bestTotal);
-    }
-    return { teamIds: candidates.map((t) => t.id), decidedBy: mode };
-  }
-
   // ------------------------------------------------------------------
   // Runtime given to game modules
   // ------------------------------------------------------------------
@@ -636,40 +629,7 @@ export class SessionEngine {
         return;
       }
       case 'update_settings': {
-        const patch = action.settings ?? {};
-        const next: SessionSettings = { ...session.settings };
-        if (patch.difficulty !== undefined) {
-          if (!['easy', 'medium', 'hard', 'mixed'].includes(patch.difficulty)) throw new GameError('Invalid difficulty.');
-          next.difficulty = patch.difficulty;
-        }
-        if (patch.familyFriendly !== undefined) next.familyFriendly = !!patch.familyFriendly;
-        if (patch.scoringMode !== undefined) {
-          if (!['native', 'championship'].includes(patch.scoringMode)) throw new GameError('Invalid scoring mode.');
-          next.scoringMode = patch.scoringMode;
-        }
-        if (patch.playMode !== undefined) {
-          if (!['controller', 'all-playing'].includes(patch.playMode)) throw new GameError('Invalid play mode.');
-          next.playMode = patch.playMode;
-        }
-        if (patch.defaultTimerSeconds !== undefined) {
-          const n = Number(patch.defaultTimerSeconds);
-          if (!Number.isFinite(n)) throw new GameError('Invalid timer length.');
-          next.defaultTimerSeconds = Math.min(180, Math.max(5, Math.round(n)));
-        }
-        if (patch.rounds !== undefined) {
-          const n = Number(patch.rounds);
-          if (!Number.isFinite(n)) throw new GameError('Invalid number of rounds.');
-          next.rounds = Math.min(20, Math.max(1, Math.round(n)));
-        }
-        if (patch.physical !== undefined) {
-          if (!['all', 'low', 'medium'].includes(patch.physical)) throw new GameError('Invalid physical activity preference.');
-          next.physical = patch.physical;
-        }
-        if (patch.teamOrder !== undefined) {
-          if (!['rotate', 'random'].includes(patch.teamOrder)) throw new GameError('Invalid team rotation setting.');
-          next.teamOrder = patch.teamOrder;
-        }
-        session.settings = next;
+        session.settings = applySettingsPatch(session.settings, action.settings ?? {});
         return;
       }
       case 'add_team': {
@@ -881,7 +841,7 @@ export class SessionEngine {
         session.game = null;
         session.privateReveal = null;
         session.plan = null;
-        session.champion = this.computeChampion(session);
+        session.champion = computeChampion(session);
         session.status = 'ended';
         return;
       }
@@ -891,7 +851,7 @@ export class SessionEngine {
         return;
       }
       case 'create_recovery': {
-        session.recovery = { code: makeRecoveryCode(), expiresAt: now + 10 * 60 * 1000 };
+        session.recovery = { code: makeRecoveryCode(), expiresAt: now + RECOVERY_TTL_MS };
         return;
       }
       case 'start_plan': {
@@ -946,7 +906,7 @@ export class SessionEngine {
         const act = action.action as GameAction;
         if (!act || typeof act !== 'object' || typeof act.type !== 'string') throw new GameError('Invalid game action.');
         if (act.type === 'pause_timer' || act.type === 'resume_timer' || act.type === 'extend_timer') {
-          this.applyTimerAction(inst, act, now);
+          applyTimerAction(inst, act, now);
           return;
         }
         const mod = GAME_MODULES[inst.gameId];
@@ -957,43 +917,6 @@ export class SessionEngine {
       }
       default:
         throw new GameError('Unknown action.');
-    }
-  }
-
-  private applyTimerAction(inst: GameInstance, act: GameAction, now: number): void {
-    const t = inst.timer;
-    if (act.type === 'pause_timer') {
-      if (t.status !== 'running' || !t.endsAt) throw new GameError('No timer is running.');
-      inst.timer = {
-        status: 'paused',
-        durationMs: t.durationMs,
-        startedAt: t.startedAt,
-        remainingMs: Math.max(0, t.endsAt - now),
-        label: t.label,
-      };
-      return;
-    }
-    if (act.type === 'resume_timer') {
-      if (t.status !== 'paused') throw new GameError('The timer is not paused.');
-      inst.timer = {
-        status: 'running',
-        durationMs: t.durationMs,
-        startedAt: now,
-        endsAt: now + Math.max(0, t.remainingMs ?? 0),
-        label: t.label,
-      };
-      return;
-    }
-    if (act.type === 'extend_timer') {
-      const seconds = Number(act.seconds);
-      if (!Number.isInteger(seconds) || seconds < 1 || seconds > 300) throw new GameError('Extend by 1 to 300 seconds.');
-      if (t.status === 'running' && t.endsAt) {
-        inst.timer = { ...t, endsAt: t.endsAt + seconds * 1000, durationMs: t.durationMs + seconds * 1000 };
-      } else if (t.status === 'paused') {
-        inst.timer = { ...t, remainingMs: (t.remainingMs ?? 0) + seconds * 1000, durationMs: t.durationMs + seconds * 1000 };
-      } else {
-        throw new GameError('The timer is not running.');
-      }
     }
   }
 
@@ -1056,202 +979,26 @@ export class SessionEngine {
   // Role-aware state projections
   // ------------------------------------------------------------------
 
-  private rankedTeams(session: InternalSession): { team: Team; position: number }[] {
-    const mode = session.settings.scoringMode;
-    // Championship mode ranks by championship points, with the native score as a tie-breaker.
-    const key = (t: Team): [number, number] => (mode === 'championship' ? [t.championshipScore, t.totalScore] : [t.totalScore, 0]);
-    const sorted = [...session.teams].sort((a, b) => key(b)[0] - key(a)[0] || key(b)[1] - key(a)[1] || a.order - b.order);
-    // Standard competition ranking: 1, 1, 3, 4 for tied scores.
-    return sorted.map((team) => {
-      const k = key(team).join('|');
-      const position = sorted.findIndex((t) => key(t).join('|') === k) + 1;
-      return { team, position };
-    });
-  }
-
-  private publicTeams(session: InternalSession): PublicTeam[] {
-    const rp = session.game ? roundPointsFor(session, session.game.id) : {};
-    return this.rankedTeams(session).map(({ team, position }) => ({
-      id: team.id,
-      name: team.name,
-      color: team.color,
-      icon: team.icon,
-      totalScore: team.totalScore,
-      championshipScore: team.championshipScore,
-      roundScore: rp[team.id] ?? 0,
-      active: session.game?.activeTeamId === team.id,
-      position,
-      playerNames: team.playerIds.map((id) => session.players.find((p) => p.id === id)?.name).filter((n): n is string => !!n),
-    }));
-  }
-
   /** Player leaderboard ranked by personal bonus points (ties share a place). */
   publicPlayers(session: InternalSession): PublicPlayer[] {
-    const ranked = [...session.players].sort((a, b) => (b.points ?? 0) - (a.points ?? 0) || a.name.localeCompare(b.name) || a.id.localeCompare(b.id));
-    return ranked.map((player) => {
-      const team = session.teams.find((t) => t.id === player.teamId) ?? null;
-      return {
-        id: player.id,
-        name: player.name,
-        teamId: team?.id ?? null,
-        teamName: team?.name ?? null,
-        teamColor: team?.color ?? null,
-        teamIcon: team?.icon ?? null,
-        kind: player.kind,
-        points: player.points ?? 0,
-        position: ranked.findIndex((p) => (p.points ?? 0) === (player.points ?? 0)) + 1,
-      };
-    });
+    return publicPlayersFor(session);
   }
 
   buildPublicState(session: InternalSession, now: number = this.now()): PublicState {
-    const game = session.game;
-    const mod = game ? GAME_MODULES[game.gameId] : undefined;
-    let gameEnvelope: PublicState['game'] = null;
-    if (game && mod) {
-      const rt: ViewRuntime = { session, instance: game, content: this.content };
-      const view: PublicGameView = mod.publicView(rt);
-      gameEnvelope = {
-        gameId: game.gameId,
-        name: mod.meta.name,
-        icon: mod.meta.icon,
-        phase: game.phase,
-        round: game.round,
-        totalRounds: game.totalRounds,
-        activeTeamId: game.activeTeamId,
-        timer: game.timer,
-        view,
-        result: game.result,
-      };
-    }
-    const nextStage = session.plan && session.plan.currentStage < session.plan.stages.length ? session.plan.stages[session.plan.currentStage] : null;
-    return {
-      role: 'public',
-      serverNow: now,
-      revision: session.revision,
-      sessionId: session.id,
-      name: session.name,
-      status: session.status,
-      format: session.format,
-      scoringMode: session.settings.scoringMode,
-      playMode: session.settings.playMode,
-      teams: this.publicTeams(session),
-      players: this.publicPlayers(session),
-      game: gameEnvelope,
-      gameHistory: session.gameHistory.map((h) => ({ gameId: h.gameId, gameName: h.gameName, icon: h.icon, winnerTeamIds: h.result.winnerTeamIds })),
-      champion: session.champion,
-      plan: session.plan
-        ? {
-            title: session.plan.title,
-            currentStage: Math.min(session.plan.currentStage, session.plan.stages.length),
-            totalStages: session.plan.stages.length,
-            nextGameName: nextStage ? GAME_MAP[nextStage.gameId]?.name : undefined,
-          }
-        : null,
-      usedContentCount: session.usedContentIds.length,
-    };
+    return buildPublicSessionState(session, this.content, now);
   }
 
   buildControllerState(session: InternalSession, now: number = this.now(), presence = { displays: 0, players: 0 }): ControllerState {
-    const game = session.game;
-    const mod = game ? GAME_MODULES[game.gameId] : undefined;
-    let gameEnvelope: ControllerState['game'] = null;
-    if (game && mod) {
-      const rt: ViewRuntime = { session, instance: game, content: this.content };
-      const view: ControllerGameView = mod.controllerView(rt);
-      gameEnvelope = {
-        gameId: game.gameId,
-        name: mod.meta.name,
-        icon: mod.meta.icon,
-        phase: game.phase,
-        round: game.round,
-        totalRounds: game.totalRounds,
-        activeTeamId: game.activeTeamId,
-        timer: game.timer,
-        view,
-        result: game.result,
-        instanceId: game.id,
-        startedAt: game.startedAt,
-      };
-    }
-    const recoverActive = session.recovery && session.recovery.expiresAt > now ? session.recovery : null;
-    return {
-      role: 'controller',
-      serverNow: now,
-      revision: session.revision,
-      session: {
-        id: session.id,
-        code: session.code,
-        pairCode: session.pairCode,
-        name: session.name,
-        status: session.status,
-        format: session.format,
-        teams: structuredClone([...session.teams].sort((a, b) => a.order - b.order)),
-        players: structuredClone(session.players),
-        settings: { ...session.settings },
-        scoreEvents: structuredClone(session.scoreEvents.slice(-200)),
-        gameHistory: structuredClone(session.gameHistory),
-        usedContentIds: [...session.usedContentIds],
-        plan: session.plan ? structuredClone(session.plan) : null,
-        createdAt: session.createdAt,
-        champion: session.champion,
-        recovery: recoverActive ? { ...recoverActive } : null,
-      },
-      game: gameEnvelope,
-      privateReveal: session.privateReveal && session.privateReveal.active ? structuredClone(session.privateReveal) : null,
-      presence,
-    };
+    return buildControllerSessionState(session, this.content, now, presence);
   }
 
   buildPlayerState(session: InternalSession, playerId: string, now: number = this.now()): PlayerState | null {
-    const player = session.players.find((p) => p.id === playerId);
-    if (!player) return null;
-    const team = session.teams.find((t) => t.id === player.teamId) ?? null;
-    const mod = session.game ? GAME_MODULES[session.game.gameId] : undefined;
-    const activeTeam = session.game?.activeTeamId ? session.teams.find((t) => t.id === session.game!.activeTeamId) : undefined;
-    const playerGameView =
-      session.game && mod && session.settings.playMode === 'all-playing'
-        ? mod.publicView({ session, instance: session.game, content: this.content })
-        : undefined;
-    return {
-      role: 'player',
-      serverNow: now,
-      revision: session.revision,
-      sessionId: session.id,
-      sessionName: session.name,
-      playerId: player.id,
-      playerName: player.name,
-      team: team ? { id: team.id, name: team.name, color: team.color, icon: team.icon } : null,
-      teams: this.publicTeams(session),
-      players: this.publicPlayers(session),
-      points: player.points ?? 0,
-      game:
-        session.game && mod
-          ? {
-              name: mod.meta.name,
-              phase: session.game.phase,
-              round: session.game.round,
-              totalRounds: session.game.totalRounds,
-              activeTeamName: activeTeam?.name,
-              playMode: session.settings.playMode,
-              timer: session.game.timer,
-              view: playerGameView,
-            }
-          : null,
-      status: session.status,
-      scoringMode: session.settings.scoringMode,
-      playMode: session.settings.playMode,
-      champion: session.champion,
-    };
+    return buildPlayerSessionState(session, this.content, playerId, now);
   }
 
   /** Checks whether a private reveal is addressed to a given player device. */
   static revealMatchesPlayer(reveal: { target: PrivateTarget } | null, player: { id: string; teamId: string | null }): boolean {
-    if (!reveal) return false;
-    if (reveal.target.kind === 'host') return false;
-    if (reveal.target.kind === 'player') return reveal.target.id === player.id;
-    if (reveal.target.kind === 'team') return !!player.teamId && reveal.target.id === player.teamId;
-    return false;
+    return revealTargetsPlayer(reveal, player);
   }
 }
 

@@ -15,7 +15,7 @@ const gn = createApp({
 gn
   .listen(port, host)
   .then((actualPort) => {
-    console.log(`🎉 Game Night server listening on http://${host}:${actualPort} (ws at /ws)`);
+    console.log(`Game Night server listening on http://${host}:${actualPort} (ws at /ws)`);
     console.log(`   Database: ${dbPath}`);
     console.log(`   Admin content API: ${process.env.ADMIN_KEY ? 'enabled' : 'disabled (set ADMIN_KEY to enable)'}`);
   })

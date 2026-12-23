@@ -184,16 +184,20 @@ export class Store {
     return rows.map((r) => r.id);
   }
 
+  /** Removes a session and all of its mirror rows. */
+  deleteSession(id: string): void {
+    this.tx(() => {
+      this.db.prepare('DELETE FROM sessions WHERE id = ?').run(id);
+      for (const table of ['teams', 'players', 'score_events', 'game_instances', 'session_events', 'devices']) {
+        this.db.prepare(`DELETE FROM ${table} WHERE session_id = ?`).run(id);
+      }
+    });
+  }
+
   appendEvent(sessionId: string, revision: number, type: string, actorRole: string, payload: unknown, createdAt: number): void {
     this.db
       .prepare('INSERT INTO session_events (session_id, revision, type, actor_role, payload_json, created_at) VALUES (?, ?, ?, ?, ?, ?)')
       .run(sessionId, revision, type, actorRole, JSON.stringify(payload ?? null).slice(0, 2000), createdAt);
-  }
-
-  listEvents(sessionId: string, limit = 100): { type: string; revision: number; created_at: number }[] {
-    return this.db
-      .prepare('SELECT type, revision, created_at FROM session_events WHERE session_id = ? ORDER BY id DESC LIMIT ?')
-      .all(sessionId, limit) as any[];
   }
 
   addDevice(rec: DeviceRecord): void {
@@ -245,10 +249,6 @@ export class Store {
     this.db
       .prepare('INSERT INTO content_admin_items (id, data_json, updated_at) VALUES (?, ?, ?) ON CONFLICT(id) DO UPDATE SET data_json = excluded.data_json, updated_at = excluded.updated_at')
       .run(item.id, JSON.stringify(item), now);
-  }
-
-  deleteAdminItem(id: string): void {
-    this.db.prepare('DELETE FROM content_admin_items WHERE id = ?').run(id);
   }
 
   saveOverride(o: ContentOverride): void {

@@ -10,7 +10,7 @@ import {
   type GameplayFormat,
   type PlayMode,
 } from '../../shared/types';
-import { createSession, fetchGames } from '../lib/api';
+import { createSession, fetchGames, fetchServerHealth } from '../lib/api';
 import { useControllerSocket } from '../lib/socket';
 import { saveCreds, type ControllerCreds } from '../lib/storage';
 import { Aurora, Button, Card, LoadingScreen, TeamDot, cn } from '../components/ui';
@@ -36,6 +36,8 @@ export function SetupPage() {
   const [playerDraft, setPlayerDraft] = useState<Record<string, string>>({});
   const [games, setGames] = useState<GameLibraryEntry[]>([]);
   const [categories, setCategories] = useState<Record<string, string[]>>({});
+  const [recoveryCopied, setRecoveryCopied] = useState(false);
+  const [storageWarning, setStorageWarning] = useState(false);
   const sock = useControllerSocket(creds);
   const { state, status, error: sockError } = sock;
 
@@ -45,6 +47,9 @@ export function SetupPage() {
         setGames(res.games);
         setCategories(res.categories ?? {});
       })
+      .catch(() => undefined);
+    fetchServerHealth()
+      .then((health) => setStorageWarning(health.persistentStorage === false))
       .catch(() => undefined);
   }, []);
 
@@ -91,6 +96,18 @@ export function SetupPage() {
 
   const teams = state ? [...state.session.teams].sort((a, b) => a.order - b.order) : [];
   const totalPlayers = state?.session.players.length ?? 0;
+  const recoveryCode = state?.session.recovery?.code ?? null;
+
+  const copyRecovery = async () => {
+    if (!recoveryCode) return;
+    try {
+      await navigator.clipboard.writeText(recoveryCode);
+      setRecoveryCopied(true);
+      window.setTimeout(() => setRecoveryCopied(false), 2000);
+    } catch {
+      setError('Could not copy the recovery code automatically. Write it down from the screen instead.');
+    }
+  };
 
   return (
     <main className="relative mx-auto flex min-h-dvh w-full max-w-xl flex-col px-5 pt-5 pb-10">
@@ -114,6 +131,32 @@ export function SetupPage() {
           />
         ))}
       </div>
+
+      {storageWarning && (
+        <div role="status" className="mb-4 flex items-start gap-2 rounded-2xl border border-amber-300/35 bg-amber-400/12 px-4 py-3 text-sm text-amber-100">
+          <Icon name="warning" className="mt-0.5 h-4 w-4 shrink-0 text-amber-300" />
+          <span><b className="font-extrabold">Demo storage:</b> this server can lose sessions and scores if it restarts, redeploys or sleeps. For a full game night, use a server with persistent storage.</span>
+        </div>
+      )}
+
+      {recoveryCode && (
+        <div className="mb-4 rounded-2xl border border-amber-300/30 bg-amber-400/10 px-4 py-3">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="min-w-0">
+              <div className="flex items-center gap-1.5 text-[0.68rem] font-extrabold tracking-[0.18em] text-amber-200 uppercase">
+                <Icon name="key" className="h-3.5 w-3.5" /> Host recovery code
+              </div>
+              <div className="font-mono text-2xl font-black tracking-[0.16em] text-white">{recoveryCode}</div>
+            </div>
+            <Button variant="secondary" size="sm" onClick={() => void copyRecovery()}>
+              {recoveryCopied ? 'Copied' : 'Copy code'}
+            </Button>
+          </div>
+          <p className="mt-1 text-xs leading-relaxed text-white/65">
+            Keep this safe. Enter it on another phone at Home → Recover host to move host control. It is valid for the night (24 hours) and works once.
+          </p>
+        </div>
+      )}
 
       {error && (
         <div role="alert" className="mb-4 rounded-2xl border border-red-400/35 bg-red-500/15 px-4 py-3 text-sm font-semibold text-red-100">

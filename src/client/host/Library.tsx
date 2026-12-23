@@ -24,8 +24,8 @@ const QUIZ_FORMATS = [
   { id: 'closest-answer', label: 'Closest Answer' },
 ];
 
-const PICK_ONE_GAMES = ['odd-one-out', 'emoji-decoder', 'guess-the-year', 'fact-or-fiction', 'higher-or-lower'];
-const TIMER_GAMES = ['quiz-night', 'reverse-charades', 'sound-effects-charades', 'telephone-charades', 'blankety-blank', 'categories', 'final-showdown'];
+const PICK_ONE_GAMES = ['odd-one-out', 'emoji-decoder', 'guess-the-year', 'fact-or-fiction', 'higher-or-lower', 'christmas-quiz'];
+const TIMER_GAMES = ['quiz-night', 'christmas-quiz', 'reverse-charades', 'christmas-charades', 'sound-effects-charades', 'telephone-charades', 'blankety-blank', 'categories', 'final-showdown'];
 const NO_TIMER_GAMES = ['five-second-challenge'];
 
 function clamp(v: number, min: number, max: number): number {
@@ -53,7 +53,17 @@ function buildDefaultConfig(gameId: string, settings: SessionSettings, players: 
         categories: [],
         autoScore: true,
       };
+    case 'christmas-quiz':
+      return {
+        rounds: clamp(settings.rounds, 1, 20),
+        timerSeconds: t(settings.defaultTimerSeconds),
+        formats: ['multiple-choice'],
+        categories: [],
+        autoScore: true,
+      };
     case 'reverse-charades':
+      return { rounds: clamp(settings.rounds, 1, 20), timerSeconds: t(60) };
+    case 'christmas-charades':
       return { rounds: clamp(settings.rounds, 1, 20), timerSeconds: t(60) };
     case 'sound-effects-charades':
       return { rounds: clamp(settings.rounds, 1, 20), timerSeconds: t(45) };

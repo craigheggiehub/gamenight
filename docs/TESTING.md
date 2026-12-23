@@ -5,11 +5,12 @@
 ```bash
 npm test              # all tests (Vitest, run once)
 npm run test:watch    # watch mode
+npm run test:e2e      # small Playwright mobile smoke test (Chromium, or PLAYWRIGHT_CHANNEL=msedge)
 npm run typecheck     # TypeScript only
 npm run validate:content
 ```
 
-Last verified run (23 Dec 2026): **6 test files, 68 tests passed**, plus a clean `npm run typecheck` and `npm run build`.
+Last verified run (23 Dec 2026): **11 test files, 85 tests passed**, plus the mobile Playwright smoke test (`e2e/mobile-setup.e2e.ts`), a clean `npm run typecheck` and `npm run build`.
 
 Tests run in Node with Vitest. The app is created in-process with `createApp({ dbPath: ':memory:', contentDir, serveStatic: false, rng: seededRng(seed) })`; real HTTP and WebSocket clients connect to an ephemeral port (`app.listen(0)`).
 
@@ -19,9 +20,11 @@ Tests run in Node with Vitest. The app is created in-process with `createApp({ d
 | --- | --- |
 | `tests/teams-scoring.test.ts` | Team CRUD (create, rename, recolour, reorder, delete; more than four teams), players and team assignment, awarding/deducting/correcting/undoing points, duplicate-award guard, auditable history, competition ranking (1,1,3,4), championship vs native mode, champion tie-breaks (championship then native), cross-game score persistence, `reset_scores`, recovery-code rotation, controller key secrecy, session permissions |
 | `tests/privacy.test.ts` | For every registered game in every reachable phase: public state and public views contain no `secret`, no correct answer/explanation before reveal, no hidden clues, no prompt before the reveal stage, no pre-reveal answers/wagers/survey; controller views do contain what the host needs; private reveals target the right recipient and are cleared on close/abort; deletion/removal cleanup; player state never contains secrets |
-| `tests/games.test.ts` | Every catalog game has a module and playable content with explanations; full scripted playthroughs with a seeded RNG: Quiz Night (all five formats, auto and manual scoring, clue progression, closest answer, timer expiry path), Reverse/Sound Effects/Human Sculptures charades, Telephone Charades chain, Blankety Blank majority/panel/verified (verified exercised with a fixture survey item), 5 Second Challenge, Categories, Final Showdown (wagers, cap, lock, reveal, judgments), plus rotation fairness and `abort_game` behaviour |
+| `tests/games.test.ts` | Every catalog game has a module and playable content with explanations; full scripted playthroughs with a seeded RNG: Quiz Night (all five formats, auto and manual scoring, clue progression, closest answer, timer expiry path), Christmas Quiz, Reverse/Sound Effects/Human Sculptures charades, Telephone Charades chain, Blankety Blank majority/panel/verified (verified exercised with a fixture survey item), 5 Second Challenge, Categories, Final Showdown (wagers, cap, lock, reveal, judgments), plus rotation fairness and `abort_game` behaviour |
 | `tests/timers.test.ts` | Server-authoritative deadlines with fake timers and explicit system time: expiry fires once and transitions the game, paused timers do not expire, resume continues from remaining time, extend adds time, refresh/reconnect see the same deadline, late actions after the deadline are rejected/handled in the expired state, timer state is rebuilt after a simulated restart |
 | `tests/realtime.test.ts` | Real HTTP + WS: health, games library + content counts, admin API guard (403 without `ADMIN_KEY`, import validation with key); controller↔display sync of teams/scores; TV reconnect restores state; wrong pair codes/stale tokens rejected; charades prompt never sent to TV, including when the TV reconnects mid-reveal; player device receives `private` only when targeted and its actions are refused; controller key checks + recovery moves control (old socket receives `auth_error controller_moved`, produces no successful action, old key fails); duplicate action IDs and simultaneous actions never double-award; invalid action returns a clear error and no state change |
+| `tests/server-ops.test.ts` | Health storage status and commit field, `HEAD /` support, per-IP session-creation rate limit (429), and 24-hour old-session cleanup including mirror rows |
+| `tests/admin-override.test.ts` | Admin content review overrides: flag, hide and restore an item, keeping notes and stats accurate, including restoring a hidden item |
 | `tests/acceptance.test.ts` | The full acceptance night: four teams, eight players, a TV connected, six different games (Quiz Night ×4 turns, Reverse Charades ×4, Blankety Blank majority, Sound Effects Charades, Telephone Charades with all 8 players, Final Showdown with wagers 7 and 5) played live over WebSocket. Checks: every team gets exactly one turn in the rotation games; native totals equal the controller's; championship points were earned by every team; TV order equals controller order; the champion is computed with the documented rule; and **every message the TV ever received is audited** for privacy (role `public`, no `session`, no `privateReveal`, no pair/controller key, no view `secret`, no host-only flags) |
 
 Shared helpers: `tests/helpers.ts` (content dir, seeded RNG, fixture content builders) and `tests/ws-helpers.ts` (`WsTestClient`, `ControllerDriver`, `connectDisplay`, `postJson`, `waitUntil`).
@@ -33,7 +36,7 @@ Shared helpers: `tests/helpers.ts` (content dir, seeded RNG, fixture content bui
 
 ## What the automated tests do **not** cover
 
-- No browser automation suite (Playwright/Cypress) is included. UI flows were smoke-tested manually in Chromium (see below), and all game rules are covered at the engine and WebSocket level. Adding Playwright tests for the main journeys is the top testing recommendation.
+- Only one small browser test is committed (`e2e/mobile-setup.e2e.ts`): phone setup -> recovery code visible -> choose game -> dialog menu inside the viewport -> start game. Other UI flows were smoke-tested manually in Chromium (see below); adding more Playwright journeys is still recommended.
 - No physical mobile devices (iOS Safari, Android Chrome) or real TVs were tested.
 - No load/stress testing (many concurrent sessions or displays).
 - Accessibility is implemented (ARIA labels, focus styles, reduced motion, contrast modes, keyboard-operable buttons) but has not been audited with a screen reader or an automated axe scan.

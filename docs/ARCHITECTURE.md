@@ -60,8 +60,8 @@ The modules are grouped into seven view families:
 
 | Family | Module file | Games |
 | --- | --- | --- |
-| `choice-quiz` | `games/choice-quiz.ts` | Quiz Night, Odd One Out, Emoji Decoder, Guess the Year, Fact or Fiction, Higher or Lower |
-| `charade` | `games/charades.ts` | Reverse Charades, Sound Effects Charades, Human Sculptures |
+| `choice-quiz` | `games/choice-quiz.ts` | Quiz Night, Christmas Quiz, Odd One Out, Emoji Decoder, Guess the Year, Fact or Fiction, Higher or Lower |
+| `charade` | `games/charades.ts` | Reverse Charades, Christmas Charades, Sound Effects Charades, Human Sculptures |
 | `telephone` | `games/telephone.ts` | Telephone Charades |
 | `blankety` | `games/blankety.ts` | Blankety Blank |
 | `five-second` | `games/quickfire.ts` | 5 Second Challenge |
@@ -151,7 +151,7 @@ The server never streams per-second ticks. Clients store `offset = serverNow −
 ## 6. Security model (summary)
 
 - Controller key, recovery codes, display tokens and player tokens are random (≥192 bits for keys/tokens) and stored as SHA-256 hashes server-side (the controller key hash lives in the session document for the rotation check).
-- Recovery codes: 8 characters from an unambiguous alphabet, one-time, 10-minute expiry, rotate the controller key, invalidate old sockets.
+- Recovery codes: 8 characters from an unambiguous alphabet, one-time, created automatically at session start with a 24-hour expiry, rotate the controller key, invalidate old sockets.
 - Pair code (4 digits) is required in addition to the 6-character session code to pair a display; public session lookup (`/api/sessions/code/:code`) exposes only session name, format, teams and player counts — never keys or answers.
 - Admin endpoints require `ADMIN_KEY` (header `x-admin-key` or `?key=`); the API returns 403 when unset, and the web app has no admin links in player/display views.
 - All text inputs are trimmed/sanitised and length-limited; numbers are range-checked. React escapes all rendered text.
