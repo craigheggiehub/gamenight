@@ -1,0 +1,4321 @@
+{
+  "pack": "quiz-expand-a",
+  "version": "1.0.0",
+  "items": [
+    {
+      "id": "q3-mc-001",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which particle carries a negative electric charge?",
+      "choices": [
+        "Electron",
+        "Proton",
+        "Neutron",
+        "Photon"
+      ],
+      "correctAnswer": "Electron",
+      "explanation": "Electrons carry a negative charge. Protons are positive and neutrons have no charge.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-002",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the chemical formula for carbon dioxide?",
+      "choices": [
+        "CO",
+        "C2O",
+        "O2",
+        "CO2"
+      ],
+      "correctAnswer": "CO2",
+      "explanation": "Carbon dioxide is one carbon atom joined to two oxygen atoms, written CO2.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-003",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the unit of force in physics?",
+      "choices": [
+        "Watt",
+        "Pascal",
+        "Newton",
+        "Joule"
+      ],
+      "correctAnswer": "Newton",
+      "explanation": "Force is measured in newtons, named after Isaac Newton. A joule measures energy and a watt measures power.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-004",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which planet rotates on its side, almost tipped over?",
+      "choices": [
+        "Mercury",
+        "Uranus",
+        "Neptune",
+        "Mars"
+      ],
+      "correctAnswer": "Uranus",
+      "explanation": "Uranus has an axial tilt of about 98 degrees, so it looks as though it is rolling around the Sun on its side.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-005",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which gas makes up about 21% of Earth's atmosphere?",
+      "choices": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Argon"
+      ],
+      "correctAnswer": "Oxygen",
+      "explanation": "Oxygen makes up about 21% of the air. Nitrogen is the most abundant gas at about 78%.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-006",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What is the largest internal organ in the human body?",
+      "choices": [
+        "Heart",
+        "Lungs",
+        "Kidneys",
+        "Liver"
+      ],
+      "correctAnswer": "Liver",
+      "explanation": "The liver is the largest internal organ. The skin is the largest organ overall.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-007",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the process called when a liquid turns into a gas?",
+      "choices": [
+        "Freezing",
+        "Sublimation",
+        "Evaporation",
+        "Condensation"
+      ],
+      "correctAnswer": "Evaporation",
+      "explanation": "Evaporation is the change from liquid to gas, usually at the surface of the liquid.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-008",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which blood type is known as the universal donor?",
+      "choices": [
+        "B negative",
+        "O negative",
+        "AB positive",
+        "A positive"
+      ],
+      "correctAnswer": "O negative",
+      "explanation": "O negative red blood cells can be given to patients of any blood type, so it is called the universal donor.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-009",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the study of rocks called?",
+      "choices": [
+        "Geology",
+        "Biology",
+        "Meteorology",
+        "Astronomy"
+      ],
+      "correctAnswer": "Geology",
+      "explanation": "Geology is the study of rocks, the Earth's crust and the processes that shape it.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-010",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which instrument measures atmospheric pressure?",
+      "choices": [
+        "Thermometer",
+        "Anemometer",
+        "Hygrometer",
+        "Barometer"
+      ],
+      "correctAnswer": "Barometer",
+      "explanation": "A barometer measures air pressure. A thermometer measures temperature and an anemometer measures wind speed.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-011",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which element has the atomic number 1?",
+      "choices": [
+        "Oxygen",
+        "Carbon",
+        "Hydrogen",
+        "Helium"
+      ],
+      "correctAnswer": "Hydrogen",
+      "explanation": "Hydrogen has one proton in its nucleus, so its atomic number is 1. It is the lightest element.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-012",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the speed of light in a vacuum, to the nearest thousand kilometres per second?",
+      "choices": [
+        "1,000,000 km/s",
+        "300,000 km/s",
+        "150,000 km/s",
+        "30,000 km/s"
+      ],
+      "correctAnswer": "300,000 km/s",
+      "explanation": "Light travels at about 299,792 kilometres per second, which rounds to 300,000 km/s.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-013",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which part of the human eye controls how much light enters?",
+      "choices": [
+        "Iris",
+        "Retina",
+        "Cornea",
+        "Lens"
+      ],
+      "correctAnswer": "Iris",
+      "explanation": "The iris is the coloured ring of muscle. It widens or narrows the pupil to control the amount of light entering the eye.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-014",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which type of rock forms from cooled magma or lava?",
+      "choices": [
+        "Sedimentary",
+        "Metamorphic",
+        "Limestone",
+        "Igneous"
+      ],
+      "correctAnswer": "Igneous",
+      "explanation": "Igneous rock forms when molten rock cools and solidifies. Granite and basalt are examples.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-015",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the common name for sodium chloride?",
+      "choices": [
+        "Epsom salt",
+        "Chalk",
+        "Table salt",
+        "Baking soda"
+      ],
+      "correctAnswer": "Table salt",
+      "explanation": "Sodium chloride is ordinary table salt. Baking soda is sodium bicarbonate.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-016",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the force that slows moving objects when surfaces rub together?",
+      "choices": [
+        "Magnetism",
+        "Friction",
+        "Gravity",
+        "Tension"
+      ],
+      "correctAnswer": "Friction",
+      "explanation": "Friction is the force that opposes motion when two surfaces rub together. It produces heat.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-017",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which planet is often called Earth's twin because it is similar in size?",
+      "choices": [
+        "Venus",
+        "Mars",
+        "Mercury",
+        "Neptune"
+      ],
+      "correctAnswer": "Venus",
+      "explanation": "Venus is close to Earth in size and mass, which is why it is sometimes called Earth's twin.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-018",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which scientist formulated the three laws of motion?",
+      "choices": [
+        "Albert Einstein",
+        "Galileo Galilei",
+        "Nikola Tesla",
+        "Isaac Newton"
+      ],
+      "correctAnswer": "Isaac Newton",
+      "explanation": "Isaac Newton set out the three laws of motion in his book Principia Mathematica in 1687.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-019",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "How many pairs of ribs does a typical adult human have?",
+      "choices": [
+        "14",
+        "8",
+        "12",
+        "10"
+      ],
+      "correctAnswer": "12",
+      "explanation": "Most adults have 12 pairs of ribs, making 24 ribs in total.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-020",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which metal is the best conductor of electricity?",
+      "choices": [
+        "Gold",
+        "Silver",
+        "Copper",
+        "Aluminium"
+      ],
+      "correctAnswer": "Silver",
+      "explanation": "Silver conducts electricity better than any other metal. Copper is used more often because it is much cheaper.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-021",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the smallest unit of life?",
+      "choices": [
+        "Cell",
+        "Atom",
+        "Molecule",
+        "Tissue"
+      ],
+      "correctAnswer": "Cell",
+      "explanation": "The cell is the smallest unit that can carry out all the processes of life.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-022",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What type of energy is stored in a stretched elastic band?",
+      "choices": [
+        "Kinetic energy",
+        "Chemical energy",
+        "Nuclear energy",
+        "Elastic potential energy"
+      ],
+      "correctAnswer": "Elastic potential energy",
+      "explanation": "A stretched or squashed elastic object stores elastic potential energy.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-023",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What does a seismometer measure?",
+      "choices": [
+        "Rainfall",
+        "Humidity",
+        "Earthquakes",
+        "Wind speed"
+      ],
+      "correctAnswer": "Earthquakes",
+      "explanation": "A seismometer detects and records vibrations in the ground caused by earthquakes.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-024",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which gland in the body produces insulin?",
+      "choices": [
+        "Kidneys",
+        "Pancreas",
+        "Liver",
+        "Thyroid"
+      ],
+      "correctAnswer": "Pancreas",
+      "explanation": "The pancreas makes insulin, which helps cells take sugar from the blood.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-025",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the capital of Scotland?",
+      "choices": [
+        "Edinburgh",
+        "Glasgow",
+        "Aberdeen",
+        "Dundee"
+      ],
+      "correctAnswer": "Edinburgh",
+      "explanation": "Edinburgh is the capital of Scotland. Glasgow is the country's largest city.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-026",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which is the largest country in South America?",
+      "choices": [
+        "Argentina",
+        "Peru",
+        "Colombia",
+        "Brazil"
+      ],
+      "correctAnswer": "Brazil",
+      "explanation": "Brazil covers about half of South America and is the continent's largest country.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-027",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What is the longest mountain range in the world?",
+      "choices": [
+        "The Rockies",
+        "The Alps",
+        "The Andes",
+        "The Himalayas"
+      ],
+      "correctAnswer": "The Andes",
+      "explanation": "The Andes in South America stretch for about 7,000 km, the longest mountain range on land.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-028",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which river flows through Paris?",
+      "choices": [
+        "The Tiber",
+        "The Seine",
+        "The Thames",
+        "The Danube"
+      ],
+      "correctAnswer": "The Seine",
+      "explanation": "The River Seine flows through Paris and on to the English Channel.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-029",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the capital of Spain?",
+      "choices": [
+        "Madrid",
+        "Barcelona",
+        "Seville",
+        "Valencia"
+      ],
+      "correctAnswer": "Madrid",
+      "explanation": "Madrid is the capital of Spain and sits near the centre of the country.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-030",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which sea lies between Europe and Africa?",
+      "choices": [
+        "Red Sea",
+        "Black Sea",
+        "Caspian Sea",
+        "Mediterranean Sea"
+      ],
+      "correctAnswer": "Mediterranean Sea",
+      "explanation": "The Mediterranean Sea separates southern Europe from northern Africa.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-031",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which is the largest lake in Africa?",
+      "choices": [
+        "Lake Malawi",
+        "Lake Chad",
+        "Lake Victoria",
+        "Lake Tanganyika"
+      ],
+      "correctAnswer": "Lake Victoria",
+      "explanation": "Lake Victoria is the largest lake in Africa by area and the source of the White Nile.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-032",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which country is the city of Rio de Janeiro?",
+      "choices": [
+        "Mexico",
+        "Brazil",
+        "Argentina",
+        "Portugal"
+      ],
+      "correctAnswer": "Brazil",
+      "explanation": "Rio de Janeiro is a coastal city in Brazil.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-033",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the capital of Egypt?",
+      "choices": [
+        "Cairo",
+        "Alexandria",
+        "Luxor",
+        "Aswan"
+      ],
+      "correctAnswer": "Cairo",
+      "explanation": "Cairo is the capital of Egypt and the largest city in the Arab world.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-034",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which strait separates Spain from Morocco?",
+      "choices": [
+        "Bosphorus",
+        "Strait of Dover",
+        "Strait of Hormuz",
+        "Strait of Gibraltar"
+      ],
+      "correctAnswer": "Strait of Gibraltar",
+      "explanation": "The Strait of Gibraltar is the narrow waterway between southern Spain and northern Morocco.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-035",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which is the highest waterfall in the world?",
+      "choices": [
+        "Victoria Falls",
+        "Iguazu Falls",
+        "Angel Falls",
+        "Niagara Falls"
+      ],
+      "correctAnswer": "Angel Falls",
+      "explanation": "Angel Falls in Venezuela drops about 979 metres, making it the world's highest uninterrupted waterfall.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-036",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which country is known as the Emerald Isle?",
+      "choices": [
+        "Greenland",
+        "Ireland",
+        "Iceland",
+        "Scotland"
+      ],
+      "correctAnswer": "Ireland",
+      "explanation": "Ireland is nicknamed the Emerald Isle because of its green countryside.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-037",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which country is the city of Dubrovnik?",
+      "choices": [
+        "Croatia",
+        "Greece",
+        "Italy",
+        "Montenegro"
+      ],
+      "correctAnswer": "Croatia",
+      "explanation": "Dubrovnik is a walled coastal city in southern Croatia.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-038",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the capital of Norway?",
+      "choices": [
+        "Bergen",
+        "Stavanger",
+        "Trondheim",
+        "Oslo"
+      ],
+      "correctAnswer": "Oslo",
+      "explanation": "Oslo is the capital of Norway.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-039",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which is the smallest continent by land area?",
+      "choices": [
+        "Antarctica",
+        "South America",
+        "Australia",
+        "Europe"
+      ],
+      "correctAnswer": "Australia",
+      "explanation": "Australia is the smallest continent by land area. It is also a single country.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-040",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which country is home to the city of Marrakesh?",
+      "choices": [
+        "Egypt",
+        "Morocco",
+        "Algeria",
+        "Tunisia"
+      ],
+      "correctAnswer": "Morocco",
+      "explanation": "Marrakesh is a historic city in Morocco, north-west Africa.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-041",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "The Kalahari Desert is mostly in which country?",
+      "choices": [
+        "Botswana",
+        "Kenya",
+        "Egypt",
+        "Nigeria"
+      ],
+      "correctAnswer": "Botswana",
+      "explanation": "The Kalahari covers much of Botswana as well as parts of Namibia and South Africa.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-042",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "What is the highest peak in North America?",
+      "choices": [
+        "Mount Logan",
+        "Mount Rainier",
+        "Pico de Orizaba",
+        "Denali"
+      ],
+      "correctAnswer": "Denali",
+      "explanation": "Denali in Alaska is about 6,190 metres tall, the highest mountain in North America.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-043",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which ocean lies between Africa and Australia?",
+      "choices": [
+        "Atlantic Ocean",
+        "Southern Ocean",
+        "Indian Ocean",
+        "Pacific Ocean"
+      ],
+      "correctAnswer": "Indian Ocean",
+      "explanation": "The Indian Ocean lies between eastern Africa, southern Asia and Australia.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-044",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the capital of Portugal?",
+      "choices": [
+        "Sintra",
+        "Lisbon",
+        "Porto",
+        "Faro"
+      ],
+      "correctAnswer": "Lisbon",
+      "explanation": "Lisbon is the capital of Portugal and its largest city.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-045",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which country is made up mainly of a North Island and a South Island?",
+      "choices": [
+        "New Zealand",
+        "Australia",
+        "Japan",
+        "Philippines"
+      ],
+      "correctAnswer": "New Zealand",
+      "explanation": "New Zealand's two main islands are called the North Island and the South Island.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-046",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which is the largest island in the Mediterranean Sea?",
+      "choices": [
+        "Sardinia",
+        "Corsica",
+        "Crete",
+        "Sicily"
+      ],
+      "correctAnswer": "Sicily",
+      "explanation": "Sicily, part of Italy, is the largest island in the Mediterranean Sea.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-047",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the name of the imaginary line at 0 degrees latitude?",
+      "choices": [
+        "The Tropic of Cancer",
+        "The Tropic of Capricorn",
+        "The Equator",
+        "The Prime Meridian"
+      ],
+      "correctAnswer": "The Equator",
+      "explanation": "The Equator is the line of 0 degrees latitude around the middle of the Earth.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-048",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which UK city can you visit the famous ancient Roman baths?",
+      "choices": [
+        "Canterbury",
+        "Bath",
+        "York",
+        "Chester"
+      ],
+      "correctAnswer": "Bath",
+      "explanation": "The Roman baths are in the city of Bath in Somerset, England.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-049",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who was the first Emperor of Rome?",
+      "choices": [
+        "Augustus",
+        "Julius Caesar",
+        "Nero",
+        "Constantine"
+      ],
+      "correctAnswer": "Augustus",
+      "explanation": "Augustus, formerly Octavian, became the first Roman Emperor in 27 BC. Julius Caesar was a dictator, not an emperor.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-050",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Battle of Britain take place?",
+      "choices": [
+        "1939",
+        "1941",
+        "1942",
+        "1940"
+      ],
+      "correctAnswer": "1940",
+      "explanation": "The Battle of Britain was fought in the summer and autumn of 1940 during the Second World War.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-051",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which Egyptian queen was linked to both Julius Caesar and Mark Antony?",
+      "choices": [
+        "Hatshepsut",
+        "Nefertari",
+        "Cleopatra",
+        "Nefertiti"
+      ],
+      "correctAnswer": "Cleopatra",
+      "explanation": "Cleopatra VII formed alliances with Julius Caesar and later Mark Antony.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-052",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which English king signed Magna Carta in 1215?",
+      "choices": [
+        "Edward I",
+        "King John",
+        "Henry VIII",
+        "Richard I"
+      ],
+      "correctAnswer": "King John",
+      "explanation": "King John sealed Magna Carta at Runnymede in June 1215.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-053",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which British Prime Minister led the country through most of the Second World War?",
+      "choices": [
+        "Winston Churchill",
+        "Neville Chamberlain",
+        "Clement Attlee",
+        "Anthony Eden"
+      ],
+      "correctAnswer": "Winston Churchill",
+      "explanation": "Winston Churchill became Prime Minister in May 1940 and led Britain through most of the war.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-054",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who led the Soviet Union during the Second World War?",
+      "choices": [
+        "Vladimir Lenin",
+        "Nikita Khrushchev",
+        "Leon Trotsky",
+        "Joseph Stalin"
+      ],
+      "correctAnswer": "Joseph Stalin",
+      "explanation": "Joseph Stalin was the leader of the Soviet Union throughout the Second World War.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-055",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which Roman city was buried by Mount Vesuvius in AD 79?",
+      "choices": [
+        "Athens",
+        "Carthage",
+        "Pompeii",
+        "Rome"
+      ],
+      "correctAnswer": "Pompeii",
+      "explanation": "The eruption of Mount Vesuvius in AD 79 buried Pompeii and nearby Herculaneum under ash.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-056",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "What was the name of the first permanent English settlement in North America, founded in 1607?",
+      "choices": [
+        "Boston",
+        "Jamestown",
+        "Plymouth",
+        "Roanoke"
+      ],
+      "correctAnswer": "Jamestown",
+      "explanation": "Jamestown in Virginia was founded in 1607. Plymouth was settled later, in 1620.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-057",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which British monarch signed the Act of Union with Scotland in 1707?",
+      "choices": [
+        "Queen Anne",
+        "Queen Victoria",
+        "Elizabeth I",
+        "Mary I"
+      ],
+      "correctAnswer": "Queen Anne",
+      "explanation": "Queen Anne gave royal assent to the Acts of Union in 1707, creating the Kingdom of Great Britain.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-058",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which nurse was known as the Lady with the Lamp?",
+      "choices": [
+        "Mary Seacole",
+        "Edith Cavell",
+        "Marie Curie",
+        "Florence Nightingale"
+      ],
+      "correctAnswer": "Florence Nightingale",
+      "explanation": "Florence Nightingale was called the Lady with the Lamp after carrying a lamp on her rounds in the Crimean War.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-059",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which country did the USA drop atomic bombs on in 1945?",
+      "choices": [
+        "Italy",
+        "Korea",
+        "Japan",
+        "Germany"
+      ],
+      "correctAnswer": "Japan",
+      "explanation": "The USA dropped atomic bombs on the Japanese cities of Hiroshima and Nagasaki in August 1945.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-060",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which explorer was the first European to sail directly to India around Africa?",
+      "choices": [
+        "James Cook",
+        "Vasco da Gama",
+        "Ferdinand Magellan",
+        "Christopher Columbus"
+      ],
+      "correctAnswer": "Vasco da Gama",
+      "explanation": "Vasco da Gama reached Calicut in India in 1498 after sailing around the tip of Africa.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-061",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which war was fought between the northern and southern states of the USA from 1861 to 1865?",
+      "choices": [
+        "American Civil War",
+        "American Revolutionary War",
+        "War of 1812",
+        "Spanish-American War"
+      ],
+      "correctAnswer": "American Civil War",
+      "explanation": "The American Civil War was fought between the Union in the north and the Confederacy in the south.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-062",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which ship did Charles Darwin travel around the world?",
+      "choices": [
+        "HMS Victory",
+        "Mayflower",
+        "Endeavour",
+        "HMS Beagle"
+      ],
+      "correctAnswer": "HMS Beagle",
+      "explanation": "Darwin sailed on HMS Beagle from 1831 to 1836. The observations he made helped shape his theory of evolution.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-063",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which ancient wonder stood in Alexandria, Egypt?",
+      "choices": [
+        "Hanging Gardens of Babylon",
+        "Statue of Zeus at Olympia",
+        "The Lighthouse of Alexandria",
+        "Colossus of Rhodes"
+      ],
+      "correctAnswer": "The Lighthouse of Alexandria",
+      "explanation": "The Lighthouse of Alexandria, called the Pharos, was one of the Seven Wonders of the Ancient World.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-064",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Who founded the Women's Social and Political Union in 1903?",
+      "choices": [
+        "Queen Victoria",
+        "Emmeline Pankhurst",
+        "Millicent Fawcett",
+        "Emily Wilding Davison"
+      ],
+      "correctAnswer": "Emmeline Pankhurst",
+      "explanation": "Emmeline Pankhurst founded the Women's Social and Political Union in Manchester in 1903.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-065",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did the First World War end?",
+      "choices": [
+        "1918",
+        "1917",
+        "1919",
+        "1920"
+      ],
+      "correctAnswer": "1918",
+      "explanation": "The First World War ended with the Armistice on 11 November 1918.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-066",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "What was the name of the first artificial satellite, launched in 1957?",
+      "choices": [
+        "Apollo 1",
+        "Vostok 1",
+        "Explorer 1",
+        "Sputnik 1"
+      ],
+      "correctAnswer": "Sputnik 1",
+      "explanation": "The Soviet Union launched Sputnik 1, the first artificial satellite, on 4 October 1957.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-067",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which Scottish leader won the Battle of Stirling Bridge in 1297?",
+      "choices": [
+        "Bonnie Prince Charlie",
+        "James IV",
+        "William Wallace",
+        "Robert the Bruce"
+      ],
+      "correctAnswer": "William Wallace",
+      "explanation": "William Wallace and Andrew Moray led the Scots to victory over the English at Stirling Bridge in 1297.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-068",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who directed the 2010 film Inception?",
+      "choices": [
+        "James Cameron",
+        "Christopher Nolan",
+        "Steven Spielberg",
+        "Ridley Scott"
+      ],
+      "correctAnswer": "Christopher Nolan",
+      "explanation": "Christopher Nolan wrote and directed Inception, which stars Leonardo DiCaprio.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-069",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which 1999 film features a character called Neo?",
+      "choices": [
+        "The Matrix",
+        "The Sixth Sense",
+        "Fight Club",
+        "Toy Story 2"
+      ],
+      "correctAnswer": "The Matrix",
+      "explanation": "Keanu Reeves plays Neo in The Matrix, released in 1999.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-070",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which actress played Katniss Everdeen in The Hunger Games films?",
+      "choices": [
+        "Emma Watson",
+        "Shailene Woodley",
+        "Kristen Stewart",
+        "Jennifer Lawrence"
+      ],
+      "correctAnswer": "Jennifer Lawrence",
+      "explanation": "Jennifer Lawrence played Katniss Everdeen in The Hunger Games films.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-071",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which film series features the character Luke Skywalker?",
+      "choices": [
+        "Dune",
+        "Guardians of the Galaxy",
+        "Star Wars",
+        "Star Trek"
+      ],
+      "correctAnswer": "Star Wars",
+      "explanation": "Luke Skywalker is one of the main characters in the Star Wars saga.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-072",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Who played Gandalf in The Lord of the Rings films?",
+      "choices": [
+        "Patrick Stewart",
+        "Ian McKellen",
+        "Christopher Lee",
+        "Sean Connery"
+      ],
+      "correctAnswer": "Ian McKellen",
+      "explanation": "Sir Ian McKellen played the wizard Gandalf in Peter Jackson's Lord of the Rings films.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-073",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which 2009 film featured blue Na'vi characters?",
+      "choices": [
+        "Avatar",
+        "Interstellar",
+        "Gravity",
+        "Dune"
+      ],
+      "correctAnswer": "Avatar",
+      "explanation": "James Cameron's Avatar, released in 2009, is set on the moon Pandora and features the blue Na'vi.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-074",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Who directed the 1993 film Schindler's List?",
+      "choices": [
+        "Martin Scorsese",
+        "Quentin Tarantino",
+        "Ridley Scott",
+        "Steven Spielberg"
+      ],
+      "correctAnswer": "Steven Spielberg",
+      "explanation": "Steven Spielberg directed Schindler's List, released in 1993.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-075",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which film does Tom Hanks play a man stranded on a desert island?",
+      "choices": [
+        "Forrest Gump",
+        "Sully",
+        "Cast Away",
+        "The Terminal"
+      ],
+      "correctAnswer": "Cast Away",
+      "explanation": "Tom Hanks plays Chuck Noland, who is stranded on an island in Cast Away (2000).",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-076",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which actor played Jack Sparrow in Pirates of the Caribbean?",
+      "choices": [
+        "Russell Crowe",
+        "Johnny Depp",
+        "Orlando Bloom",
+        "Brad Pitt"
+      ],
+      "correctAnswer": "Johnny Depp",
+      "explanation": "Johnny Depp played Captain Jack Sparrow in the Pirates of the Caribbean films.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-077",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which 2016 Disney film is about an animated Pacific island girl?",
+      "choices": [
+        "Moana",
+        "Mulan",
+        "Tangled",
+        "Brave"
+      ],
+      "correctAnswer": "Moana",
+      "explanation": "Moana, released in 2016, tells the story of a young Polynesian girl who sails across the Pacific.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-078",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In The Wizard of Oz, what colour are Dorothy's shoes?",
+      "choices": [
+        "Emerald",
+        "Silver",
+        "Gold",
+        "Ruby"
+      ],
+      "correctAnswer": "Ruby",
+      "explanation": "In the 1939 film, Dorothy wears ruby slippers. In L. Frank Baum's book they are silver.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-079",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In Back to the Future, what is the name of Marty McFly's home town?",
+      "choices": [
+        "Springfield",
+        "Pine Valley",
+        "Hill Valley",
+        "Mill Valley"
+      ],
+      "correctAnswer": "Hill Valley",
+      "explanation": "Marty McFly lives in the fictional town of Hill Valley, California.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-080",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Who composed the famous 'shark' theme for Jaws?",
+      "choices": [
+        "Danny Elfman",
+        "John Williams",
+        "Hans Zimmer",
+        "Ennio Morricone"
+      ],
+      "correctAnswer": "John Williams",
+      "explanation": "John Williams composed the score for Jaws, including its famous two-note theme.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-081",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which animated film follows a rat called Remy who wants to be a chef?",
+      "choices": [
+        "Ratatouille",
+        "Bolt",
+        "Zootopia",
+        "Soul"
+      ],
+      "correctAnswer": "Ratatouille",
+      "explanation": "Remy is a rat who dreams of cooking in Pixar's Ratatouille (2007).",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-082",
+      "gameType": "quiz-night",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which TV series follows a chemistry teacher called Walter White?",
+      "choices": [
+        "Better Call Saul",
+        "Narcos",
+        "The Wire",
+        "Breaking Bad"
+      ],
+      "correctAnswer": "Breaking Bad",
+      "explanation": "Breaking Bad follows Walter White, a chemistry teacher who turns to making and selling drugs.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-083",
+      "gameType": "quiz-night",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which British series does the butler Carson work for the Crawley family?",
+      "choices": [
+        "Poldark",
+        "Upstairs, Downstairs",
+        "Downton Abbey",
+        "Bridgerton"
+      ],
+      "correctAnswer": "Downton Abbey",
+      "explanation": "Mr Carson is the butler at Downton Abbey, home of the Crawley family.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-084",
+      "gameType": "quiz-night",
+      "category": "Television",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which TV series features the character Eleven and the town of Hawkins?",
+      "choices": [
+        "The Walking Dead",
+        "Stranger Things",
+        "The Umbrella Academy",
+        "Dark"
+      ],
+      "correctAnswer": "Stranger Things",
+      "explanation": "Stranger Things is set in the fictional town of Hawkins, Indiana, and features a girl called Eleven.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-085",
+      "gameType": "quiz-night",
+      "category": "Television",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Who hosts the UK TV quiz show The Chase?",
+      "choices": [
+        "Bradley Walsh",
+        "Ben Shephard",
+        "Alexander Armstrong",
+        "Jeremy Clarkson"
+      ],
+      "correctAnswer": "Bradley Walsh",
+      "explanation": "Bradley Walsh hosts The Chase, where contestants face a team of professional quizzers called Chasers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-086",
+      "gameType": "quiz-night",
+      "category": "Television",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which series follows the Targaryen family and their dragons?",
+      "choices": [
+        "The Witcher",
+        "The Rings of Power",
+        "Vikings: Valhalla",
+        "House of the Dragon"
+      ],
+      "correctAnswer": "House of the Dragon",
+      "explanation": "House of the Dragon is a Game of Thrones prequel about House Targaryen and its dragons.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-087",
+      "gameType": "quiz-night",
+      "category": "Television",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which series is set in the fictional land of Westeros?",
+      "choices": [
+        "Merlin",
+        "Outlander",
+        "Game of Thrones",
+        "The Crown"
+      ],
+      "correctAnswer": "Game of Thrones",
+      "explanation": "Game of Thrones is based on George R.R. Martin's novels and set in Westeros.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-088",
+      "gameType": "quiz-night",
+      "category": "Television",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which BBC motoring show featured Jeremy Clarkson, Richard Hammond and James May?",
+      "choices": [
+        "MotorWeek",
+        "Top Gear",
+        "Fifth Gear",
+        "Drive"
+      ],
+      "correctAnswer": "Top Gear",
+      "explanation": "The trio presented Top Gear for many years before moving on to The Grand Tour.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-089",
+      "gameType": "quiz-night",
+      "category": "Television",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which animated series follows Rick and his grandson Morty?",
+      "choices": [
+        "Rick and Morty",
+        "Futurama",
+        "Big Mouth",
+        "Bob's Burgers"
+      ],
+      "correctAnswer": "Rick and Morty",
+      "explanation": "Rick and Morty is an animated science-fiction sitcom about a scientist and his grandson.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-090",
+      "gameType": "quiz-night",
+      "category": "Television",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which detective series is set in Oxford and features Inspector Morse?",
+      "choices": [
+        "Midsomer Murders",
+        "Vera",
+        "Broadchurch",
+        "Inspector Morse"
+      ],
+      "correctAnswer": "Inspector Morse",
+      "explanation": "Inspector Morse is based on Colin Dexter's novels and is set in Oxford.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-091",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which composer wrote the Ninth Symphony, which includes 'Ode to Joy'?",
+      "choices": [
+        "Johann Sebastian Bach",
+        "Franz Schubert",
+        "Ludwig van Beethoven",
+        "Wolfgang Amadeus Mozart"
+      ],
+      "correctAnswer": "Ludwig van Beethoven",
+      "explanation": "Beethoven composed his Ninth Symphony in the 1820s. Its final movement features the famous Ode to Joy melody.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-092",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which singer is known as the King of Pop?",
+      "choices": [
+        "Prince",
+        "Michael Jackson",
+        "Elvis Presley",
+        "Stevie Wonder"
+      ],
+      "correctAnswer": "Michael Jackson",
+      "explanation": "Michael Jackson is widely known as the King of Pop.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-093",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which British group released the album Abbey Road?",
+      "choices": [
+        "The Beatles",
+        "The Rolling Stones",
+        "The Who",
+        "Pink Floyd"
+      ],
+      "correctAnswer": "The Beatles",
+      "explanation": "The Beatles released Abbey Road in 1969. Its cover shows the band walking across a zebra crossing.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-094",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "How many strings does a standard bass guitar have?",
+      "choices": [
+        "Five",
+        "Six",
+        "Three",
+        "Four"
+      ],
+      "correctAnswer": "Four",
+      "explanation": "A standard bass guitar has four strings, tuned one octave lower than the bottom four strings of a guitar.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-095",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In music, what does the Italian word piano mean?",
+      "choices": [
+        "Fast",
+        "Slow",
+        "Soft",
+        "Loud"
+      ],
+      "correctAnswer": "Soft",
+      "explanation": "Piano means soft or quietly. The full instrument name pianoforte means soft-loud.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-096",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which family of musical instruments includes the trumpet and trombone?",
+      "choices": [
+        "Percussion",
+        "Brass",
+        "Woodwind",
+        "Strings"
+      ],
+      "correctAnswer": "Brass",
+      "explanation": "Trumpets and trombones are brass instruments, played by buzzing the lips into a mouthpiece.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-097",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which composer wrote the ballet Swan Lake?",
+      "choices": [
+        "Pyotr Ilyich Tchaikovsky",
+        "Sergei Prokofiev",
+        "Igor Stravinsky",
+        "Ludwig van Beethoven"
+      ],
+      "correctAnswer": "Pyotr Ilyich Tchaikovsky",
+      "explanation": "Tchaikovsky wrote Swan Lake in 1875-1876. He also wrote The Nutcracker and Sleeping Beauty.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-098",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which musical term means gradually getting louder?",
+      "choices": [
+        "Diminuendo",
+        "Legato",
+        "Staccato",
+        "Crescendo"
+      ],
+      "correctAnswer": "Crescendo",
+      "explanation": "Crescendo means becoming gradually louder. Diminuendo means becoming quieter.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-099",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which city is home to the famous opera house with sail-shaped roofs?",
+      "choices": [
+        "Milan",
+        "New York",
+        "Sydney",
+        "Vienna"
+      ],
+      "correctAnswer": "Sydney",
+      "explanation": "The Sydney Opera House, designed by Jørn Utzon, opened in Sydney, Australia, in 1973.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-100",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which British singer released the album ÷ (Divide) in 2017?",
+      "choices": [
+        "Robbie Williams",
+        "Ed Sheeran",
+        "James Blunt",
+        "Lewis Capaldi"
+      ],
+      "correctAnswer": "Ed Sheeran",
+      "explanation": "Ed Sheeran released ÷ in March 2017. It includes the hit songs Shape of You and Castle on the Hill.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-101",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which singer starred in the 1996 film Evita?",
+      "choices": [
+        "Madonna",
+        "Cyndi Lauper",
+        "Whitney Houston",
+        "Janet Jackson"
+      ],
+      "correctAnswer": "Madonna",
+      "explanation": "Madonna played Eva Perón in the 1996 film musical Evita.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-102",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which famous music festival takes place each summer in Somerset, England?",
+      "choices": [
+        "Reading",
+        "Leeds",
+        "Coachella",
+        "Glastonbury"
+      ],
+      "correctAnswer": "Glastonbury",
+      "explanation": "The Glastonbury Festival is held at Worthy Farm in Somerset.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-103",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the national instrument of Scotland?",
+      "choices": [
+        "Fiddle",
+        "Accordion",
+        "Bagpipes",
+        "Harp"
+      ],
+      "correctAnswer": "Bagpipes",
+      "explanation": "The bagpipes are Scotland's national instrument.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-104",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which US city is often called the birthplace of jazz?",
+      "choices": [
+        "Memphis",
+        "New Orleans",
+        "Chicago",
+        "New York"
+      ],
+      "correctAnswer": "New Orleans",
+      "explanation": "Jazz developed in New Orleans in the late 19th and early 20th centuries, blending blues, ragtime and brass band music.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-105",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who wrote To Kill a Mockingbird?",
+      "choices": [
+        "Harper Lee",
+        "Mark Twain",
+        "Charles Dickens",
+        "F. Scott Fitzgerald"
+      ],
+      "correctAnswer": "Harper Lee",
+      "explanation": "Harper Lee published To Kill a Mockingbird in 1960. It won the Pulitzer Prize in 1961.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-106",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which author created the detective Hercule Poirot?",
+      "choices": [
+        "Arthur Conan Doyle",
+        "Ian Fleming",
+        "Dorothy L. Sayers",
+        "Agatha Christie"
+      ],
+      "correctAnswer": "Agatha Christie",
+      "explanation": "Agatha Christie created the Belgian detective Hercule Poirot, who first appeared in The Mysterious Affair at Styles (1920).",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-107",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Who wrote Moby-Dick?",
+      "choices": [
+        "Ernest Hemingway",
+        "Robert Louis Stevenson",
+        "Herman Melville",
+        "Jules Verne"
+      ],
+      "correctAnswer": "Herman Melville",
+      "explanation": "Herman Melville published Moby-Dick in 1851. It tells the story of Captain Ahab's hunt for a white whale.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-108",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which Roald Dahl book features a giant who catches dreams?",
+      "choices": [
+        "James and the Giant Peach",
+        "The BFG",
+        "Matilda",
+        "The Twits"
+      ],
+      "correctAnswer": "The BFG",
+      "explanation": "The BFG (Big Friendly Giant) catches dreams and blows them into children's bedrooms.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-109",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who wrote Frankenstein?",
+      "choices": [
+        "Mary Shelley",
+        "Bram Stoker",
+        "Edgar Allan Poe",
+        "H.G. Wells"
+      ],
+      "correctAnswer": "Mary Shelley",
+      "explanation": "Mary Shelley wrote Frankenstein, published in 1818 when she was still in her early twenties.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-110",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which author created the wizard Gandalf?",
+      "choices": [
+        "C.S. Lewis",
+        "Philip Pullman",
+        "Terry Pratchett",
+        "J.R.R. Tolkien"
+      ],
+      "correctAnswer": "J.R.R. Tolkien",
+      "explanation": "J.R.R. Tolkien created Gandalf for The Hobbit and The Lord of the Rings.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-111",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What is the name of the young witch in The Worst Witch books?",
+      "choices": [
+        "Matilda",
+        "Sabrina",
+        "Mildred Hubble",
+        "Hermione Granger"
+      ],
+      "correctAnswer": "Mildred Hubble",
+      "explanation": "Mildred Hubble is the accident-prone young witch in Jill Murphy's The Worst Witch series.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-112",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Who wrote the Diary of a Wimpy Kid series?",
+      "choices": [
+        "Andy Griffiths",
+        "Jeff Kinney",
+        "David Walliams",
+        "Dav Pilkey"
+      ],
+      "correctAnswer": "Jeff Kinney",
+      "explanation": "Jeff Kinney wrote and drew the Diary of a Wimpy Kid books, starting with the first in 2007.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-113",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Who wrote The Cat in the Hat?",
+      "choices": [
+        "Dr. Seuss",
+        "Roald Dahl",
+        "Eric Carle",
+        "Beatrix Potter"
+      ],
+      "correctAnswer": "Dr. Seuss",
+      "explanation": "Dr. Seuss, the pen name of Theodor Geisel, published The Cat in the Hat in 1957.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-114",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which animal is known for changing colour to blend in with its surroundings?",
+      "choices": [
+        "Iguana",
+        "Gecko",
+        "Komodo dragon",
+        "Chameleon"
+      ],
+      "correctAnswer": "Chameleon",
+      "explanation": "Chameleons can change colour, partly to blend in and partly to show how they feel or to communicate.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-115",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What is the largest species of penguin?",
+      "choices": [
+        "Gentoo penguin",
+        "Little penguin",
+        "Emperor penguin",
+        "King penguin"
+      ],
+      "correctAnswer": "Emperor penguin",
+      "explanation": "The emperor penguin is the tallest and heaviest of all penguin species, standing about 1.2 metres tall.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-116",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "How many humps does a Bactrian camel have?",
+      "choices": [
+        "Four",
+        "Two",
+        "One",
+        "Three"
+      ],
+      "correctAnswer": "Two",
+      "explanation": "Bactrian camels have two humps. Dromedary camels have one.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-117",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is a baby kangaroo called?",
+      "choices": [
+        "Joey",
+        "Cub",
+        "Kit",
+        "Calf"
+      ],
+      "correctAnswer": "Joey",
+      "explanation": "A baby kangaroo is called a joey. It lives in its mother's pouch when it is very young.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-118",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which bird is the fastest animal in a dive?",
+      "choices": [
+        "Golden eagle",
+        "Swift",
+        "Albatross",
+        "Peregrine falcon"
+      ],
+      "correctAnswer": "Peregrine falcon",
+      "explanation": "A peregrine falcon can reach over 300 km/h in a steep dive, making it the fastest animal alive.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-119",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is a group of wolves called?",
+      "choices": [
+        "Flock",
+        "School",
+        "Pack",
+        "Herd"
+      ],
+      "correctAnswer": "Pack",
+      "explanation": "A group of wolves is called a pack.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-120",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which insect lives in colonies with a queen and can carry many times its own body weight?",
+      "choices": [
+        "Ladybird",
+        "Ant",
+        "Butterfly",
+        "Fly"
+      ],
+      "correctAnswer": "Ant",
+      "explanation": "Ants live in large colonies with a queen and worker ants can carry objects many times their own body weight.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-121",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which animal has the longest gestation period?",
+      "choices": [
+        "Elephant",
+        "Giraffe",
+        "Blue whale",
+        "Rhinoceros"
+      ],
+      "correctAnswer": "Elephant",
+      "explanation": "An elephant's pregnancy lasts about 22 months, the longest gestation of any land animal.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-122",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "What is the largest living reptile?",
+      "choices": [
+        "Komodo dragon",
+        "Green anaconda",
+        "Leatherback turtle",
+        "Saltwater crocodile"
+      ],
+      "correctAnswer": "Saltwater crocodile",
+      "explanation": "Saltwater crocodiles can grow over 6 metres long and weigh more than 1,000 kg, making them the largest living reptiles.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-123",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which flightless bird is the fastest bird on land?",
+      "choices": [
+        "Rhea",
+        "Penguin",
+        "Ostrich",
+        "Emu"
+      ],
+      "correctAnswer": "Ostrich",
+      "explanation": "The ostrich can run at around 70 km/h, faster than any other bird on land.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-124",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "How many eyes do most spiders have?",
+      "choices": [
+        "Two",
+        "Eight",
+        "Six",
+        "Four"
+      ],
+      "correctAnswer": "Eight",
+      "explanation": "Most spiders have eight eyes, though some species have six, four or two.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-125",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which mammal is known for sleeping hanging upside down?",
+      "choices": [
+        "Bat",
+        "Sloth",
+        "Koala",
+        "Opossum"
+      ],
+      "correctAnswer": "Bat",
+      "explanation": "Many bats roost upside down, hanging by their feet while they sleep.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-126",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which sea creature has no brain, heart or bones?",
+      "choices": [
+        "Starfish",
+        "Octopus",
+        "Squid",
+        "Jellyfish"
+      ],
+      "correctAnswer": "Jellyfish",
+      "explanation": "A jellyfish has no brain, heart or bones. Its body is mostly water held between two layers of cells.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-127",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which animal is the closest living relative to humans?",
+      "choices": [
+        "Orangutan",
+        "Baboon",
+        "Chimpanzee",
+        "Gorilla"
+      ],
+      "correctAnswer": "Chimpanzee",
+      "explanation": "Chimpanzees and bonobos share more than 98% of their DNA with humans, making them our closest living relatives.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-128",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "How many players from each team are on court at the start of a basketball game?",
+      "choices": [
+        "Four",
+        "Five",
+        "Six",
+        "Seven"
+      ],
+      "correctAnswer": "Five",
+      "explanation": "Each basketball team has five players on court at a time.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-129",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which sport is the Ashes contested?",
+      "choices": [
+        "Cricket",
+        "Rugby",
+        "Tennis",
+        "Football"
+      ],
+      "correctAnswer": "Cricket",
+      "explanation": "The Ashes is a Test cricket series played between England and Australia.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-130",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "How many holes are played in a standard round of golf?",
+      "choices": [
+        "9",
+        "12",
+        "24",
+        "18"
+      ],
+      "correctAnswer": "18",
+      "explanation": "A standard round of golf has 18 holes, usually played in two loops of nine.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-131",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "What is the maximum score in a single game of ten-pin bowling?",
+      "choices": [
+        "250",
+        "100",
+        "300",
+        "180"
+      ],
+      "correctAnswer": "300",
+      "explanation": "A perfect game of ten-pin bowling is 12 strikes in a row, which scores 300 points.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-132",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which sport do teams compete in the Tour de France?",
+      "choices": [
+        "Rowing",
+        "Cycling",
+        "Running",
+        "Motor racing"
+      ],
+      "correctAnswer": "Cycling",
+      "explanation": "The Tour de France is one of the world's most famous professional cycling races.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-133",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "How many players are in a rugby union team on the pitch?",
+      "choices": [
+        "Fifteen",
+        "Thirteen",
+        "Eleven",
+        "Twelve"
+      ],
+      "correctAnswer": "Fifteen",
+      "explanation": "A rugby union team has 15 players on the pitch. A rugby league team has 13.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-134",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which stadium is the home of Manchester United?",
+      "choices": [
+        "Anfield",
+        "Etihad Stadium",
+        "Stamford Bridge",
+        "Old Trafford"
+      ],
+      "correctAnswer": "Old Trafford",
+      "explanation": "Manchester United play at Old Trafford. Anfield is the home of Liverpool and the Etihad is Manchester City's ground.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-135",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which city hosted the 2016 Summer Olympics?",
+      "choices": [
+        "Tokyo",
+        "Beijing",
+        "Rio de Janeiro",
+        "London"
+      ],
+      "correctAnswer": "Rio de Janeiro",
+      "explanation": "The 2016 Summer Olympics were held in Rio de Janeiro, Brazil.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-136",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which tennis tournament is held at Roland Garros?",
+      "choices": [
+        "Australian Open",
+        "French Open",
+        "Wimbledon",
+        "US Open"
+      ],
+      "correctAnswer": "French Open",
+      "explanation": "The French Open is played on clay courts at the Stade Roland Garros in Paris.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-137",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which world heavyweight boxing champion was known as 'The Greatest'?",
+      "choices": [
+        "Muhammad Ali",
+        "Mike Tyson",
+        "Joe Frazier",
+        "Floyd Mayweather"
+      ],
+      "correctAnswer": "Muhammad Ali",
+      "explanation": "Muhammad Ali was famous for calling himself The Greatest.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-138",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "How many points is a touchdown worth in American football?",
+      "choices": [
+        "Three",
+        "Seven",
+        "Two",
+        "Six"
+      ],
+      "correctAnswer": "Six",
+      "explanation": "A touchdown is worth six points. A team can then add one point with a kick or two points with a conversion.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-139",
+      "gameType": "quiz-night",
+      "category": "Food",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which vegetable is traditionally used to make coleslaw?",
+      "choices": [
+        "Spinach",
+        "Onion",
+        "Cabbage",
+        "Lettuce"
+      ],
+      "correctAnswer": "Cabbage",
+      "explanation": "Coleslaw is made mainly from finely shredded raw cabbage and a creamy dressing.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-140",
+      "gameType": "quiz-night",
+      "category": "Food",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the main ingredient in an omelette?",
+      "choices": [
+        "Cheese",
+        "Eggs",
+        "Milk",
+        "Flour"
+      ],
+      "correctAnswer": "Eggs",
+      "explanation": "An omelette is made by beating eggs and cooking them in a pan until set.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-141",
+      "gameType": "quiz-night",
+      "category": "Food",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which Italian dish is made of layers of pasta, meat sauce and béchamel?",
+      "choices": [
+        "Lasagne",
+        "Risotto",
+        "Ravioli",
+        "Gnocchi"
+      ],
+      "correctAnswer": "Lasagne",
+      "explanation": "Lasagne is built in layers of pasta, ragu or meat sauce, béchamel and cheese, then baked.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-142",
+      "gameType": "quiz-night",
+      "category": "Food",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which spice is commonly used to flavour pumpkin pie?",
+      "choices": [
+        "Basil",
+        "Oregano",
+        "Paprika",
+        "Cinnamon"
+      ],
+      "correctAnswer": "Cinnamon",
+      "explanation": "Cinnamon, often with ginger and nutmeg, gives traditional pumpkin pie its warm flavour.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-143",
+      "gameType": "quiz-night",
+      "category": "Food",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What is the name of the Japanese dish of thinly sliced raw fish?",
+      "choices": [
+        "Ramen",
+        "Teriyaki",
+        "Sashimi",
+        "Tempura"
+      ],
+      "correctAnswer": "Sashimi",
+      "explanation": "Sashimi is very fresh raw fish sliced thinly and served without rice. Sushi often uses raw fish with rice.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-144",
+      "gameType": "quiz-night",
+      "category": "Food",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which ingredient is made from roasted and ground cacao beans?",
+      "choices": [
+        "Vanilla",
+        "Cocoa",
+        "Carob",
+        "Coffee"
+      ],
+      "correctAnswer": "Cocoa",
+      "explanation": "Cocoa and chocolate are made from roasted, ground cacao beans.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-145",
+      "gameType": "quiz-night",
+      "category": "Food",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which grain is the main ingredient in traditional Italian risotto?",
+      "choices": [
+        "Rice",
+        "Wheat",
+        "Barley",
+        "Corn"
+      ],
+      "correctAnswer": "Rice",
+      "explanation": "Risotto is made from short-grain rice, usually arborio, cooked slowly with stock until creamy.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-146",
+      "gameType": "quiz-night",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What does WWW stand for?",
+      "choices": [
+        "World Web Wide",
+        "Wide World Web",
+        "Web World Wide",
+        "World Wide Web"
+      ],
+      "correctAnswer": "World Wide Web",
+      "explanation": "WWW stands for World Wide Web, the system of linked pages that runs on the internet.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-147",
+      "gameType": "quiz-night",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who co-founded Microsoft with Bill Gates?",
+      "choices": [
+        "Steve Wozniak",
+        "Larry Page",
+        "Paul Allen",
+        "Steve Jobs"
+      ],
+      "correctAnswer": "Paul Allen",
+      "explanation": "Bill Gates and Paul Allen founded Microsoft in 1975.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-148",
+      "gameType": "quiz-night",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What does PDF stand for?",
+      "choices": [
+        "Printable Data File",
+        "Portable Document Format",
+        "Public Data File",
+        "Personal Document Format"
+      ],
+      "correctAnswer": "Portable Document Format",
+      "explanation": "PDF stands for Portable Document Format, created by Adobe in the 1990s.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-149",
+      "gameType": "quiz-night",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What does GPS stand for?",
+      "choices": [
+        "Global Positioning System",
+        "Global Personal Satellites",
+        "General Positioning Service",
+        "Global Phone Signal"
+      ],
+      "correctAnswer": "Global Positioning System",
+      "explanation": "GPS stands for Global Positioning System, a network of satellites used to find locations on Earth.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-150",
+      "gameType": "quiz-night",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which part of a computer is often called the brain?",
+      "choices": [
+        "Monitor",
+        "Keyboard",
+        "Hard drive",
+        "CPU"
+      ],
+      "correctAnswer": "CPU",
+      "explanation": "The CPU, or central processing unit, carries out the instructions of a computer program and is often called its brain.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-151",
+      "gameType": "quiz-night",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which operating system has a penguin called Tux as its mascot?",
+      "choices": [
+        "macOS",
+        "Android",
+        "Linux",
+        "Windows"
+      ],
+      "correctAnswer": "Linux",
+      "explanation": "Tux the penguin is the official mascot of the Linux operating system.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-152",
+      "gameType": "quiz-night",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What does URL stand for?",
+      "choices": [
+        "Uniform Routing Link",
+        "Uniform Resource Locator",
+        "Universal Reference Link",
+        "United Resource Locator"
+      ],
+      "correctAnswer": "Uniform Resource Locator",
+      "explanation": "URL stands for Uniform Resource Locator, the address used to find a page or file on the web.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-153",
+      "gameType": "quiz-night",
+      "category": "Technology",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Who co-founded Apple with Steve Jobs and Steve Wozniak?",
+      "choices": [
+        "Ronald Wayne",
+        "Bill Gates",
+        "Tim Cook",
+        "Paul Allen"
+      ],
+      "correctAnswer": "Ronald Wayne",
+      "explanation": "Ronald Wayne co-founded Apple in 1976 with Jobs and Wozniak, but sold his share shortly afterwards.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-154",
+      "gameType": "quiz-night",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which social media platform is known for short posts called tweets?",
+      "choices": [
+        "Instagram",
+        "Snapchat",
+        "LinkedIn",
+        "Twitter/X"
+      ],
+      "correctAnswer": "Twitter/X",
+      "explanation": "Posts on Twitter, now called X, have long been known as tweets.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-155",
+      "gameType": "quiz-night",
+      "category": "Art",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Who painted The Scream?",
+      "choices": [
+        "Pablo Picasso",
+        "Claude Monet",
+        "Edvard Munch",
+        "Vincent van Gogh"
+      ],
+      "correctAnswer": "Edvard Munch",
+      "explanation": "Edvard Munch painted The Scream in 1893. It shows a figure with hands on its face under a swirling red sky.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-156",
+      "gameType": "quiz-night",
+      "category": "Art",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who painted Girl with a Pearl Earring?",
+      "choices": [
+        "Michelangelo",
+        "Johannes Vermeer",
+        "Rembrandt",
+        "Leonardo da Vinci"
+      ],
+      "correctAnswer": "Johannes Vermeer",
+      "explanation": "Johannes Vermeer, a Dutch painter, painted Girl with a Pearl Earring around 1665.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-157",
+      "gameType": "quiz-night",
+      "category": "Art",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which art movement included Claude Monet and Pierre-Auguste Renoir?",
+      "choices": [
+        "Impressionism",
+        "Cubism",
+        "Surrealism",
+        "Pop Art"
+      ],
+      "correctAnswer": "Impressionism",
+      "explanation": "Monet and Renoir were leading Impressionists, known for loose brushwork and scenes of light and everyday life.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-158",
+      "gameType": "quiz-night",
+      "category": "Art",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who sculpted the statue of David that stands in Florence?",
+      "choices": [
+        "Donatello",
+        "Raphael",
+        "Leonardo da Vinci",
+        "Michelangelo"
+      ],
+      "correctAnswer": "Michelangelo",
+      "explanation": "Michelangelo carved his marble statue of David between 1501 and 1504. It stands in Florence's Galleria dell'Accademia.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-159",
+      "gameType": "quiz-night",
+      "category": "Art",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which Spanish artist painted Guernica?",
+      "choices": [
+        "Diego Velázquez",
+        "Francisco Goya",
+        "Pablo Picasso",
+        "Salvador Dalí"
+      ],
+      "correctAnswer": "Pablo Picasso",
+      "explanation": "Pablo Picasso painted Guernica in 1937 to protest the bombing of the Basque town of Guernica during the Spanish Civil War.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-160",
+      "gameType": "quiz-night",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the highest mountain in Wales?",
+      "choices": [
+        "Helvellyn",
+        "Snowdon",
+        "Ben Nevis",
+        "Scafell Pike"
+      ],
+      "correctAnswer": "Snowdon",
+      "explanation": "Snowdon is 1,085 metres tall and is the highest mountain in Wales.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-161",
+      "gameType": "quiz-night",
+      "category": "United Kingdom",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which Scottish city is known as the Granite City?",
+      "choices": [
+        "Aberdeen",
+        "Glasgow",
+        "Dundee",
+        "Inverness"
+      ],
+      "correctAnswer": "Aberdeen",
+      "explanation": "Aberdeen is called the Granite City because many of its older buildings are built from local grey granite.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-162",
+      "gameType": "quiz-night",
+      "category": "United Kingdom",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What is the name of the flag of Scotland?",
+      "choices": [
+        "The Union Jack",
+        "The Red Dragon",
+        "The Tricolour",
+        "The Saltire"
+      ],
+      "correctAnswer": "The Saltire",
+      "explanation": "The flag of Scotland is the Saltire, a white diagonal cross on a blue background. It is also called St Andrew's Cross.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-163",
+      "gameType": "quiz-night",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which sea lies to the east of Scotland?",
+      "choices": [
+        "English Channel",
+        "Bay of Biscay",
+        "North Sea",
+        "Irish Sea"
+      ],
+      "correctAnswer": "North Sea",
+      "explanation": "Scotland's east coast faces the North Sea.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-164",
+      "gameType": "quiz-night",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which London palace is the official residence of the British monarch?",
+      "choices": [
+        "Kensington Palace",
+        "Buckingham Palace",
+        "Windsor Castle",
+        "Tower of London"
+      ],
+      "correctAnswer": "Buckingham Palace",
+      "explanation": "Buckingham Palace in London is the official residence of the British monarch.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-165",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Who was the first American astronaut to orbit Earth?",
+      "choices": [
+        "John Glenn",
+        "Alan Shepard",
+        "Neil Armstrong",
+        "Buzz Aldrin"
+      ],
+      "correctAnswer": "John Glenn",
+      "explanation": "John Glenn orbited Earth three times in 1962 aboard Friendship 7. Alan Shepard had made a short suborbital flight the year before.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-166",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What is the name of the space telescope launched in 1990?",
+      "choices": [
+        "James Webb Space Telescope",
+        "Kepler Space Telescope",
+        "Spitzer Space Telescope",
+        "Hubble Space Telescope"
+      ],
+      "correctAnswer": "Hubble Space Telescope",
+      "explanation": "The Hubble Space Telescope was carried into orbit by the Space Shuttle Discovery in April 1990.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-167",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which planet is famous for its Great Red Spot?",
+      "choices": [
+        "Mars",
+        "Neptune",
+        "Jupiter",
+        "Saturn"
+      ],
+      "correctAnswer": "Jupiter",
+      "explanation": "The Great Red Spot is a giant storm on Jupiter that has been observed for centuries.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-168",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "What was the name of the first rover to land on Mars?",
+      "choices": [
+        "Opportunity",
+        "Sojourner",
+        "Curiosity",
+        "Spirit"
+      ],
+      "correctAnswer": "Sojourner",
+      "explanation": "Sojourner landed on Mars in 1997 as part of the Mars Pathfinder mission.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-169",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which planet has a moon called Titan?",
+      "choices": [
+        "Saturn",
+        "Jupiter",
+        "Uranus",
+        "Neptune"
+      ],
+      "correctAnswer": "Saturn",
+      "explanation": "Titan, the largest moon of Saturn, is bigger than the planet Mercury and has a thick atmosphere.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-mc-170",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "About how long does light from the Sun take to reach Earth?",
+      "choices": [
+        "1 minute",
+        "1 hour",
+        "24 hours",
+        "8 minutes"
+      ],
+      "correctAnswer": "8 minutes",
+      "explanation": "Light from the Sun takes about 8 minutes and 20 seconds to travel the 150 million km to Earth.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-001",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The chemical symbol for oxygen is O.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Oxygen is represented by the letter O in the periodic table. The gas we breathe is made of molecules of two oxygen atoms, written O2.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-002",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Sound can travel through a vacuum.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Sound needs a material such as air, water or a solid to travel through. In a vacuum there is nothing to carry the vibrations.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-003",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The adult human body has 12 pairs of ribs.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Most adults have 12 pairs of ribs, which makes 24 ribs in total.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-004",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Water boils at a lower temperature at high altitude.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Air pressure is lower at high altitude, so water reaches its boiling point at a lower temperature than 100°C.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-005",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Pure gold is measured in carats, with 24 carats being pure gold.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Gold is measured in carats on a scale up to 24. 24-carat gold is pure gold.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-006",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The largest internal organ in the human body is the heart.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The liver is the largest internal organ. The heart is roughly the size of a fist.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-007",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Plants release oxygen during photosynthesis.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "During photosynthesis, plants take in carbon dioxide and water and release oxygen as a by-product.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-008",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Ice floats on water because it is less dense than liquid water.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Water expands as it freezes, so ice is less dense than liquid water and floats on top.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-009",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The speed of sound is the same in all materials.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Sound travels at different speeds in different materials. It is fastest in solids and slowest in gases such as air.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-010",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Helium is lighter than air.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Helium is less dense than air, which is why helium balloons float upwards.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-011",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A proton has a positive electric charge.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Protons have a positive charge. Electrons have a negative charge and neutrons have no charge.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-012",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The chemical symbol for sodium is Na.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Sodium's symbol Na comes from its Latin name, natrium. Table salt contains sodium and chlorine.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-013",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Mercury is the only metal that is liquid at room temperature.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Mercury stays liquid at ordinary room temperature, which is why it was once used in thermometers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-014",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Earth's atmosphere is mostly oxygen.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The atmosphere is mostly nitrogen, at about 78%. Oxygen makes up about 21%.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-015",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Sound travels faster in air than in water.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Sound travels roughly four times faster in water than in air, because water is denser.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-016",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Electrons are found in the nucleus of an atom.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Protons and neutrons make up the nucleus. Electrons move around the outside of the nucleus in shells or orbitals.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-017",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The River Nile is the longest river in Africa.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Nile runs for about 6,650 km and flows through north-east Africa into the Mediterranean Sea.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-018",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Brazil is the largest country in South America by land area.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Brazil is the largest country in South America and covers about half of the continent.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-019",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Iceland sits on the Mid-Atlantic Ridge.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Iceland lies on the Mid-Atlantic Ridge, where the North American and Eurasian tectonic plates are moving apart.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-020",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The capital of Switzerland is Zurich.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The capital of Switzerland is Bern. Zurich is the largest city.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-021",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Mount Everest is part of the Himalayas.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Mount Everest is the highest peak in the Himalayas, on the border between Nepal and China.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-022",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Great Barrier Reef is in the Indian Ocean.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Great Barrier Reef lies off the coast of Queensland, Australia, in the Coral Sea, part of the Pacific Ocean.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-023",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The River Amazon flows into the Atlantic Ocean.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Amazon flows across South America, mainly through Brazil, and empties into the Atlantic Ocean.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-024",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Finland is often called the Land of a Thousand Lakes.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Finland is nicknamed the Land of a Thousand Lakes and actually has tens of thousands of them.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-025",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The highest mountain in Africa is Mount Kenya.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The highest mountain in Africa is Mount Kilimanjaro in Tanzania, at about 5,895 metres.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-026",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Greenland is the largest island in the world.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Greenland is the largest island in the world. Australia is counted as a continent, not an island.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-027",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Sahara Desert is in Asia.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Sahara is in northern Africa. It is the largest hot desert in the world.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-028",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Panama Canal connects the Atlantic and Pacific oceans.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Panama Canal cuts across Panama to let ships pass between the Atlantic and Pacific, saving a long trip around South America.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-029",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The capital of Ireland is Dublin.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Dublin is the capital of the Republic of Ireland and is on the east coast.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-030",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Battle of Waterloo was fought in 1815.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Napoleon's French army was defeated at Waterloo on 18 June 1815.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-031",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Julius Caesar was assassinated on the Ides of March.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Julius Caesar was killed on 15 March 44 BC, the day known as the Ides of March.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-032",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The First World War began in 1914.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The First World War started in the summer of 1914 and lasted until November 1918.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-033",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Henry VIII of England had six wives.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Henry VIII married six times. His six wives are often remembered as divorced, beheaded, died, divorced, beheaded, survived.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-034",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Colosseum in Rome was built by the ancient Greeks.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Colosseum was built by the ancient Romans. It was started under Emperor Vespasian in AD 72.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-035",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The American Declaration of Independence was signed in 1776.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Declaration of Independence was adopted on 4 July 1776.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-036",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Egyptian pyramids were built before the Roman Empire existed.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Great Pyramid of Giza was built around 2560 BC, well over 2,000 years before the Roman Empire began.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-037",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Queen Elizabeth II was crowned in 1953.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Elizabeth II was crowned in Westminster Abbey on 2 June 1953, the year after her father died.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-038",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Battle of Hastings was fought between the English and the Normans.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "In 1066 William of Normandy defeated the English army led by King Harold at Hastings.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-039",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Berlin Wall was built in 1961.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Berlin Wall was built in August 1961 and divided the city until it fell in 1989.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-040",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Titanic was built in Belfast.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Titanic was built at the Harland and Wolff shipyard in Belfast, Northern Ireland.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-041",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The film Titanic was directed by James Cameron.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "James Cameron wrote, directed and produced Titanic, released in 1997.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-042",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Frodo Baggins is a character in The Lord of the Rings.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Frodo Baggins is the hobbit who carries the One Ring to Mordor in The Lord of the Rings.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-043",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Harry Potter attends Hogwarts School of Witchcraft and Wizardry.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Hogwarts is the boarding school for young wizards and witches in J.K. Rowling's Harry Potter series.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-044",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Lion King is based on the story of Hamlet.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Disney's The Lion King draws heavily on Shakespeare's Hamlet, with a prince whose uncle takes the throne.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-045",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Jaws was released before Star Wars.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Jaws was released in June 1975. Star Wars came out two years later, in May 1977.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-046",
+      "gameType": "quiz-night",
+      "category": "Television",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Doctor Who travels in a time machine called the TARDIS.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Doctor travels through time and space in the TARDIS, which is bigger on the inside than on the outside.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-047",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Toy Story was the first fully computer-animated feature film.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Pixar's Toy Story, released in 1995, was the first feature-length film made entirely with computer animation.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-048",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Oscars are awarded for film, television and music.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Academy Awards, known as the Oscars, honour achievement in film. Television has the Emmys and music has the Grammys.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-049",
+      "gameType": "quiz-night",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Simpsons is the longest-running American animated television series.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Simpsons began in 1989 and holds the record for the longest-running American animated series.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-050",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Darth Vader is Luke Skywalker's father.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "In The Empire Strikes Back, Darth Vader tells Luke: No, I am your father.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-051",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Disney's Frozen is based on a story by Hans Christian Andersen.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Frozen was inspired by Hans Christian Andersen's fairy tale The Snow Queen.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-052",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Beatles started in Liverpool, England.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Beatles formed in Liverpool in 1960 before becoming one of the most famous bands in the world.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-053",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A standard guitar has six strings.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A standard acoustic or electric guitar has six strings, tuned E, A, D, G, B and E from low to high.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-054",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A standard violin has four strings.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A violin has four strings, tuned G, D, A and E.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-055",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Wolfgang Amadeus Mozart was born in Austria.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Mozart was born in Salzburg in 1756. Salzburg is in Austria.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-056",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Elvis Presley was known as the King of Rock and Roll.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Elvis Presley is widely called the King of Rock and Roll.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-057",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Bob Dylan won the Nobel Prize in Literature.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Bob Dylan was awarded the Nobel Prize in Literature in 2016 for his songwriting.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-058",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The piano is classified as a percussion instrument.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A piano makes sound when hammers strike its strings, so it is classed as a percussion instrument.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-059",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Spice Girls were a British girl group.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Spice Girls formed in London in 1994 and became one of the best-selling girl groups of all time.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-060",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The recorder is a brass instrument.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The recorder is a woodwind instrument. Its sound is made by blowing air through a whistle-like mouthpiece.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-061",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Beethoven continued to compose music after he became deaf.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Beethoven began to lose his hearing in his twenties and was almost completely deaf later in life, yet he kept composing, including his Ninth Symphony.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-062",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "J.K. Rowling wrote the Harry Potter books.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "J.K. Rowling wrote the seven Harry Potter novels, beginning with Harry Potter and the Philosopher's Stone in 1997.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-063",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "William Shakespeare was born in Stratford-upon-Avon.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Shakespeare was born in Stratford-upon-Avon in 1564 and also died there in 1616.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-064",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Roald Dahl wrote Charlie and the Chocolate Factory.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Roald Dahl published Charlie and the Chocolate Factory in 1964.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-065",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Mary Shelley wrote Dracula.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Mary Shelley wrote Frankenstein. Dracula was written by Bram Stoker.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-066",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Charles Dickens wrote Oliver Twist.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Charles Dickens published Oliver Twist in serial form between 1837 and 1839.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-067",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Chronicles of Narnia were written by J.R.R. Tolkien.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Chronicles of Narnia were written by C.S. Lewis. J.R.R. Tolkien wrote The Hobbit and The Lord of the Rings.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-068",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A limerick is a five-line poem.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A limerick is a humorous five-line poem with a distinctive rhythm and rhyme pattern.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-069",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Bible is divided into the Old Testament and the New Testament.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Christian Bible has two main sections: the Old Testament and the New Testament.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-070",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Penguins are birds.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Penguins are flightless seabirds. They have feathers, lay eggs and are warm-blooded.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-071",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Spiders have eight legs.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Spiders are arachnids and have eight legs. Insects have six legs.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-072",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Whales breathe through lungs.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Whales are mammals. They breathe air through blowholes and must come to the surface to breathe.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-073",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A group of dolphins is called a pod.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Dolphins live and travel in groups called pods.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-074",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "An ostrich can fly short distances.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Ostriches are flightless birds. They are, however, very fast runners.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-075",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Butterflies taste with their feet.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Butterflies taste with sensors on their feet. Females use them to check whether a leaf is a good place to lay eggs.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-076",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Cows have four stomach compartments.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Cattle have a four-part stomach to break down grass and other tough plant material.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-077",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "All snakes are venomous.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Only a minority of snakes are venomous. Many, such as pythons and boas, are not.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-078",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Bees communicate by dancing.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Honeybees perform a waggle dance that tells other bees the direction and distance to food.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-079",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A group of jellyfish is called a smack.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A group of jellyfish is called a smack or a bloom.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-080",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A frog's skin is covered in scales.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Frogs have smooth, moist skin without scales. They can also absorb water and oxygen through their skin.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-081",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The football World Cup is held every four years.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The men's FIFA World Cup is held every four years, usually with a two-year gap before and after each tournament.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-082",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Wimbledon is played on clay courts.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Wimbledon is played on grass courts. The French Open is the Grand Slam played on clay.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-083",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A hat-trick means scoring three goals in a game.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A hat-trick is when one player scores three goals in the same game. The term is also used in other sports.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-084",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "In chess, the king can move any number of squares in a straight line.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The king moves only one square at a time. The rook is the piece that can move any number of squares in a straight line.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-085",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A hockey puck is used in golf.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "A puck is used in ice hockey. Golf is played with a small dimpled ball.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-086",
+      "gameType": "quiz-night",
+      "category": "Games",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Snakes and Ladders is traditionally played with dice.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Players roll a die and move along the board, climbing ladders and sliding down snakes.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-087",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A marathon is 42.195 kilometres long.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A marathon is 42.195 km, which is about 26.2 miles.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-088",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The five rings on the Olympic flag represent five continents.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The five interlocking rings represent the five inhabited continents, joined together by the Olympic movement.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-089",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Sun is a star.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Sun is a medium-sized star and the closest star to Earth. It provides the light and heat that support life on our planet.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-090",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Mars is the fourth planet from the Sun.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The planets in order from the Sun are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-091",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Jupiter has a moon called Europa.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Europa is one of Jupiter's largest moons. Scientists think a deep ocean may lie beneath its icy surface.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-092",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Saturn's rings are made mostly of ice and rock particles.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Saturn's rings are made of countless pieces of ice and rock, ranging from tiny grains to large chunks.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-093",
+      "gameType": "quiz-night",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The first iPhone was released in 2007.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Apple released the first iPhone in June 2007.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-094",
+      "gameType": "quiz-night",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Bluetooth is named after a king from Denmark.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Bluetooth is named after Harald Bluetooth, a 10th-century Danish king. The symbol combines his initials in runes.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-tf-095",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Earth orbits the Sun once every 24 hours.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Earth orbits the Sun once every 365 and a quarter days. It spins on its axis once every 24 hours.",
+      "familyFriendly": true
+    }
+  ]
+}

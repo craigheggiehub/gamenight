@@ -1,0 +1,5271 @@
+{
+  "pack": "quiz-night-core",
+  "version": "1.0.0",
+  "items": [
+    {
+      "id": "q-mc-001",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the chemical symbol for gold?",
+      "choices": [
+        "Au",
+        "Ag",
+        "Gd",
+        "Go"
+      ],
+      "correctAnswer": "Au",
+      "explanation": "Au comes from 'aurum', the Latin word for gold. Ag is the symbol for silver."
+    },
+    {
+      "id": "q-mc-002",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which is the largest planet in our Solar System?",
+      "choices": [
+        "Saturn",
+        "Jupiter",
+        "Neptune",
+        "Earth"
+      ],
+      "correctAnswer": "Jupiter",
+      "explanation": "Jupiter is the largest planet. More than 1,300 Earths could fit inside it."
+    },
+    {
+      "id": "q-mc-003",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What is the capital city of Australia?",
+      "choices": [
+        "Sydney",
+        "Melbourne",
+        "Canberra",
+        "Perth"
+      ],
+      "correctAnswer": "Canberra",
+      "explanation": "Canberra was purpose-built as the capital. Sydney is the largest city, but Canberra is the capital."
+    },
+    {
+      "id": "q-mc-004",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Second World War end?",
+      "choices": [
+        "1918",
+        "1939",
+        "1945",
+        "1950"
+      ],
+      "correctAnswer": "1945",
+      "explanation": "The Second World War ended in 1945. Germany surrendered in May and Japan in August and September."
+    },
+    {
+      "id": "q-mc-005",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the largest organ of the human body?",
+      "choices": [
+        "Liver",
+        "Skin",
+        "Lungs",
+        "Heart"
+      ],
+      "correctAnswer": "Skin",
+      "explanation": "Skin is the largest organ. The liver is the largest internal organ."
+    },
+    {
+      "id": "q-mc-006",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Who wrote the play 'Romeo and Juliet'?",
+      "choices": [
+        "Charles Dickens",
+        "William Shakespeare",
+        "Jane Austen",
+        "William Wordsworth"
+      ],
+      "correctAnswer": "William Shakespeare",
+      "explanation": "William Shakespeare wrote 'Romeo and Juliet' in the 1590s."
+    },
+    {
+      "id": "q-mc-007",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which is the largest ocean on Earth?",
+      "choices": [
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Arctic Ocean",
+        "Pacific Ocean"
+      ],
+      "correctAnswer": "Pacific Ocean",
+      "explanation": "The Pacific is the largest and deepest ocean. It covers about a third of the planet."
+    },
+    {
+      "id": "q-mc-008",
+      "gameType": "quiz-night",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the main ingredient in guacamole?",
+      "choices": [
+        "Tomato",
+        "Avocado",
+        "Courgette",
+        "Pea"
+      ],
+      "correctAnswer": "Avocado",
+      "explanation": "Guacamole is made from mashed avocado. The name comes from the Aztec word 'ahuacamolli'."
+    },
+    {
+      "id": "q-mc-009",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "How many players does a football (soccer) team have on the pitch at kick-off?",
+      "choices": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "correctAnswer": "11",
+      "explanation": "Each team starts with 11 players, including the goalkeeper."
+    },
+    {
+      "id": "q-mc-010",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Who was the drummer in The Beatles?",
+      "choices": [
+        "John Lennon",
+        "Paul McCartney",
+        "George Harrison",
+        "Ringo Starr"
+      ],
+      "correctAnswer": "Ringo Starr",
+      "explanation": "Ringo Starr joined The Beatles in 1962 and played drums on their recordings."
+    },
+    {
+      "id": "q-mc-011",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which is the fastest land animal?",
+      "choices": [
+        "Lion",
+        "Cheetah",
+        "Greyhound",
+        "Ostrich"
+      ],
+      "correctAnswer": "Cheetah",
+      "explanation": "A cheetah can reach about 110 km/h (70 mph) in short bursts."
+    },
+    {
+      "id": "q-mc-012",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What is the hardest naturally occurring substance on Earth?",
+      "choices": [
+        "Quartz",
+        "Diamond",
+        "Granite",
+        "Iron"
+      ],
+      "correctAnswer": "Diamond",
+      "explanation": "Diamond is the hardest natural material. It scores 10 on the Mohs hardness scale."
+    },
+    {
+      "id": "q-mc-013",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which is the smallest country in the world by area?",
+      "choices": [
+        "Monaco",
+        "San Marino",
+        "Vatican City",
+        "Liechtenstein"
+      ],
+      "correctAnswer": "Vatican City",
+      "explanation": "Vatican City is the smallest sovereign state, at about 0.44 square kilometres."
+    },
+    {
+      "id": "q-mc-014",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Titanic sink?",
+      "choices": [
+        "1905",
+        "1912",
+        "1918",
+        "1920"
+      ],
+      "correctAnswer": "1912",
+      "explanation": "The Titanic struck an iceberg and sank on its maiden voyage in April 1912."
+    },
+    {
+      "id": "q-mc-015",
+      "gameType": "quiz-night",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What does 'HTTP' stand for?",
+      "choices": [
+        "HyperText Transfer Protocol",
+        "High Transfer Text Process",
+        "Hyperlink Text Transfer Program",
+        "Home Tool Transfer Protocol"
+      ],
+      "correctAnswer": "HyperText Transfer Protocol",
+      "explanation": "HTTP stands for HyperText Transfer Protocol. It is the foundation of data communication on the World Wide Web."
+    },
+    {
+      "id": "q-mc-016",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who was the first woman in space?",
+      "choices": [
+        "Yuri Gagarin",
+        "Valentina Tereshkova",
+        "Sally Ride",
+        "Mae Jemison"
+      ],
+      "correctAnswer": "Valentina Tereshkova",
+      "explanation": "Soviet cosmonaut Valentina Tereshkova flew on Vostok 6 in 1963."
+    },
+    {
+      "id": "q-mc-017",
+      "gameType": "quiz-night",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the capital city of Wales?",
+      "choices": [
+        "Swansea",
+        "Cardiff",
+        "Newport",
+        "Wrexham"
+      ],
+      "correctAnswer": "Cardiff",
+      "explanation": "Cardiff is the capital of Wales. It became the capital in 1955."
+    },
+    {
+      "id": "q-mc-018",
+      "gameType": "quiz-night",
+      "category": "Scotland",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the highest mountain in the United Kingdom?",
+      "choices": [
+        "Ben Macdui",
+        "Ben Nevis",
+        "Snowdon",
+        "Scafell Pike"
+      ],
+      "correctAnswer": "Ben Nevis",
+      "explanation": "Ben Nevis in the Scottish Highlands is the highest peak in the UK, at 1,345 metres (4,413 feet)."
+    },
+    {
+      "id": "q-mc-019",
+      "gameType": "quiz-night",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which flower does the spice saffron come from?",
+      "choices": [
+        "Tulip",
+        "Crocus",
+        "Daffodil",
+        "Iris"
+      ],
+      "correctAnswer": "Crocus",
+      "explanation": "Saffron is made from the dried threads (stigmas) of the saffron crocus flower."
+    },
+    {
+      "id": "q-mc-020",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which instrument has 88 keys?",
+      "choices": [
+        "Organ",
+        "Piano",
+        "Harpsichord",
+        "Accordion"
+      ],
+      "correctAnswer": "Piano",
+      "explanation": "A standard full-size piano has 88 keys: 52 white keys and 36 black keys."
+    },
+    {
+      "id": "q-mc-021",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who directed the 1975 film 'Jaws'?",
+      "choices": [
+        "George Lucas",
+        "Steven Spielberg",
+        "Francis Ford Coppola",
+        "Martin Scorsese"
+      ],
+      "correctAnswer": "Steven Spielberg",
+      "explanation": "'Jaws' was directed by Steven Spielberg and is often called the first summer blockbuster."
+    },
+    {
+      "id": "q-mc-022",
+      "gameType": "quiz-night",
+      "category": "Television",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the name of the coffee shop in the TV series 'Friends'?",
+      "choices": [
+        "Central Perk",
+        "The Grind",
+        "Java Joes",
+        "Monk's"
+      ],
+      "correctAnswer": "Central Perk",
+      "explanation": "The friends met at Central Perk, the coffee shop below Rachel and Monica's apartment building."
+    },
+    {
+      "id": "q-mc-023",
+      "gameType": "quiz-night",
+      "category": "Gaming",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "How many squares are on a standard chessboard?",
+      "choices": [
+        "36",
+        "64",
+        "81",
+        "100"
+      ],
+      "correctAnswer": "64",
+      "explanation": "A chessboard has 8 rows and 8 columns, giving 64 squares."
+    },
+    {
+      "id": "q-mc-024",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Who wrote 'The Gruffalo'?",
+      "choices": [
+        "Roald Dahl",
+        "Julia Donaldson",
+        "Michael Morpurgo",
+        "Jacqueline Wilson"
+      ],
+      "correctAnswer": "Julia Donaldson",
+      "explanation": "'The Gruffalo' was written by Julia Donaldson and illustrated by Axel Scheffler."
+    },
+    {
+      "id": "q-mc-025",
+      "gameType": "quiz-night",
+      "category": "Famous Inventions",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Who is credited with inventing the telephone?",
+      "choices": [
+        "Thomas Edison",
+        "Nikola Tesla",
+        "Alexander Graham Bell",
+        "Guglielmo Marconi"
+      ],
+      "correctAnswer": "Alexander Graham Bell",
+      "explanation": "Alexander Graham Bell is credited with inventing the telephone and received a patent for it in 1876."
+    },
+    {
+      "id": "q-mc-026",
+      "gameType": "quiz-night",
+      "category": "Around the World",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What is the capital of New Zealand?",
+      "choices": [
+        "Auckland",
+        "Wellington",
+        "Christchurch",
+        "Dunedin"
+      ],
+      "correctAnswer": "Wellington",
+      "explanation": "Wellington is the capital of New Zealand. Auckland is the country's largest city."
+    },
+    {
+      "id": "q-mc-027",
+      "gameType": "quiz-night",
+      "category": "United Kingdom",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which is the longest river in the United Kingdom?",
+      "choices": [
+        "River Thames",
+        "River Severn",
+        "River Trent",
+        "River Clyde"
+      ],
+      "correctAnswer": "River Severn",
+      "explanation": "The River Severn is about 354 km long, making it the longest river in the UK."
+    },
+    {
+      "id": "q-mc-028",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which gas do plants absorb from the air for photosynthesis?",
+      "choices": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Hydrogen"
+      ],
+      "correctAnswer": "Carbon dioxide",
+      "explanation": "Plants take in carbon dioxide and water, and release oxygen, during photosynthesis."
+    },
+    {
+      "id": "q-mc-029",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Berlin Wall fall?",
+      "choices": [
+        "1961",
+        "1975",
+        "1989",
+        "1991"
+      ],
+      "correctAnswer": "1989",
+      "explanation": "The Berlin Wall fell on 9 November 1989 after almost 28 years."
+    },
+    {
+      "id": "q-mc-030",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "How many rings are on the Olympic flag?",
+      "choices": [
+        "Four",
+        "Five",
+        "Six",
+        "Seven"
+      ],
+      "correctAnswer": "Five",
+      "explanation": "The Olympic flag has five interlocking rings, representing the union of five continents."
+    },
+    {
+      "id": "q-mc-031",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "How many planets are there in our Solar System?",
+      "choices": [
+        "Seven",
+        "Eight",
+        "Nine",
+        "Ten"
+      ],
+      "correctAnswer": "Eight",
+      "explanation": "There are eight planets. Pluto was reclassified as a dwarf planet in 2006."
+    },
+    {
+      "id": "q-mc-032",
+      "gameType": "quiz-night",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which country does paella come from?",
+      "choices": [
+        "Italy",
+        "Spain",
+        "Portugal",
+        "Greece"
+      ],
+      "correctAnswer": "Spain",
+      "explanation": "Paella is a rice dish from Valencia in Spain."
+    },
+    {
+      "id": "q-mc-033",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Who was the first person to walk on the Moon?",
+      "choices": [
+        "Buzz Aldrin",
+        "Yuri Gagarin",
+        "Neil Armstrong",
+        "Michael Collins"
+      ],
+      "correctAnswer": "Neil Armstrong",
+      "explanation": "Neil Armstrong stepped onto the Moon on 20 July 1969 during the Apollo 11 mission."
+    },
+    {
+      "id": "q-mc-034",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Mount Everest lies on the border of Nepal and which other country?",
+      "choices": [
+        "India",
+        "Bhutan",
+        "China",
+        "Pakistan"
+      ],
+      "correctAnswer": "China",
+      "explanation": "Mount Everest sits on the border of Nepal and China (Tibet)."
+    },
+    {
+      "id": "q-mc-035",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "How many hearts does an octopus have?",
+      "choices": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "correctAnswer": "Three",
+      "explanation": "An octopus has three hearts: two pump blood to the gills and one pumps it to the rest of the body."
+    },
+    {
+      "id": "q-mc-036",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which is the only bird that can fly backwards?",
+      "choices": [
+        "Sparrow",
+        "Hummingbird",
+        "Kingfisher",
+        "Swallow"
+      ],
+      "correctAnswer": "Hummingbird",
+      "explanation": "Hummingbirds can hover and fly backwards because of the way their wings rotate."
+    },
+    {
+      "id": "q-mc-037",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Who played Jack Dawson in the 1997 film 'Titanic'?",
+      "choices": [
+        "Brad Pitt",
+        "Leonardo DiCaprio",
+        "Matt Damon",
+        "Johnny Depp"
+      ],
+      "correctAnswer": "Leonardo DiCaprio",
+      "explanation": "Leonardo DiCaprio played Jack Dawson opposite Kate Winslet's Rose."
+    },
+    {
+      "id": "q-mc-038",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which artist released the album '21' in 2011?",
+      "choices": [
+        "Beyoncé",
+        "Adele",
+        "Taylor Swift",
+        "Rihanna"
+      ],
+      "correctAnswer": "Adele",
+      "explanation": "Adele's album '21' was released in 2011 and includes 'Rolling in the Deep' and 'Someone Like You'."
+    },
+    {
+      "id": "q-mc-039",
+      "gameType": "quiz-night",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In computing, what does 'RAM' stand for?",
+      "choices": [
+        "Read Access Memory",
+        "Random Access Memory",
+        "Rapid Access Module",
+        "Runtime Access Memory"
+      ],
+      "correctAnswer": "Random Access Memory",
+      "explanation": "RAM stands for Random Access Memory. It stores data that a computer is using right now."
+    },
+    {
+      "id": "q-mc-040",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Who is generally regarded as the first Prime Minister of the United Kingdom?",
+      "choices": [
+        "Winston Churchill",
+        "Robert Walpole",
+        "William Pitt the Younger",
+        "Clement Attlee"
+      ],
+      "correctAnswer": "Robert Walpole",
+      "explanation": "Robert Walpole is generally regarded as the first Prime Minister, holding office from 1721 to 1742."
+    },
+    {
+      "id": "q-mc-041",
+      "gameType": "quiz-night",
+      "category": "Nature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which type of tree is the tallest living tree species?",
+      "choices": [
+        "Oak",
+        "Coast redwood",
+        "Douglas fir",
+        "Eucalyptus"
+      ],
+      "correctAnswer": "Coast redwood",
+      "explanation": "Coast redwoods in California include the tallest living trees on Earth, reaching over 115 metres."
+    },
+    {
+      "id": "q-mc-042",
+      "gameType": "quiz-night",
+      "category": "Famous Inventions",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What did Johannes Gutenberg introduce to Europe in the 15th century?",
+      "choices": [
+        "Steam engine",
+        "Printing press",
+        "Compass",
+        "Telescope"
+      ],
+      "correctAnswer": "Printing press",
+      "explanation": "Gutenberg's movable-type printing press (around 1440) made books much faster to produce."
+    },
+    {
+      "id": "q-mc-043",
+      "gameType": "quiz-night",
+      "category": "Around the World",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "The Statue of Liberty was a gift to the United States from which country?",
+      "choices": [
+        "United Kingdom",
+        "France",
+        "Spain",
+        "Netherlands"
+      ],
+      "correctAnswer": "France",
+      "explanation": "France gave the Statue of Liberty to the United States. It was dedicated in 1886."
+    },
+    {
+      "id": "q-mc-044",
+      "gameType": "quiz-night",
+      "category": "United Kingdom",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What is the nickname of the Great Bell inside the Elizabeth Tower at Westminster?",
+      "choices": [
+        "Big Ben",
+        "Big Bob",
+        "Great Tom",
+        "Old Ben"
+      ],
+      "correctAnswer": "Big Ben",
+      "explanation": "Big Ben is the nickname of the Great Bell. The tower itself was renamed the Elizabeth Tower in 2012."
+    },
+    {
+      "id": "q-mc-045",
+      "gameType": "quiz-night",
+      "category": "Scotland",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the traditional patterned cloth of a Scottish kilt called?",
+      "choices": [
+        "Tartan",
+        "Houndstooth",
+        "Paisley",
+        "Gingham"
+      ],
+      "correctAnswer": "Tartan",
+      "explanation": "Tartan is the criss-crossed pattern used for kilts and other Scottish cloth."
+    },
+    {
+      "id": "q-mc-046",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which sport would you perform a slam dunk?",
+      "choices": [
+        "Volleyball",
+        "Basketball",
+        "Handball",
+        "Netball"
+      ],
+      "correctAnswer": "Basketball",
+      "explanation": "A slam dunk is when a player jumps and pushes the basketball through the hoop from above."
+    },
+    {
+      "id": "q-mc-047",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which ancient civilisation built Machu Picchu?",
+      "choices": [
+        "Maya",
+        "Aztec",
+        "Inca",
+        "Olmec"
+      ],
+      "correctAnswer": "Inca",
+      "explanation": "Machu Picchu was built by the Inca civilisation in the 15th century in Peru."
+    },
+    {
+      "id": "q-mc-048",
+      "gameType": "quiz-night",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Who invented the World Wide Web?",
+      "choices": [
+        "Bill Gates",
+        "Tim Berners-Lee",
+        "Steve Jobs",
+        "Vint Cerf"
+      ],
+      "correctAnswer": "Tim Berners-Lee",
+      "explanation": "Tim Berners-Lee invented the World Wide Web at CERN in 1989."
+    },
+    {
+      "id": "q-mc-049",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Lake Baikal, the world's deepest lake, is in which country?",
+      "choices": [
+        "Mongolia",
+        "Russia",
+        "Kazakhstan",
+        "China"
+      ],
+      "correctAnswer": "Russia",
+      "explanation": "Lake Baikal is in Siberia, Russia, and is about 1,642 metres deep."
+    },
+    {
+      "id": "q-mc-050",
+      "gameType": "quiz-night",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which type of pastry is used to make profiteroles?",
+      "choices": [
+        "Filo",
+        "Choux",
+        "Shortcrust",
+        "Puff"
+      ],
+      "correctAnswer": "Choux",
+      "explanation": "Profiteroles are made from choux pastry, a light pastry that rises in the oven."
+    },
+    {
+      "id": "q-mc-051",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which 1994 animated film features a lion cub named Simba?",
+      "choices": [
+        "The Jungle Book",
+        "The Lion King",
+        "Tarzan",
+        "Madagascar"
+      ],
+      "correctAnswer": "The Lion King",
+      "explanation": "'The Lion King' tells the story of Simba, a lion cub who grows up to reclaim his kingdom."
+    },
+    {
+      "id": "q-mc-052",
+      "gameType": "quiz-night",
+      "category": "Television",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which BBC science-fiction series does the TARDIS appear?",
+      "choices": [
+        "Blake's 7",
+        "Doctor Who",
+        "Red Dwarf",
+        "Torchwood"
+      ],
+      "correctAnswer": "Doctor Who",
+      "explanation": "The TARDIS is the Doctor's time machine in 'Doctor Who', first broadcast in 1963."
+    },
+    {
+      "id": "q-mc-053",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the largest animal on Earth?",
+      "choices": [
+        "African elephant",
+        "Blue whale",
+        "Giraffe",
+        "Whale shark"
+      ],
+      "correctAnswer": "Blue whale",
+      "explanation": "The blue whale is the largest animal known to have lived, reaching around 30 metres long."
+    },
+    {
+      "id": "q-mc-054",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the pH value of pure water at room temperature?",
+      "choices": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctAnswer": "7",
+      "explanation": "Pure water is neutral and has a pH of 7 at room temperature."
+    },
+    {
+      "id": "q-mc-055",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "How often are the Summer Olympic Games normally held?",
+      "choices": [
+        "Every two years",
+        "Every three years",
+        "Every four years",
+        "Every five years"
+      ],
+      "correctAnswer": "Every four years",
+      "explanation": "The Summer Olympics normally take place every four years."
+    },
+    {
+      "id": "q-mc-056",
+      "gameType": "quiz-night",
+      "category": "Scotland",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which Scottish loch is famous for its mythical monster?",
+      "choices": [
+        "Loch Lomond",
+        "Loch Ness",
+        "Loch Awe",
+        "Loch Tay"
+      ],
+      "correctAnswer": "Loch Ness",
+      "explanation": "Loch Ness is famous for the legend of 'Nessie', the Loch Ness Monster."
+    },
+    {
+      "id": "q-mc-057",
+      "gameType": "quiz-night",
+      "category": "Around the World",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which country would you find the city of Kyoto?",
+      "choices": [
+        "China",
+        "Japan",
+        "South Korea",
+        "Vietnam"
+      ],
+      "correctAnswer": "Japan",
+      "explanation": "Kyoto is a city in Japan. It was the country's capital for over a thousand years."
+    },
+    {
+      "id": "q-mc-058",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In music, what does 'forte' mean?",
+      "choices": [
+        "Soft",
+        "Loud",
+        "Fast",
+        "Slow"
+      ],
+      "correctAnswer": "Loud",
+      "explanation": "'Forte' is an Italian musical term meaning loud or strong. Its opposite is 'piano', meaning soft."
+    },
+    {
+      "id": "q-mc-059",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In tennis, what word is used for a score of zero?",
+      "choices": [
+        "Nil",
+        "Love",
+        "Duck",
+        "Zero"
+      ],
+      "correctAnswer": "Love",
+      "explanation": "In tennis, a score of zero is called 'love'."
+    },
+    {
+      "id": "q-mc-060",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which novel begins: 'It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.'?",
+      "choices": [
+        "Emma",
+        "Pride and Prejudice",
+        "Jane Eyre",
+        "Wuthering Heights"
+      ],
+      "correctAnswer": "Pride and Prejudice",
+      "explanation": "That famous opening line belongs to Jane Austen's 'Pride and Prejudice', published in 1813."
+    },
+    {
+      "id": "q-mc-061",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which part of a cell is often called the 'powerhouse'?",
+      "choices": [
+        "Nucleus",
+        "Mitochondria",
+        "Ribosome",
+        "Chloroplast"
+      ],
+      "correctAnswer": "Mitochondria",
+      "explanation": "Mitochondria are called the powerhouse of the cell because they release energy from food."
+    },
+    {
+      "id": "q-mc-062",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "The Great Barrier Reef lies off the coast of which Australian state?",
+      "choices": [
+        "New South Wales",
+        "Victoria",
+        "Queensland",
+        "Western Australia"
+      ],
+      "correctAnswer": "Queensland",
+      "explanation": "The Great Barrier Reef is in the Coral Sea, off the coast of Queensland in north-east Australia."
+    },
+    {
+      "id": "q-mc-063",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "How many points is a try worth in rugby union before any conversion?",
+      "choices": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "correctAnswer": "5",
+      "explanation": "A try is worth 5 points. A successful conversion adds 2 more."
+    },
+    {
+      "id": "q-mc-064",
+      "gameType": "quiz-night",
+      "category": "Gaming",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which company developed the Java programming language?",
+      "choices": [
+        "Microsoft",
+        "Sun Microsystems",
+        "IBM",
+        "Apple"
+      ],
+      "correctAnswer": "Sun Microsystems",
+      "explanation": "Java was developed at Sun Microsystems and released in 1995. Oracle later bought Sun."
+    },
+    {
+      "id": "q-mc-065",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which Roman emperor ordered a wall to be built across northern Britain?",
+      "choices": [
+        "Julius Caesar",
+        "Hadrian",
+        "Augustus",
+        "Nero"
+      ],
+      "correctAnswer": "Hadrian",
+      "explanation": "Emperor Hadrian ordered the wall built in AD 122. It is known as Hadrian's Wall."
+    },
+    {
+      "id": "q-mc-066",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which film won the first Academy Award for Best Picture?",
+      "choices": [
+        "Wings",
+        "Gone with the Wind",
+        "Sunrise",
+        "Metropolis"
+      ],
+      "correctAnswer": "Wings",
+      "explanation": "'Wings', a 1927 silent film about First World War pilots, won the first Best Picture award at the 1929 ceremony."
+    },
+    {
+      "id": "q-mc-067",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is a group of lions called?",
+      "choices": [
+        "Pack",
+        "Pride",
+        "Herd",
+        "Flock"
+      ],
+      "correctAnswer": "Pride",
+      "explanation": "A group of lions is called a pride."
+    },
+    {
+      "id": "q-mc-068",
+      "gameType": "quiz-night",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which Scottish dish is made from sheep's offal, oatmeal and suet, boiled in a stomach?",
+      "choices": [
+        "Black pudding",
+        "Haggis",
+        "Cullen skink",
+        "Stovies"
+      ],
+      "correctAnswer": "Haggis",
+      "explanation": "Haggis is a traditional Scottish dish, often served with 'neeps and tatties' (turnips and potatoes)."
+    },
+    {
+      "id": "q-mc-069",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What is the unit of electrical resistance?",
+      "choices": [
+        "Volt",
+        "Ohm",
+        "Ampere",
+        "Watt"
+      ],
+      "correctAnswer": "Ohm",
+      "explanation": "Electrical resistance is measured in ohms, named after the German physicist Georg Ohm."
+    },
+    {
+      "id": "q-mc-070",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the name of the galaxy that contains Earth?",
+      "choices": [
+        "Andromeda",
+        "Milky Way",
+        "Whirlpool",
+        "Sombrero"
+      ],
+      "correctAnswer": "Milky Way",
+      "explanation": "Earth is in the Milky Way galaxy, which contains hundreds of billions of stars."
+    },
+    {
+      "id": "q-mc-071",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which mountain range separates Europe from Asia?",
+      "choices": [
+        "Alps",
+        "Urals",
+        "Caucasus",
+        "Pyrenees"
+      ],
+      "correctAnswer": "Urals",
+      "explanation": "The Ural Mountains run north to south through Russia and are often used as the boundary between Europe and Asia."
+    },
+    {
+      "id": "q-mc-072",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which suffragette died after stepping in front of the King's horse at the 1913 Derby?",
+      "choices": [
+        "Emmeline Pankhurst",
+        "Emily Davison",
+        "Millicent Fawcett",
+        "Edith Rigby"
+      ],
+      "correctAnswer": "Emily Davison",
+      "explanation": "Emily Davison died four days after she was struck by the King's horse at the Epsom Derby in June 1913."
+    },
+    {
+      "id": "q-mc-073",
+      "gameType": "quiz-night",
+      "category": "Around the World",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the capital of Canada?",
+      "choices": [
+        "Toronto",
+        "Vancouver",
+        "Ottawa",
+        "Montreal"
+      ],
+      "correctAnswer": "Ottawa",
+      "explanation": "Ottawa is the capital of Canada. Toronto is the largest city."
+    },
+    {
+      "id": "q-mc-074",
+      "gameType": "quiz-night",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the main flavour in traditional pesto?",
+      "choices": [
+        "Parsley",
+        "Basil",
+        "Spinach",
+        "Rocket"
+      ],
+      "correctAnswer": "Basil",
+      "explanation": "Traditional pesto is made with basil, pine nuts, garlic, olive oil and cheese."
+    },
+    {
+      "id": "q-mc-075",
+      "gameType": "quiz-night",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What does 'CPU' stand for?",
+      "choices": [
+        "Central Program Unit",
+        "Central Processing Unit",
+        "Computer Power Unit",
+        "Core Processing Utility"
+      ],
+      "correctAnswer": "Central Processing Unit",
+      "explanation": "CPU stands for Central Processing Unit, the main chip that carries out a computer's instructions."
+    },
+    {
+      "id": "q-tf-001",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Octopuses have three hearts.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "An octopus has three hearts: two pump blood to the gills and one pumps it to the rest of the body."
+    },
+    {
+      "id": "q-tf-002",
+      "gameType": "quiz-night",
+      "category": "Nature",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Bananas are berries, botanically speaking.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Botanically, a banana is a berry because it grows from a single ovary and contains seeds."
+    },
+    {
+      "id": "q-tf-003",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Great Wall of China can be seen from the Moon with the naked eye.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "It is a myth. Astronauts say the Great Wall is very hard to see even from low orbit."
+    },
+    {
+      "id": "q-tf-004",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Sharks are mammals.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Sharks are fish. They breathe through gills and most give birth to live young."
+    },
+    {
+      "id": "q-tf-005",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Venus is the hottest planet in the Solar System.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Venus is the hottest planet, with a surface temperature around 465°C. It is even hotter than Mercury, which is closer to the Sun."
+    },
+    {
+      "id": "q-tf-006",
+      "gameType": "quiz-night",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Tomatoes are botanically fruits.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Botanically, a tomato is a fruit because it develops from the ovary of a flower and contains seeds."
+    },
+    {
+      "id": "q-tf-007",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The chemical symbol for silver is Ag.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Ag comes from 'argentum', the Latin word for silver."
+    },
+    {
+      "id": "q-tf-008",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Sound can travel through space.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Sound needs a medium such as air, water or a solid to travel through. Space is a vacuum."
+    },
+    {
+      "id": "q-tf-009",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Penguins are found in the wild only in the Southern Hemisphere.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Every penguin species lives in the Southern Hemisphere. The Galapagos penguin lives furthest north, but still south of the equator."
+    },
+    {
+      "id": "q-tf-010",
+      "gameType": "quiz-night",
+      "category": "Scotland",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The unicorn is the national animal of Scotland.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The unicorn has been a symbol of Scotland since the 12th century and appears on the royal coat of arms."
+    },
+    {
+      "id": "q-tf-011",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Marie Curie won Nobel Prizes in two different sciences.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Marie Curie won the Nobel Prize in Physics in 1903 and in Chemistry in 1911."
+    },
+    {
+      "id": "q-tf-012",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Bats are blind.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Bats can see. Most bats also use echolocation to find their way and hunt in the dark."
+    },
+    {
+      "id": "q-tf-013",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Water boils at 100°C at sea level.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "At standard atmospheric pressure at sea level, pure water boils at 100°C."
+    },
+    {
+      "id": "q-tf-014",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Moon is Earth's only natural satellite.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Earth has one natural satellite, the Moon."
+    },
+    {
+      "id": "q-tf-015",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Goldfish have a three-second memory.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Goldfish can remember things for weeks and can be trained to respond to sounds."
+    },
+    {
+      "id": "q-tf-016",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Antarctica is the largest desert in the world.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Antarctica is the largest desert because a desert is defined by very low rainfall. The Sahara is the largest hot desert."
+    },
+    {
+      "id": "q-tf-017",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Hundred Years' War lasted more than 100 years.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Hundred Years' War lasted from 1337 to 1453, which is 116 years."
+    },
+    {
+      "id": "q-tf-018",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The first modern Olympic Games were held in Athens in 1896.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The first modern Olympic Games took place in Athens in 1896."
+    },
+    {
+      "id": "q-tf-019",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Mount Kilimanjaro is in Kenya.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Mount Kilimanjaro is in Tanzania, not Kenya."
+    },
+    {
+      "id": "q-tf-020",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Lightning never strikes the same place twice.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Lightning often strikes the same place many times. Tall structures such as the Empire State Building are struck many times every year."
+    },
+    {
+      "id": "q-tf-021",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A standard football (soccer) match lasts 90 minutes, plus stoppage time.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A match is two halves of 45 minutes, plus injury or stoppage time added by the referee."
+    },
+    {
+      "id": "q-tf-022",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Most of the Amazon rainforest is in Brazil.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "About 60% of the Amazon rainforest lies in Brazil."
+    },
+    {
+      "id": "q-tf-023",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Great Fire of London happened in 1666.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Great Fire of London began on 2 September 1666 in a bakery on Pudding Lane."
+    },
+    {
+      "id": "q-tf-024",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Honey found in ancient Egyptian tombs was still edible.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Honey has very little water and is acidic, which makes it very hard for bacteria to grow. It can last for thousands of years."
+    },
+    {
+      "id": "q-tf-025",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "An adult human body has 206 bones.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Most adults have 206 bones. Babies are born with more, and some fuse together as they grow."
+    },
+    {
+      "id": "q-wai-001",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in Germany in 1879.",
+        "I worked in a patent office in Switzerland.",
+        "I developed the theory of relativity.",
+        "I won the Nobel Prize in Physics in 1921.",
+        "My most famous equation is E = mc²."
+      ],
+      "correctAnswer": "Albert Einstein",
+      "explanation": "Albert Einstein is best known for the theory of relativity and the equation E = mc²."
+    },
+    {
+      "id": "q-wai-002",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in Ohio in 1930.",
+        "I was a naval aviator and test pilot.",
+        "I commanded the Apollo 11 mission.",
+        "I became the first person to walk on the Moon in 1969."
+      ],
+      "correctAnswer": "Neil Armstrong",
+      "explanation": "Neil Armstrong commanded Apollo 11 and became the first person to walk on the Moon."
+    },
+    {
+      "id": "q-wai-003",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born into a wealthy British family in 1820.",
+        "I trained as a nurse despite my family's objections.",
+        "I led a team of nurses during the Crimean War.",
+        "Soldiers called me 'The Lady with the Lamp'."
+      ],
+      "correctAnswer": "Florence Nightingale",
+      "explanation": "Florence Nightingale is seen as the founder of modern nursing. The Nightingale Training School opened in London in 1860."
+    },
+    {
+      "id": "q-wai-004",
+      "gameType": "quiz-night",
+      "category": "Technology",
+      "difficulty": "hard",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was the daughter of the poet Lord Byron.",
+        "I was taught mathematics by Mary Somerville.",
+        "I translated a paper about Charles Babbage's Analytical Engine.",
+        "My notes included what is considered the first computer algorithm."
+      ],
+      "correctAnswer": "Ada Lovelace",
+      "explanation": "Ada Lovelace wrote the first published algorithm intended for a machine, so she is often called the first computer programmer."
+    },
+    {
+      "id": "q-wai-005",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was an ancient Egyptian pharaoh.",
+        "I became pharaoh as a child, around the age of nine.",
+        "My tomb was found in the Valley of the Kings.",
+        "Howard Carter discovered my tomb in 1922."
+      ],
+      "correctAnswer": "Tutankhamun",
+      "explanation": "Tutankhamun's tomb was discovered by Howard Carter in 1922 and was famous for its treasures."
+    },
+    {
+      "id": "q-wai-006",
+      "gameType": "quiz-night",
+      "category": "Famous Inventions",
+      "difficulty": "hard",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in Greenock, Scotland, in 1736.",
+        "I was an instrument maker at the University of Glasgow.",
+        "I improved the steam engine with a separate condenser.",
+        "The unit of power is named after me."
+      ],
+      "correctAnswer": "James Watt",
+      "explanation": "James Watt's improvements to the steam engine helped start the Industrial Revolution. The watt, a unit of power, is named after him."
+    },
+    {
+      "id": "q-wai-007",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in Alabama in 1913.",
+        "I worked as a seamstress and civil rights activist.",
+        "On 1 December 1955 I refused to give up my bus seat.",
+        "My action sparked the Montgomery bus boycott."
+      ],
+      "correctAnswer": "Rosa Parks",
+      "explanation": "Rosa Parks's refusal to give up her seat on a Montgomery bus became a key moment in the US civil rights movement."
+    },
+    {
+      "id": "q-wai-008",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I live at 221B Baker Street, London.",
+        "I play the violin and am a master of disguise.",
+        "My partner is a doctor called John Watson.",
+        "I was created by Sir Arthur Conan Doyle."
+      ],
+      "correctAnswer": "Sherlock Holmes",
+      "explanation": "Sherlock Holmes is the fictional detective created by Sir Arthur Conan Doyle, who first appeared in 1887."
+    },
+    {
+      "id": "q-wai-009",
+      "gameType": "quiz-night",
+      "category": "United Kingdom",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in 1819 and became queen at 18.",
+        "I reigned for 63 years, from 1837 to 1901.",
+        "I married Prince Albert.",
+        "An era of British history is named after me."
+      ],
+      "correctAnswer": "Queen Victoria",
+      "explanation": "Queen Victoria reigned from 1837 to 1901. The Victorian era is named after her."
+    },
+    {
+      "id": "q-wai-010",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in Stratford-upon-Avon in 1564.",
+        "I was an actor and a playwright in London.",
+        "I wrote about 39 plays, including tragedies and comedies.",
+        "I wrote 'Romeo and Juliet' and 'Hamlet'."
+      ],
+      "correctAnswer": "William Shakespeare",
+      "explanation": "William Shakespeare is widely regarded as one of the greatest writers in the English language."
+    },
+    {
+      "id": "q-wai-011",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was a Scottish bacteriologist.",
+        "I left a petri dish out while on holiday in 1928.",
+        "I noticed mould killing bacteria.",
+        "I discovered penicillin."
+      ],
+      "correctAnswer": "Alexander Fleming",
+      "explanation": "Alexander Fleming discovered penicillin in 1928. It became the first widely used antibiotic."
+    },
+    {
+      "id": "q-hol-001",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Eiffel Tower is about 330 metres tall. Is the CN Tower in Toronto higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The CN Tower is 553 metres tall, so it is higher than the 330-metre Eiffel Tower."
+    },
+    {
+      "id": "q-hol-002",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Mount Everest is 8,849 metres tall. Is K2 higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "K2 is 8,611 metres tall, which is lower than Everest's 8,849 metres."
+    },
+    {
+      "id": "q-hol-003",
+      "gameType": "quiz-night",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The Shard in London is about 310 metres tall. Is the Eiffel Tower higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Eiffel Tower is about 330 metres tall, slightly higher than The Shard at about 310 metres."
+    },
+    {
+      "id": "q-hol-004",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A blue whale can weigh about 150 tonnes. Is an African bush elephant heavier or lighter?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "An African bush elephant weighs up to about 6 tonnes, far lighter than a blue whale."
+    },
+    {
+      "id": "q-hol-005",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Jupiter has a diameter of about 140,000 km. Is Saturn's diameter higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Saturn's diameter is about 116,000 km, smaller than Jupiter's roughly 140,000 km."
+    },
+    {
+      "id": "q-hol-006",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The Pacific is the deepest ocean. Is the Atlantic deeper or shallower on average?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Atlantic's average depth is about 3,650 metres, shallower than the Pacific's roughly 4,000 metres."
+    },
+    {
+      "id": "q-hol-007",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Sahara Desert covers about 9.2 million square kilometres. Is Antarctica's area higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Antarctica covers about 14 million square kilometres, which is more than the Sahara."
+    },
+    {
+      "id": "q-hol-008",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A cheetah can run at about 110 km/h. Is a pronghorn's top speed higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A pronghorn can reach about 88 km/h, which is lower than a cheetah's top speed of about 110 km/h."
+    },
+    {
+      "id": "q-hol-009",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The Burj Khalifa is 828 metres tall. Is the Tokyo Skytree higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Tokyo Skytree is 634 metres tall, lower than the 828-metre Burj Khalifa."
+    },
+    {
+      "id": "q-hol-010",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The first Moon landing was in 1969. Is the year of the first human spaceflight higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The first human spaceflight was Yuri Gagarin's Vostok 1 mission in 1961, earlier than the 1969 Moon landing."
+    },
+    {
+      "id": "q-cl-001",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many keys are on a standard full-size piano?",
+      "numericAnswer": 88,
+      "unit": "keys",
+      "explanation": "A standard full-size piano has 88 keys: 52 white keys and 36 black keys."
+    },
+    {
+      "id": "q-cl-002",
+      "gameType": "quiz-night",
+      "category": "Around the World",
+      "difficulty": "medium",
+      "format": "closest-answer",
+      "prompt": "How many member countries did the European Union have in 2024?",
+      "numericAnswer": 27,
+      "unit": "countries",
+      "explanation": "After the UK left in 2020, the European Union had 27 member countries."
+    },
+    {
+      "id": "q-cl-003",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "hard",
+      "format": "closest-answer",
+      "prompt": "How many floors does the Burj Khalifa have?",
+      "numericAnswer": 163,
+      "unit": "floors",
+      "explanation": "The Burj Khalifa in Dubai has 163 floors and is 828 metres tall."
+    },
+    {
+      "id": "q-cl-004",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "hard",
+      "format": "closest-answer",
+      "prompt": "How many time zones does Russia span?",
+      "numericAnswer": 11,
+      "unit": "time zones",
+      "explanation": "Russia spans 11 time zones, more than any other country."
+    },
+    {
+      "id": "q-cl-005",
+      "gameType": "quiz-night",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "In which year did the first iPhone go on sale?",
+      "numericAnswer": 2007,
+      "unit": "year",
+      "explanation": "The first iPhone went on sale on 29 June 2007."
+    },
+    {
+      "id": "q-cl-006",
+      "gameType": "quiz-night",
+      "category": "Gaming",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many playing pieces does each player start with in chess?",
+      "numericAnswer": 16,
+      "unit": "pieces",
+      "explanation": "Each player starts with 16 pieces: 8 pawns and 8 major and minor pieces."
+    },
+    {
+      "id": "q-cl-007",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "closest-answer",
+      "prompt": "How many kilometres long is a marathon?",
+      "numericAnswer": 42.195,
+      "unit": "km",
+      "explanation": "A marathon is 42.195 kilometres long (26 miles and 385 yards)."
+    },
+    {
+      "id": "q-cl-008",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "closest-answer",
+      "prompt": "In which year was the first Harry Potter book published?",
+      "numericAnswer": 1997,
+      "unit": "year",
+      "explanation": "'Harry Potter and the Philosopher's Stone' was first published on 26 June 1997."
+    },
+    {
+      "id": "q2-mc-002",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which is the longest river in Europe?",
+      "choices": [
+        "Danube",
+        "Rhine",
+        "Seine",
+        "Volga"
+      ],
+      "correctAnswer": "Volga",
+      "explanation": "The Volga in Russia is the longest river in Europe at about 3,530 km.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-003",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which is the largest desert in the world?",
+      "choices": [
+        "Gobi Desert",
+        "Arabian Desert",
+        "Antarctic Desert",
+        "Sahara Desert"
+      ],
+      "correctAnswer": "Antarctic Desert",
+      "explanation": "The Antarctic Desert is the largest desert. Deserts are defined by low rainfall, not heat.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-004",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which country has the most natural lakes?",
+      "choices": [
+        "Brazil",
+        "Canada",
+        "Russia",
+        "USA"
+      ],
+      "correctAnswer": "Canada",
+      "explanation": "Canada has more lakes than any other country, most of them in the north.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-005",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the smallest country in the world by area?",
+      "choices": [
+        "Vatican City",
+        "Monaco",
+        "Nauru",
+        "San Marino"
+      ],
+      "correctAnswer": "Vatican City",
+      "explanation": "Vatican City covers about 0.5 km², making it the smallest country in the world.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-006",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which country is known as the Land of the Rising Sun?",
+      "choices": [
+        "China",
+        "Thailand",
+        "South Korea",
+        "Japan"
+      ],
+      "correctAnswer": "Japan",
+      "explanation": "Japan is called the Land of the Rising Sun. The name “Japan” comes from words meaning “origin of the sun”.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-007",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "On the border of which two countries is Mount Everest?",
+      "choices": [
+        "China and India",
+        "Bhutan and China",
+        "Nepal and China",
+        "Nepal and India"
+      ],
+      "correctAnswer": "Nepal and China",
+      "explanation": "Mount Everest sits on the border between Nepal and the Tibet region of China.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-008",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which body of water is the saltiest?",
+      "choices": [
+        "Mediterranean Sea",
+        "Dead Sea",
+        "Red Sea",
+        "Caspian Sea"
+      ],
+      "correctAnswer": "Dead Sea",
+      "explanation": "The Dead Sea is several times saltier than the ocean, so swimmers float easily.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-010",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which continent has the most countries?",
+      "choices": [
+        "Asia",
+        "Europe",
+        "South America",
+        "Africa"
+      ],
+      "correctAnswer": "Africa",
+      "explanation": "Africa has 54 countries, more than any other continent.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-011",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which is the deepest ocean?",
+      "choices": [
+        "Indian Ocean",
+        "Arctic Ocean",
+        "Pacific Ocean",
+        "Atlantic Ocean"
+      ],
+      "correctAnswer": "Pacific Ocean",
+      "explanation": "The Pacific Ocean is the deepest, containing the Mariana Trench.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-012",
+      "gameType": "quiz-night",
+      "category": "United Kingdom",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which county is Land’s End?",
+      "choices": [
+        "Somerset",
+        "Cornwall",
+        "Devon",
+        "Dorset"
+      ],
+      "correctAnswer": "Cornwall",
+      "explanation": "Land’s End is the most westerly point of mainland Cornwall and England.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-013",
+      "gameType": "quiz-night",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the capital of Wales?",
+      "choices": [
+        "Cardiff",
+        "Swansea",
+        "Newport",
+        "Wrexham"
+      ],
+      "correctAnswer": "Cardiff",
+      "explanation": "Cardiff is the capital of Wales.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-014",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which country has the most time zones?",
+      "choices": [
+        "Russia",
+        "USA",
+        "China",
+        "France"
+      ],
+      "correctAnswer": "France",
+      "explanation": "France has 12 time zones because of its overseas territories. Russia has 11.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-015",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which is the largest island in the world?",
+      "choices": [
+        "Borneo",
+        "Madagascar",
+        "Greenland",
+        "New Guinea"
+      ],
+      "correctAnswer": "Greenland",
+      "explanation": "Greenland is the largest island in the world. Australia is counted as a continent, not an island.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-016",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which gas do plants absorb from the air during photosynthesis?",
+      "choices": [
+        "Hydrogen",
+        "Carbon dioxide",
+        "Oxygen",
+        "Nitrogen"
+      ],
+      "correctAnswer": "Carbon dioxide",
+      "explanation": "Plants take in carbon dioxide and water and use sunlight to make glucose and oxygen.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-017",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which planet is closest to the Sun?",
+      "choices": [
+        "Mercury",
+        "Venus",
+        "Earth",
+        "Mars"
+      ],
+      "correctAnswer": "Mercury",
+      "explanation": "Mercury is the closest planet to the Sun.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-019",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the hardest natural substance?",
+      "choices": [
+        "Granite",
+        "Steel",
+        "Diamond",
+        "Quartz"
+      ],
+      "correctAnswer": "Diamond",
+      "explanation": "Diamond is the hardest natural substance.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-020",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "How many chromosomes do humans typically have?",
+      "choices": [
+        "48",
+        "46",
+        "23",
+        "44"
+      ],
+      "correctAnswer": "46",
+      "explanation": "A human cell usually has 46 chromosomes, in 23 pairs.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-021",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the freezing point of water in degrees Fahrenheit?",
+      "choices": [
+        "32°F",
+        "0°F",
+        "100°F",
+        "64°F"
+      ],
+      "correctAnswer": "32°F",
+      "explanation": "Water freezes at 32°F and boils at 212°F.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-022",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which vitamin do our bodies make from sunlight?",
+      "choices": [
+        "Vitamin C",
+        "Vitamin B12",
+        "Vitamin K",
+        "Vitamin D"
+      ],
+      "correctAnswer": "Vitamin D",
+      "explanation": "Sunlight on the skin helps the body make vitamin D.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-023",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which is the largest bone in the human body?",
+      "choices": [
+        "Humerus",
+        "Spine",
+        "Femur",
+        "Tibia"
+      ],
+      "correctAnswer": "Femur",
+      "explanation": "The femur, or thigh bone, is the largest bone in the body.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-024",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which gas is most abundant in Earth’s atmosphere?",
+      "choices": [
+        "Argon",
+        "Nitrogen",
+        "Oxygen",
+        "Carbon dioxide"
+      ],
+      "correctAnswer": "Nitrogen",
+      "explanation": "About 78% of the air is nitrogen. Oxygen is about 21%.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-025",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which force pulls objects towards the Earth?",
+      "choices": [
+        "Gravity",
+        "Magnetism",
+        "Friction",
+        "Inertia"
+      ],
+      "correctAnswer": "Gravity",
+      "explanation": "Gravity pulls objects with mass towards each other.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-026",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which vitamin is found in citrus fruits?",
+      "choices": [
+        "Vitamin D",
+        "Vitamin B12",
+        "Vitamin K",
+        "Vitamin C"
+      ],
+      "correctAnswer": "Vitamin C",
+      "explanation": "Oranges, lemons and other citrus fruits are rich in vitamin C.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-027",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What is the centre of an atom called?",
+      "choices": [
+        "Shell",
+        "Electron",
+        "Nucleus",
+        "Core"
+      ],
+      "correctAnswer": "Nucleus",
+      "explanation": "Protons and neutrons make up the nucleus at the centre of an atom.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-028",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which metal is liquid at room temperature?",
+      "choices": [
+        "Zinc",
+        "Mercury",
+        "Iron",
+        "Lead"
+      ],
+      "correctAnswer": "Mercury",
+      "explanation": "Mercury is the only metal that is liquid at normal room temperature.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-029",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which gas is the most common in the Sun?",
+      "choices": [
+        "Hydrogen",
+        "Helium",
+        "Oxygen",
+        "Nitrogen"
+      ],
+      "correctAnswer": "Hydrogen",
+      "explanation": "The Sun is mostly hydrogen. Nuclear fusion turns hydrogen into helium.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-030",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the study of living things called?",
+      "choices": [
+        "Geology",
+        "Physics",
+        "Astronomy",
+        "Biology"
+      ],
+      "correctAnswer": "Biology",
+      "explanation": "Biology is the study of living things.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-031",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which wall was built in Roman Britain to keep out the northern tribes?",
+      "choices": [
+        "The Berlin Wall",
+        "Offa’s Dyke",
+        "Hadrian’s Wall",
+        "The Great Wall"
+      ],
+      "correctAnswer": "Hadrian’s Wall",
+      "explanation": "Hadrian’s Wall was built from AD 122 to mark the northern edge of the Roman Empire.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-033",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Who was the first President of the United States?",
+      "choices": [
+        "George Washington",
+        "Abraham Lincoln",
+        "Thomas Jefferson",
+        "John Adams"
+      ],
+      "correctAnswer": "George Washington",
+      "explanation": "George Washington was the first President of the USA, from 1789 to 1797.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-035",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which British queen reigned for 63 years in the 1800s?",
+      "choices": [
+        "Anne",
+        "Mary I",
+        "Queen Victoria",
+        "Elizabeth I"
+      ],
+      "correctAnswer": "Queen Victoria",
+      "explanation": "Queen Victoria reigned from 1837 to 1901, for 63 years.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-036",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which ship carried the Pilgrim Fathers to America in 1620?",
+      "choices": [
+        "Victory",
+        "Mayflower",
+        "Beagle",
+        "Endeavour"
+      ],
+      "correctAnswer": "Mayflower",
+      "explanation": "The Mayflower carried about 102 passengers to what is now Massachusetts in 1620.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-038",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which country did the Thirteen Colonies fight against in the American Revolutionary War?",
+      "choices": [
+        "France",
+        "Spain",
+        "Canada",
+        "Britain"
+      ],
+      "correctAnswer": "Britain",
+      "explanation": "The Thirteen Colonies won independence from Britain in the Revolutionary War.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-039",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which Roman general invaded Britain in 55 BC?",
+      "choices": [
+        "Nero",
+        "Hadrian",
+        "Julius Caesar",
+        "Augustus"
+      ],
+      "correctAnswer": "Julius Caesar",
+      "explanation": "Julius Caesar led two expeditions to Britain in 55 and 54 BC.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-040",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which London cathedral was destroyed in the Great Fire of 1666?",
+      "choices": [
+        "Buckingham Palace",
+        "Old St Paul’s Cathedral",
+        "Tower of London",
+        "Westminster Abbey"
+      ],
+      "correctAnswer": "Old St Paul’s Cathedral",
+      "explanation": "Old St Paul’s Cathedral was destroyed in the Great Fire of London in 1666.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-041",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who directed the film Jaws?",
+      "choices": [
+        "Steven Spielberg",
+        "George Lucas",
+        "Martin Scorsese",
+        "Francis Ford Coppola"
+      ],
+      "correctAnswer": "Steven Spielberg",
+      "explanation": "Steven Spielberg directed Jaws, released in 1975.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-042",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which film would you find the character Jack Dawson?",
+      "choices": [
+        "Avatar",
+        "Gladiator",
+        "Inception",
+        "Titanic"
+      ],
+      "correctAnswer": "Titanic",
+      "explanation": "Jack Dawson, played by Leonardo DiCaprio, is a main character in Titanic.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-043",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the name of the snowman in Frozen?",
+      "choices": [
+        "Kristoff",
+        "Marshmallow",
+        "Olaf",
+        "Sven"
+      ],
+      "correctAnswer": "Olaf",
+      "explanation": "Olaf is the friendly snowman in Frozen. Sven is the reindeer.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-044",
+      "gameType": "quiz-night",
+      "category": "Television",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which animated TV show is set in the town of Springfield?",
+      "choices": [
+        "Futurama",
+        "The Simpsons",
+        "South Park",
+        "Family Guy"
+      ],
+      "correctAnswer": "The Simpsons",
+      "explanation": "The Simpsons live in the fictional town of Springfield.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-045",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which film series features Hermione Granger?",
+      "choices": [
+        "Harry Potter",
+        "The Hunger Games",
+        "Twilight",
+        "The Chronicles of Narnia"
+      ],
+      "correctAnswer": "Harry Potter",
+      "explanation": "Hermione Granger is one of the main characters in the Harry Potter series.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-046",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the name of the toy cowboy in Toy Story?",
+      "choices": [
+        "Buzz Lightyear",
+        "Rex",
+        "Hamm",
+        "Woody"
+      ],
+      "correctAnswer": "Woody",
+      "explanation": "Woody is the pull-string cowboy in Toy Story.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-047",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which actor played Iron Man in the Marvel films?",
+      "choices": [
+        "Mark Ruffalo",
+        "Chris Hemsworth",
+        "Robert Downey Jr.",
+        "Chris Evans"
+      ],
+      "correctAnswer": "Robert Downey Jr.",
+      "explanation": "Robert Downey Jr. played Tony Stark, also known as Iron Man.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-048",
+      "gameType": "quiz-night",
+      "category": "Television",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the surname of the animated family in The Simpsons?",
+      "choices": [
+        "Bundy",
+        "Simpson",
+        "Griffin",
+        "Flintstone"
+      ],
+      "correctAnswer": "Simpson",
+      "explanation": "Homer, Marge, Bart, Lisa and Maggie are the Simpsons.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-049",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In Home Alone, where is the McCallister family flying to when Kevin is left behind?",
+      "choices": [
+        "Paris",
+        "London",
+        "New York",
+        "Florida"
+      ],
+      "correctAnswer": "Paris",
+      "explanation": "The family flies to Paris for Christmas, but Kevin is left at home in Chicago.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-050",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which film features the spaceship Nostromo?",
+      "choices": [
+        "Star Wars",
+        "Blade Runner",
+        "The Matrix",
+        "Alien"
+      ],
+      "correctAnswer": "Alien",
+      "explanation": "The crew of the Nostromo meets the alien in the 1979 film Alien.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-051",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which singer is known as the “Queen of Soul”?",
+      "choices": [
+        "Diana Ross",
+        "Tina Turner",
+        "Aretha Franklin",
+        "Whitney Houston"
+      ],
+      "correctAnswer": "Aretha Franklin",
+      "explanation": "Aretha Franklin is known as the Queen of Soul.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-052",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which band recorded “Bohemian Rhapsody”?",
+      "choices": [
+        "Pink Floyd",
+        "Queen",
+        "The Beatles",
+        "Led Zeppelin"
+      ],
+      "correctAnswer": "Queen",
+      "explanation": "Queen released Bohemian Rhapsody in 1975.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-053",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which instrument has 47 strings and pedals?",
+      "choices": [
+        "Harp",
+        "Cello",
+        "Piano",
+        "Lute"
+      ],
+      "correctAnswer": "Harp",
+      "explanation": "A concert pedal harp usually has 47 strings and seven pedals.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-054",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which singer released the album “21” in 2011?",
+      "choices": [
+        "Beyoncé",
+        "Taylor Swift",
+        "Lady Gaga",
+        "Adele"
+      ],
+      "correctAnswer": "Adele",
+      "explanation": "Adele released the album 21 in 2011.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-055",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "How many lines are in a standard musical staff?",
+      "choices": [
+        "Six",
+        "Three",
+        "Five",
+        "Four"
+      ],
+      "correctAnswer": "Five",
+      "explanation": "Music is written on a staff of five lines and four spaces.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-056",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which is the highest-pitched member of the string family?",
+      "choices": [
+        "Double bass",
+        "Violin",
+        "Viola",
+        "Cello"
+      ],
+      "correctAnswer": "Violin",
+      "explanation": "The violin has the highest pitch of the standard orchestral string instruments.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-057",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which British band released “Wonderwall”?",
+      "choices": [
+        "Oasis",
+        "Blur",
+        "Radiohead",
+        "Coldplay"
+      ],
+      "correctAnswer": "Oasis",
+      "explanation": "Oasis released Wonderwall in 1995 on the album (What’s the Story) Morning Glory?",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-058",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which Swedish pop group sang “Dancing Queen”?",
+      "choices": [
+        "Ace of Base",
+        "Roxette",
+        "A-ha",
+        "ABBA"
+      ],
+      "correctAnswer": "ABBA",
+      "explanation": "ABBA released Dancing Queen in 1976.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-059",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which singer is known as the “Material Girl”?",
+      "choices": [
+        "Cyndi Lauper",
+        "Kylie Minogue",
+        "Madonna",
+        "Cher"
+      ],
+      "correctAnswer": "Madonna",
+      "explanation": "Madonna is known as the Material Girl, after her 1984 song.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-060",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Who wrote Romeo and Juliet?",
+      "choices": [
+        "Jane Austen",
+        "William Shakespeare",
+        "Charles Dickens",
+        "Geoffrey Chaucer"
+      ],
+      "correctAnswer": "William Shakespeare",
+      "explanation": "William Shakespeare wrote Romeo and Juliet in the 1590s.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-061",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who wrote the Percy Jackson book series?",
+      "choices": [
+        "Rick Riordan",
+        "J.K. Rowling",
+        "Roald Dahl",
+        "David Walliams"
+      ],
+      "correctAnswer": "Rick Riordan",
+      "explanation": "Rick Riordan wrote Percy Jackson and the Olympians.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-062",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the name of the lion in The Lion, the Witch and the Wardrobe?",
+      "choices": [
+        "Simba",
+        "Caspian",
+        "Mufasa",
+        "Aslan"
+      ],
+      "correctAnswer": "Aslan",
+      "explanation": "Aslan is the great lion in C.S. Lewis’s Narnia books.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-063",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who wrote the novel Nineteen Eighty-Four?",
+      "choices": [
+        "H.G. Wells",
+        "Ray Bradbury",
+        "George Orwell",
+        "Aldous Huxley"
+      ],
+      "correctAnswer": "George Orwell",
+      "explanation": "George Orwell published Nineteen Eighty-Four in 1949.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-064",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which book does a girl fall down a rabbit hole?",
+      "choices": [
+        "Matilda",
+        "Alice’s Adventures in Wonderland",
+        "Peter Pan",
+        "The Wizard of Oz"
+      ],
+      "correctAnswer": "Alice’s Adventures in Wonderland",
+      "explanation": "Alice falls down a rabbit hole in Lewis Carroll’s Alice’s Adventures in Wonderland.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-065",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Who wrote The Very Hungry Caterpillar?",
+      "choices": [
+        "Eric Carle",
+        "Julia Donaldson",
+        "Roald Dahl",
+        "Dr. Seuss"
+      ],
+      "correctAnswer": "Eric Carle",
+      "explanation": "Eric Carle wrote and illustrated The Very Hungry Caterpillar, published in 1969.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-066",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the name of the wizarding school in Harry Potter?",
+      "choices": [
+        "Beauxbatons",
+        "Durmstrang",
+        "Narnia",
+        "Hogwarts"
+      ],
+      "correctAnswer": "Hogwarts",
+      "explanation": "Harry Potter attends Hogwarts School of Witchcraft and Wizardry.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-067",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who wrote A Christmas Carol?",
+      "choices": [
+        "Mark Twain",
+        "Oscar Wilde",
+        "Charles Dickens",
+        "Jane Austen"
+      ],
+      "correctAnswer": "Charles Dickens",
+      "explanation": "Charles Dickens published A Christmas Carol in 1843.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-068",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What is the name of the pig in Charlotte’s Web?",
+      "choices": [
+        "Napoleon",
+        "Wilbur",
+        "Babe",
+        "Porky"
+      ],
+      "correctAnswer": "Wilbur",
+      "explanation": "Wilbur is the pig in E.B. White’s Charlotte’s Web.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-069",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the tallest animal in the world?",
+      "choices": [
+        "Giraffe",
+        "Elephant",
+        "Ostrich",
+        "Camel"
+      ],
+      "correctAnswer": "Giraffe",
+      "explanation": "Giraffes are the tallest living animals, reaching up to about 5.5 metres.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-070",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which bird is a traditional symbol of wisdom?",
+      "choices": [
+        "Eagle",
+        "Parrot",
+        "Crow",
+        "Owl"
+      ],
+      "correctAnswer": "Owl",
+      "explanation": "Owls are often used as a symbol of wisdom, linked to the goddess Athena.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-071",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "How many legs does a lobster have?",
+      "choices": [
+        "Six",
+        "Twelve",
+        "Ten",
+        "Eight"
+      ],
+      "correctAnswer": "Ten",
+      "explanation": "Lobsters are decapods, which means “ten legs”.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-072",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the fastest land animal?",
+      "choices": [
+        "Greyhound",
+        "Cheetah",
+        "Lion",
+        "Horse"
+      ],
+      "correctAnswer": "Cheetah",
+      "explanation": "The cheetah can reach about 110 km/h in short bursts.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-073",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is a young sheep called?",
+      "choices": [
+        "Lamb",
+        "Calf",
+        "Foal",
+        "Kid"
+      ],
+      "correctAnswer": "Lamb",
+      "explanation": "A young sheep is a lamb. A calf is a young cow and a kid is a young goat.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-074",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which animal is known as the “ship of the desert”?",
+      "choices": [
+        "Horse",
+        "Donkey",
+        "Llama",
+        "Camel"
+      ],
+      "correctAnswer": "Camel",
+      "explanation": "Camels carry people and goods across deserts and can go a long time without water.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-075",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "What is the largest land animal?",
+      "choices": [
+        "Giraffe",
+        "Hippo",
+        "African elephant",
+        "White rhino"
+      ],
+      "correctAnswer": "African elephant",
+      "explanation": "The African elephant is the largest land animal.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-076",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which insect produces honey?",
+      "choices": [
+        "Butterfly",
+        "Bee",
+        "Wasp",
+        "Ant"
+      ],
+      "correctAnswer": "Bee",
+      "explanation": "Honeybees make honey from flower nectar.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-077",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which continent has no native species of ant?",
+      "choices": [
+        "Antarctica",
+        "Australia",
+        "Europe",
+        "Africa"
+      ],
+      "correctAnswer": "Antarctica",
+      "explanation": "Antarctica has no native ants, partly because its ground is frozen for most of the year.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-078",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What is the largest species of shark?",
+      "choices": [
+        "Great white shark",
+        "Tiger shark",
+        "Hammerhead shark",
+        "Whale shark"
+      ],
+      "correctAnswer": "Whale shark",
+      "explanation": "The whale shark is the largest fish in the sea, growing up to about 18 metres long.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-079",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What colour is a polar bear’s skin?",
+      "choices": [
+        "Pink",
+        "Grey",
+        "Black",
+        "White"
+      ],
+      "correctAnswer": "Black",
+      "explanation": "A polar bear has black skin under its white-translucent fur.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-080",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "How many players from each football team are on the pitch at kick-off?",
+      "choices": [
+        "Nine",
+        "Eleven",
+        "Ten",
+        "Twelve"
+      ],
+      "correctAnswer": "Eleven",
+      "explanation": "A football team starts with eleven players, including the goalkeeper.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-081",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which sport uses a shuttlecock?",
+      "choices": [
+        "Badminton",
+        "Tennis",
+        "Squash",
+        "Table tennis"
+      ],
+      "correctAnswer": "Badminton",
+      "explanation": "Badminton players hit a shuttlecock over a net.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-084",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which Grand Slam tennis tournament is played on grass?",
+      "choices": [
+        "Australian Open",
+        "Wimbledon",
+        "French Open",
+        "US Open"
+      ],
+      "correctAnswer": "Wimbledon",
+      "explanation": "Wimbledon is the only Grand Slam tournament played on grass.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-085",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which sport is traditionally described as Japan’s national sport?",
+      "choices": [
+        "Sumo",
+        "Judo",
+        "Karate",
+        "Baseball"
+      ],
+      "correctAnswer": "Sumo",
+      "explanation": "Sumo wrestling is often called Japan’s national sport.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-086",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "How many points is a try worth in rugby union?",
+      "choices": [
+        "Three",
+        "Seven",
+        "Two",
+        "Five"
+      ],
+      "correctAnswer": "Five",
+      "explanation": "A try is worth five points in rugby union.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-087",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In chess, which piece can only move diagonally?",
+      "choices": [
+        "Knight",
+        "Queen",
+        "Bishop",
+        "Rook"
+      ],
+      "correctAnswer": "Bishop",
+      "explanation": "The bishop moves any number of squares diagonally.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-088",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which board game involves buying streets in London?",
+      "choices": [
+        "Scrabble",
+        "Monopoly",
+        "Cluedo",
+        "Risk"
+      ],
+      "correctAnswer": "Monopoly",
+      "explanation": "In Monopoly, players can buy London streets such as Mayfair and Park Lane.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-089",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In snooker, which colour ball is worth the most points?",
+      "choices": [
+        "Black",
+        "Pink",
+        "Blue",
+        "Red"
+      ],
+      "correctAnswer": "Black",
+      "explanation": "The black ball is worth seven points, the highest value on the table.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-090",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In darts, what is the highest score with a single dart?",
+      "choices": [
+        "50",
+        "57",
+        "59",
+        "60"
+      ],
+      "correctAnswer": "60",
+      "explanation": "Triple 20 scores 60, the highest score with one dart.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-091",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "How many squares are on a chessboard?",
+      "choices": [
+        "81",
+        "72",
+        "64",
+        "100"
+      ],
+      "correctAnswer": "64",
+      "explanation": "A chessboard has 8 rows of 8 squares, which makes 64 squares.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-092",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "How many players take part in a doubles tennis match?",
+      "choices": [
+        "Three",
+        "Four",
+        "Two",
+        "Six"
+      ],
+      "correctAnswer": "Four",
+      "explanation": "Doubles tennis has two players on each side, so four in total.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-093",
+      "gameType": "quiz-night",
+      "category": "Food",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which ingredient is the main base of guacamole?",
+      "choices": [
+        "Avocado",
+        "Tomato",
+        "Cucumber",
+        "Courgette"
+      ],
+      "correctAnswer": "Avocado",
+      "explanation": "Guacamole is made mainly from mashed avocado.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-094",
+      "gameType": "quiz-night",
+      "category": "Food",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which country did paella originate?",
+      "choices": [
+        "Italy",
+        "Portugal",
+        "Mexico",
+        "Spain"
+      ],
+      "correctAnswer": "Spain",
+      "explanation": "Paella comes from Valencia in Spain.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-095",
+      "gameType": "quiz-night",
+      "category": "Food",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which spice comes from the crocus flower?",
+      "choices": [
+        "Paprika",
+        "Cumin",
+        "Saffron",
+        "Turmeric"
+      ],
+      "correctAnswer": "Saffron",
+      "explanation": "Saffron is made from the dried threads of a crocus flower. It is the world’s most expensive spice.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-096",
+      "gameType": "quiz-night",
+      "category": "Food",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which nut is used to make marzipan?",
+      "choices": [
+        "Hazelnut",
+        "Almond",
+        "Cashew",
+        "Walnut"
+      ],
+      "correctAnswer": "Almond",
+      "explanation": "Marzipan is a sweet paste made mainly from ground almonds and sugar.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-097",
+      "gameType": "quiz-night",
+      "category": "Food",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What is the main ingredient in hummus?",
+      "choices": [
+        "Chickpeas",
+        "Lentils",
+        "Kidney beans",
+        "Peas"
+      ],
+      "correctAnswer": "Chickpeas",
+      "explanation": "Hummus is made from cooked chickpeas, tahini, olive oil, lemon and garlic.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-mc-098",
+      "gameType": "quiz-night",
+      "category": "Food",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which drink is made from fermented tea?",
+      "choices": [
+        "Sherry",
+        "Cider",
+        "Lassi",
+        "Kombucha"
+      ],
+      "correctAnswer": "Kombucha",
+      "explanation": "Kombucha is sweetened tea fermented with a culture of bacteria and yeast.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-001",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Great Wall of China is visible from space with the naked eye.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The wall is too thin to see from space without help.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-002",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Water expands when it freezes.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Ice takes up more space than the same amount of liquid water.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-003",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The capital of Turkey is Istanbul.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The capital of Turkey is Ankara. Istanbul is its largest city.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-005",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Penguins live at the North Pole.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Penguins live in the Southern Hemisphere. There are none at the North Pole.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-006",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Mount Everest is the highest mountain above sea level.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Mount Everest is about 8,849 metres above sea level, the highest point on Earth.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-007",
+      "gameType": "quiz-night",
+      "category": "Food",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Honey is made from flower nectar.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Bees collect nectar, then turn it into honey inside the hive.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-008",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The human body has four lungs.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Humans have two lungs.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-009",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Amazon is the largest tropical rainforest in the world.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Amazon covers around 5.5 million km² and holds about 10% of all known species.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-010",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Sahara is the largest desert in the world.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Antarctica is the largest desert. The Sahara is the largest hot desert.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-011",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Sound travels faster than light.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Light travels far faster than sound. That is why lightning is seen before thunder is heard.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-012",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A spider has three hearts.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Spiders have an open circulatory system with one main tube-like heart. Octopuses have three hearts.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-013",
+      "gameType": "quiz-night",
+      "category": "Games",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "There are more possible games of chess than atoms in the observable universe.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The number of possible chess games, about 10 to the power of 120, is far larger than the number of atoms.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-014",
+      "gameType": "quiz-night",
+      "category": "Food",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A tomato is a vegetable.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Botanically a tomato is a fruit. In cooking it is usually used as a vegetable.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-015",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The currency of Japan is the yuan.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The currency of Japan is the yen. The yuan is used in China.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-016",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Battle of Hastings took place in 1066.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "William of Normandy defeated King Harold at Hastings on 14 October 1066.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-017",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Lion, the Witch and the Wardrobe was written by C.S. Lewis.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "C.S. Lewis published the book, the first of the Narnia series, in 1950.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-018",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Sherlock Holmes lived at 221B Baker Street.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "221B Baker Street is Sherlock Holmes’s address in Arthur Conan Doyle’s stories.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-019",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Venus rotates on its axis in the same direction as Earth.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Venus spins in the opposite direction, which is called retrograde rotation.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-020",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A year on Mercury is shorter than a day on Mercury.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Mercury takes 88 Earth days to orbit the Sun, but a solar day there lasts 176 Earth days.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-021",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Jupiter is the largest planet in the Solar System.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Jupiter is larger than all the other planets put together.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-022",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Dinosaurs and humans lived at the same time.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Dinosaurs died out about 66 million years ago. Modern humans appeared much later.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-024",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Golf is played with a puck.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Golf is played with a ball and clubs. A puck is used in ice hockey.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-025",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A football team has twelve players on the pitch at kick-off.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "A football team has eleven players on the pitch, including the goalkeeper.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-026",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A marathon is 26.2 miles long.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A marathon is 42.195 km, which is about 26.2 miles.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-027",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Titanic sank in the Atlantic Ocean.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Titanic sank in the North Atlantic in April 1912 after hitting an iceberg.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-028",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Mount Vesuvius destroyed Pompeii.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Mount Vesuvius buried Pompeii and Herculaneum in AD 79.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-029",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The River Danube flows through Vienna.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Danube flows through Vienna and several other European capitals.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-030",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Eiffel Tower is in Berlin.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Eiffel Tower is in Paris, France.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-031",
+      "gameType": "quiz-night",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The currency of the United Kingdom is the euro.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The United Kingdom uses the pound sterling, not the euro.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-032",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The first person to reach the South Pole was Roald Amundsen.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Roald Amundsen and his team reached the South Pole in December 1911.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-033",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Neil Armstrong was the first person in space.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Yuri Gagarin was the first person in space, in 1961. Neil Armstrong was the first on the Moon.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-034",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A human baby is born with about 300 bones.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Babies have about 300 bones. Some fuse together, leaving 206 in an adult.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-035",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Humans use only 10% of their brains.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Brain scans show that almost all of the brain is active over the course of a day.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-036",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The largest ocean in the world is the Atlantic Ocean.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Pacific Ocean is the largest and deepest ocean.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-037",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Dolphins are mammals.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Dolphins are warm-blooded mammals that breathe air and feed their young milk.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-038",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "All birds can fly.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Some birds cannot fly, such as penguins, ostriches and kiwis.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-039",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Bats are mammals.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Bats are the only mammals that can truly fly.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-040",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Canada has the longest coastline of any country.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Canada’s coastline is about 202,080 km long, the longest in the world.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-041",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The English Channel separates England and France.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The English Channel lies between southern England and northern France.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-042",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A group of lions is called a pride.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A group of lions is called a pride.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-043",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A group of geese on the ground is called a gaggle.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "On the ground, geese form a gaggle. In flight they are called a skein.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-044",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The chemical symbol for gold is Ag.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The symbol for gold is Au. Ag is the symbol for silver.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-045",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Sun is a planet.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Sun is a star, the closest star to Earth.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-046",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "September has 30 days.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "September has 30 days, along with April, June and November.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-047",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A year on Earth lasts 365 days and about 6 hours.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The extra 6 hours each year is why we add a leap day every four years.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-048",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Kuala Lumpur is the capital of Malaysia.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Kuala Lumpur is the capital of Malaysia.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-049",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Amazon River is in Africa.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Amazon River is in South America, mainly in Brazil.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-050",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Sharks are fish.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Sharks are fish, but their skeletons are made of cartilage instead of bone.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-051",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A whale is a fish.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Whales are mammals. They breathe air and feed their young milk.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-052",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Taj Mahal is in India.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Taj Mahal is in Agra, India.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-053",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Halloween is celebrated on 31 October.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Halloween is celebrated on 31 October, the evening before All Saints’ Day.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-054",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Olympic flag has six rings.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Olympic flag has five rings, one for each inhabited continent.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-055",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A “jiffy” is a real unit of time.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "In physics a jiffy is about 3 × 10⁻²⁴ seconds. In computing it often means one tick of a timer.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-056",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Lightning can strike the same place twice.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Lightning strikes tall structures many times. The Empire State Building is hit around 20 to 25 times a year.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-057",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Humans have walked on Mars.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Humans have only walked on the Moon. No person has been to Mars.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-058",
+      "gameType": "quiz-night",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The first email was sent before the World Wide Web existed.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Ray Tomlinson sent the first network email in 1971. The World Wide Web began in 1989.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-059",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "A group of porcupines is called a prickle.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A group of porcupines is called a prickle.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-060",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Eurostar train travels between London and Paris.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Eurostar runs from London St Pancras to Paris Gare du Nord through the Channel Tunnel.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-061",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The USA shares a land border with Russia.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The USA and Russia are close across the Bering Strait, but they do not share a land border.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-062",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Koalas are bears.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Koalas are marsupials, not bears. They are related to kangaroos and wombats.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-063",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Great Barrier Reef is in Australia.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Great Barrier Reef lies off the coast of Queensland in Australia.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-064",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Cleopatra was the first pharaoh of Egypt.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Cleopatra VII was the last active pharaoh of ancient Egypt.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-tf-065",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Hundred Years’ War lasted exactly 100 years.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "It lasted about 116 years, from 1337 to 1453.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-wai-001",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in England in 1642.",
+        "An apple is said to have inspired my ideas about gravity.",
+        "I wrote the Principia Mathematica.",
+        "I set out the three laws of motion."
+      ],
+      "correctAnswer": "Isaac Newton",
+      "explanation": "Isaac Newton set out the laws of motion and universal gravitation.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-wai-003",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was a military leader born on the island of Corsica.",
+        "I became Emperor of France in 1804.",
+        "I was finally defeated at the Battle of Waterloo.",
+        "My name is linked to a famous set of laws."
+      ],
+      "correctAnswer": "Napoleon Bonaparte",
+      "explanation": "Napoleon Bonaparte ruled France and was defeated at Waterloo in 1815.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-wai-004",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in South Africa in 1918.",
+        "I spent 27 years in prison.",
+        "I became the first Black president of my country.",
+        "I won the Nobel Peace Prize."
+      ],
+      "correctAnswer": "Nelson Mandela",
+      "explanation": "Nelson Mandela led the end of apartheid and became President of South Africa in 1994.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-wai-005",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was a British naturalist born in 1809.",
+        "I travelled around the world on HMS Beagle.",
+        "I studied finches in the Galápagos Islands.",
+        "I wrote On the Origin of Species."
+      ],
+      "correctAnswer": "Charles Darwin",
+      "explanation": "Charles Darwin developed the theory of evolution by natural selection.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-wai-006",
+      "gameType": "quiz-night",
+      "category": "Art",
+      "difficulty": "easy",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in Italy in 1452.",
+        "I painted the Mona Lisa.",
+        "I painted The Last Supper.",
+        "I also designed flying machines in my notebooks."
+      ],
+      "correctAnswer": "Leonardo da Vinci",
+      "explanation": "Leonardo da Vinci was a painter, engineer and scientist of the Renaissance.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-wai-008",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was an Italian astronomer.",
+        "I improved a telescope to look at the night sky.",
+        "I found moons orbiting Jupiter.",
+        "I was tried by the Inquisition for supporting the idea that the Earth orbits the Sun."
+      ],
+      "correctAnswer": "Galileo Galilei",
+      "explanation": "Galileo Galilei used his telescope to support the heliocentric model of the Solar System.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-wai-009",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was a queen of ancient Egypt.",
+        "I spoke several languages and was known for my intelligence.",
+        "I formed alliances with Julius Caesar and Mark Antony.",
+        "I was the last active pharaoh of my country."
+      ],
+      "correctAnswer": "Cleopatra",
+      "explanation": "Cleopatra VII ruled Egypt and was its last active pharaoh.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-wai-010",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was an American inventor.",
+        "I am famous for the light bulb.",
+        "I invented the phonograph.",
+        "I worked in a laboratory at Menlo Park."
+      ],
+      "correctAnswer": "Thomas Edison",
+      "explanation": "Thomas Edison developed the phonograph and the first practical electric light bulb.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-wai-012",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in Poland in 1867.",
+        "I moved to Paris to study and work.",
+        "I discovered radium and polonium.",
+        "I won two Nobel Prizes in different sciences."
+      ],
+      "correctAnswer": "Marie Curie",
+      "explanation": "Marie Curie won the Nobel Prize in Physics in 1903 and in Chemistry in 1911.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-wai-013",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I sailed from Spain in 1492.",
+        "I commanded three ships: the Niña, the Pinta and the Santa María.",
+        "I reached the islands of the Caribbean.",
+        "My voyages opened the way for European exploration of the Americas."
+      ],
+      "correctAnswer": "Christopher Columbus",
+      "explanation": "Christopher Columbus reached the Americas in 1492 while searching for a route to Asia.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-wai-014",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in Portsmouth in 1812.",
+        "I worked in a factory as a child.",
+        "I wrote Oliver Twist.",
+        "I wrote A Tale of Two Cities."
+      ],
+      "correctAnswer": "Charles Dickens",
+      "explanation": "Charles Dickens was a Victorian novelist whose works include Oliver Twist and Great Expectations.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-wai-015",
+      "gameType": "quiz-night",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in Scotland in 1847.",
+        "I worked to help deaf people communicate.",
+        "I am credited with inventing the telephone.",
+        "I founded a famous research laboratory."
+      ],
+      "correctAnswer": "Alexander Graham Bell",
+      "explanation": "Alexander Graham Bell is credited with inventing the first practical telephone in 1876.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-wai-016",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was a Roman general and writer.",
+        "I conquered much of Gaul.",
+        "I led my army across the Rubicon.",
+        "I was assassinated on the Ides of March in 44 BC."
+      ],
+      "correctAnswer": "Julius Caesar",
+      "explanation": "Julius Caesar was a Roman general and dictator who was assassinated in 44 BC.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-wai-017",
+      "gameType": "quiz-night",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in London in 1912.",
+        "I studied mathematics at Cambridge.",
+        "I worked on breaking the Enigma code at Bletchley Park.",
+        "I described a test for machine intelligence named after me."
+      ],
+      "correctAnswer": "Alan Turing",
+      "explanation": "Alan Turing helped break the Enigma code and is considered a founder of computing.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-wai-018",
+      "gameType": "quiz-night",
+      "category": "Art",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in the Netherlands in 1853.",
+        "I painted Sunflowers.",
+        "I painted The Starry Night.",
+        "I cut off part of my own ear."
+      ],
+      "correctAnswer": "Vincent van Gogh",
+      "explanation": "Vincent van Gogh painted The Starry Night in 1889 while in an asylum in France.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-wai-020",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in Scotland in 1882.",
+        "I wrote Treasure Island.",
+        "I wrote The Strange Case of Dr Jekyll and Mr Hyde.",
+        "I wrote the poem “My Shadow” and A Child’s Garden of Verses."
+      ],
+      "correctAnswer": "Robert Louis Stevenson",
+      "explanation": "Robert Louis Stevenson wrote Treasure Island and The Strange Case of Dr Jekyll and Mr Hyde.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-hol-001",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The Eiffel Tower is about 330 metres tall. Is Mount Everest (about 8,849 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Mount Everest is far taller than the Eiffel Tower.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-hol-002",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Ben Nevis is 1,345 metres tall. Is Snowdon (1,085 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Snowdon is 1,085 metres tall.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-hol-003",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The River Thames is about 346 km long. Is the River Severn (about 354 km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Severn is about 354 km long, slightly longer than the Thames.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-hol-004",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Moon is about 384,400 km from Earth. Is the Sun (about 150 million km) further away: is its distance higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Sun is about 150 million km from Earth.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-hol-005",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A cheetah can run at about 110 km/h. Is a house cat’s top speed (about 48 km/h) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A house cat can sprint at about 48 km/h.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-hol-006",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A blue whale can grow to about 30 metres long. Is an African elephant (about 7 m long) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "An African elephant is about 7 metres long.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-hol-007",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A giraffe is about 5.5 metres tall. Is an ostrich (about 2.5 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "An ostrich is about 2.5 metres tall.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-hol-008",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Lake Superior covers about 82,100 km². Is the Caspian Sea (about 371,000 km²) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Caspian Sea is much larger than Lake Superior.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-hol-009",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The human body has 206 bones. Is a shark’s skeleton made of about that many bones, higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Sharks have no bones at all. Their skeleton is cartilage.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-hol-010",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Shard in London is 310 metres tall. Is the CN Tower in Toronto (553 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The CN Tower is 553 metres tall.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-hol-011",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A marathon is 42.195 km. Is a half marathon (21.1 km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A half marathon is 21.1 km.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-hol-012",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A standard football pitch is about 105 metres long. Is a rugby pitch (about 100 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A rugby pitch is about 100 metres long.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-hol-013",
+      "gameType": "quiz-night",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The first iPhone had a 3.5-inch screen. Is an iPad’s screen (about 10 inches) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A standard iPad screen is about 10 inches across.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-hol-014",
+      "gameType": "quiz-night",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A single-layer DVD holds about 4.7 GB. Is a Blu-ray disc (25 GB) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A single-layer Blu-ray disc holds 25 GB.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-hol-015",
+      "gameType": "quiz-night",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The film Titanic runs 194 minutes. Is The Lion King (1994, 88 minutes) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Lion King runs 88 minutes.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-hol-016",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A standard piano has 88 keys. Is a standard guitar’s number of strings (6) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A standard guitar has six strings.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-001",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "closest-answer",
+      "prompt": "How many bones are in the adult human body?",
+      "numericAnswer": 206,
+      "unit": "bones",
+      "explanation": "An adult human skeleton has 206 bones.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-002",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many players are in a cricket team on the field?",
+      "numericAnswer": 11,
+      "unit": "players",
+      "explanation": "A cricket team fields 11 players.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-003",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many teeth are in a full adult set?",
+      "numericAnswer": 32,
+      "unit": "teeth",
+      "explanation": "Adults have 32 teeth, including wisdom teeth.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-004",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "closest-answer",
+      "prompt": "How many steps lead to the top of the Empire State Building?",
+      "numericAnswer": 1860,
+      "unit": "steps",
+      "explanation": "There are 1,860 steps from the ground floor to the 102nd floor.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-005",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "closest-answer",
+      "prompt": "How many years did Queen Victoria reign?",
+      "numericAnswer": 63,
+      "unit": "years",
+      "explanation": "Queen Victoria reigned from 1837 to 1901, for 63 years.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-006",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "closest-answer",
+      "prompt": "How many member countries are in the United Nations?",
+      "numericAnswer": 193,
+      "unit": "countries",
+      "explanation": "The United Nations has 193 member states.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-007",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many states are there in the USA?",
+      "numericAnswer": 50,
+      "unit": "states",
+      "explanation": "The USA has 50 states.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-008",
+      "gameType": "quiz-night",
+      "category": "United Kingdom",
+      "difficulty": "medium",
+      "format": "closest-answer",
+      "prompt": "How many ceremonial counties are there in England?",
+      "numericAnswer": 48,
+      "unit": "counties",
+      "explanation": "England has 48 ceremonial counties.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-009",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many days are in a leap year?",
+      "numericAnswer": 366,
+      "unit": "days",
+      "explanation": "A leap year has 366 days, with 29 February added.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-010",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many legs does a spider have?",
+      "numericAnswer": 8,
+      "unit": "legs",
+      "explanation": "Spiders are arachnids and have eight legs.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-011",
+      "gameType": "quiz-night",
+      "category": "Games",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "On a standard die, what number is opposite 1?",
+      "numericAnswer": 6,
+      "explanation": "Opposite faces of a standard die add up to 7, so 1 is opposite 6.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-012",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many letters are in the English alphabet?",
+      "numericAnswer": 26,
+      "unit": "letters",
+      "explanation": "The English alphabet has 26 letters.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-013",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many players are in a netball team on court?",
+      "numericAnswer": 7,
+      "unit": "players",
+      "explanation": "A netball team has seven players on court.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-014",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many minutes are in a standard football match?",
+      "numericAnswer": 90,
+      "unit": "minutes",
+      "explanation": "A football match lasts 90 minutes plus stoppage time.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-015",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "closest-answer",
+      "prompt": "How many minutes are in a rugby union match?",
+      "numericAnswer": 80,
+      "unit": "minutes",
+      "explanation": "A rugby union match lasts 80 minutes.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-016",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many strings does a standard violin have?",
+      "numericAnswer": 4,
+      "unit": "strings",
+      "explanation": "A violin has four strings.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-017",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many keys are on a typical electronic keyboard?",
+      "numericAnswer": 61,
+      "unit": "keys",
+      "explanation": "A typical electronic keyboard has 61 keys.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-018",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "closest-answer",
+      "prompt": "How many points does a Formula 1 driver get for winning a Grand Prix?",
+      "numericAnswer": 25,
+      "unit": "points",
+      "explanation": "A Grand Prix win is worth 25 points.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-019",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many balls are in a standard tin of tennis balls?",
+      "numericAnswer": 4,
+      "unit": "balls",
+      "explanation": "A standard tin of tennis balls contains four balls.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-020",
+      "gameType": "quiz-night",
+      "category": "Games",
+      "difficulty": "medium",
+      "format": "closest-answer",
+      "prompt": "What is the maximum break in snooker?",
+      "numericAnswer": 147,
+      "unit": "points",
+      "explanation": "A maximum break of 147 is made with 15 reds and 15 blacks, then all the colours.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-021",
+      "gameType": "quiz-night",
+      "category": "Games",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many pockets does a standard snooker table have?",
+      "numericAnswer": 6,
+      "unit": "pockets",
+      "explanation": "A snooker table has six pockets: one at each corner and two in the middle.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-022",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "closest-answer",
+      "prompt": "How many tiny bones are in the human middle ear?",
+      "numericAnswer": 3,
+      "unit": "bones",
+      "explanation": "The malleus, incus and stapes are the three ossicles in the middle ear.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-023",
+      "gameType": "quiz-night",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many countries make up Great Britain?",
+      "numericAnswer": 3,
+      "unit": "countries",
+      "explanation": "Great Britain is made up of England, Scotland and Wales.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-024",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "At what temperature does water boil at sea level, in degrees Celsius?",
+      "numericAnswer": 100,
+      "unit": "°C",
+      "explanation": "Water boils at 100°C at sea level.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-025",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "closest-answer",
+      "prompt": "How tall is Mount Everest in metres?",
+      "numericAnswer": 8849,
+      "unit": "metres",
+      "explanation": "Mount Everest is about 8,849 metres above sea level.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-026",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "closest-answer",
+      "prompt": "How long is the River Thames in kilometres?",
+      "numericAnswer": 346,
+      "unit": "km",
+      "explanation": "The River Thames is about 346 km long.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q2-cl-027",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many minutes are in a full day?",
+      "numericAnswer": 1440,
+      "unit": "minutes",
+      "explanation": "There are 24 hours of 60 minutes, which makes 1,440 minutes in a day.",
+      "familyFriendly": true
+    }
+  ]
+}

@@ -1,0 +1,3746 @@
+{
+  "pack": "puzzles-expand-a",
+  "version": "1.0.0",
+  "items": [
+    {
+      "id": "ooo3-001",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Apple, Orange, Banana, Potato — which is the odd one out?",
+      "choices": [
+        "Apple",
+        "Orange",
+        "Banana",
+        "Potato"
+      ],
+      "correctAnswer": "Potato",
+      "explanation": "A potato is a vegetable. The others are fruits.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-002",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Cheddar, Mozzarella, Parmesan, Yoghurt — which is the odd one out?",
+      "choices": [
+        "Cheddar",
+        "Mozzarella",
+        "Parmesan",
+        "Yoghurt"
+      ],
+      "correctAnswer": "Yoghurt",
+      "explanation": "Yoghurt is not a cheese. The others are all cheeses.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-003",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Bread, Cake, Pastry, Steak — which is the odd one out?",
+      "choices": [
+        "Bread",
+        "Cake",
+        "Pastry",
+        "Steak"
+      ],
+      "correctAnswer": "Steak",
+      "explanation": "Steak is meat and is not baked. The others are baked foods.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-004",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Basil, Parsley, Mint, Cinnamon — which is the odd one out?",
+      "choices": [
+        "Basil",
+        "Parsley",
+        "Mint",
+        "Cinnamon"
+      ],
+      "correctAnswer": "Cinnamon",
+      "explanation": "Cinnamon is a spice made from tree bark. The others are soft green herbs.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-005",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Butter, Olive oil, Sunflower oil, Flour — which is the odd one out?",
+      "choices": [
+        "Butter",
+        "Olive oil",
+        "Sunflower oil",
+        "Flour"
+      ],
+      "correctAnswer": "Flour",
+      "explanation": "Flour is not a fat or oil. The others are fats used in cooking.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-006",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Grapes, Raisins, Sultanas, Currants — which is the odd one out?",
+      "choices": [
+        "Grapes",
+        "Raisins",
+        "Sultanas",
+        "Currants"
+      ],
+      "correctAnswer": "Grapes",
+      "explanation": "Grapes are fresh fruit. The others are dried grapes.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-007",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Almonds, Cashews, Walnuts, Chocolate — which is the odd one out?",
+      "choices": [
+        "Almonds",
+        "Cashews",
+        "Walnuts",
+        "Chocolate"
+      ],
+      "correctAnswer": "Chocolate",
+      "explanation": "Chocolate is a sweet treat, not a nut. The others are nuts.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-008",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Lasagne, Spaghetti, Ravioli, Paella — which is the odd one out?",
+      "choices": [
+        "Lasagne",
+        "Spaghetti",
+        "Ravioli",
+        "Paella"
+      ],
+      "correctAnswer": "Paella",
+      "explanation": "Paella is a rice dish. The others are pasta dishes.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-009",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Croissant, Baguette, Brioche, Cheddar — which is the odd one out?",
+      "choices": [
+        "Croissant",
+        "Baguette",
+        "Brioche",
+        "Cheddar"
+      ],
+      "correctAnswer": "Cheddar",
+      "explanation": "Cheddar is a cheese. The others are types of bread.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-010",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Lemon, Lime, Grapefruit, Melon — which is the odd one out?",
+      "choices": [
+        "Lemon",
+        "Lime",
+        "Grapefruit",
+        "Melon"
+      ],
+      "correctAnswer": "Melon",
+      "explanation": "A melon is not a citrus fruit. The others are citrus fruits.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-011",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Carrot, Celery, Lettuce, Tomato — which is the odd one out?",
+      "choices": [
+        "Carrot",
+        "Celery",
+        "Lettuce",
+        "Tomato"
+      ],
+      "correctAnswer": "Tomato",
+      "explanation": "Botanically a tomato is a fruit. The others are vegetables.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-012",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Dog, Wolf, Fox, Bear — which is the odd one out?",
+      "choices": [
+        "Dog",
+        "Wolf",
+        "Fox",
+        "Bear"
+      ],
+      "correctAnswer": "Bear",
+      "explanation": "A bear is not in the dog family. Dogs, wolves and foxes are all canids.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-013",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Horse, Zebra, Donkey, Giraffe — which is the odd one out?",
+      "choices": [
+        "Horse",
+        "Zebra",
+        "Donkey",
+        "Giraffe"
+      ],
+      "correctAnswer": "Giraffe",
+      "explanation": "A giraffe is not an equid. Horses, zebras and donkeys are in the horse family.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-014",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Whale, Dolphin, Porpoise, Penguin — which is the odd one out?",
+      "choices": [
+        "Whale",
+        "Dolphin",
+        "Porpoise",
+        "Penguin"
+      ],
+      "correctAnswer": "Penguin",
+      "explanation": "A penguin is a bird. Whales, dolphins and porpoises are cetaceans.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-015",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Ostrich, Emu, Penguin, Eagle — which is the odd one out?",
+      "choices": [
+        "Ostrich",
+        "Emu",
+        "Penguin",
+        "Eagle"
+      ],
+      "correctAnswer": "Eagle",
+      "explanation": "An eagle can fly. The others are flightless birds.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-016",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Crocodile, Alligator, Iguana, Caiman — which is the odd one out?",
+      "choices": [
+        "Crocodile",
+        "Alligator",
+        "Iguana",
+        "Caiman"
+      ],
+      "correctAnswer": "Iguana",
+      "explanation": "An iguana is a lizard. The others are crocodilians.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-017",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Koala, Kangaroo, Possum, Panda — which is the odd one out?",
+      "choices": [
+        "Koala",
+        "Kangaroo",
+        "Possum",
+        "Panda"
+      ],
+      "correctAnswer": "Panda",
+      "explanation": "A panda is not a marsupial. Koalas, kangaroos and possums are marsupials.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-018",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Owl, Hawk, Eagle, Bat — which is the odd one out?",
+      "choices": [
+        "Owl",
+        "Hawk",
+        "Eagle",
+        "Bat"
+      ],
+      "correctAnswer": "Bat",
+      "explanation": "A bat is a mammal. The others are birds.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-019",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Sheep, Goat, Cow, Pig — which is the odd one out?",
+      "choices": [
+        "Sheep",
+        "Goat",
+        "Cow",
+        "Pig"
+      ],
+      "correctAnswer": "Pig",
+      "explanation": "A pig is not a ruminant. Sheep, goats and cows chew the cud.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-020",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Deer, Moose, Reindeer, Badger — which is the odd one out?",
+      "choices": [
+        "Deer",
+        "Moose",
+        "Reindeer",
+        "Badger"
+      ],
+      "correctAnswer": "Badger",
+      "explanation": "A badger is not a deer. Deer, moose and reindeer all belong to the deer family.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-021",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Octopus, Squid, Cuttlefish, Jellyfish — which is the odd one out?",
+      "choices": [
+        "Octopus",
+        "Squid",
+        "Cuttlefish",
+        "Jellyfish"
+      ],
+      "correctAnswer": "Jellyfish",
+      "explanation": "A jellyfish is not a cephalopod. Octopuses, squid and cuttlefish are cephalopods.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-022",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Salmon, Trout, Cod, Dolphin — which is the odd one out?",
+      "choices": [
+        "Salmon",
+        "Trout",
+        "Cod",
+        "Dolphin"
+      ],
+      "correctAnswer": "Dolphin",
+      "explanation": "A dolphin is a mammal. The others are fish.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-023",
+      "gameType": "odd-one-out",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Oxygen, Hydrogen, Carbon, Water — which is the odd one out?",
+      "choices": [
+        "Oxygen",
+        "Hydrogen",
+        "Carbon",
+        "Water"
+      ],
+      "correctAnswer": "Water",
+      "explanation": "Water is a compound of hydrogen and oxygen. The others are chemical elements.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-024",
+      "gameType": "odd-one-out",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Metre, Kilogram, Second, Litre — which is the odd one out?",
+      "choices": [
+        "Metre",
+        "Kilogram",
+        "Second",
+        "Litre"
+      ],
+      "correctAnswer": "Litre",
+      "explanation": "A litre is not an SI base unit; it is a unit of volume. The others are SI base units.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-025",
+      "gameType": "odd-one-out",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Heart, Lungs, Kidney, Rib — which is the odd one out?",
+      "choices": [
+        "Heart",
+        "Lungs",
+        "Kidney",
+        "Rib"
+      ],
+      "correctAnswer": "Rib",
+      "explanation": "A rib is a bone. The others are organs.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-026",
+      "gameType": "odd-one-out",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Photosynthesis, Respiration, Evaporation, Digestion — which is the odd one out?",
+      "choices": [
+        "Photosynthesis",
+        "Respiration",
+        "Evaporation",
+        "Digestion"
+      ],
+      "correctAnswer": "Evaporation",
+      "explanation": "Evaporation is not a life process. The others take place in living things.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-027",
+      "gameType": "odd-one-out",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Proton, Neutron, Electron, Nucleus — which is the odd one out?",
+      "choices": [
+        "Proton",
+        "Neutron",
+        "Electron",
+        "Nucleus"
+      ],
+      "correctAnswer": "Nucleus",
+      "explanation": "A nucleus is made of protons and neutrons. The others are subatomic particles.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-028",
+      "gameType": "odd-one-out",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Copper, Silver, Gold, Quartz — which is the odd one out?",
+      "choices": [
+        "Copper",
+        "Silver",
+        "Gold",
+        "Quartz"
+      ],
+      "correctAnswer": "Quartz",
+      "explanation": "Quartz is a mineral, not a metal. The others are metals.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-029",
+      "gameType": "odd-one-out",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Boiling, Melting, Freezing, Friction — which is the odd one out?",
+      "choices": [
+        "Boiling",
+        "Melting",
+        "Freezing",
+        "Friction"
+      ],
+      "correctAnswer": "Friction",
+      "explanation": "Friction is a force. The others are changes of state.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-030",
+      "gameType": "odd-one-out",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Iron, Steel, Bronze, Plastic — which is the odd one out?",
+      "choices": [
+        "Iron",
+        "Steel",
+        "Bronze",
+        "Plastic"
+      ],
+      "correctAnswer": "Plastic",
+      "explanation": "Plastic is not a metal. Iron is a metal and steel and bronze are metal alloys.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-031",
+      "gameType": "odd-one-out",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "DNA, Gene, Chromosome, Fossil — which is the odd one out?",
+      "choices": [
+        "DNA",
+        "Gene",
+        "Chromosome",
+        "Fossil"
+      ],
+      "correctAnswer": "Fossil",
+      "explanation": "A fossil is preserved remains, not genetic material. The others carry genetic information.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-032",
+      "gameType": "odd-one-out",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Mercury, Venus, Earth, Ceres — which is the odd one out?",
+      "choices": [
+        "Mercury",
+        "Venus",
+        "Earth",
+        "Ceres"
+      ],
+      "correctAnswer": "Ceres",
+      "explanation": "Ceres is a dwarf planet. The others are planets.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-033",
+      "gameType": "odd-one-out",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Sun, Sirius, Polaris, Jupiter — which is the odd one out?",
+      "choices": [
+        "Sun",
+        "Sirius",
+        "Polaris",
+        "Jupiter"
+      ],
+      "correctAnswer": "Jupiter",
+      "explanation": "Jupiter is a planet. The others are stars.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-034",
+      "gameType": "odd-one-out",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Comet, Asteroid, Meteoroid, Planet — which is the odd one out?",
+      "choices": [
+        "Comet",
+        "Asteroid",
+        "Meteoroid",
+        "Planet"
+      ],
+      "correctAnswer": "Planet",
+      "explanation": "A planet orbits the Sun and has cleared its neighbourhood. The others are small Solar System bodies.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-035",
+      "gameType": "odd-one-out",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Rocket, Shuttle, Capsule, Telescope — which is the odd one out?",
+      "choices": [
+        "Rocket",
+        "Shuttle",
+        "Capsule",
+        "Telescope"
+      ],
+      "correctAnswer": "Telescope",
+      "explanation": "A telescope is an instrument for looking at the sky. The others are spacecraft or launch vehicles.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-036",
+      "gameType": "odd-one-out",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Mars, Jupiter, Saturn, Andromeda — which is the odd one out?",
+      "choices": [
+        "Mars",
+        "Jupiter",
+        "Saturn",
+        "Andromeda"
+      ],
+      "correctAnswer": "Andromeda",
+      "explanation": "Andromeda is a galaxy. The others are planets.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-037",
+      "gameType": "odd-one-out",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Milky Way, Andromeda, Whirlpool, Sirius — which is the odd one out?",
+      "choices": [
+        "Milky Way",
+        "Andromeda",
+        "Whirlpool",
+        "Sirius"
+      ],
+      "correctAnswer": "Sirius",
+      "explanation": "Sirius is a star. The others are galaxies.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-038",
+      "gameType": "odd-one-out",
+      "category": "Maths",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "2, 4, 8, 9 — which is the odd one out?",
+      "choices": [
+        "2",
+        "4",
+        "8",
+        "9"
+      ],
+      "correctAnswer": "9",
+      "explanation": "9 is not a power of two and is odd. 2, 4 and 8 are powers of two and are even.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-039",
+      "gameType": "odd-one-out",
+      "category": "Maths",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "3, 6, 9, 10 — which is the odd one out?",
+      "choices": [
+        "3",
+        "6",
+        "9",
+        "10"
+      ],
+      "correctAnswer": "10",
+      "explanation": "10 is not a multiple of 3. The others are.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-040",
+      "gameType": "odd-one-out",
+      "category": "Maths",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "5, 10, 15, 21 — which is the odd one out?",
+      "choices": [
+        "5",
+        "10",
+        "15",
+        "21"
+      ],
+      "correctAnswer": "21",
+      "explanation": "21 is not a multiple of 5. The others are.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-041",
+      "gameType": "odd-one-out",
+      "category": "Maths",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "1, 3, 5, 8 — which is the odd one out?",
+      "choices": [
+        "1",
+        "3",
+        "5",
+        "8"
+      ],
+      "correctAnswer": "8",
+      "explanation": "8 is even. The others are odd numbers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-042",
+      "gameType": "odd-one-out",
+      "category": "Maths",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "7, 14, 21, 25 — which is the odd one out?",
+      "choices": [
+        "7",
+        "14",
+        "21",
+        "25"
+      ],
+      "correctAnswer": "25",
+      "explanation": "25 is not a multiple of 7. The others are.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-043",
+      "gameType": "odd-one-out",
+      "category": "Maths",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "12, 24, 36, 50 — which is the odd one out?",
+      "choices": [
+        "12",
+        "24",
+        "36",
+        "50"
+      ],
+      "correctAnswer": "50",
+      "explanation": "50 is not a multiple of 12. The others are.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-044",
+      "gameType": "odd-one-out",
+      "category": "Maths",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "4, 9, 16, 20 — which is the odd one out?",
+      "choices": [
+        "4",
+        "9",
+        "16",
+        "20"
+      ],
+      "correctAnswer": "20",
+      "explanation": "20 is not a square number. 4, 9 and 16 are the squares of 2, 3 and 4.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-045",
+      "gameType": "odd-one-out",
+      "category": "Maths",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "4, 6, 8, 11 — which is the odd one out?",
+      "choices": [
+        "4",
+        "6",
+        "8",
+        "11"
+      ],
+      "correctAnswer": "11",
+      "explanation": "11 is odd. The others are even numbers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-046",
+      "gameType": "odd-one-out",
+      "category": "Maths",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "1/2, 1/4, 1/3, 3/4 — which is the odd one out?",
+      "choices": [
+        "1/2",
+        "1/4",
+        "1/3",
+        "3/4"
+      ],
+      "correctAnswer": "1/3",
+      "explanation": "1/3 has a denominator of 3. The others are halves or quarters.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-047",
+      "gameType": "odd-one-out",
+      "category": "Maths",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "10, 20, 30, 35 — which is the odd one out?",
+      "choices": [
+        "10",
+        "20",
+        "30",
+        "35"
+      ],
+      "correctAnswer": "35",
+      "explanation": "35 is not a multiple of 10. The others are.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-048",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Drums, Cymbals, Triangle, Violin — which is the odd one out?",
+      "choices": [
+        "Drums",
+        "Cymbals",
+        "Triangle",
+        "Violin"
+      ],
+      "correctAnswer": "Violin",
+      "explanation": "A violin is a string instrument. The others are percussion instruments.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-049",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Flute, Oboe, Clarinet, Trumpet — which is the odd one out?",
+      "choices": [
+        "Flute",
+        "Oboe",
+        "Clarinet",
+        "Trumpet"
+      ],
+      "correctAnswer": "Trumpet",
+      "explanation": "A trumpet is a brass instrument. The others are woodwind instruments.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-050",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Soprano, Alto, Tenor, Cello — which is the odd one out?",
+      "choices": [
+        "Soprano",
+        "Alto",
+        "Tenor",
+        "Cello"
+      ],
+      "correctAnswer": "Cello",
+      "explanation": "A cello is an instrument. The others are types of singing voice.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-051",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Orchestra, Choir, Band, Concerto — which is the odd one out?",
+      "choices": [
+        "Orchestra",
+        "Choir",
+        "Band",
+        "Concerto"
+      ],
+      "correctAnswer": "Concerto",
+      "explanation": "A concerto is a piece of music. The others are groups of musicians.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-052",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Aria, Ballad, Concerto, Piano — which is the odd one out?",
+      "choices": [
+        "Aria",
+        "Ballad",
+        "Concerto",
+        "Piano"
+      ],
+      "correctAnswer": "Piano",
+      "explanation": "A piano is an instrument. The others are types of musical piece.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-053",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Harp, Bell, Tambourine, Xylophone — which is the odd one out?",
+      "choices": [
+        "Harp",
+        "Bell",
+        "Tambourine",
+        "Xylophone"
+      ],
+      "correctAnswer": "Harp",
+      "explanation": "A harp is a string instrument. The others are percussion instruments.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-054",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Adele, Ed Sheeran, Coldplay, Beyoncé — which is the odd one out?",
+      "choices": [
+        "Adele",
+        "Ed Sheeran",
+        "Coldplay",
+        "Beyoncé"
+      ],
+      "correctAnswer": "Coldplay",
+      "explanation": "Coldplay is a band. The others are solo singers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-055",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Gig, Concert, Festival, Album — which is the odd one out?",
+      "choices": [
+        "Gig",
+        "Concert",
+        "Festival",
+        "Album"
+      ],
+      "correctAnswer": "Album",
+      "explanation": "An album is a recording. The others are live events.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-056",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Tennis, Badminton, Squash, Rugby — which is the odd one out?",
+      "choices": [
+        "Tennis",
+        "Badminton",
+        "Squash",
+        "Rugby"
+      ],
+      "correctAnswer": "Rugby",
+      "explanation": "Rugby is not a racket sport. Tennis, badminton and squash are played with rackets.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-057",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Snooker, Pool, Darts, Billiards — which is the odd one out?",
+      "choices": [
+        "Snooker",
+        "Pool",
+        "Darts",
+        "Billiards"
+      ],
+      "correctAnswer": "Darts",
+      "explanation": "Darts is played by throwing at a board. The others are cue sports played on a table.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-058",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Marathon, Sprint, Relay, Volleyball — which is the odd one out?",
+      "choices": [
+        "Marathon",
+        "Sprint",
+        "Relay",
+        "Volleyball"
+      ],
+      "correctAnswer": "Volleyball",
+      "explanation": "Volleyball is a team ball sport. The others are running events.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-059",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Goalkeeper, Striker, Winger, Umpire — which is the odd one out?",
+      "choices": [
+        "Goalkeeper",
+        "Striker",
+        "Winger",
+        "Umpire"
+      ],
+      "correctAnswer": "Umpire",
+      "explanation": "An umpire is an official. The others are football players.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-060",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Gold, Silver, Bronze, Plastic — which is the odd one out?",
+      "choices": [
+        "Gold",
+        "Silver",
+        "Bronze",
+        "Plastic"
+      ],
+      "correctAnswer": "Plastic",
+      "explanation": "Plastic is not a medal. The others are medal colours.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-061",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Boxing, Judo, Karate, Cycling — which is the odd one out?",
+      "choices": [
+        "Boxing",
+        "Judo",
+        "Karate",
+        "Cycling"
+      ],
+      "correctAnswer": "Cycling",
+      "explanation": "Cycling is not a combat sport. The others are combat sports.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-062",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Cricket, Baseball, Rounders, Hockey — which is the odd one out?",
+      "choices": [
+        "Cricket",
+        "Baseball",
+        "Rounders",
+        "Hockey"
+      ],
+      "correctAnswer": "Hockey",
+      "explanation": "Hockey is played with a stick and a ball. The others are bat-and-ball games.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-063",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Wimbledon, Roland Garros, US Open, Wembley — which is the odd one out?",
+      "choices": [
+        "Wimbledon",
+        "Roland Garros",
+        "US Open",
+        "Wembley"
+      ],
+      "correctAnswer": "Wembley",
+      "explanation": "Wembley is a stadium. The others are tennis Grand Slam tournaments.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-064",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "London, Paris, Berlin, Spain — which is the odd one out?",
+      "choices": [
+        "London",
+        "Paris",
+        "Berlin",
+        "Spain"
+      ],
+      "correctAnswer": "Spain",
+      "explanation": "Spain is a country. The others are capital cities.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-065",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Everest, Alps, Rockies, Andes — which is the odd one out?",
+      "choices": [
+        "Everest",
+        "Alps",
+        "Rockies",
+        "Andes"
+      ],
+      "correctAnswer": "Everest",
+      "explanation": "Everest is a mountain peak. The others are mountain ranges.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-066",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "India, China, Japan, Europe — which is the odd one out?",
+      "choices": [
+        "India",
+        "China",
+        "Japan",
+        "Europe"
+      ],
+      "correctAnswer": "Europe",
+      "explanation": "Europe is a continent. The others are countries.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-067",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Tokyo, Kyoto, Osaka, Seoul — which is the odd one out?",
+      "choices": [
+        "Tokyo",
+        "Kyoto",
+        "Osaka",
+        "Seoul"
+      ],
+      "correctAnswer": "Seoul",
+      "explanation": "Seoul is in South Korea. The others are cities in Japan.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-068",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Italy, Spain, Greece, USA — which is the odd one out?",
+      "choices": [
+        "Italy",
+        "Spain",
+        "Greece",
+        "USA"
+      ],
+      "correctAnswer": "USA",
+      "explanation": "The USA is not in Europe. The others are European countries.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-069",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "France, Germany, Belgium, Switzerland — which is the odd one out?",
+      "choices": [
+        "France",
+        "Germany",
+        "Belgium",
+        "Switzerland"
+      ],
+      "correctAnswer": "Switzerland",
+      "explanation": "Switzerland is not in the European Union. The others are EU member states.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-070",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Pacific, Atlantic, Indian, Everest — which is the odd one out?",
+      "choices": [
+        "Pacific",
+        "Atlantic",
+        "Indian",
+        "Everest"
+      ],
+      "correctAnswer": "Everest",
+      "explanation": "Everest is a mountain. The others are oceans.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-071",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Greenland, Madagascar, Japan, Africa — which is the odd one out?",
+      "choices": [
+        "Greenland",
+        "Madagascar",
+        "Japan",
+        "Africa"
+      ],
+      "correctAnswer": "Africa",
+      "explanation": "Africa is a continent. The others are islands or island countries.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-072",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Severn, Trent, Thames, Snowdon — which is the odd one out?",
+      "choices": [
+        "Severn",
+        "Trent",
+        "Thames",
+        "Snowdon"
+      ],
+      "correctAnswer": "Snowdon",
+      "explanation": "Snowdon is a mountain. The others are rivers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-073",
+      "gameType": "odd-one-out",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Edinburgh, Glasgow, Aberdeen, Cardiff — which is the odd one out?",
+      "choices": [
+        "Edinburgh",
+        "Glasgow",
+        "Aberdeen",
+        "Cardiff"
+      ],
+      "correctAnswer": "Cardiff",
+      "explanation": "Cardiff is in Wales. The others are cities in Scotland.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-074",
+      "gameType": "odd-one-out",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Hamlet, Macbeth, King Lear, Ulysses — which is the odd one out?",
+      "choices": [
+        "Hamlet",
+        "Macbeth",
+        "King Lear",
+        "Ulysses"
+      ],
+      "correctAnswer": "Ulysses",
+      "explanation": "Ulysses is a novel by James Joyce. The others are plays by Shakespeare.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-075",
+      "gameType": "odd-one-out",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Novel, Sonnet, Limerick, Haiku — which is the odd one out?",
+      "choices": [
+        "Novel",
+        "Sonnet",
+        "Limerick",
+        "Haiku"
+      ],
+      "correctAnswer": "Novel",
+      "explanation": "A novel is long prose. The others are short poetic forms.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-076",
+      "gameType": "odd-one-out",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Author, Novelist, Poet, Library — which is the odd one out?",
+      "choices": [
+        "Author",
+        "Novelist",
+        "Poet",
+        "Library"
+      ],
+      "correctAnswer": "Library",
+      "explanation": "A library is a place. The others are people who write.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-077",
+      "gameType": "odd-one-out",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Chapter, Page, Cover, Riddle — which is the odd one out?",
+      "choices": [
+        "Chapter",
+        "Page",
+        "Cover",
+        "Riddle"
+      ],
+      "correctAnswer": "Riddle",
+      "explanation": "A riddle is a puzzle. The others are parts of a book.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-078",
+      "gameType": "odd-one-out",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Fiction, Poetry, Drama, Library — which is the odd one out?",
+      "choices": [
+        "Fiction",
+        "Poetry",
+        "Drama",
+        "Library"
+      ],
+      "correctAnswer": "Library",
+      "explanation": "A library is a place. The others are types of writing.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-079",
+      "gameType": "odd-one-out",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Beatrix Potter, Roald Dahl, Julia Donaldson, Monet — which is the odd one out?",
+      "choices": [
+        "Beatrix Potter",
+        "Roald Dahl",
+        "Julia Donaldson",
+        "Monet"
+      ],
+      "correctAnswer": "Monet",
+      "explanation": "Monet was a painter. The others are children’s authors.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-080",
+      "gameType": "odd-one-out",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Toothbrush, Toothpaste, Floss, Comb — which is the odd one out?",
+      "choices": [
+        "Toothbrush",
+        "Toothpaste",
+        "Floss",
+        "Comb"
+      ],
+      "correctAnswer": "Comb",
+      "explanation": "A comb is for hair. The others are for cleaning teeth.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-081",
+      "gameType": "odd-one-out",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Sweater, Scarf, Gloves, Sandals — which is the odd one out?",
+      "choices": [
+        "Sweater",
+        "Scarf",
+        "Gloves",
+        "Sandals"
+      ],
+      "correctAnswer": "Sandals",
+      "explanation": "Sandals are for warm weather. The others are warm clothes for winter.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-082",
+      "gameType": "odd-one-out",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Kettle, Toaster, Fridge, Bookshelf — which is the odd one out?",
+      "choices": [
+        "Kettle",
+        "Toaster",
+        "Fridge",
+        "Bookshelf"
+      ],
+      "correctAnswer": "Bookshelf",
+      "explanation": "A bookshelf is furniture. The others are kitchen appliances.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-083",
+      "gameType": "odd-one-out",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Hammer, Drill, Screwdriver, Carrot — which is the odd one out?",
+      "choices": [
+        "Hammer",
+        "Drill",
+        "Screwdriver",
+        "Carrot"
+      ],
+      "correctAnswer": "Carrot",
+      "explanation": "A carrot is a vegetable. The others are DIY tools.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-084",
+      "gameType": "odd-one-out",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Umbrella, Raincoat, Wellington boots, Sunglasses — which is the odd one out?",
+      "choices": [
+        "Umbrella",
+        "Raincoat",
+        "Wellington boots",
+        "Sunglasses"
+      ],
+      "correctAnswer": "Sunglasses",
+      "explanation": "Sunglasses are for sunshine. The others are for rain.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-085",
+      "gameType": "odd-one-out",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Pillow, Duvet, Mattress, Teapot — which is the odd one out?",
+      "choices": [
+        "Pillow",
+        "Duvet",
+        "Mattress",
+        "Teapot"
+      ],
+      "correctAnswer": "Teapot",
+      "explanation": "A teapot is used in the kitchen. The others are bedding.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-086",
+      "gameType": "odd-one-out",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Envelope, Stamp, Postcard, Kettle — which is the odd one out?",
+      "choices": [
+        "Envelope",
+        "Stamp",
+        "Postcard",
+        "Kettle"
+      ],
+      "correctAnswer": "Kettle",
+      "explanation": "A kettle is used for boiling water. The others are for sending post.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-087",
+      "gameType": "odd-one-out",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Shampoo, Conditioner, Soap, Bread — which is the odd one out?",
+      "choices": [
+        "Shampoo",
+        "Conditioner",
+        "Soap",
+        "Bread"
+      ],
+      "correctAnswer": "Bread",
+      "explanation": "Bread is food. The others are washing products.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-088",
+      "gameType": "odd-one-out",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Candle, Torch, Lamp, Mirror — which is the odd one out?",
+      "choices": [
+        "Candle",
+        "Torch",
+        "Lamp",
+        "Mirror"
+      ],
+      "correctAnswer": "Mirror",
+      "explanation": "A mirror is not a light source. The others give out light.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-089",
+      "gameType": "odd-one-out",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Spoon, Fork, Knife, Kettle — which is the odd one out?",
+      "choices": [
+        "Spoon",
+        "Fork",
+        "Knife",
+        "Kettle"
+      ],
+      "correctAnswer": "Kettle",
+      "explanation": "A kettle is not cutlery. The others are used for eating.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-090",
+      "gameType": "odd-one-out",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Tesco, Sainsbury’s, Asda, Nike — which is the odd one out?",
+      "choices": [
+        "Tesco",
+        "Sainsbury’s",
+        "Asda",
+        "Nike"
+      ],
+      "correctAnswer": "Nike",
+      "explanation": "Nike is a sportswear brand. The others are UK supermarkets.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-091",
+      "gameType": "odd-one-out",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Thames, Severn, Mersey, Snowdon — which is the odd one out?",
+      "choices": [
+        "Thames",
+        "Severn",
+        "Mersey",
+        "Snowdon"
+      ],
+      "correctAnswer": "Snowdon",
+      "explanation": "Snowdon is a mountain. The others are rivers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-092",
+      "gameType": "odd-one-out",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Cardiff, Swansea, Newport, Glasgow — which is the odd one out?",
+      "choices": [
+        "Cardiff",
+        "Swansea",
+        "Newport",
+        "Glasgow"
+      ],
+      "correctAnswer": "Glasgow",
+      "explanation": "Glasgow is in Scotland. The others are cities in Wales.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-093",
+      "gameType": "odd-one-out",
+      "category": "United Kingdom",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Belfast, Derry, Lisburn, Dundee — which is the odd one out?",
+      "choices": [
+        "Belfast",
+        "Derry",
+        "Lisburn",
+        "Dundee"
+      ],
+      "correctAnswer": "Dundee",
+      "explanation": "Dundee is in Scotland. The others are cities in Northern Ireland.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-094",
+      "gameType": "odd-one-out",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Stonehenge, Tower Bridge, Blackpool Tower, Eiffel Tower — which is the odd one out?",
+      "choices": [
+        "Stonehenge",
+        "Tower Bridge",
+        "Blackpool Tower",
+        "Eiffel Tower"
+      ],
+      "correctAnswer": "Eiffel Tower",
+      "explanation": "The Eiffel Tower is in France. The others are landmarks in the UK.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-095",
+      "gameType": "odd-one-out",
+      "category": "United Kingdom",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "BBC, ITV, Channel 4, Netflix — which is the odd one out?",
+      "choices": [
+        "BBC",
+        "ITV",
+        "Channel 4",
+        "Netflix"
+      ],
+      "correctAnswer": "Netflix",
+      "explanation": "Netflix is a global streaming service. The others are UK broadcasters.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-096",
+      "gameType": "odd-one-out",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Fish and chips, Sunday roast, Full English breakfast, Pizza — which is the odd one out?",
+      "choices": [
+        "Fish and chips",
+        "Sunday roast",
+        "Full English breakfast",
+        "Pizza"
+      ],
+      "correctAnswer": "Pizza",
+      "explanation": "Pizza is Italian. The others are traditional British dishes.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-097",
+      "gameType": "odd-one-out",
+      "category": "United Kingdom",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Pound, Pence, Shilling, Cent — which is the odd one out?",
+      "choices": [
+        "Pound",
+        "Pence",
+        "Shilling",
+        "Cent"
+      ],
+      "correctAnswer": "Cent",
+      "explanation": "A cent is not British currency. The others are British currency, past or present.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-098",
+      "gameType": "odd-one-out",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Director, Producer, Actor, Camera — which is the odd one out?",
+      "choices": [
+        "Director",
+        "Producer",
+        "Actor",
+        "Camera"
+      ],
+      "correctAnswer": "Camera",
+      "explanation": "A camera is equipment. The others are film-making roles.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-099",
+      "gameType": "odd-one-out",
+      "category": "Television",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Friends, Frasier, Seinfeld, Titanic — which is the odd one out?",
+      "choices": [
+        "Friends",
+        "Frasier",
+        "Seinfeld",
+        "Titanic"
+      ],
+      "correctAnswer": "Titanic",
+      "explanation": "Titanic is a film. The others are sitcoms.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-100",
+      "gameType": "odd-one-out",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Sherlock, Doctor Who, Luther, James Bond — which is the odd one out?",
+      "choices": [
+        "Sherlock",
+        "Doctor Who",
+        "Luther",
+        "James Bond"
+      ],
+      "correctAnswer": "James Bond",
+      "explanation": "James Bond is a film and book character. The others are BBC television series.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-101",
+      "gameType": "odd-one-out",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Mickey Mouse, Donald Duck, Spider-Man, Winnie the Pooh — which is the odd one out?",
+      "choices": [
+        "Mickey Mouse",
+        "Donald Duck",
+        "Spider-Man",
+        "Winnie the Pooh"
+      ],
+      "correctAnswer": "Spider-Man",
+      "explanation": "Spider-Man is a Marvel superhero. The others are Disney characters.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-102",
+      "gameType": "odd-one-out",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Julius Caesar, Augustus, Nero, Cleopatra — which is the odd one out?",
+      "choices": [
+        "Julius Caesar",
+        "Augustus",
+        "Nero",
+        "Cleopatra"
+      ],
+      "correctAnswer": "Cleopatra",
+      "explanation": "Cleopatra was queen of Egypt. The others were rulers of Rome.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-103",
+      "gameType": "odd-one-out",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Titanic, Mayflower, Cutty Sark, Wright Flyer — which is the odd one out?",
+      "choices": [
+        "Titanic",
+        "Mayflower",
+        "Cutty Sark",
+        "Wright Flyer"
+      ],
+      "correctAnswer": "Wright Flyer",
+      "explanation": "The Wright Flyer was an aeroplane. The others were ships.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-104",
+      "gameType": "odd-one-out",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "World War I, World War II, Cold War, Ice Age — which is the odd one out?",
+      "choices": [
+        "World War I",
+        "World War II",
+        "Cold War",
+        "Ice Age"
+      ],
+      "correctAnswer": "Ice Age",
+      "explanation": "The Ice Age was a prehistoric climate period. The others were human conflicts.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-105",
+      "gameType": "odd-one-out",
+      "category": "Nature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Oak, Pine, Rose, Birch — which is the odd one out?",
+      "choices": [
+        "Oak",
+        "Pine",
+        "Rose",
+        "Birch"
+      ],
+      "correctAnswer": "Rose",
+      "explanation": "A rose is a flowering shrub, not a tree. The others are trees.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-106",
+      "gameType": "odd-one-out",
+      "category": "Nature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "River, Lake, Sea, Mountain — which is the odd one out?",
+      "choices": [
+        "River",
+        "Lake",
+        "Sea",
+        "Mountain"
+      ],
+      "correctAnswer": "Mountain",
+      "explanation": "A mountain is land, not water. The others are bodies of water.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-107",
+      "gameType": "odd-one-out",
+      "category": "Nature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Rainbow, Thunder, Lightning, Volcano — which is the odd one out?",
+      "choices": [
+        "Rainbow",
+        "Thunder",
+        "Lightning",
+        "Volcano"
+      ],
+      "correctAnswer": "Volcano",
+      "explanation": "A volcano is a geological feature. The others are weather or sky phenomena.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-108",
+      "gameType": "odd-one-out",
+      "category": "Wordplay",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Noun, Verb, Adjective, Comma — which is the odd one out?",
+      "choices": [
+        "Noun",
+        "Verb",
+        "Adjective",
+        "Comma"
+      ],
+      "correctAnswer": "Comma",
+      "explanation": "A comma is punctuation. The others are parts of speech.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-109",
+      "gameType": "odd-one-out",
+      "category": "Wordplay",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Prefix, Suffix, Synonym, Full stop — which is the odd one out?",
+      "choices": [
+        "Prefix",
+        "Suffix",
+        "Synonym",
+        "Full stop"
+      ],
+      "correctAnswer": "Full stop",
+      "explanation": "A full stop is punctuation. The others are word parts or a word relationship.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-110",
+      "gameType": "odd-one-out",
+      "category": "Christmas",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Turkey, Pigs in blankets, Christmas pudding, Easter egg — which is the odd one out?",
+      "choices": [
+        "Turkey",
+        "Pigs in blankets",
+        "Christmas pudding",
+        "Easter egg"
+      ],
+      "correctAnswer": "Easter egg",
+      "explanation": "An Easter egg belongs to Easter. The others are Christmas dinner foods.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-111",
+      "gameType": "odd-one-out",
+      "category": "Christmas",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Santa’s sleigh, Reindeer, Elves, Easter Bunny — which is the odd one out?",
+      "choices": [
+        "Santa’s sleigh",
+        "Reindeer",
+        "Elves",
+        "Easter Bunny"
+      ],
+      "correctAnswer": "Easter Bunny",
+      "explanation": "The Easter Bunny belongs to Easter. The others are part of Christmas.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-112",
+      "gameType": "odd-one-out",
+      "category": "Art",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Mona Lisa, The Last Supper, Starry Night, Hamlet — which is the odd one out?",
+      "choices": [
+        "Mona Lisa",
+        "The Last Supper",
+        "Starry Night",
+        "Hamlet"
+      ],
+      "correctAnswer": "Hamlet",
+      "explanation": "Hamlet is a play by Shakespeare. The others are famous paintings.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-113",
+      "gameType": "odd-one-out",
+      "category": "Art",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Oil paint, Watercolour, Easel, Violin — which is the odd one out?",
+      "choices": [
+        "Oil paint",
+        "Watercolour",
+        "Easel",
+        "Violin"
+      ],
+      "correctAnswer": "Violin",
+      "explanation": "A violin is a musical instrument. The others are painting materials or equipment.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-114",
+      "gameType": "odd-one-out",
+      "category": "Gaming",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Minecraft, Tetris, Pac-Man, Monopoly — which is the odd one out?",
+      "choices": [
+        "Minecraft",
+        "Tetris",
+        "Pac-Man",
+        "Monopoly"
+      ],
+      "correctAnswer": "Monopoly",
+      "explanation": "Monopoly is a board game. The others are video games.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooo3-115",
+      "gameType": "odd-one-out",
+      "category": "Gaming",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Controller, Keyboard, Mouse, Dice — which is the odd one out?",
+      "choices": [
+        "Controller",
+        "Keyboard",
+        "Mouse",
+        "Dice"
+      ],
+      "correctAnswer": "Dice",
+      "explanation": "Dice are used in tabletop games. The others are computer gaming input devices.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-001",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🏠🎄👦 — which film is this?",
+      "choices": [
+        "Home Alone",
+        "Coco",
+        "Kung Fu Panda",
+        "Luca"
+      ],
+      "correctAnswer": "Home Alone",
+      "explanation": "A boy is left at home on his own at Christmas.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-002",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🧝🎄🍝 — which film is this?",
+      "choices": [
+        "Tangled",
+        "Elf",
+        "Mulan",
+        "Planes"
+      ],
+      "correctAnswer": "Elf",
+      "explanation": "Buddy the elf goes to New York and eats spaghetti with sweets.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-003",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🚂❄️🎅 — which film is this?",
+      "choices": [
+        "Rio",
+        "Trolls",
+        "The Polar Express",
+        "Tom and Jerry"
+      ],
+      "correctAnswer": "The Polar Express",
+      "explanation": "A magical train takes children to the North Pole to meet Santa.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-004",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🎶⛰️👧 — which film is this?",
+      "choices": [
+        "Tarzan",
+        "The Secret Garden",
+        "Paddington",
+        "The Sound of Music"
+      ],
+      "correctAnswer": "The Sound of Music",
+      "explanation": "A nun who loves singing looks after a family in the mountains.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-005",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🚗💃🎤 — which film is this?",
+      "choices": [
+        "Grease",
+        "Rango",
+        "Toy Story",
+        "Brave"
+      ],
+      "correctAnswer": "Grease",
+      "explanation": "A 1950s high-school musical with cars, dancing and singing.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-006",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🛏️🧹🧙‍♀️ — which film is this?",
+      "choices": [
+        "Sonic the Hedgehog",
+        "Bedknobs and Broomsticks",
+        "Cars",
+        "Finding Nemo"
+      ],
+      "correctAnswer": "Bedknobs and Broomsticks",
+      "explanation": "A flying bed and a trainee witch help win the war.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-007",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🚗🎈🎶 — which film is this?",
+      "choices": [
+        "Jaws",
+        "Home Alone",
+        "Chitty Chitty Bang Bang",
+        "WALL-E"
+      ],
+      "correctAnswer": "Chitty Chitty Bang Bang",
+      "explanation": "A magical flying car and a catchy musical.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-008",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🍲🏙️🎶 — which film is this?",
+      "choices": [
+        "Encanto",
+        "How to Train Your Dragon",
+        "Soul",
+        "Oliver!"
+      ],
+      "correctAnswer": "Oliver!",
+      "explanation": "A musical about an orphan boy in London who asks for more food.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-009",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "👧🐕🎭 — which film is this?",
+      "choices": [
+        "Annie",
+        "Ratatouille",
+        "Aladdin",
+        "Beethoven"
+      ],
+      "correctAnswer": "Annie",
+      "explanation": "A red-haired orphan with a dog on Broadway.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-010",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "📚👧✨ — which film is this?",
+      "choices": [
+        "Zootopia",
+        "Matilda",
+        "Minions",
+        "The Lion King"
+      ],
+      "correctAnswer": "Matilda",
+      "explanation": "A clever little girl who loves books and has secret powers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-011",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🍫🏭🎟️ — which film is this?",
+      "choices": [
+        "Luca",
+        "The Iron Giant",
+        "Charlie and the Chocolate Factory",
+        "Matilda"
+      ],
+      "correctAnswer": "Charlie and the Chocolate Factory",
+      "explanation": "A golden ticket wins a tour of a chocolate factory.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-012",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "👹👧🛌 — which film is this?",
+      "choices": [
+        "Planes",
+        "Shrek",
+        "Sing",
+        "The BFG"
+      ],
+      "correctAnswer": "The BFG",
+      "explanation": "A big friendly giant gives a little girl dreams.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-013",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🍑🐛👦 — which film is this?",
+      "choices": [
+        "James and the Giant Peach",
+        "Tom and Jerry",
+        "Moana",
+        "The Incredibles"
+      ],
+      "correctAnswer": "James and the Giant Peach",
+      "explanation": "A boy travels inside a giant peach with insect friends.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-014",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🧙‍♀️🐭👦 — which film is this?",
+      "choices": [
+        "Paddington",
+        "The Witches",
+        "Jumanji",
+        "Dumbo"
+      ],
+      "correctAnswer": "The Witches",
+      "explanation": "Witches turn a boy into a mouse.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-015",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🐭🦡🚣 — which film is this?",
+      "choices": [
+        "Brave",
+        "Bolt",
+        "The Wind in the Willows",
+        "Onward"
+      ],
+      "correctAnswer": "The Wind in the Willows",
+      "explanation": "Mole, Rat and Badger have river adventures.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-016",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🚂👧👦 — which film is this?",
+      "choices": [
+        "Finding Nemo",
+        "Hercules",
+        "Matilda",
+        "The Railway Children"
+      ],
+      "correctAnswer": "The Railway Children",
+      "explanation": "Three children live beside a railway and wave to the trains.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-017",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "☂️🧙‍♀️👶 — which film is this?",
+      "choices": [
+        "Nanny McPhee",
+        "WALL-E",
+        "Coraline",
+        "Frozen"
+      ],
+      "correctAnswer": "Nanny McPhee",
+      "explanation": "A magical nanny with a walking stick sorts out seven children.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-018",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🐸👻🎄 — which film is this?",
+      "choices": [
+        "Soul",
+        "The Muppet Christmas Carol",
+        "The Lego Movie",
+        "Up"
+      ],
+      "correctAnswer": "The Muppet Christmas Carol",
+      "explanation": "Kermit and the Muppets act out a Christmas ghost story.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-019",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🐸🐷🎭 — which film is this?",
+      "choices": [
+        "Beethoven",
+        "Titanic",
+        "The Muppets",
+        "Elf"
+      ],
+      "correctAnswer": "The Muppets",
+      "explanation": "Kermit, Miss Piggy and friends put on a show.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-020",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🐸🏴‍☠️🗺️ — which film is this?",
+      "choices": [
+        "The Lion King",
+        "Coco",
+        "Kung Fu Panda",
+        "Muppet Treasure Island"
+      ],
+      "correctAnswer": "Muppet Treasure Island",
+      "explanation": "The Muppets go looking for pirate treasure.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-021",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🪝🏴‍☠️🧚 — which film is this?",
+      "choices": [
+        "Hook",
+        "Matilda",
+        "Tangled",
+        "Mulan"
+      ],
+      "correctAnswer": "Hook",
+      "explanation": "Captain Hook meets Peter Pan again in Neverland.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-022",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🎲🦁🌿 — which film is this?",
+      "choices": [
+        "Sing",
+        "Jumanji",
+        "Rio",
+        "Trolls"
+      ],
+      "correctAnswer": "Jumanji",
+      "explanation": "A board game brings jungle animals to life.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-023",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🐋👦🌊 — which film is this?",
+      "choices": [
+        "The Incredibles",
+        "Tarzan",
+        "Free Willy",
+        "The Secret Garden"
+      ],
+      "correctAnswer": "Free Willy",
+      "explanation": "A boy helps a captive orca whale escape to the sea.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-024",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🐕🎹🏠 — which film is this?",
+      "choices": [
+        "Dumbo",
+        "Rango",
+        "Toy Story",
+        "Beethoven"
+      ],
+      "correctAnswer": "Beethoven",
+      "explanation": "A big slobbery dog is named after a famous composer.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-025",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🐕🐈🏔️ — which film is this?",
+      "choices": [
+        "Homeward Bound",
+        "Onward",
+        "Sonic the Hedgehog",
+        "Cars"
+      ],
+      "correctAnswer": "Homeward Bound",
+      "explanation": "A dog and a cat cross the mountains to get home.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-026",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🕵️‍♂️👧👦 — which film is this?",
+      "choices": [
+        "Matilda",
+        "Spy Kids",
+        "Jaws",
+        "Home Alone"
+      ],
+      "correctAnswer": "Spy Kids",
+      "explanation": "Two children become spies like their parents.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-027",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🥋👦🧹 — which film is this?",
+      "choices": [
+        "Frozen",
+        "Encanto",
+        "The Karate Kid",
+        "How to Train Your Dragon"
+      ],
+      "correctAnswer": "The Karate Kid",
+      "explanation": "A boy learns karate by practising chores.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-028",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🔄👩‍👧 — which film is this?",
+      "choices": [
+        "Up",
+        "Ratatouille",
+        "Aladdin",
+        "Freaky Friday"
+      ],
+      "correctAnswer": "Freaky Friday",
+      "explanation": "A mother and daughter swap bodies for a day.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-029",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "👑📓👸 — which film is this?",
+      "choices": [
+        "The Princess Diaries",
+        "Elf",
+        "Zootopia",
+        "Minions"
+      ],
+      "correctAnswer": "The Princess Diaries",
+      "explanation": "A teenager discovers she is a princess and must learn royal manners.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-030",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "👸🌀🏙️ — which film is this?",
+      "choices": [
+        "Kung Fu Panda",
+        "Enchanted",
+        "Luca",
+        "The Iron Giant"
+      ],
+      "correctAnswer": "Enchanted",
+      "explanation": "A fairy-tale princess lands in modern New York.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-031",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "💄⚖️👱‍♀️ — which film is this?",
+      "choices": [
+        "Mulan",
+        "Planes",
+        "Legally Blonde",
+        "Shrek"
+      ],
+      "correctAnswer": "Legally Blonde",
+      "explanation": "A fashion-loving student goes to law school.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-032",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "📚🏠🌹 — which film is this?",
+      "choices": [
+        "Trolls",
+        "Tom and Jerry",
+        "Moana",
+        "Notting Hill"
+      ],
+      "correctAnswer": "Notting Hill",
+      "explanation": "A bookseller in London falls for a famous film star.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-033",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🧀🐶🐇 — which film is this?",
+      "choices": [
+        "Wallace & Gromit: The Curse of the Were-Rabbit",
+        "The Secret Garden",
+        "Paddington",
+        "Jumanji"
+      ],
+      "correctAnswer": "Wallace & Gromit: The Curse of the Were-Rabbit",
+      "explanation": "An inventor and his dog hunt a giant rabbit that eats prize vegetables.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-034",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🐭🌊🚽 — which film is this?",
+      "choices": [
+        "Toy Story",
+        "Flushed Away",
+        "Brave",
+        "Bolt"
+      ],
+      "correctAnswer": "Flushed Away",
+      "explanation": "A pampered pet mouse is flushed into the sewers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-035",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🐺🦈🐍 — which film is this?",
+      "choices": [
+        "Cars",
+        "Finding Nemo",
+        "The Bad Guys",
+        "Hercules"
+      ],
+      "correctAnswer": "The Bad Guys",
+      "explanation": "A gang of animal criminals tries to go straight.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-036",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🐨🐭🐷🎤 — which film is this?",
+      "choices": [
+        "Home Alone",
+        "WALL-E",
+        "Coraline",
+        "Sing"
+      ],
+      "correctAnswer": "Sing",
+      "explanation": "Animals enter a singing competition.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-037",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🌙👨‍🦲👧 — which film is this?",
+      "choices": [
+        "Despicable Me",
+        "How to Train Your Dragon",
+        "Soul",
+        "The Lego Movie"
+      ],
+      "correctAnswer": "Despicable Me",
+      "explanation": "A supervillain tries to steal the Moon, helped by three girls.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-038",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🍌👷💛 — which film is this?",
+      "choices": [
+        "Aladdin",
+        "Minions",
+        "Beethoven",
+        "Titanic"
+      ],
+      "correctAnswer": "Minions",
+      "explanation": "Small yellow helpers love bananas.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-039",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🟠🌳🏭 — which film is this?",
+      "choices": [
+        "Minions",
+        "The Lion King",
+        "The Lorax",
+        "Coco"
+      ],
+      "correctAnswer": "The Lorax",
+      "explanation": "A little orange creature speaks for the trees.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-040",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🐘👂🌸 — which film is this?",
+      "choices": [
+        "The Iron Giant",
+        "Matilda",
+        "Tangled",
+        "Horton Hears a Who!"
+      ],
+      "correctAnswer": "Horton Hears a Who!",
+      "explanation": "An elephant hears a tiny voice on a speck of dust.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-041",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🎩🐱👧 — which film is this?",
+      "choices": [
+        "The Cat in the Hat",
+        "Shrek",
+        "Sing",
+        "Rio"
+      ],
+      "correctAnswer": "The Cat in the Hat",
+      "explanation": "A mischievous cat in a striped hat visits two children.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-042",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "☁️🍝🏙️ — which film is this?",
+      "choices": [
+        "Moana",
+        "Cloudy with a Chance of Meatballs",
+        "The Incredibles",
+        "Tarzan"
+      ],
+      "correctAnswer": "Cloudy with a Chance of Meatballs",
+      "explanation": "Food rains from the sky over a town.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-043",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🧛👹🏨 — which film is this?",
+      "choices": [
+        "Jumanji",
+        "Dumbo",
+        "Hotel Transylvania",
+        "Rango"
+      ],
+      "correctAnswer": "Hotel Transylvania",
+      "explanation": "Count Dracula runs a hotel for monsters.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-044",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "📖👻👦 — which film is this?",
+      "choices": [
+        "Bolt",
+        "Onward",
+        "Sonic the Hedgehog",
+        "Goosebumps"
+      ],
+      "correctAnswer": "Goosebumps",
+      "explanation": "Monsters from a book come alive.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-045",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "👧🔘🚪 — which film is this?",
+      "choices": [
+        "Coraline",
+        "Hercules",
+        "Matilda",
+        "Jaws"
+      ],
+      "correctAnswer": "Coraline",
+      "explanation": "A girl finds a secret door to a world where people have button eyes.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-046",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🎃🎄💀 — which film is this?",
+      "choices": [
+        "Coraline",
+        "The Nightmare Before Christmas",
+        "Frozen",
+        "Encanto"
+      ],
+      "correctAnswer": "The Nightmare Before Christmas",
+      "explanation": "The king of Halloween tries to take over Christmas.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-047",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🦎🤠🏜️ — which film is this?",
+      "choices": [
+        "The Lego Movie",
+        "Up",
+        "Rango",
+        "Ratatouille"
+      ],
+      "correctAnswer": "Rango",
+      "explanation": "A pet chameleon becomes sheriff of a desert town.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-048",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🦁🦓🦛🐧 — which film is this?",
+      "choices": [
+        "Titanic",
+        "Elf",
+        "Zootopia",
+        "Madagascar"
+      ],
+      "correctAnswer": "Madagascar",
+      "explanation": "Zoo animals wash up on the island of Madagascar.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-049",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🧌🌈🎤 — which film is this?",
+      "choices": [
+        "Trolls",
+        "Coco",
+        "Kung Fu Panda",
+        "Luca"
+      ],
+      "correctAnswer": "Trolls",
+      "explanation": "Small colourful trolls sing and hug.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-050",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🦴🔥👨‍👩‍👧 — which film is this?",
+      "choices": [
+        "Tangled",
+        "The Croods",
+        "Mulan",
+        "Planes"
+      ],
+      "correctAnswer": "The Croods",
+      "explanation": "A prehistoric family goes on a journey with a new friend.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-051",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "👦🐟🍝 — which film is this?",
+      "choices": [
+        "Rio",
+        "Trolls",
+        "Luca",
+        "Tom and Jerry"
+      ],
+      "correctAnswer": "Luca",
+      "explanation": "Two sea monsters become boys and explore an Italian town.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-052",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🎹👻✨ — which film is this?",
+      "choices": [
+        "Tarzan",
+        "The Secret Garden",
+        "Paddington",
+        "Soul"
+      ],
+      "correctAnswer": "Soul",
+      "explanation": "A jazz musician learns about life from a lost soul.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-053",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🧝‍♂️👦🚐 — which film is this?",
+      "choices": [
+        "Onward",
+        "Rango",
+        "Toy Story",
+        "Brave"
+      ],
+      "correctAnswer": "Onward",
+      "explanation": "Two elf brothers go on a quest in a camper van.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-054",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "👧🐼❤️ — which film is this?",
+      "choices": [
+        "Sonic the Hedgehog",
+        "Turning Red",
+        "Cars",
+        "Finding Nemo"
+      ],
+      "correctAnswer": "Turning Red",
+      "explanation": "A girl turns into a giant red panda when she gets excited.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-055",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🔥💧🌆 — which film is this?",
+      "choices": [
+        "Jaws",
+        "Home Alone",
+        "Elemental",
+        "WALL-E"
+      ],
+      "correctAnswer": "Elemental",
+      "explanation": "A fire girl and a water boy meet in a city of elements.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-056",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "😊😢😡 — which film is this?",
+      "choices": [
+        "Encanto",
+        "How to Train Your Dragon",
+        "Soul",
+        "Inside Out"
+      ],
+      "correctAnswer": "Inside Out",
+      "explanation": "Joy, Sadness, Anger and their friends live inside a girl’s mind.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-057",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "👹👧🚪 — which film is this?",
+      "choices": [
+        "Monsters, Inc.",
+        "Ratatouille",
+        "Aladdin",
+        "Beethoven"
+      ],
+      "correctAnswer": "Monsters, Inc.",
+      "explanation": "Monsters scare children at night and collect their screams.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-058",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "👹🎓📚 — which film is this?",
+      "choices": [
+        "Zootopia",
+        "Monsters University",
+        "Minions",
+        "The Lion King"
+      ],
+      "correctAnswer": "Monsters University",
+      "explanation": "Mike and Sully go to university to learn how to scare.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-059",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🐟🔍🔵 — which film is this?",
+      "choices": [
+        "Luca",
+        "The Iron Giant",
+        "Finding Dory",
+        "Matilda"
+      ],
+      "correctAnswer": "Finding Dory",
+      "explanation": "A forgetful blue fish searches for her family.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-060",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🏹👸🐻 — which film is this?",
+      "choices": [
+        "Planes",
+        "Shrek",
+        "Sing",
+        "Brave"
+      ],
+      "correctAnswer": "Brave",
+      "explanation": "A Scottish princess with a bow turns her mother into a bear.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-061",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🐉🗡️👸 — which film is this?",
+      "choices": [
+        "Raya and the Last Dragon",
+        "Tom and Jerry",
+        "Moana",
+        "The Incredibles"
+      ],
+      "correctAnswer": "Raya and the Last Dragon",
+      "explanation": "A warrior princess searches for the last dragon.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-062",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "⚔️👧🐉 — which film is this?",
+      "choices": [
+        "Paddington",
+        "Mulan",
+        "Jumanji",
+        "Dumbo"
+      ],
+      "correctAnswer": "Mulan",
+      "explanation": "A young woman takes her father’s place in the army.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-063",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🧞‍♂️🪔👑 — which film is this?",
+      "choices": [
+        "Brave",
+        "Bolt",
+        "Aladdin",
+        "Onward"
+      ],
+      "correctAnswer": "Aladdin",
+      "explanation": "A street boy finds a lamp with a genie inside.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-064",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🔔👨‍🦲🏰 — which film is this?",
+      "choices": [
+        "Finding Nemo",
+        "Hercules",
+        "Matilda",
+        "The Hunchback of Notre Dame"
+      ],
+      "correctAnswer": "The Hunchback of Notre Dame",
+      "explanation": "A bell-ringer lives in the cathedral of Notre Dame in Paris.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-065",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "💪⚡🏛️ — which film is this?",
+      "choices": [
+        "Hercules",
+        "WALL-E",
+        "Coraline",
+        "Frozen"
+      ],
+      "correctAnswer": "Hercules",
+      "explanation": "A Greek hero with godlike strength proves himself.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-066",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "👦🦍🌿 — which film is this?",
+      "choices": [
+        "Soul",
+        "Tarzan",
+        "The Lego Movie",
+        "Up"
+      ],
+      "correctAnswer": "Tarzan",
+      "explanation": "A boy raised by apes swings through the jungle.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-067",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🐭🦅💎 — which film is this?",
+      "choices": [
+        "Beethoven",
+        "Titanic",
+        "The Rescuers",
+        "Elf"
+      ],
+      "correctAnswer": "The Rescuers",
+      "explanation": "Two brave mice rescue a kidnapped orphan girl.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-068",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🐱🎹🎶 — which film is this?",
+      "choices": [
+        "The Lion King",
+        "Coco",
+        "Kung Fu Panda",
+        "The Aristocats"
+      ],
+      "correctAnswer": "The Aristocats",
+      "explanation": "A family of musical cats lives in Paris.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-069",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🐶🍝🐶 — which film is this?",
+      "choices": [
+        "Lady and the Tramp",
+        "Matilda",
+        "Tangled",
+        "Mulan"
+      ],
+      "correctAnswer": "Lady and the Tramp",
+      "explanation": "Two dogs share a plate of spaghetti and meatballs.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-070",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🗡️🪨👦 — which film is this?",
+      "choices": [
+        "Sing",
+        "The Sword in the Stone",
+        "Rio",
+        "Trolls"
+      ],
+      "correctAnswer": "The Sword in the Stone",
+      "explanation": "Young Arthur pulls a sword from a stone to become king.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-071",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🐭🕵️‍♂️🎩 — which film is this?",
+      "choices": [
+        "The Incredibles",
+        "Tarzan",
+        "The Great Mouse Detective",
+        "The Secret Garden"
+      ],
+      "correctAnswer": "The Great Mouse Detective",
+      "explanation": "A mouse detective solves crimes in London.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-072",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🦙👑🧪 — which film is this?",
+      "choices": [
+        "Dumbo",
+        "Rango",
+        "Toy Story",
+        "The Emperor’s New Groove"
+      ],
+      "correctAnswer": "The Emperor’s New Groove",
+      "explanation": "A spoiled emperor is turned into a llama.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-073",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "👧👽🌺 — which film is this?",
+      "choices": [
+        "Lilo & Stitch",
+        "Onward",
+        "Sonic the Hedgehog",
+        "Cars"
+      ],
+      "correctAnswer": "Lilo & Stitch",
+      "explanation": "A Hawaiian girl adopts a strange blue alien.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-074",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🧚‍♀️✨🌸 — which film is this?",
+      "choices": [
+        "Matilda",
+        "Tinker Bell",
+        "Jaws",
+        "Home Alone"
+      ],
+      "correctAnswer": "Tinker Bell",
+      "explanation": "Tinker Bell the fairy learns about her talent.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-075",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "✈️🚜🏁 — which film is this?",
+      "choices": [
+        "Frozen",
+        "Encanto",
+        "Planes",
+        "How to Train Your Dragon"
+      ],
+      "correctAnswer": "Planes",
+      "explanation": "A crop-dusting plane enters a race around the world.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-076",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "💚🎄😾 — which film is this?",
+      "choices": [
+        "Up",
+        "Ratatouille",
+        "Aladdin",
+        "How the Grinch Stole Christmas"
+      ],
+      "correctAnswer": "How the Grinch Stole Christmas",
+      "explanation": "A green grump tries to steal Christmas from Whoville.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-077",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🎅🏬🎄 — which film is this?",
+      "choices": [
+        "Miracle on 34th Street",
+        "Elf",
+        "Zootopia",
+        "Minions"
+      ],
+      "correctAnswer": "Miracle on 34th Street",
+      "explanation": "A department-store Santa says he really is Santa.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-078",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "❄️🎤🎄 — which film is this?",
+      "choices": [
+        "Kung Fu Panda",
+        "White Christmas",
+        "Luca",
+        "The Iron Giant"
+      ],
+      "correctAnswer": "White Christmas",
+      "explanation": "Two singers put on a Christmas show at a snowy inn.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-079",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "⭐👨‍👩‍👧‍👦🔔 — which film is this?",
+      "choices": [
+        "Mulan",
+        "Planes",
+        "It’s a Wonderful Life",
+        "Shrek"
+      ],
+      "correctAnswer": "It’s a Wonderful Life",
+      "explanation": "A man sees what his town would be like without him.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-080",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🎄🧸🏃 — which film is this?",
+      "choices": [
+        "Trolls",
+        "Tom and Jerry",
+        "Moana",
+        "Jingle All the Way"
+      ],
+      "correctAnswer": "Jingle All the Way",
+      "explanation": "A father races to buy the must-have toy for Christmas.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-081",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🎅👨‍👦🛷 — which film is this?",
+      "choices": [
+        "The Santa Clause",
+        "The Secret Garden",
+        "Paddington",
+        "Jumanji"
+      ],
+      "correctAnswer": "The Santa Clause",
+      "explanation": "A dad accidentally becomes Santa.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-082",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🎅🎁🛷 — which film is this?",
+      "choices": [
+        "Toy Story",
+        "Arthur Christmas",
+        "Brave",
+        "Bolt"
+      ],
+      "correctAnswer": "Arthur Christmas",
+      "explanation": "Santa’s son tries to deliver one forgotten present.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-083",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🎄🏫🎭 — which film is this?",
+      "choices": [
+        "Cars",
+        "Finding Nemo",
+        "Nativity!",
+        "Hercules"
+      ],
+      "correctAnswer": "Nativity!",
+      "explanation": "A teacher puts on a primary-school Christmas show.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-084",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🐉👦🌲 — which film is this?",
+      "choices": [
+        "Home Alone",
+        "WALL-E",
+        "Coraline",
+        "Pete’s Dragon"
+      ],
+      "correctAnswer": "Pete’s Dragon",
+      "explanation": "A boy hides a giant friendly dragon in the forest.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-085",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🤖👦⭐ — which film is this?",
+      "choices": [
+        "The Iron Giant",
+        "How to Train Your Dragon",
+        "Soul",
+        "The Lego Movie"
+      ],
+      "correctAnswer": "The Iron Giant",
+      "explanation": "A boy befriends a giant robot that fell from the sky.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-086",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🌹🏰👧 — which film is this?",
+      "choices": [
+        "Aladdin",
+        "The Secret Garden",
+        "Beethoven",
+        "Titanic"
+      ],
+      "correctAnswer": "The Secret Garden",
+      "explanation": "A girl finds a hidden walled garden.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-087",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "👸📚🏫 — which film is this?",
+      "choices": [
+        "Minions",
+        "The Lion King",
+        "A Little Princess",
+        "Coco"
+      ],
+      "correctAnswer": "A Little Princess",
+      "explanation": "A girl in a boarding school tells stories to a friend.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-088",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🛷🏃❄️ — which film is this?",
+      "choices": [
+        "The Iron Giant",
+        "Matilda",
+        "Tangled",
+        "Cool Runnings"
+      ],
+      "correctAnswer": "Cool Runnings",
+      "explanation": "A Jamaican team enters the Winter Olympics bobsleigh event.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-089",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🏒🦆👦 — which film is this?",
+      "choices": [
+        "The Mighty Ducks",
+        "Shrek",
+        "Sing",
+        "Rio"
+      ],
+      "correctAnswer": "The Mighty Ducks",
+      "explanation": "A lawyer coaches a youth ice hockey team.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-090",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🏀👽🏆 — which film is this?",
+      "choices": [
+        "Moana",
+        "Space Jam",
+        "The Incredibles",
+        "Tarzan"
+      ],
+      "correctAnswer": "Space Jam",
+      "explanation": "Basketball and cartoon aliens team up for a game.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-091",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🔬👨‍👩‍👧‍👦🐜 — which film is this?",
+      "choices": [
+        "Jumanji",
+        "Dumbo",
+        "Honey, I Shrunk the Kids",
+        "Rango"
+      ],
+      "correctAnswer": "Honey, I Shrunk the Kids",
+      "explanation": "A scientist accidentally shrinks his children.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-092",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🦴🚗🪨 — which film is this?",
+      "choices": [
+        "Bolt",
+        "Onward",
+        "Sonic the Hedgehog",
+        "The Flintstones"
+      ],
+      "correctAnswer": "The Flintstones",
+      "explanation": "A Stone Age family with a car made of stone.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-093",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "👻🏠👦 — which film is this?",
+      "choices": [
+        "Casper",
+        "Hercules",
+        "Matilda",
+        "Jaws"
+      ],
+      "correctAnswer": "Casper",
+      "explanation": "A friendly ghost lives in a spooky mansion.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-094",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "💰👦🏠 — which film is this?",
+      "choices": [
+        "Coraline",
+        "Richie Rich",
+        "Frozen",
+        "Encanto"
+      ],
+      "correctAnswer": "Richie Rich",
+      "explanation": "A rich boy uses his fortune for adventures.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-095",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🧙‍♂️🔵🍄 — which film is this?",
+      "choices": [
+        "The Lego Movie",
+        "Up",
+        "The Smurfs",
+        "Ratatouille"
+      ],
+      "correctAnswer": "The Smurfs",
+      "explanation": "Small blue creatures live in mushroom houses.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-096",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🧱👷🎬 — which film is this?",
+      "choices": [
+        "Titanic",
+        "Elf",
+        "Zootopia",
+        "The Lego Movie"
+      ],
+      "correctAnswer": "The Lego Movie",
+      "explanation": "Everything is built from plastic bricks.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-097",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🧱🦇🤣 — which film is this?",
+      "choices": [
+        "The Lego Batman Movie",
+        "Coco",
+        "Kung Fu Panda",
+        "Luca"
+      ],
+      "correctAnswer": "The Lego Batman Movie",
+      "explanation": "Batman returns in a brick-built comedy.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-098",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "📦👹👧 — which film is this?",
+      "choices": [
+        "Tangled",
+        "The Boxtrolls",
+        "Mulan",
+        "Planes"
+      ],
+      "correctAnswer": "The Boxtrolls",
+      "explanation": "Trolls wear boxes and live underground beneath a town.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-099",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "👦👻🏫 — which film is this?",
+      "choices": [
+        "Rio",
+        "Trolls",
+        "ParaNorman",
+        "Tom and Jerry"
+      ],
+      "correctAnswer": "ParaNorman",
+      "explanation": "A boy who can see ghosts must save his town.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-100",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "⚽🦴🏔️ — which film is this?",
+      "choices": [
+        "Tarzan",
+        "The Secret Garden",
+        "Paddington",
+        "Early Man"
+      ],
+      "correctAnswer": "Early Man",
+      "explanation": "A prehistoric tribe discovers football.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-101",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🐦💥🐷 — which film is this?",
+      "choices": [
+        "The Angry Birds Movie",
+        "Rango",
+        "Toy Story",
+        "Brave"
+      ],
+      "correctAnswer": "The Angry Birds Movie",
+      "explanation": "Angry birds try to stop green pigs.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-102",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "⚡🕵️‍♂️🟡 — which film is this?",
+      "choices": [
+        "Sonic the Hedgehog",
+        "Pokémon Detective Pikachu",
+        "Cars",
+        "Finding Nemo"
+      ],
+      "correctAnswer": "Pokémon Detective Pikachu",
+      "explanation": "A detective teams up with Pikachu to solve a mystery.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-103",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "💨🦔👟 — which film is this?",
+      "choices": [
+        "Jaws",
+        "Home Alone",
+        "Sonic the Hedgehog",
+        "WALL-E"
+      ],
+      "correctAnswer": "Sonic the Hedgehog",
+      "explanation": "A fast blue hedgehog races across the world.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-104",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🐕🔴👧 — which film is this?",
+      "choices": [
+        "Encanto",
+        "How to Train Your Dragon",
+        "Soul",
+        "Clifford the Big Red Dog"
+      ],
+      "correctAnswer": "Clifford the Big Red Dog",
+      "explanation": "A girl looks after a very large red dog.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emoji3-105",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🐱🐭🏠 — which film is this?",
+      "choices": [
+        "Tom and Jerry",
+        "Ratatouille",
+        "Aladdin",
+        "Beethoven"
+      ],
+      "correctAnswer": "Tom and Jerry",
+      "explanation": "A cat chases a mouse inside a house.",
+      "familyFriendly": true
+    }
+  ]
+}

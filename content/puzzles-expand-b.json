@@ -1,0 +1,5098 @@
+{
+  "pack": "puzzles-expand-b",
+  "version": "1.0.0",
+  "items": [
+    {
+      "id": "gty3-001",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was Magna Carta sealed by King John?",
+      "choices": [
+        "1210",
+        "1213",
+        "1215",
+        "1218"
+      ],
+      "correctAnswer": "1215",
+      "explanation": "This happened in 1215.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-002",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was the Spanish Armada defeated?",
+      "choices": [
+        "1583",
+        "1586",
+        "1588",
+        "1591"
+      ],
+      "correctAnswer": "1588",
+      "explanation": "This happened in 1588.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-003",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year did Shakespeare’s Globe Theatre open in London?",
+      "choices": [
+        "1594",
+        "1597",
+        "1599",
+        "1602"
+      ],
+      "correctAnswer": "1599",
+      "explanation": "This happened in 1599.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-004",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year did Isaac Newton publish his Principia Mathematica?",
+      "choices": [
+        "1682",
+        "1685",
+        "1687",
+        "1690"
+      ],
+      "correctAnswer": "1687",
+      "explanation": "This happened in 1687.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-005",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Boston Tea Party take place?",
+      "choices": [
+        "1768",
+        "1771",
+        "1773",
+        "1776"
+      ],
+      "correctAnswer": "1773",
+      "explanation": "This happened in 1773.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-006",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year was the first passenger railway line opened between Stockton and Darlington?",
+      "choices": [
+        "1820",
+        "1823",
+        "1825",
+        "1828"
+      ],
+      "correctAnswer": "1825",
+      "explanation": "This happened in 1825.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-007",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Great Exhibition open in the Crystal Palace?",
+      "choices": [
+        "1846",
+        "1849",
+        "1851",
+        "1854"
+      ],
+      "correctAnswer": "1851",
+      "explanation": "This happened in 1851.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-008",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was Charles Darwin’s On the Origin of Species published?",
+      "choices": [
+        "1854",
+        "1857",
+        "1859",
+        "1862"
+      ],
+      "correctAnswer": "1859",
+      "explanation": "This happened in 1859.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-009",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did the American Civil War end?",
+      "choices": [
+        "1860",
+        "1863",
+        "1865",
+        "1868"
+      ],
+      "correctAnswer": "1865",
+      "explanation": "This happened in 1865.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-010",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was Alexander Graham Bell granted a patent for the telephone?",
+      "choices": [
+        "1871",
+        "1874",
+        "1876",
+        "1879"
+      ],
+      "correctAnswer": "1876",
+      "explanation": "This happened in 1876.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-011",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did the first Tour de France take place?",
+      "choices": [
+        "1898",
+        "1901",
+        "1903",
+        "1906"
+      ],
+      "correctAnswer": "1903",
+      "explanation": "This happened in 1903.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-012",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Wright brothers make their first powered flight?",
+      "choices": [
+        "1898",
+        "1901",
+        "1903",
+        "1906"
+      ],
+      "correctAnswer": "1903",
+      "explanation": "This happened in 1903.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-013",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year did the San Francisco earthquake strike?",
+      "choices": [
+        "1901",
+        "1904",
+        "1906",
+        "1909"
+      ],
+      "correctAnswer": "1906",
+      "explanation": "This happened in 1906.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-014",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Representation of the People Act give some women in the UK the right to vote?",
+      "choices": [
+        "1913",
+        "1916",
+        "1918",
+        "1921"
+      ],
+      "correctAnswer": "1918",
+      "explanation": "This happened in 1918.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-015",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Wall Street Crash happen?",
+      "choices": [
+        "1924",
+        "1927",
+        "1929",
+        "1932"
+      ],
+      "correctAnswer": "1929",
+      "explanation": "This happened in 1929.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-016",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Empire State Building open?",
+      "choices": [
+        "1926",
+        "1929",
+        "1931",
+        "1934"
+      ],
+      "correctAnswer": "1931",
+      "explanation": "This happened in 1931.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-017",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year did the BBC begin regular television broadcasts?",
+      "choices": [
+        "1931",
+        "1934",
+        "1936",
+        "1939"
+      ],
+      "correctAnswer": "1936",
+      "explanation": "This happened in 1936.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-018",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Second World War begin?",
+      "choices": [
+        "1934",
+        "1937",
+        "1939",
+        "1942"
+      ],
+      "correctAnswer": "1939",
+      "explanation": "This happened in 1939.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-019",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was the Battle of Britain fought?",
+      "choices": [
+        "1935",
+        "1938",
+        "1940",
+        "1943"
+      ],
+      "correctAnswer": "1940",
+      "explanation": "This happened in 1940.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-020",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which year did the D-Day landings take place in Normandy?",
+      "choices": [
+        "1939",
+        "1942",
+        "1944",
+        "1947"
+      ],
+      "correctAnswer": "1944",
+      "explanation": "This happened in 1944.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-021",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was the State of Israel founded?",
+      "choices": [
+        "1943",
+        "1946",
+        "1948",
+        "1951"
+      ],
+      "correctAnswer": "1948",
+      "explanation": "This happened in 1948.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-022",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Korean War begin?",
+      "choices": [
+        "1945",
+        "1948",
+        "1950",
+        "1953"
+      ],
+      "correctAnswer": "1950",
+      "explanation": "This happened in 1950.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-023",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was Queen Elizabeth II crowned?",
+      "choices": [
+        "1948",
+        "1951",
+        "1953",
+        "1956"
+      ],
+      "correctAnswer": "1953",
+      "explanation": "This happened in 1953.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-024",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did Rosa Parks refuse to give up her seat on a bus in Montgomery?",
+      "choices": [
+        "1950",
+        "1953",
+        "1955",
+        "1958"
+      ],
+      "correctAnswer": "1955",
+      "explanation": "This happened in 1955.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-025",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year was the Treaty of Rome signed?",
+      "choices": [
+        "1952",
+        "1955",
+        "1957",
+        "1960"
+      ],
+      "correctAnswer": "1957",
+      "explanation": "This happened in 1957.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-026",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year did Hawaii become a US state?",
+      "choices": [
+        "1954",
+        "1957",
+        "1959",
+        "1962"
+      ],
+      "correctAnswer": "1959",
+      "explanation": "This happened in 1959.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-027",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year did the first televised US presidential debate take place?",
+      "choices": [
+        "1955",
+        "1958",
+        "1960",
+        "1963"
+      ],
+      "correctAnswer": "1960",
+      "explanation": "This happened in 1960.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-028",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was President John F. Kennedy assassinated?",
+      "choices": [
+        "1958",
+        "1961",
+        "1963",
+        "1966"
+      ],
+      "correctAnswer": "1963",
+      "explanation": "This happened in 1963.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-029",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did Martin Luther King Jr deliver his I Have a Dream speech?",
+      "choices": [
+        "1958",
+        "1961",
+        "1963",
+        "1966"
+      ],
+      "correctAnswer": "1963",
+      "explanation": "This happened in 1963.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-030",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did Match of the Day first appear on BBC television?",
+      "choices": [
+        "1959",
+        "1962",
+        "1964",
+        "1967"
+      ],
+      "correctAnswer": "1964",
+      "explanation": "This happened in 1964.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-031",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did Winston Churchill die?",
+      "choices": [
+        "1960",
+        "1963",
+        "1965",
+        "1968"
+      ],
+      "correctAnswer": "1965",
+      "explanation": "This happened in 1965.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-032",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year was the world’s first human heart transplant performed?",
+      "choices": [
+        "1962",
+        "1965",
+        "1967",
+        "1970"
+      ],
+      "correctAnswer": "1967",
+      "explanation": "This happened in 1967.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-033",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Stonewall riots take place in New York?",
+      "choices": [
+        "1964",
+        "1967",
+        "1969",
+        "1972"
+      ],
+      "correctAnswer": "1969",
+      "explanation": "This happened in 1969.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-034",
+      "gameType": "guess-the-year",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did Monty Python’s Flying Circus first appear on television?",
+      "choices": [
+        "1964",
+        "1967",
+        "1969",
+        "1972"
+      ],
+      "correctAnswer": "1969",
+      "explanation": "This happened in 1969.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-035",
+      "gameType": "guess-the-year",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Apollo 13 mission launch?",
+      "choices": [
+        "1965",
+        "1968",
+        "1970",
+        "1973"
+      ],
+      "correctAnswer": "1970",
+      "explanation": "This happened in 1970.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-036",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year did the United Kingdom join the European Economic Community?",
+      "choices": [
+        "1968",
+        "1971",
+        "1973",
+        "1976"
+      ],
+      "correctAnswer": "1973",
+      "explanation": "This happened in 1973.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-037",
+      "gameType": "guess-the-year",
+      "category": "Television",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year was the first episode of Fawlty Towers broadcast?",
+      "choices": [
+        "1970",
+        "1973",
+        "1975",
+        "1978"
+      ],
+      "correctAnswer": "1975",
+      "explanation": "This happened in 1975.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-038",
+      "gameType": "guess-the-year",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Sex Pistols release the single God Save the Queen?",
+      "choices": [
+        "1972",
+        "1975",
+        "1977",
+        "1980"
+      ],
+      "correctAnswer": "1977",
+      "explanation": "This happened in 1977.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-039",
+      "gameType": "guess-the-year",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was the first episode of Top Gear broadcast?",
+      "choices": [
+        "1972",
+        "1975",
+        "1977",
+        "1980"
+      ],
+      "correctAnswer": "1977",
+      "explanation": "This happened in 1977.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-040",
+      "gameType": "guess-the-year",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was the world’s first baby conceived by IVF born?",
+      "choices": [
+        "1973",
+        "1976",
+        "1978",
+        "1981"
+      ],
+      "correctAnswer": "1978",
+      "explanation": "This happened in 1978.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-041",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was John Lennon shot in New York?",
+      "choices": [
+        "1975",
+        "1978",
+        "1980",
+        "1983"
+      ],
+      "correctAnswer": "1980",
+      "explanation": "This happened in 1980.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-042",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did Prince Charles marry Lady Diana Spencer?",
+      "choices": [
+        "1976",
+        "1979",
+        "1981",
+        "1984"
+      ],
+      "correctAnswer": "1981",
+      "explanation": "This happened in 1981.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-043",
+      "gameType": "guess-the-year",
+      "category": "Technology",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year was the Commodore 64 home computer released?",
+      "choices": [
+        "1977",
+        "1980",
+        "1982",
+        "1985"
+      ],
+      "correctAnswer": "1982",
+      "explanation": "This happened in 1982.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-044",
+      "gameType": "guess-the-year",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was the first episode of Blackadder broadcast?",
+      "choices": [
+        "1978",
+        "1981",
+        "1983",
+        "1986"
+      ],
+      "correctAnswer": "1983",
+      "explanation": "This happened in 1983.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-045",
+      "gameType": "guess-the-year",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was the Band Aid single Do They Know It’s Christmas released?",
+      "choices": [
+        "1979",
+        "1982",
+        "1984",
+        "1987"
+      ],
+      "correctAnswer": "1984",
+      "explanation": "This happened in 1984.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-046",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was the wreck of the Titanic discovered?",
+      "choices": [
+        "1980",
+        "1983",
+        "1985",
+        "1988"
+      ],
+      "correctAnswer": "1985",
+      "explanation": "This happened in 1985.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-047",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Tiananmen Square protests take place in Beijing?",
+      "choices": [
+        "1984",
+        "1987",
+        "1989",
+        "1992"
+      ],
+      "correctAnswer": "1989",
+      "explanation": "This happened in 1989.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-048",
+      "gameType": "guess-the-year",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was the first episode of The X-Files broadcast?",
+      "choices": [
+        "1988",
+        "1991",
+        "1993",
+        "1996"
+      ],
+      "correctAnswer": "1993",
+      "explanation": "This happened in 1993.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-049",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Channel Tunnel open?",
+      "choices": [
+        "1989",
+        "1992",
+        "1994",
+        "1997"
+      ],
+      "correctAnswer": "1994",
+      "explanation": "This happened in 1994.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-050",
+      "gameType": "guess-the-year",
+      "category": "Television",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which year was the first episode of Friends broadcast?",
+      "choices": [
+        "1989",
+        "1992",
+        "1994",
+        "1997"
+      ],
+      "correctAnswer": "1994",
+      "explanation": "This happened in 1994.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-051",
+      "gameType": "guess-the-year",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was the first episode of Teletubbies broadcast?",
+      "choices": [
+        "1992",
+        "1995",
+        "1997",
+        "2000"
+      ],
+      "correctAnswer": "1997",
+      "explanation": "This happened in 1997.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-052",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did Diana, Princess of Wales die?",
+      "choices": [
+        "1992",
+        "1995",
+        "1997",
+        "2000"
+      ],
+      "correctAnswer": "1997",
+      "explanation": "This happened in 1997.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-053",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was the Good Friday Agreement signed?",
+      "choices": [
+        "1993",
+        "1996",
+        "1998",
+        "2001"
+      ],
+      "correctAnswer": "1998",
+      "explanation": "This happened in 1998.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-054",
+      "gameType": "guess-the-year",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did the quiz show Who Wants to Be a Millionaire first appear on British television?",
+      "choices": [
+        "1993",
+        "1996",
+        "1998",
+        "2001"
+      ],
+      "correctAnswer": "1998",
+      "explanation": "This happened in 1998.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-055",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Millennium Dome open in London?",
+      "choices": [
+        "1995",
+        "1998",
+        "2000",
+        "2003"
+      ],
+      "correctAnswer": "2000",
+      "explanation": "This happened in 2000.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-056",
+      "gameType": "guess-the-year",
+      "category": "Television",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year did the first episode of The Office first air on BBC Two?",
+      "choices": [
+        "1996",
+        "1999",
+        "2001",
+        "2004"
+      ],
+      "correctAnswer": "2001",
+      "explanation": "This happened in 2001.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-057",
+      "gameType": "guess-the-year",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was the first episode of the revived Top Gear broadcast?",
+      "choices": [
+        "1997",
+        "2000",
+        "2002",
+        "2005"
+      ],
+      "correctAnswer": "2002",
+      "explanation": "This happened in 2002.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-058",
+      "gameType": "guess-the-year",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Space Shuttle Columbia break apart on re-entry?",
+      "choices": [
+        "1998",
+        "2001",
+        "2003",
+        "2006"
+      ],
+      "correctAnswer": "2003",
+      "explanation": "This happened in 2003.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-059",
+      "gameType": "guess-the-year",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did Strictly Come Dancing first appear on BBC television?",
+      "choices": [
+        "1999",
+        "2002",
+        "2004",
+        "2007"
+      ],
+      "correctAnswer": "2004",
+      "explanation": "This happened in 2004.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-060",
+      "gameType": "guess-the-year",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was the first episode of the revived Doctor Who shown?",
+      "choices": [
+        "2000",
+        "2003",
+        "2005",
+        "2008"
+      ],
+      "correctAnswer": "2005",
+      "explanation": "This happened in 2005.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-061",
+      "gameType": "guess-the-year",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was the first tweet posted on Twitter?",
+      "choices": [
+        "2001",
+        "2004",
+        "2006",
+        "2009"
+      ],
+      "correctAnswer": "2006",
+      "explanation": "This happened in 2006.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-062",
+      "gameType": "guess-the-year",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Large Hadron Collider first start up?",
+      "choices": [
+        "2003",
+        "2006",
+        "2008",
+        "2011"
+      ],
+      "correctAnswer": "2008",
+      "explanation": "This happened in 2008.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-063",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did Lehman Brothers collapse?",
+      "choices": [
+        "2003",
+        "2006",
+        "2008",
+        "2011"
+      ],
+      "correctAnswer": "2008",
+      "explanation": "This happened in 2008.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-064",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was Barack Obama elected President of the United States?",
+      "choices": [
+        "2003",
+        "2006",
+        "2008",
+        "2011"
+      ],
+      "correctAnswer": "2008",
+      "explanation": "This happened in 2008.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-065",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did Prince William marry Catherine Middleton?",
+      "choices": [
+        "2006",
+        "2009",
+        "2011",
+        "2014"
+      ],
+      "correctAnswer": "2011",
+      "explanation": "This happened in 2011.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-066",
+      "gameType": "guess-the-year",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Curiosity rover land on Mars?",
+      "choices": [
+        "2007",
+        "2010",
+        "2012",
+        "2015"
+      ],
+      "correctAnswer": "2012",
+      "explanation": "This happened in 2012.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-067",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did same-sex marriage become legal in England and Wales?",
+      "choices": [
+        "2009",
+        "2012",
+        "2014",
+        "2017"
+      ],
+      "correctAnswer": "2014",
+      "explanation": "This happened in 2014.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-068",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year was the Paris Agreement on climate change adopted?",
+      "choices": [
+        "2010",
+        "2013",
+        "2015",
+        "2018"
+      ],
+      "correctAnswer": "2015",
+      "explanation": "This happened in 2015.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-069",
+      "gameType": "guess-the-year",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was the first episode of The Great British Bake Off broadcast?",
+      "choices": [
+        "2005",
+        "2008",
+        "2010",
+        "2013"
+      ],
+      "correctAnswer": "2010",
+      "explanation": "This happened in 2010.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-070",
+      "gameType": "guess-the-year",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was the first episode of Downton Abbey broadcast?",
+      "choices": [
+        "2005",
+        "2008",
+        "2010",
+        "2013"
+      ],
+      "correctAnswer": "2010",
+      "explanation": "This happened in 2010.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-071",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which year did the United Kingdom vote to leave the European Union?",
+      "choices": [
+        "2011",
+        "2014",
+        "2016",
+        "2019"
+      ],
+      "correctAnswer": "2016",
+      "explanation": "This happened in 2016.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-072",
+      "gameType": "guess-the-year",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was the first episode of Line of Duty broadcast?",
+      "choices": [
+        "2007",
+        "2010",
+        "2012",
+        "2015"
+      ],
+      "correctAnswer": "2012",
+      "explanation": "This happened in 2012.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-073",
+      "gameType": "guess-the-year",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was the first episode of Peaky Blinders broadcast?",
+      "choices": [
+        "2008",
+        "2011",
+        "2013",
+        "2016"
+      ],
+      "correctAnswer": "2013",
+      "explanation": "This happened in 2013.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-074",
+      "gameType": "guess-the-year",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was the first episode of Taskmaster broadcast?",
+      "choices": [
+        "2010",
+        "2013",
+        "2015",
+        "2018"
+      ],
+      "correctAnswer": "2015",
+      "explanation": "This happened in 2015.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-075",
+      "gameType": "guess-the-year",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was the first episode of Squid Game released on Netflix?",
+      "choices": [
+        "2016",
+        "2019",
+        "2021",
+        "2024"
+      ],
+      "correctAnswer": "2021",
+      "explanation": "This happened in 2021.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-076",
+      "gameType": "guess-the-year",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was the first episode of Ted Lasso released?",
+      "choices": [
+        "2015",
+        "2018",
+        "2020",
+        "2023"
+      ],
+      "correctAnswer": "2020",
+      "explanation": "This happened in 2020.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-077",
+      "gameType": "guess-the-year",
+      "category": "Television",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year did the UK’s first series of The Traitors begin?",
+      "choices": [
+        "2017",
+        "2020",
+        "2022",
+        "2025"
+      ],
+      "correctAnswer": "2022",
+      "explanation": "This happened in 2022.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-078",
+      "gameType": "guess-the-year",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did Ukraine win the Eurovision Song Contest with the song Stefania?",
+      "choices": [
+        "2017",
+        "2020",
+        "2022",
+        "2025"
+      ],
+      "correctAnswer": "2022",
+      "explanation": "This happened in 2022.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-079",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which year was King Charles III crowned?",
+      "choices": [
+        "2018",
+        "2021",
+        "2023",
+        "2026"
+      ],
+      "correctAnswer": "2023",
+      "explanation": "This happened in 2023.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-080",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year was the Women’s Institute founded in the UK?",
+      "choices": [
+        "1910",
+        "1913",
+        "1915",
+        "1918"
+      ],
+      "correctAnswer": "1915",
+      "explanation": "This happened in 1915.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-081",
+      "gameType": "guess-the-year",
+      "category": "Everyday",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year was the first Guinness Book of Records published?",
+      "choices": [
+        "1950",
+        "1953",
+        "1955",
+        "1958"
+      ],
+      "correctAnswer": "1955",
+      "explanation": "This happened in 1955.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-082",
+      "gameType": "guess-the-year",
+      "category": "Television",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year was the first episode of Panorama broadcast on the BBC?",
+      "choices": [
+        "1948",
+        "1951",
+        "1953",
+        "1956"
+      ],
+      "correctAnswer": "1953",
+      "explanation": "This happened in 1953.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-083",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did Hurricane Katrina strike the US Gulf Coast?",
+      "choices": [
+        "2000",
+        "2003",
+        "2005",
+        "2008"
+      ],
+      "correctAnswer": "2005",
+      "explanation": "This happened in 2005.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-084",
+      "gameType": "guess-the-year",
+      "category": "Television",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which year was the first episode of Only Fools and Horses broadcast?",
+      "choices": [
+        "1976",
+        "1979",
+        "1981",
+        "1984"
+      ],
+      "correctAnswer": "1981",
+      "explanation": "This happened in 1981.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-085",
+      "gameType": "guess-the-year",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was the first episode of Dad’s Army broadcast?",
+      "choices": [
+        "1963",
+        "1966",
+        "1968",
+        "1971"
+      ],
+      "correctAnswer": "1968",
+      "explanation": "This happened in 1968.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gty3-086",
+      "gameType": "guess-the-year",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was the first edition of Top of the Pops shown on BBC television?",
+      "choices": [
+        "1959",
+        "1962",
+        "1964",
+        "1967"
+      ],
+      "correctAnswer": "1964",
+      "explanation": "This happened in 1964.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-001",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A group of jellyfish is called a smack.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A group of jellyfish is called a smack.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-002",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A group of hippos is called a bloat.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A group of hippos is called a bloat.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-003",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A group of ravens is called an unkindness.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A group of ravens is called an unkindness.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-004",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A group of zebras is called a dazzle.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A group of zebras is called a dazzle.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-005",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A young kangaroo is called a joey.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A baby kangaroo is called a joey.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-006",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The blue whale is the largest animal that has ever lived.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The blue whale is larger than any dinosaur known to science.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-007",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Emperor penguins breed during the Antarctic winter.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Emperor penguins lay and hatch their eggs in the coldest months of the Antarctic winter.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-008",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Elephants use their ears to help them cool down.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Elephants flap their large ears to cool the blood vessels inside them.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-009",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Starfish have no brain.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Starfish have nerve rings instead of a brain.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-010",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Corals are animals.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Corals are colonies of tiny animals called polyps.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-011",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Cockroaches can live for several days without their heads.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "They breathe through tubes in their body and survive for days before they starve or dehydrate.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-012",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A group of whales is called a pod.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A group of whales is called a pod.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-013",
+      "gameType": "fact-or-fiction",
+      "category": "Nature",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Peanuts are legumes, not nuts.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Peanuts grow underground in pods and are part of the pea and bean family.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-014",
+      "gameType": "fact-or-fiction",
+      "category": "Nature",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Vanilla flavouring comes from the pods of an orchid.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Vanilla comes from the cured pods of the vanilla orchid.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-015",
+      "gameType": "fact-or-fiction",
+      "category": "Nature",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Mosses do not have true roots.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Mosses have thread-like rhizoids that hold them in place but do not carry water like true roots.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-016",
+      "gameType": "fact-or-fiction",
+      "category": "Nature",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Some bamboo can grow about 90 cm in a single day.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Fast-growing bamboo species can grow around 90 cm in a day.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-017",
+      "gameType": "fact-or-fiction",
+      "category": "Nature",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A tomato is botanically a fruit.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Tomatoes develop from the flower and contain seeds, so botanically they are fruits.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-018",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Venus has no moons.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Venus and Mercury are the only planets in the Solar System with no moons.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-019",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Days on Earth are getting longer very slowly.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Tidal friction with the Moon slows Earth’s rotation by about 1.7 milliseconds per century.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-020",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Saturn is less dense than water.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Saturn’s average density is about 0.69 g/cm³, less than water’s 1 g/cm³.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-021",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The International Space Station orbits Earth about every 90 minutes.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The ISS circles Earth about 16 times a day.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-022",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Mercury is the smallest planet in the Solar System.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Mercury is the smallest planet, now that Pluto is classed as a dwarf planet.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-023",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "There is a supermassive black hole at the centre of the Milky Way.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Sagittarius A* is the supermassive black hole at the centre of our galaxy.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-024",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Moon has no breathable atmosphere.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Moon has only an extremely thin exosphere, far too thin to breathe.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-025",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Humans have 23 pairs of chromosomes.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Human cells usually contain 46 chromosomes, in 23 pairs.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-026",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A newborn baby has about 300 bones.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Babies have about 300 bones. Some fuse together, leaving 206 in an adult.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-027",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Identical twins have different fingerprints.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Even identical twins have different fingerprints.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-028",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The brain itself has no pain receptors.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The brain feels no pain itself. Headaches come from structures around it.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-029",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Water is densest at about 4°C.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Water is most dense at about 4°C, which is why ice floats and ponds freeze from the top.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-030",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Rust forms when iron reacts with oxygen and water.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Rust is iron oxide, formed when iron meets oxygen and water.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-031",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "About 21% of the air is oxygen.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Earth’s atmosphere is about 78% nitrogen and 21% oxygen.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-032",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The periodic table has 118 confirmed elements.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The periodic table has 118 elements, from hydrogen to oganesson.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-033",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Electrons have a negative charge.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Electrons carry a negative electric charge.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-034",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Ada Lovelace is often called the first computer programmer.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Her notes on Charles Babbage’s Analytical Engine included an algorithm for the machine.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-035",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The term computer bug became popular after a moth was found in a computer relay.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "In 1947 a moth was taped into the logbook of the Harvard Mark II computer.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-036",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The three primary colours of light are red, green and blue.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Screens mix red, green and blue light to make other colours.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-037",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Greater London is made up of 32 boroughs plus the City of London.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Greater London has 32 boroughs, and the City of London is a separate area with its own corporation.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-038",
+      "gameType": "fact-or-fiction",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Giant’s Causeway is in Northern Ireland.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Giant’s Causeway is on the north coast of County Antrim in Northern Ireland.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-039",
+      "gameType": "fact-or-fiction",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Senedd is the Welsh parliament.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Senedd, in Cardiff Bay, is the Welsh parliament.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-040",
+      "gameType": "fact-or-fiction",
+      "category": "United Kingdom",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Blackpool Tower was inspired by the Eiffel Tower.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Blackpool Tower opened in 1894 and was designed to echo the Eiffel Tower.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-041",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Vatican City is an independent state inside Rome.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Vatican City is the world’s smallest country and is completely surrounded by Rome.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-042",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Lake Superior is the largest freshwater lake in the world by surface area.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Lake Superior covers about 82,100 km², the largest surface area of any freshwater lake.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-043",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Canberra was purpose-built as Australia’s capital.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Canberra was planned from scratch as a compromise between Sydney and Melbourne.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-044",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Statue of Liberty’s official name is Liberty Enlightening the World.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The statue’s full name is Liberty Enlightening the World.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-045",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Mount Fuji is the highest mountain in Japan.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Mount Fuji is about 3,776 metres tall, Japan’s highest peak.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-046",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Pasta is made from wheat flour and water.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Most dried pasta is made from durum wheat flour and water.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-047",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Cheddar cheese originated in England.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Cheddar cheese takes its name from the village of Cheddar in Somerset.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-048",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Coffee beans are actually seeds.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A coffee bean is the seed of the coffee cherry.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-049",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Bell peppers are botanically fruits.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Peppers grow from flowers and contain seeds, so they are fruits.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-050",
+      "gameType": "fact-or-fiction",
+      "category": "Scotland",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Traditional Scottish shortbread is made with butter, sugar and flour.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Traditional shortbread uses one part sugar, two parts butter and three parts flour.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-051",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Popcorn kernels pop because of moisture inside them.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Steam builds up inside the hard kernel until it bursts open and the starch puffs up.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-052",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "The Battle of Culloden is often called the last pitched battle fought on mainland Britain.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The battle was fought in 1746 during the Jacobite rising.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-053",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Black Death reached Britain in 1348.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The plague reached England in 1348 and spread across Britain.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-054",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Henry VIII had six wives.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Henry VIII married six times.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-055",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Captain James Cook’s ship on his first voyage was HMS Endeavour.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Cook sailed on HMS Endeavour from 1768 to 1771.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-056",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Queen Victoria’s husband was Prince Albert.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Victoria married Prince Albert of Saxe-Coburg and Gotha in 1840.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-057",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Twelve people have walked on the Moon.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Twelve astronauts walked on the Moon during Apollo 11, 12, 14, 15, 16 and 17.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-058",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Mae Jemison was the first Black woman to travel into space.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Mae Jemison flew on the Space Shuttle Endeavour in 1992.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-059",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "British troops set fire to the White House in 1814.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "British forces burned the White House during the War of 1812.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-060",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "The first FA Cup final at Wembley in 1923 was known as the White Horse Final.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A white horse helped clear crowds from the pitch, giving the match its nickname.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-061",
+      "gameType": "fact-or-fiction",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Ashes is a cricket series between England and Australia.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Ashes is contested by England and Australia.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-062",
+      "gameType": "fact-or-fiction",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A hat-trick in football means one player scores three goals in a match.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A hat-trick is three goals by the same player in one match.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-063",
+      "gameType": "fact-or-fiction",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Open Championship is the oldest of golf’s four major championships.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Open began in 1860 and is the oldest golf major.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-064",
+      "gameType": "fact-or-fiction",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Toy Story was the first feature-length film made entirely with computer animation.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Toy Story, released in 1995, was the first fully computer-animated feature film.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-065",
+      "gameType": "fact-or-fiction",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Snow White and the Seven Dwarfs was Disney’s first feature-length animated film.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Snow White, released in 1937, was Disney’s first animated feature.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-066",
+      "gameType": "fact-or-fiction",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Coronation Street is set in the fictional town of Weatherfield.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Coronation Street is set in Weatherfield, based on Salford near Manchester.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-067",
+      "gameType": "fact-or-fiction",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Les Misérables is the longest-running musical in London’s West End.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Les Misérables opened in London in 1985.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-068",
+      "gameType": "fact-or-fiction",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "ABBA was a Swedish pop group.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "ABBA formed in Stockholm in 1972.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-069",
+      "gameType": "fact-or-fiction",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A chess knight moves in an L shape.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A knight moves two squares in one direction and one square sideways.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-070",
+      "gameType": "fact-or-fiction",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Cluedo is known as Clue in the United States.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The game was renamed Clue for the US market.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-071",
+      "gameType": "fact-or-fiction",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A standard domino set with double-sixes has 28 tiles.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A double-six domino set has 28 tiles.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-072",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Cats only purr when they are happy.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Cats also purr when they are stressed, ill or in pain.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-073",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "All snakes are venomous.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Only a minority of snake species are venomous. Most are harmless to humans.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-074",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Dolphins are fish.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Dolphins are mammals. They breathe air and feed their young milk.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-075",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Ostriches bury their heads in the sand when they are scared.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "They lie low with their necks flat on the ground, or run away. They do not bury their heads.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-076",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Lemmings sometimes jump off cliffs in mass suicide.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The myth came from a 1958 Disney film that faked the scenes. Lemmings migrate and can swim.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-077",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A duck’s quack does not echo.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "A duck’s quack does echo. It can be hard to hear clearly because of the sound around it.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-078",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Bulls are angered by the colour red.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Bulls are colour-blind to red. It is the movement of the cape that gets their attention.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-079",
+      "gameType": "fact-or-fiction",
+      "category": "Nature",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The seeds are the hottest part of a chilli pepper.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Capsaicin is concentrated in the pith that holds the seeds. The seeds themselves are not the source.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-080",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Sun is a planet.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Sun is a star, the closest star to Earth.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-081",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "There is no gravity in space.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Gravity exists in space. Astronauts float because they are in free fall around Earth.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-082",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Moon is farther from Earth than the Sun is.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Moon is about 384,400 km from Earth. The Sun is about 150 million km away.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-083",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A day on Earth is exactly 24 hours long.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "A solar day averages 24 hours, but it varies slightly through the year.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-084",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Great Pacific Garbage Patch is a solid floating island of rubbish.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "It is mostly tiny pieces of plastic spread over a huge area of ocean, not a solid island.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-085",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Vitamin C cures the common cold.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Vitamin C does not cure colds. It may shorten them slightly in some people.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-086",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Brown eggs are more nutritious than white eggs.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Shell colour depends on the breed of hen. The nutrition is the same.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-087",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Eating carrots improves your night vision.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Carrots contain vitamin A, which you need for healthy eyes, but they do not give you special night vision.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-088",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Shaving makes hair grow back thicker.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Shaved hair has a blunt tip, so it may feel stubbly. It does not grow back thicker or darker.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-089",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Cracking your knuckles causes arthritis.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Studies have found no link between cracking knuckles and arthritis.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-090",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Reading in dim light permanently damages your eyes.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Dim light can tire your eyes, but it does not cause lasting damage.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-091",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Your heart stops when you sneeze.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Your heartbeat may slow briefly, but it never stops when you sneeze.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-092",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A year is exactly 365 days long.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "A year is about 365.25 days. That is why we add a leap day every four years.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-093",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Greenland is part of Canada.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Greenland is an autonomous territory of Denmark, not part of Canada.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-094",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Mount Everest is on the border of Nepal and India.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Mount Everest is on the border of Nepal and China, not India.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-095",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The capital of Canada is Toronto.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The capital of Canada is Ottawa. Toronto is the largest city.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-096",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Africa is the largest continent.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Asia is the largest continent. Africa is the second largest.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-097",
+      "gameType": "fact-or-fiction",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Scotland shares a land border with Wales.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Scotland shares a land border with England. Wales is also on the border with England.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-098",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Searing meat seals in the juices.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Searing browns the surface for flavour, but it does not seal in moisture.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-099",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "MSG is harmful to most people who eat it in food.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Monosodium glutamate is safe for most people. Headache claims have not held up in studies.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-100",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The first Olympic Games were held in Paris in 1900.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The first modern Games were in Athens in 1896. Paris hosted the second Games in 1900.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-101",
+      "gameType": "fact-or-fiction",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "An Olympic marathon is 40 km long.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "An Olympic marathon is 42.195 km long.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-102",
+      "gameType": "fact-or-fiction",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Olympic flag has four rings.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Olympic flag has five interlocking rings.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-103",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The first iPhone went on sale in 2006.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The first iPhone went on sale in 2007.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-104",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Wi-Fi is an acronym for Wireless Fidelity.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Wi-Fi is a brand name and is not an acronym for Wireless Fidelity.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-105",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Private browsing makes you invisible online.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Private browsing stops your own browser saving history. It does not hide your activity from your network or websites.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-106",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Macs cannot get viruses.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Macs can get malware. No computer is immune.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-107",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "You should fully drain a modern phone battery before charging it.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Modern lithium-ion batteries work best without regular full drains.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-108",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Elephants are the only animals that cannot jump.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Hippos, rhinos and sloths cannot jump either.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-109",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Owls can rotate their heads a full 360 degrees.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Owls can turn their heads about 270 degrees in either direction, not a full circle.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-110",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Some penguins can fly short distances.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Penguins cannot fly. Their wings have become flippers for swimming.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-111",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Piranhas can strip a cow to the bone in seconds.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Piranhas mostly eat fish, plants and small animals. The film image is a myth.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-112",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A dog’s mouth is cleaner than a human’s.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Both mouths contain many bacteria. A dog’s mouth is not cleaner.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-113",
+      "gameType": "fact-or-fiction",
+      "category": "Nature",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A four-leaf clover is the most common kind of clover.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Most clovers have three leaves. Four-leaf clovers are rare.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-114",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The tongue can only detect four tastes.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The tongue can detect sweet, sour, salty, bitter and umami, and possibly more.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-115",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "You lose most of your body heat through your head.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "You lose heat from any uncovered part of your body. The head is not special.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-116",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The five-second rule makes food safe to eat after it falls on the floor.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Bacteria can transfer to food straight away. The time on the floor matters much less than the surface.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-117",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Sugar makes children hyperactive.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Good studies have not found a link between sugar and hyperactivity in children.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-118",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A microwave oven cooks food from the inside out.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Microwaves heat the outer layers first. Heat then spreads inwards.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-119",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Adding salt makes water boil much faster.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Salt raises the boiling point only slightly. It does not make water boil noticeably faster.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-120",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Alcohol is digested by the body like food.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Alcohol is mainly broken down by the liver, not digested in the stomach and intestines.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-121",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Milk is mostly fat.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Milk is about 87% water. Fat makes up only about 3 to 4% of whole milk.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-122",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Chocolate milk comes from brown cows.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Chocolate milk is ordinary milk with cocoa and sugar added. Brown cows make ordinary milk.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-123",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "More megapixels always means a better camera.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Lens quality, sensor size and processing matter too. More megapixels alone does not make better photos.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-124",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Closing apps on a smartphone always saves battery.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Reopening apps uses more power. Many apps can be left open without draining the battery.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-125",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The internet and the World Wide Web are the same thing.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The internet is the global network. The World Wide Web is one service that runs on it.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-126",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A mobile phone signal can bring down a passenger aircraft.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Modern aircraft systems are designed to resist interference. Passengers are asked to use flight mode for safety rules.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-127",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Emails are always private.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "An email can be forwarded, sent to the wrong address or read by a system administrator.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-128",
+      "gameType": "fact-or-fiction",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Antibiotics cure the common cold.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Colds are caused by viruses. Antibiotics kill bacteria and do nothing against cold viruses.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-129",
+      "gameType": "fact-or-fiction",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Humans can see in complete darkness.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Human eyes need some light to see. In total darkness we cannot see at all.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-130",
+      "gameType": "fact-or-fiction",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The lead in a pencil is made of lead.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Pencil lead is made of graphite mixed with clay. It contains no lead.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-131",
+      "gameType": "fact-or-fiction",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A typical traffic light has four colours.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "A standard traffic light has three colours: red, amber and green.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-132",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Vikings wore horned helmets.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "No horned Viking helmet has ever been found. The popular image comes from later art and opera.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-133",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The First World War was fought only in Europe.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Fighting also took place in Africa, the Middle East, Asia and on the oceans.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-134",
+      "gameType": "fact-or-fiction",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "An Olympic gold medal is made mostly of gold.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "An Olympic gold medal is mostly silver, with a thin layer of gold plating.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-135",
+      "gameType": "fact-or-fiction",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "In football, a team can score directly from a throw-in.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "A goal cannot be scored directly from a throw-in. Another player must touch the ball first.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-136",
+      "gameType": "fact-or-fiction",
+      "category": "Games",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "In standard Monopoly, a player collects $500 for passing Go.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "A player collects $200 for passing Go in the standard UK and US rules.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-137",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Chameleons change colour mainly to camouflage themselves.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Chameleons change colour mainly for temperature control and to communicate with each other.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-138",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A year on Mars is shorter than a year on Earth.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "A year on Mars lasts about 687 Earth days, nearly twice as long as an Earth year.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-139",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Diamonds are made from coal.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Diamonds form from carbon deep in the Earth’s mantle. Coal is not their source.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-140",
+      "gameType": "fact-or-fiction",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Eating before swimming causes cramps and drowning.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "There is no strong evidence that eating before swimming is dangerous for most people.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-141",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Sun rises in the west and sets in the east.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Sun rises in the east and sets in the west because of the Earth’s rotation.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fof3-142",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Mount Kilimanjaro is in Europe.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Mount Kilimanjaro is in Tanzania, in Africa.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-001",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A light year is about 9.46 trillion km. Is the distance to the nearest star other than the Sun (about 4.2 light years) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Proxima Centauri is about 4.2 light years away, far more than one light year.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-002",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The Sun is about 1.39 million km across. Is the Earth’s diameter (about 12,742 km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Earth is about 12,742 km across, much smaller than the Sun.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-003",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The Moon is about 3,475 km across. Is the dwarf planet Pluto (about 2,377 km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Pluto is about 2,377 km across.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-004",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Jupiter’s moon Ganymede is about 5,268 km across. Is the planet Mercury (about 4,880 km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Mercury is about 4,880 km across. Ganymede is even larger.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-005",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Venus is about 12,104 km across. Is Earth (about 12,742 km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Earth is slightly wider than Venus.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-006",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Saturn orbits the Sun at about 1.43 billion km. Is Jupiter’s distance from the Sun (about 778 million km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Jupiter orbits at about 778 million km from the Sun.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-007",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A year on Neptune lasts about 165 Earth years. Is a year on Uranus (about 84 Earth years) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Uranus takes about 84 Earth years to orbit the Sun.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-008",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Sun’s surface is about 5,500°C. Is the Sun’s core (about 15 million °C) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Sun’s core is about 15 million degrees Celsius.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-009",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Mars’s Olympus Mons is about 22 km tall. Is Mount Everest (about 8.8 km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Mount Everest is about 8.8 km tall.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-010",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The Moon is about 384,400 km from Earth. Is the average distance from Earth to Mars (about 225 million km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Mars averages about 225 million km from Earth.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-011",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The International Space Station orbits about 400 km above Earth. Is the orbit of geostationary satellites (about 35,786 km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Geostationary satellites orbit about 35,786 km above the Equator.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-012",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Sputnik 1 was about 58 cm in diameter. Is a football (about 22 cm) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A size 5 football is about 22 cm across.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-013",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Light from the Sun takes about 8 minutes to reach Earth. Is light from the Moon (about 1.3 seconds) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Moonlight reaches Earth in about 1.3 seconds.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-014",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The Andromeda galaxy is about 2.5 million light years from Earth. Is the Sun’s distance from the centre of the Milky Way (about 26,000 light years) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Sun is about 26,000 light years from the galactic centre.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-015",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The asteroid Vesta is about 525 km across. Is the dwarf planet Ceres (about 940 km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Ceres is about 940 km across, the largest object in the asteroid belt.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-016",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Earth’s circumference is about 40,075 km. Is the Moon’s circumference (about 10,900 km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Moon’s circumference is about 10,900 km.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-017",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A day on Jupiter is about 10 hours. Is a day on Earth (about 24 hours) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Earth’s day lasts about 24 hours, so its number is higher.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-018",
+      "gameType": "higher-or-lower",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The River Nile is about 6,650 km long. Is the River Mississippi (about 3,780 km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Mississippi is about 3,780 km long.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-019",
+      "gameType": "higher-or-lower",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Amazon is about 6,400 km long. Is the River Yangtze (about 6,300 km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Yangtze is about 6,300 km long.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-020",
+      "gameType": "higher-or-lower",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The Great Barrier Reef is about 2,300 km long. Is the Great Wall of China (about 21,000 km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Great Wall of China stretches about 21,000 km.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-021",
+      "gameType": "higher-or-lower",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The United Kingdom covers about 243,000 km². Is France (about 551,000 km²) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "France covers about 551,000 km² in mainland Europe.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-022",
+      "gameType": "higher-or-lower",
+      "category": "United Kingdom",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Scotland covers about 77,900 km². Is England (about 130,000 km²) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "England covers about 130,000 km².",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-023",
+      "gameType": "higher-or-lower",
+      "category": "United Kingdom",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Wales covers about 20,800 km². Is Northern Ireland (about 14,100 km²) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Northern Ireland covers about 14,100 km².",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-024",
+      "gameType": "higher-or-lower",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Snowdon is 1,085 metres tall. Is Ben Nevis (1,345 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Ben Nevis is 1,345 metres tall.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-025",
+      "gameType": "higher-or-lower",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The River Shannon is about 360 km long. Is the River Thames (about 346 km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Thames is about 346 km long.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-026",
+      "gameType": "higher-or-lower",
+      "category": "United Kingdom",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "Lake Windermere is about 11.2 km long. Is Loch Awe (about 41 km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Loch Awe is about 41 km long, one of Scotland’s longest freshwater lochs.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-027",
+      "gameType": "higher-or-lower",
+      "category": "United Kingdom",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Severn Bridge’s main span is about 988 m. Is the Clifton Suspension Bridge’s main span (214 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Clifton Suspension Bridge has a main span of 214 metres.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-028",
+      "gameType": "higher-or-lower",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Shard in London is 310 m tall. Is One World Trade Center in New York (about 541 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "One World Trade Center is about 541 metres tall.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-029",
+      "gameType": "higher-or-lower",
+      "category": "United Kingdom",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The London Eye is 135 m tall. Is Blackpool Tower (about 158 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Blackpool Tower is about 158 metres tall.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-030",
+      "gameType": "higher-or-lower",
+      "category": "United Kingdom",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Kelpies in Falkirk are about 30 m tall. Is the Angel of the North (20 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Angel of the North is 20 metres tall.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-031",
+      "gameType": "higher-or-lower",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Statue of Liberty is 93 m tall including its base. Is Christ the Redeemer in Rio (about 38 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Christ the Redeemer is about 38 metres tall.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-032",
+      "gameType": "higher-or-lower",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The city of Paris has about 2.1 million residents. Is the city of Rome (about 2.8 million) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Rome has about 2.8 million residents within the city boundary.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-033",
+      "gameType": "higher-or-lower",
+      "category": "Geography",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "Vatican City covers about 0.5 km². Is Monaco (about 2.1 km²) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Monaco covers about 2.1 km².",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-034",
+      "gameType": "higher-or-lower",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Canada’s coastline is about 202,000 km long. Is Australia’s coastline (about 34,000 km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Australia’s coastline is about 34,000 km long.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-035",
+      "gameType": "higher-or-lower",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Egypt has about 105 million people. Is Nigeria (about 220 million) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Nigeria has about 220 million people, the largest population in Africa.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-036",
+      "gameType": "higher-or-lower",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Sahara covers about 9.2 million km². Is Antarctica (about 14 million km²) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Antarctica covers about 14 million km².",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-037",
+      "gameType": "higher-or-lower",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Mount Kilimanjaro is 5,895 m tall. Is Mount Elbrus (5,642 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Mount Elbrus is 5,642 metres tall.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-038",
+      "gameType": "higher-or-lower",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Lake Victoria covers about 68,800 km². Is the Caspian Sea (about 371,000 km²) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Caspian Sea is the world’s largest inland body of water.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-039",
+      "gameType": "higher-or-lower",
+      "category": "United Kingdom",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The UK has about 67 million people. Is Germany’s population (about 84 million) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Germany has about 84 million people.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-040",
+      "gameType": "higher-or-lower",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The River Danube is about 2,850 km long. Is the River Volga (about 3,530 km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Volga is about 3,530 km long, the longest river in Europe.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-041",
+      "gameType": "higher-or-lower",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Bering Strait is about 82 km wide at its narrowest point. Is the English Channel at its narrowest (about 33 km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Strait of Dover is about 33 km wide.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-042",
+      "gameType": "higher-or-lower",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Atlantic Ocean covers about 106 million km². Is the Pacific Ocean (about 165 million km²) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Pacific is the largest ocean at about 165 million km².",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-043",
+      "gameType": "higher-or-lower",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Dead Sea is about 430 m below sea level. Is the Caspian Sea (about 28 m below sea level) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Caspian Sea’s surface is only about 28 metres below sea level.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-044",
+      "gameType": "higher-or-lower",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Eiffel Tower has about 1,665 steps to the top. Is the Empire State Building (1,860 steps) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Empire State Building has 1,860 steps.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-045",
+      "gameType": "higher-or-lower",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Colosseum could seat about 50,000 people. Is Wembley Stadium (about 90,000) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Wembley Stadium holds about 90,000 spectators.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-046",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A giraffe is about 5.5 m tall. Is a typical door (about 2 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A typical door is about 2 metres tall.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-047",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "An ostrich egg weighs about 1.4 kg. Is a chicken egg (about 60 g) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A chicken egg weighs about 60 grams.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-048",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A blue whale can weigh about 150 tonnes. Is an African elephant (about 6 tonnes) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "An African elephant weighs about 6 tonnes.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-049",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A cheetah can sprint at about 110 km/h. Is a peregrine falcon’s dive (over 300 km/h) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A peregrine falcon can dive at more than 300 km/h.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-050",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A housefly beats its wings about 200 times a second. Is a hummingbird’s wingbeat (about 50 times a second) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Small hummingbirds beat their wings around 50 times a second.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-051",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A giant tortoise can weigh about 250 kg. Is a domestic cat (about 4 kg) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A typical domestic cat weighs about 4 kg.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-052",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A mosquito has six legs. Is a spider’s number of legs (8) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Spiders have eight legs.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-053",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A cockroach has six legs. Is a scorpion’s number of legs (8) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Scorpions have eight legs.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-054",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A queen honeybee can lay about 2,000 eggs a day. Is the number of eggs a chicken lays in a day (at most 1) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A hen lays at most one egg a day.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-055",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The emperor penguin is about 1.2 m tall. Is the little penguin (about 33 cm) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The little penguin is about 33 cm tall.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-056",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A whale shark can grow to about 18 m long. Is a great white shark (about 6 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A great white shark is usually about 4 to 6 metres long.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-057",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A sailfish can swim at about 110 km/h in short bursts. Is a bottlenose dolphin’s top speed (about 35 km/h) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Bottlenose dolphins can reach about 35 km/h.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-058",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A blue whale’s tongue can weigh about 2.7 tonnes. Is an adult human (about 70 kg) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "An adult human weighs about 70 kg.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-059",
+      "gameType": "higher-or-lower",
+      "category": "Nature",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Some bamboo can grow about 90 cm in a day. Is a sunflower’s growth (a few centimetres a day) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Sunflowers grow a few centimetres a day.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-060",
+      "gameType": "higher-or-lower",
+      "category": "Nature",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "General Sherman, a giant sequoia, is about 83 m tall. Is the Statue of Liberty (93 m including base) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Statue of Liberty is 93 metres tall including its pedestal.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-061",
+      "gameType": "higher-or-lower",
+      "category": "Nature",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Mount Everest is about 8,849 m tall. Is the Burj Khalifa (about 828 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Burj Khalifa is about 828 metres tall.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-062",
+      "gameType": "higher-or-lower",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "An adult human has 206 bones. Is an adult human’s number of muscles (about 600) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "There are more than 600 muscles in the human body.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-063",
+      "gameType": "higher-or-lower",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A human heart beats about 100,000 times a day. Is the number of breaths an adult takes a day (about 20,000) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "An adult at rest takes about 20,000 breaths a day.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-064",
+      "gameType": "higher-or-lower",
+      "category": "Science",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "An average adult human has about 5 litres of blood. Is a blue whale’s blood volume (about 5,000 litres) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A blue whale has thousands of litres of blood.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-065",
+      "gameType": "higher-or-lower",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The femur is the longest bone in the human body. Is the stapes in the ear (about 3 mm) higher or lower in length?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The stapes is about 3 millimetres long.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-066",
+      "gameType": "higher-or-lower",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Water boils at 100°C at sea level. Is normal human body temperature (about 37°C) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Normal body temperature is about 37°C.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-067",
+      "gameType": "higher-or-lower",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Iron melts at about 1,538°C. Is lava from a typical volcano (about 1,000°C) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Most lava is about 700 to 1,200°C.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-068",
+      "gameType": "higher-or-lower",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A diamond is 10 on the Mohs hardness scale. Is quartz (7) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Quartz scores 7 on the Mohs scale.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-069",
+      "gameType": "higher-or-lower",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Light travels at about 300,000 km per second. Is sound in air (about 0.34 km per second) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Sound travels about 343 metres per second in air.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-070",
+      "gameType": "higher-or-lower",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The human small intestine is about 6 m long. Is the large intestine (about 1.5 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The large intestine is about 1.5 metres long.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-071",
+      "gameType": "higher-or-lower",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A human pregnancy usually lasts about 40 weeks. Is an elephant’s pregnancy (about 22 months) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "An elephant is pregnant for about 22 months.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-072",
+      "gameType": "higher-or-lower",
+      "category": "Scotland",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Edinburgh Castle stands on Castle Rock, about 130 m above sea level. Is the height of Ben Nevis (1,345 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Ben Nevis is much higher at 1,345 metres.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-073",
+      "gameType": "higher-or-lower",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "An NBA basketball game lasts 48 minutes. Is a rugby union match (80 minutes) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A rugby union match lasts 80 minutes.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-074",
+      "gameType": "higher-or-lower",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A football team has 11 players on the pitch. Is a rugby league team’s number of players (13) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A rugby league team has 13 players on the field.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-075",
+      "gameType": "higher-or-lower",
+      "category": "Sports",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "An Olympic swimming pool holds about 2.5 million litres. Is a standard bathtub (about 150 litres) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A standard bathtub holds about 150 litres.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-076",
+      "gameType": "higher-or-lower",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A cricket pitch is about 20 m long. Is a tennis court (23.77 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A tennis court is 23.77 metres long.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-077",
+      "gameType": "higher-or-lower",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Tour de France covers about 3,500 km. Is the London Marathon (42.195 km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The London Marathon is 42.195 km long.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-078",
+      "gameType": "higher-or-lower",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Usain Bolt’s 100 m world record is 9.58 seconds. Is the men’s 200 m world record (19.19 seconds) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The 200 m record is 19.19 seconds.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-079",
+      "gameType": "higher-or-lower",
+      "category": "Sports",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The Monaco Grand Prix is about 260 km long. Is the minimum length of a Formula 1 race (305 km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A Formula 1 race must run at least 305 km.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-080",
+      "gameType": "higher-or-lower",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The numbers on a standard darts board add up to 210. Is a bullseye score (50) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A bullseye scores 50.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-081",
+      "gameType": "higher-or-lower",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A snooker table is about 3.6 m long. Is a pool table (about 2.5 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A standard pool table is about 2.5 metres long.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-082",
+      "gameType": "higher-or-lower",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "An Olympic diving platform is 10 m high. Is a diving springboard (3 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A diving springboard is 3 metres high.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-083",
+      "gameType": "higher-or-lower",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A basketball hoop is 3.05 m high. Is a men’s volleyball net (2.43 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A men’s volleyball net is 2.43 metres high.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-084",
+      "gameType": "higher-or-lower",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The first modern Olympic Games in 1896 had about 280 athletes. Is a recent Summer Olympics (about 10,500 athletes) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Recent Summer Olympics include about 10,500 athletes.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-085",
+      "gameType": "higher-or-lower",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A chessboard has 64 squares. Is the number of legal first moves for White (20) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "White has 20 legal first moves.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-086",
+      "gameType": "higher-or-lower",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A marathon is 42.195 km. Is the Comrades Marathon in South Africa (about 87 km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Comrades Marathon is about 87 km long.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-087",
+      "gameType": "higher-or-lower",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A standard Monopoly board has 40 spaces. Is the number of colour groups on it (8) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A Monopoly board has eight colour groups.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-088",
+      "gameType": "higher-or-lower",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Queen Elizabeth II reigned for 70 years. Is Queen Victoria’s reign (63 years) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Queen Victoria reigned for 63 years.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-089",
+      "gameType": "higher-or-lower",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Titanic was about 269 m long. Is the cruise ship Icon of the Seas (about 365 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Icon of the Seas is about 365 metres long.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-090",
+      "gameType": "higher-or-lower",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Apple I sold for $666.66 in 1976. Is the original IBM PC’s starting price ($1,565) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The IBM PC launched in 1981 at about $1,565.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-091",
+      "gameType": "higher-or-lower",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The first iPhone cost $499 in the USA. Is the original Macintosh’s launch price ($2,495) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Macintosh launched in 1984 at $2,495.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-092",
+      "gameType": "higher-or-lower",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A vinyl LP is about 30 cm across. Is a CD (12 cm) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A CD is 12 cm in diameter.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-093",
+      "gameType": "higher-or-lower",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A classic vinyl LP plays for about 22 minutes per side. Is a CD’s maximum playing time (about 80 minutes) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A CD can hold up to about 80 minutes of audio.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-094",
+      "gameType": "higher-or-lower",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A USB port supplies about 5 volts. Is a UK mains socket (about 230 volts) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "UK mains electricity is about 230 volts.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-095",
+      "gameType": "higher-or-lower",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A typical microwave oven is about 800 watts. Is an electric kettle (about 3,000 watts) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "An electric kettle uses about 3,000 watts.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-096",
+      "gameType": "higher-or-lower",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A UK £1 coin is 23.4 mm across. Is a 5p coin (18 mm) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A 5p coin is 18 mm in diameter.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-097",
+      "gameType": "higher-or-lower",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "An A4 sheet of paper is 297 mm tall. Is an A3 sheet (420 mm) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A3 paper is 420 mm tall.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-098",
+      "gameType": "higher-or-lower",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A football’s circumference is about 69 cm. Is a basketball’s circumference (about 75 cm) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A standard basketball is about 75 cm around.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-099",
+      "gameType": "higher-or-lower",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A tennis racket can be up to 73.7 cm long. Is a cricket bat (up to 96.5 cm) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A cricket bat can be up to 96.5 cm long.",
+      "familyFriendly": true
+    },
+    {
+      "id": "hol3-100",
+      "gameType": "higher-or-lower",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Wright brothers’ first powered flight covered about 36.5 m. Is the wingspan of a Boeing 747 (about 68 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A Boeing 747 has a wingspan of about 68 metres.",
+      "familyFriendly": true
+    }
+  ]
+}

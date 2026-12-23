@@ -1,0 +1,1380 @@
+{
+  "pack": "quiz-expand-b",
+  "version": "1.0.0",
+  "items": [
+    {
+      "id": "q3-wai-001",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in Frankfurt, Germany, in 1929.",
+        "I hid with my family in a secret annex in Amsterdam during the Second World War.",
+        "I wrote a diary while in hiding.",
+        "My diary was published by my father, Otto."
+      ],
+      "correctAnswer": "Anne Frank",
+      "explanation": "Anne Frank wrote her diary in hiding in Amsterdam. She died in Bergen-Belsen in 1945, and her father published the diary afterwards.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-002",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was an American pilot born in Kansas in 1897.",
+        "I was the first woman to fly solo non-stop across the Atlantic Ocean.",
+        "I completed the trip in 1932.",
+        "I disappeared in 1937 while trying to fly around the world."
+      ],
+      "correctAnswer": "Amelia Earhart",
+      "explanation": "Amelia Earhart vanished over the Pacific in 1937 during her attempt to fly around the world.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-003",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was an American Baptist minister born in Atlanta in 1929.",
+        "I led the Montgomery bus boycott.",
+        "I gave a famous speech beginning “I have a dream”.",
+        "I won the Nobel Peace Prize in 1964."
+      ],
+      "correctAnswer": "Martin Luther King Jr.",
+      "explanation": "Martin Luther King Jr. led the American civil rights movement and won the Nobel Peace Prize in 1964.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-004",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in India in 1869 and trained as a lawyer in London.",
+        "I worked for civil rights in South Africa.",
+        "I led the Salt March in 1930.",
+        "I believed in non-violent protest and helped India win independence."
+      ],
+      "correctAnswer": "Mahatma Gandhi",
+      "explanation": "Mahatma Gandhi led the Indian independence movement through non-violent protest.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-005",
+      "gameType": "quiz-night",
+      "category": "Art",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was a Mexican painter born in 1907.",
+        "A bus accident as a teenager left me in pain for much of my life.",
+        "I am best known for my many self-portraits.",
+        "I was married to the painter Diego Rivera."
+      ],
+      "correctAnswer": "Frida Kahlo",
+      "explanation": "Frida Kahlo painted vivid self-portraits and was married to Diego Rivera.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-006",
+      "gameType": "quiz-night",
+      "category": "Art",
+      "difficulty": "easy",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in Málaga, Spain, in 1881.",
+        "I painted Guernica in 1937.",
+        "I helped to create a style of art called Cubism.",
+        "I painted The Weeping Woman."
+      ],
+      "correctAnswer": "Pablo Picasso",
+      "explanation": "Pablo Picasso co-founded Cubism and painted Guernica.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-007",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in Salzburg, Austria, in 1756.",
+        "I was a child prodigy who performed across Europe.",
+        "I wrote more than 600 works of music.",
+        "I wrote the opera The Magic Flute and died in 1791."
+      ],
+      "correctAnswer": "Wolfgang Amadeus Mozart",
+      "explanation": "Mozart composed over 600 works, including The Magic Flute, before his early death in 1791.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-008",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in Bonn, Germany, in 1770.",
+        "I moved to Vienna to study music with Haydn.",
+        "I gradually lost my hearing.",
+        "I wrote nine symphonies, including the Ninth with its “Ode to Joy”."
+      ],
+      "correctAnswer": "Ludwig van Beethoven",
+      "explanation": "Ludwig van Beethoven wrote nine symphonies and composed much of his greatest music while losing his hearing.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-009",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in Hampshire, England, in 1775.",
+        "I wrote novels about love, manners and marriage.",
+        "I wrote Pride and Prejudice and Sense and Sensibility.",
+        "My books were first published without my name on them."
+      ],
+      "correctAnswer": "Jane Austen",
+      "explanation": "Jane Austen wrote Pride and Prejudice, Emma and Sense and Sensibility.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-010",
+      "gameType": "quiz-night",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in Cardiff in 1916 to Norwegian parents.",
+        "I was a fighter pilot during the Second World War.",
+        "I wrote Charlie and the Chocolate Factory.",
+        "I wrote Matilda and The BFG."
+      ],
+      "correctAnswer": "Roald Dahl",
+      "explanation": "Roald Dahl wrote Charlie and the Chocolate Factory, Matilda and The BFG.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-011",
+      "gameType": "quiz-night",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in London in 1926.",
+        "I am a naturalist and television broadcaster.",
+        "I presented the series Life on Earth.",
+        "I presented The Blue Planet and Planet Earth."
+      ],
+      "correctAnswer": "David Attenborough",
+      "explanation": "David Attenborough has presented natural history series such as Life on Earth, The Blue Planet and Planet Earth.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-012",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in Oxford in 1942.",
+        "I studied the physics of black holes.",
+        "I wrote the best-selling book A Brief History of Time.",
+        "I lived with motor neurone disease for many decades."
+      ],
+      "correctAnswer": "Stephen Hawking",
+      "explanation": "Stephen Hawking was a Cambridge cosmologist and author of A Brief History of Time.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-013",
+      "gameType": "quiz-night",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in London in 1955.",
+        "I worked at CERN in Switzerland.",
+        "I invented the World Wide Web in 1989.",
+        "I also created HTML, HTTP and the first web browser."
+      ],
+      "correctAnswer": "Tim Berners-Lee",
+      "explanation": "Tim Berners-Lee invented the World Wide Web while working at CERN.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-014",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was an American mathematician born in West Virginia in 1918.",
+        "I worked for NASA as a “human computer”.",
+        "I calculated flight paths for the Mercury and Apollo missions.",
+        "My work was featured in the film Hidden Figures."
+      ],
+      "correctAnswer": "Katherine Johnson",
+      "explanation": "Katherine Johnson calculated orbital trajectories for NASA, including for the first American in orbit and Apollo 11.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-015",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in Pakistan in 1997.",
+        "I wrote about girls being allowed to go to school.",
+        "I survived an attack on my school bus in 2012.",
+        "I became the youngest ever Nobel Prize winner in 2014."
+      ],
+      "correctAnswer": "Malala Yousafzai",
+      "explanation": "Malala Yousafzai campaigns for girls’ education and won the Nobel Peace Prize in 2014 at the age of 17.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-016",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in Manchester in 1858.",
+        "I founded an organisation called the Women’s Social and Political Union.",
+        "I campaigned for women to get the vote.",
+        "My followers were known as suffragettes."
+      ],
+      "correctAnswer": "Emmeline Pankhurst",
+      "explanation": "Emmeline Pankhurst led the suffragette movement for women’s voting rights in Britain.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-017",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in Virginia in 1732.",
+        "I commanded the American army in the War of Independence.",
+        "I became the first President of the United States in 1789.",
+        "My face is on the one-dollar bill and the quarter."
+      ],
+      "correctAnswer": "George Washington",
+      "explanation": "George Washington was the first President of the United States and its face appears on the one-dollar bill.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-018",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in Kentucky in 1809.",
+        "I was the sixteenth President of the United States.",
+        "I issued the Emancipation Proclamation in 1863.",
+        "I gave the Gettysburg Address and was assassinated in 1865."
+      ],
+      "correctAnswer": "Abraham Lincoln",
+      "explanation": "Abraham Lincoln led the Union during the American Civil War and ended slavery in the Confederate states.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-019",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born at Blenheim Palace in 1874.",
+        "I was British Prime Minister during the Second World War.",
+        "I promised that Britain would “never surrender”.",
+        "I won the Nobel Prize in Literature in 1953."
+      ],
+      "correctAnswer": "Winston Churchill",
+      "explanation": "Winston Churchill was British Prime Minister through most of the Second World War and won the Nobel Prize in Literature.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-020",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in Greenwich in 1533.",
+        "I was the daughter of Henry VIII and Anne Boleyn.",
+        "I ruled England for 45 years from 1558.",
+        "I was queen when the Spanish Armada was defeated in 1588."
+      ],
+      "correctAnswer": "Elizabeth I",
+      "explanation": "Elizabeth I reigned from 1558 to 1603, a period often called the Elizabethan age.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-021",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in 1491 and became King of England in 1509.",
+        "I married six times.",
+        "I broke away from the Roman Catholic Church.",
+        "I founded the Church of England and closed the monasteries."
+      ],
+      "correctAnswer": "Henry VIII",
+      "explanation": "Henry VIII is famous for his six marriages and for breaking England away from the Roman Catholic Church.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-022",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in Jamaica in 1805.",
+        "I was a nurse who travelled to the Crimean War.",
+        "I opened a place called the British Hotel to care for sick soldiers.",
+        "I wrote a book called Wonderful Adventures and am remembered alongside Florence Nightingale."
+      ],
+      "correctAnswer": "Mary Seacole",
+      "explanation": "Mary Seacole was a Jamaican-born nurse who cared for British soldiers in the Crimean War.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-023",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was a Norwegian explorer born in 1872.",
+        "I was the first person to sail through the Northwest Passage.",
+        "I reached the South Pole in December 1911, ahead of Robert Falcon Scott.",
+        "I flew over the North Pole in an airship in 1926."
+      ],
+      "correctAnswer": "Roald Amundsen",
+      "explanation": "Roald Amundsen led the first expedition to reach the South Pole, in December 1911.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-024",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in New Zealand in 1919 and worked as a beekeeper.",
+        "I climbed in the Himalayas in the 1950s.",
+        "On 29 May 1953 I stood on top of the world with Tenzing Norgay.",
+        "I later set up the Himalayan Trust to help the Sherpa people."
+      ],
+      "correctAnswer": "Edmund Hillary",
+      "explanation": "Edmund Hillary and Tenzing Norgay were the first climbers known to reach the summit of Mount Everest, in 1953.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-025",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in Ireland in 1874.",
+        "I led a British expedition aboard the ship Endurance.",
+        "My ship was crushed by ice in Antarctica in 1915.",
+        "I led a small boat journey to South Georgia to rescue all my crew."
+      ],
+      "correctAnswer": "Ernest Shackleton",
+      "explanation": "Ernest Shackleton’s Endurance expedition is famous because he rescued all his men after the ship sank in the ice.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-026",
+      "gameType": "quiz-night",
+      "category": "Art",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was a French painter born in Paris in 1840.",
+        "My painting Impression, Sunrise gave a whole art movement its name.",
+        "I created a famous garden with a Japanese bridge at Giverny.",
+        "I painted many large pictures of water lilies."
+      ],
+      "correctAnswer": "Claude Monet",
+      "explanation": "Claude Monet was a founder of Impressionism and painted the Water Lilies series at his home in Giverny.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-027",
+      "gameType": "quiz-night",
+      "category": "Art",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in Italy in 1475.",
+        "I carved the statue of David in Florence.",
+        "I painted the ceiling of the Sistine Chapel.",
+        "I designed the dome of St Peter’s Basilica in Rome."
+      ],
+      "correctAnswer": "Michelangelo",
+      "explanation": "Michelangelo was a sculptor, painter and architect who created David and the Sistine Chapel ceiling.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-028",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was a French scientist born in 1822.",
+        "I showed that tiny living things cause food to spoil.",
+        "My name is given to the process of heating milk to make it safer.",
+        "I created a vaccine against rabies."
+      ],
+      "correctAnswer": "Louis Pasteur",
+      "explanation": "Louis Pasteur invented pasteurisation, showed that germs cause disease and developed a rabies vaccine.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-029",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in 1856 in what is now Croatia.",
+        "I moved to the United States to work as an inventor.",
+        "I developed the alternating current induction motor.",
+        "I invented a high-voltage coil named after me."
+      ],
+      "correctAnswer": "Nikola Tesla",
+      "explanation": "Nikola Tesla pioneered alternating current electrical systems and invented the Tesla coil.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-wai-030",
+      "gameType": "quiz-night",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "who-am-i",
+      "prompt": "Who am I?",
+      "clues": [
+        "I was born in New York in 1906.",
+        "I became a rear admiral in the United States Navy.",
+        "I worked on the Harvard Mark I computer.",
+        "I helped create the COBOL programming language and popularised the idea of a computer “bug”."
+      ],
+      "correctAnswer": "Grace Hopper",
+      "explanation": "Grace Hopper was a computer scientist who helped develop COBOL and wrote one of the first compilers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-001",
+      "gameType": "quiz-night",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The London Eye is 135 metres tall. Is the Eiffel Tower (about 330 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Eiffel Tower is about 330 metres tall, much taller than the 135-metre London Eye.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-002",
+      "gameType": "quiz-night",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Ben Nevis is 1,345 metres tall. Is Mount Everest (8,849 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Mount Everest is 8,849 metres tall, far higher than Ben Nevis.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-003",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The River Thames is about 346 km long. Is the River Nile (about 6,650 km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The River Nile is about 6,650 km long, one of the longest rivers in the world.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-004",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The roof of the Empire State Building is 381 metres high. Is the Burj Khalifa (about 828 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Burj Khalifa in Dubai is about 828 metres tall.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-005",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Colosseum in Rome is about 48 metres tall. Is the Leaning Tower of Pisa (about 56 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Leaning Tower of Pisa is about 56 metres tall.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-006",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Statue of Liberty is 46 metres tall from the ground to the torch. Is the statue of Christ the Redeemer in Rio (30 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Christ the Redeemer statue is 30 metres tall, not counting its pedestal.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-007",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A football is about 22 cm across. Is a basketball (about 24 cm) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A size 7 basketball is about 24 cm in diameter.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-008",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A cricket pitch is about 20 metres long. Is a tennis court (23.77 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A tennis court is 23.77 metres long.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-009",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A tennis court is 23.77 metres long. Is a badminton court (about 13.4 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A badminton court is about 13.4 metres long.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-010",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A football goal is 2.44 metres high. Is a rugby union crossbar (3 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A rugby union crossbar is 3 metres above the ground.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-011",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A marathon is 42.195 km. Is an Olympic 10,000 metre race (10 km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The 10,000 metres is 10 km, much shorter than a marathon.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-012",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A table tennis ball is about 4 cm across. Is a golf ball (about 4.3 cm) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A golf ball is about 4.3 cm in diameter.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-013",
+      "gameType": "quiz-night",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Moon is about 3,475 km across. Is the planet Mercury (about 4,880 km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Mercury is about 4,880 km across, larger than the Moon.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-014",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Atlantic Ocean covers about 85 million km². Is the Indian Ocean (about 70 million km²) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Indian Ocean covers about 70 million km².",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-015",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Mount Kilimanjaro is 5,895 metres tall. Is Mount Elbrus (5,642 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Mount Elbrus in Russia is 5,642 metres tall.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-016",
+      "gameType": "quiz-night",
+      "category": "United Kingdom",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The River Severn is about 354 km long. Is the River Danube (about 2,850 km) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Danube is about 2,850 km long and flows through ten countries.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-017",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "An adult human has 32 teeth. Is an adult cat’s number of teeth (30) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Adult cats normally have 30 teeth.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-018",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A giant panda weighs about 100 kg. Is a polar bear (about 450 kg) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "An adult male polar bear can weigh around 450 kg.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-019",
+      "gameType": "quiz-night",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Burj Khalifa has 163 floors. Is the Empire State Building’s number of floors (102) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Empire State Building has 102 floors.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-020",
+      "gameType": "quiz-night",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The Titanic was 269 metres long. Is the Queen Mary 2 (about 345 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Queen Mary 2 is about 345 metres long.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-021",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A concert pedal harp has 47 strings. Is a standard guitar’s number of strings (6) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A standard guitar has six strings.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-022",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The Olympic flag has five rings. Is the Audi car logo’s number of rings (4) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Audi logo has four interlocking rings.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-023",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The first modern Olympic Games were held in 1896. Is the year of the first Winter Olympics (1924) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The first Winter Olympics took place in Chamonix in 1924.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-024",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The USA has 50 states. Is the number of countries in the United Kingdom (4) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The United Kingdom is made up of four countries: England, Scotland, Wales and Northern Ireland.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-025",
+      "gameType": "quiz-night",
+      "category": "Games",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A chessboard has 64 squares. Is a standard Scrabble board’s number of squares (225) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A standard Scrabble board has 15 by 15 squares, which is 225 squares.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-026",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "In darts, the highest score with one dart is 60. Is the maximum score with three darts (180) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Three treble twenties score 180, the maximum with three darts.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-027",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "An adult human has 206 bones. Is a newborn baby’s number of bones (about 300) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Babies are born with about 300 bones, some of which fuse together as they grow.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-hol-028",
+      "gameType": "quiz-night",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A London double-decker bus is about 4.4 metres tall. Is a giraffe (about 5.5 m) higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A giraffe is about 5.5 metres tall.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-001",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many players are on a volleyball team on court?",
+      "numericAnswer": 6,
+      "unit": "players",
+      "explanation": "A volleyball team has six players on court.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-002",
+      "gameType": "quiz-night",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many days are there in a fortnight?",
+      "numericAnswer": 14,
+      "unit": "days",
+      "explanation": "A fortnight is two weeks, which is 14 days.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-003",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many Great Lakes are there in North America?",
+      "numericAnswer": 5,
+      "unit": "lakes",
+      "explanation": "The five Great Lakes are Superior, Michigan, Huron, Erie and Ontario.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-004",
+      "gameType": "quiz-night",
+      "category": "Games",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many cards are in a standard deck without jokers?",
+      "numericAnswer": 52,
+      "unit": "cards",
+      "explanation": "A standard deck has 52 cards in four suits of 13.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-005",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many strings does a standard cello have?",
+      "numericAnswer": 4,
+      "unit": "strings",
+      "explanation": "A standard cello has four strings.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-006",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "closest-answer",
+      "prompt": "How many pedals does a standard concert grand piano have?",
+      "numericAnswer": 3,
+      "unit": "pedals",
+      "explanation": "A concert grand piano usually has three pedals.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-007",
+      "gameType": "quiz-night",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "closest-answer",
+      "prompt": "How many litres are in a standard bottle of wine?",
+      "numericAnswer": 0.75,
+      "unit": "litres",
+      "explanation": "A standard wine bottle holds 750 millilitres, which is 0.75 litres.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-008",
+      "gameType": "quiz-night",
+      "category": "Maths",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many centimetres are in a metre?",
+      "numericAnswer": 100,
+      "unit": "cm",
+      "explanation": "There are 100 centimetres in a metre.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-009",
+      "gameType": "quiz-night",
+      "category": "Maths",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many grams are in a kilogram?",
+      "numericAnswer": 1000,
+      "unit": "grams",
+      "explanation": "There are 1,000 grams in a kilogram.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-010",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "closest-answer",
+      "prompt": "How many players are on a rugby league team on the pitch?",
+      "numericAnswer": 13,
+      "unit": "players",
+      "explanation": "A rugby league team has 13 players on the pitch.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-011",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many pockets are on a standard pool table?",
+      "numericAnswer": 6,
+      "unit": "pockets",
+      "explanation": "A standard pool table has six pockets: one at each corner and one in the middle of each long side.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-012",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many pins are set up in ten-pin bowling?",
+      "numericAnswer": 10,
+      "unit": "pins",
+      "explanation": "Ten-pin bowling uses ten pins.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-013",
+      "gameType": "quiz-night",
+      "category": "Maths",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many seconds are in an hour?",
+      "numericAnswer": 3600,
+      "unit": "seconds",
+      "explanation": "There are 60 minutes of 60 seconds, which makes 3,600 seconds in an hour.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-014",
+      "gameType": "quiz-night",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many days are in a standard year that is not a leap year?",
+      "numericAnswer": 365,
+      "unit": "days",
+      "explanation": "A common year has 365 days.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-015",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "closest-answer",
+      "prompt": "How many bones are in a human hand, including the wrist?",
+      "numericAnswer": 27,
+      "unit": "bones",
+      "explanation": "A human hand has 27 bones: 8 carpals, 5 metacarpals and 14 phalanges.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-016",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "closest-answer",
+      "prompt": "How many teeth does an adult usually have if the wisdom teeth are not counted?",
+      "numericAnswer": 28,
+      "unit": "teeth",
+      "explanation": "Adults have 28 teeth before the four wisdom teeth come through.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-017",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many chambers are in the human heart?",
+      "numericAnswer": 4,
+      "unit": "chambers",
+      "explanation": "The human heart has four chambers: two atria and two ventricles.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-018",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many pairs of ribs does a typical human have?",
+      "numericAnswer": 12,
+      "unit": "pairs",
+      "explanation": "Most people have 12 pairs of ribs.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-019",
+      "gameType": "quiz-night",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "closest-answer",
+      "prompt": "How many pairs of chromosomes do humans have?",
+      "numericAnswer": 23,
+      "unit": "pairs",
+      "explanation": "Human cells usually contain 23 pairs of chromosomes.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-020",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "closest-answer",
+      "prompt": "How many stripes are on the flag of the United States?",
+      "numericAnswer": 13,
+      "unit": "stripes",
+      "explanation": "The flag has 13 stripes, one for each of the original colonies.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-021",
+      "gameType": "quiz-night",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many arms does an octopus have?",
+      "numericAnswer": 8,
+      "unit": "arms",
+      "explanation": "An octopus has eight arms.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-022",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How tall is the Eiffel Tower in metres, including its antennas?",
+      "numericAnswer": 330,
+      "unit": "metres",
+      "explanation": "The Eiffel Tower is about 330 metres tall including its antennas.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-023",
+      "gameType": "quiz-night",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How tall is the Elizabeth Tower, which holds Big Ben, in metres?",
+      "numericAnswer": 96,
+      "unit": "metres",
+      "explanation": "The Elizabeth Tower is about 96 metres tall.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-024",
+      "gameType": "quiz-night",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How tall is the London Eye in metres?",
+      "numericAnswer": 135,
+      "unit": "metres",
+      "explanation": "The London Eye is 135 metres tall.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-025",
+      "gameType": "quiz-night",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "closest-answer",
+      "prompt": "What is the length of the River Nile in kilometres?",
+      "numericAnswer": 6650,
+      "unit": "km",
+      "explanation": "The River Nile is about 6,650 km long.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-026",
+      "gameType": "quiz-night",
+      "category": "United Kingdom",
+      "difficulty": "medium",
+      "format": "closest-answer",
+      "prompt": "What is the length of the River Severn in kilometres?",
+      "numericAnswer": 354,
+      "unit": "km",
+      "explanation": "The River Severn is about 354 km long.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-027",
+      "gameType": "quiz-night",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How high is Ben Nevis in metres?",
+      "numericAnswer": 1345,
+      "unit": "metres",
+      "explanation": "Ben Nevis is 1,345 metres above sea level.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-028",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many players are on a basketball team on court?",
+      "numericAnswer": 5,
+      "unit": "players",
+      "explanation": "A basketball team has five players on court.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-029",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many players are in a baseball team on the field?",
+      "numericAnswer": 9,
+      "unit": "players",
+      "explanation": "A baseball team fields nine players: a pitcher, a catcher, four infielders and three outfielders.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-030",
+      "gameType": "quiz-night",
+      "category": "Games",
+      "difficulty": "medium",
+      "format": "closest-answer",
+      "prompt": "How many numbers are on a European roulette wheel?",
+      "numericAnswer": 37,
+      "unit": "numbers",
+      "explanation": "A European roulette wheel has numbers 0 to 36, which is 37 numbers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-031",
+      "gameType": "quiz-night",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many letters are in the Greek alphabet?",
+      "numericAnswer": 24,
+      "unit": "letters",
+      "explanation": "The Greek alphabet has 24 letters, from alpha to omega.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-032",
+      "gameType": "quiz-night",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "closest-answer",
+      "prompt": "How many strings does a concert pedal harp have?",
+      "numericAnswer": 47,
+      "unit": "strings",
+      "explanation": "A concert pedal harp usually has 47 strings.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-033",
+      "gameType": "quiz-night",
+      "category": "Games",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many squares are on a standard Snakes and Ladders board?",
+      "numericAnswer": 100,
+      "unit": "squares",
+      "explanation": "A standard Snakes and Ladders board is numbered from 1 to 100.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-034",
+      "gameType": "quiz-night",
+      "category": "Games",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many spaces are on a standard Monopoly board?",
+      "numericAnswer": 40,
+      "unit": "spaces",
+      "explanation": "A Monopoly board has 40 spaces around the edge.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-035",
+      "gameType": "quiz-night",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many points is a bullseye worth in darts?",
+      "numericAnswer": 50,
+      "unit": "points",
+      "explanation": "The bullseye on a standard dartboard is worth 50 points.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-036",
+      "gameType": "quiz-night",
+      "category": "Maths",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many degrees are in a right angle?",
+      "numericAnswer": 90,
+      "unit": "degrees",
+      "explanation": "A right angle is 90 degrees.",
+      "familyFriendly": true
+    },
+    {
+      "id": "q3-cl-037",
+      "gameType": "quiz-night",
+      "category": "Maths",
+      "difficulty": "easy",
+      "format": "closest-answer",
+      "prompt": "How many sides does a hexagon have?",
+      "numericAnswer": 6,
+      "unit": "sides",
+      "explanation": "A hexagon is a six-sided shape.",
+      "familyFriendly": true
+    }
+  ]
+}

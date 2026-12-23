@@ -1,0 +1,370 @@
+import { useEffect, useState } from 'react';
+import { Link, useNavigate } from 'react-router-dom';
+import type { GameLibraryEntry, GameLibraryResponse } from '../../shared/protocol';
+import {
+  DEFAULT_TEAM_NAMES,
+  FORMAT_INFO,
+  TEAM_COLORS,
+  TEAM_ICONS,
+  type GameplayFormat,
+} from '../../shared/types';
+import { createSession, fetchGames } from '../lib/api';
+import { useControllerSocket } from '../lib/socket';
+import { saveCreds, type ControllerCreds } from '../lib/storage';
+import { Aurora, Button, Card, LoadingScreen, TeamDot, cn } from '../components/ui';
+import { QrCode, displayUrl, joinUrl, prettyAddress } from '../components/QrCode';
+import { TvCastCard } from '../components/TvCast';
+import { ShareLinks } from '../components/ShareLinks';
+import { GameLibrary } from '../host/Library';
+
+const STEPS = ['Format', 'Teams', 'Players', 'Connect TV', 'Select Game'];
+const FORMATS: GameplayFormat[] = ['teams', 'individual', 'coop', 'quick', 'mixed'];
+
+export function SetupPage() {
+  const navigate = useNavigate();
+  const [step, setStep] = useState(0);
+  const [format, setFormat] = useState<GameplayFormat>('teams');
+  const [name, setName] = useState('');
+  const [creds, setCreds] = useState<ControllerCreds | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [newTeam, setNewTeam] = useState('');
+  const [playerDraft, setPlayerDraft] = useState<Record<string, string>>({});
+  const [games, setGames] = useState<GameLibraryEntry[]>([]);
+  const [categories, setCategories] = useState<Record<string, string[]>>({});
+  const sock = useControllerSocket(creds);
+  const { state, status, error: sockError } = sock;
+
+  useEffect(() => {
+    fetchGames()
+      .then((res: GameLibraryResponse) => {
+        setGames(res.games);
+        setCategories(res.categories ?? {});
+      })
+      .catch(() => undefined);
+  }, []);
+
+  const begin = async () => {
+    setError(null);
+    setBusy(true);
+    try {
+      const res = await createSession(format, name.trim() || undefined);
+      const next: ControllerCreds = { sessionId: res.sessionId, controllerKey: res.controllerKey, code: res.code };
+      saveCreds(next);
+      setCreds(next);
+      setStep(1);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Could not create the session.');
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const act = async (action: Parameters<typeof sock.send>[0]) => {
+    const res = await sock.send(action);
+    if (!res.ok && res.error) setError(res.error);
+    else setError(null);
+    return res;
+  };
+
+  if (creds && status === 'error') {
+    return (
+      <main className="relative mx-auto flex min-h-dvh w-full max-w-lg flex-col justify-center gap-4 px-5">
+        <Aurora />
+        <Card className="text-center">
+          <div className="text-4xl" aria-hidden="true">
+            ⚠️
+          </div>
+          <h1 className="mt-2 text-xl font-extrabold">We lost the new session</h1>
+          <p className="mt-1 text-sm text-white/65">{sockError}</p>
+          <Button className="mt-4" onClick={() => setStep(0)}>
+            Start again
+          </Button>
+        </Card>
+      </main>
+    );
+  }
+
+  const teams = state ? [...state.session.teams].sort((a, b) => a.order - b.order) : [];
+  const totalPlayers = state?.session.players.length ?? 0;
+
+  return (
+    <main className="relative mx-auto flex min-h-dvh w-full max-w-xl flex-col px-5 pt-5 pb-10">
+      <Aurora />
+      <header className="mb-4 flex items-center justify-between">
+        <Link to="/" className="btn btn-ghost btn-sm">
+          ← Home
+        </Link>
+        <span className="text-xs font-extrabold tracking-[0.24em] text-white/50 uppercase">
+          Step {step + 1} of {STEPS.length} · {STEPS[step]}
+        </span>
+        <span className="w-12" />
+      </header>
+      <div className="mb-5 flex gap-1.5" aria-hidden="true">
+        {STEPS.map((s, i) => (
+          <span key={s} className={cn('h-1.5 flex-1 rounded-full', i <= step ? 'bg-gradient-to-r from-pink-500 to-cyan-400' : 'bg-white/10')} />
+        ))}
+      </div>
+
+      {error && (
+        <div role="alert" className="mb-4 rounded-2xl border border-red-400/35 bg-red-500/15 px-4 py-3 text-sm font-semibold text-red-100">
+          {error}
+        </div>
+      )}
+
+      {/* STEP 0: FORMAT */}
+      {step === 0 && (
+        <div className="anim-rise space-y-4">
+          <div>
+            <h1 className="text-3xl font-black">What kind of night is it?</h1>
+            <p className="mt-1 text-white/60">You can switch format, games and teams at any time. Nothing is locked in.</p>
+          </div>
+          <div className="grid gap-2">
+            {FORMATS.map((f) => (
+              <button
+                key={f}
+                type="button"
+                onClick={() => setFormat(f)}
+                aria-pressed={format === f}
+                className={cn(
+                  'flex items-center gap-3 rounded-2xl border-2 p-3.5 text-left transition-all',
+                  format === f ? 'border-pink-400/70 bg-pink-500/10' : 'border-white/10 bg-white/4 hover:bg-white/8',
+                )}
+              >
+                <span className="text-3xl" aria-hidden="true">
+                  {FORMAT_INFO[f].icon}
+                </span>
+                <span className="min-w-0 flex-1">
+                  <span className="block font-extrabold">{FORMAT_INFO[f].label}</span>
+                  <span className="block text-sm text-white/55">{FORMAT_INFO[f].description}</span>
+                </span>
+                <span className={cn('flex h-6 w-6 items-center justify-center rounded-full border-2 text-xs font-black', format === f ? 'border-pink-400 bg-pink-500 text-white' : 'border-white/25')}>
+                  {format === f ? '✓' : ''}
+                </span>
+              </button>
+            ))}
+          </div>
+          <label className="block">
+            <span className="mb-1 block text-xs font-bold tracking-wide text-white/60 uppercase">Session name (optional)</span>
+            <input className="input" placeholder="e.g. Saturday Night at ours" value={name} onChange={(e) => setName(e.target.value)} maxLength={40} />
+          </label>
+          <Button size="xl" onClick={begin} disabled={busy}>
+            {busy ? 'Creating your session…' : 'Create Session →'}
+          </Button>
+          <p className="text-center text-xs text-white/45">No account, no email, no download. Your session lives on the Game Night server and this phone holds a private host key.</p>
+        </div>
+      )}
+
+      {/* STEPS 1+ need the controller socket */}
+      {step >= 1 && !state && <LoadingScreen label="Opening your session…" />}
+
+      {step === 1 && state && (
+        <div className="anim-rise space-y-4">
+          <div>
+            <h1 className="text-3xl font-black">Create your teams</h1>
+            <p className="mt-1 text-white/60">Add as many as you like. Four is a classic quiz night. You can rename, recolour and reorder them later.</p>
+          </div>
+          <form
+            className="flex gap-2"
+            onSubmit={(e) => {
+              e.preventDefault();
+              const clean = newTeam.trim();
+              if (!clean) return;
+              void act({ type: 'add_team', name: clean, color: TEAM_COLORS[teams.length % TEAM_COLORS.length], icon: TEAM_ICONS[teams.length % TEAM_ICONS.length] }).then((r) => {
+                if (r.ok) setNewTeam('');
+              });
+            }}
+          >
+            <input className="input" placeholder="New team name" value={newTeam} onChange={(e) => setNewTeam(e.target.value)} maxLength={28} aria-label="New team name" />
+            <Button type="submit" disabled={!newTeam.trim()}>
+              + Add
+            </Button>
+          </form>
+
+          {teams.length === 0 && (
+            <Card className="space-y-2 text-center">
+              <p className="text-sm text-white/65">Want a fast start? Add four ready-named teams and edit them later.</p>
+              <Button
+                variant="secondary"
+                onClick={async () => {
+                  for (let i = 0; i < 4; i++) {
+                    await act({ type: 'add_team', name: DEFAULT_TEAM_NAMES[i], color: TEAM_COLORS[i], icon: TEAM_ICONS[i] });
+                  }
+                }}
+              >
+                ✨ Add 4 sample teams
+              </Button>
+            </Card>
+          )}
+
+          <div className="space-y-2">
+            {teams.map((t) => (
+              <div key={t.id} className="glass anim-pop flex items-center gap-3 rounded-2xl p-3">
+                <TeamDot color={t.color} icon={t.icon} size="lg" />
+                <span className="min-w-0 flex-1 truncate text-lg font-extrabold">{t.name}</span>
+                <button type="button" aria-label={`Remove ${t.name}`} onClick={() => void act({ type: 'delete_team', teamId: t.id })} className="h-10 w-10 rounded-xl bg-red-500/15 font-black text-red-200">
+                  ✕
+                </button>
+              </div>
+            ))}
+          </div>
+
+          <Button size="xl" onClick={() => setStep(2)}>
+            {teams.length === 0 ? 'Next: Players (add teams later) →' : 'Next: Players →'}
+          </Button>
+        </div>
+      )}
+
+      {step === 2 && state && (
+        <div className="anim-rise space-y-4">
+          <div>
+            <h1 className="text-3xl font-black">Add players</h1>
+            <p className="mt-1 text-white/60">Players are optional for team-only games. They are needed for Telephone Charades, the guessing-player picker and joined player phones.</p>
+          </div>
+          {teams.length === 0 && (
+            <Card className="text-sm text-white/65">
+              No teams yet. You can add players and teams from the host panel — or go back and create teams now.
+            </Card>
+          )}
+          {teams.map((t) => (
+            <Card key={t.id} className="space-y-2">
+              <div className="flex items-center gap-2">
+                <TeamDot color={t.color} icon={t.icon} size="sm" />
+                <span className="font-extrabold">{t.name}</span>
+                <span className="ml-auto text-xs font-bold text-white/45">{t.playerIds.length} player{t.playerIds.length === 1 ? '' : 's'}</span>
+              </div>
+              <div className="flex flex-wrap gap-1.5">
+                {t.playerIds.map((pid) => {
+                  const p = state.session.players.find((x) => x.id === pid);
+                  if (!p) return null;
+                  return (
+                    <span key={pid} className="flex items-center gap-1 rounded-full border border-white/15 bg-white/8 py-1 pr-1 pl-3 text-sm font-bold">
+                      {p.name}
+                      <button type="button" aria-label={`Remove ${p.name}`} onClick={() => void act({ type: 'remove_player', playerId: pid })} className="flex h-6 w-6 items-center justify-center rounded-full bg-white/10 text-xs">
+                        ×
+                      </button>
+                    </span>
+                  );
+                })}
+              </div>
+              <form
+                className="flex gap-2"
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  const clean = (playerDraft[t.id] ?? '').trim();
+                  if (!clean) return;
+                  void act({ type: 'add_player', name: clean, teamId: t.id }).then((r) => {
+                    if (r.ok) setPlayerDraft((d) => ({ ...d, [t.id]: '' }));
+                  });
+                }}
+              >
+                <input
+                  className="input"
+                  placeholder={`Add player to ${t.name}`}
+                  value={playerDraft[t.id] ?? ''}
+                  onChange={(e) => setPlayerDraft((d) => ({ ...d, [t.id]: e.target.value }))}
+                  maxLength={24}
+                  aria-label={`New player for ${t.name}`}
+                />
+                <Button type="submit" variant="secondary" disabled={!(playerDraft[t.id] ?? '').trim()}>
+                  + Add
+                </Button>
+              </form>
+            </Card>
+          ))}
+
+          <div className="grid grid-cols-2 gap-2">
+            <Button variant="secondary" size="lg" onClick={() => setStep(1)}>
+              ← Teams
+            </Button>
+            <Button size="lg" onClick={() => setStep(3)}>
+              {totalPlayers === 0 ? 'Skip for now →' : 'Next: Connect TV →'}
+            </Button>
+          </div>
+        </div>
+      )}
+
+      {step === 3 && state && (
+        <div className="anim-rise space-y-4">
+          <div>
+            <h1 className="text-3xl font-black">Connect your TV</h1>
+            <p className="mt-1 text-white/60">Open Game Night in the browser on your smart TV, streaming stick, console or laptop, then enter these codes. Totally optional — Game Night works on the phone alone.</p>
+          </div>
+          <Card className="relative overflow-hidden text-center">
+            <div className="pointer-events-none absolute -top-20 -right-10 h-48 w-48 rounded-full bg-cyan-400/25 blur-3xl" aria-hidden="true" />
+            <div className="text-xs font-extrabold tracking-[0.24em] text-white/55 uppercase">Session code</div>
+            <div className="mt-1 font-mono text-6xl font-black tracking-[0.16em]">{state.session.code}</div>
+            <div className="mt-2 text-sm text-white/65">
+              Pair code <span className="font-mono text-2xl font-extrabold tracking-[0.2em] text-pink-300">{state.session.pairCode}</span>
+            </div>
+            <div className="mt-4 flex flex-col items-center gap-3 sm:flex-row">
+              <QrCode text={displayUrl(state.session.code, state.session.pairCode)} size={150} className="mx-auto shrink-0" />
+              <div className="min-w-0 flex-1 space-y-2 text-left">
+                <p className="text-sm text-white/70">Or type this address into the TV browser:</p>
+                <div className="rounded-xl border border-white/10 bg-black/40 p-2.5 font-mono text-xs break-all text-cyan-200">{displayUrl(state.session.code, state.session.pairCode)}</div>
+                <div
+                  className={cn(
+                    'inline-flex items-center gap-2 rounded-full border px-3 py-1.5 text-sm font-extrabold',
+                    state.presence.displays > 0 ? 'border-emerald-400/40 bg-emerald-500/15 text-emerald-200' : 'border-amber-300/35 bg-amber-400/10 text-amber-100',
+                  )}
+                  role="status"
+                >
+                  <span className={cn('h-2 w-2 rounded-full', state.presence.displays > 0 ? 'bg-emerald-400' : 'bg-amber-300 anim-pulse-soft')} />
+                  {state.presence.displays > 0 ? 'TV connected' : 'Waiting for the TV…'}
+                </div>
+              </div>
+            </div>
+          </Card>
+          <TvCastCard code={state.session.code} pairCode={state.session.pairCode} tvConnected={state.presence.displays > 0} />
+          <Card>
+            <div className="flex flex-col items-center gap-3 text-center sm:flex-row sm:text-left">
+              <QrCode text={joinUrl(state.session.code)} size={104} alt="QR code for players to join this session" className="shrink-0" />
+              <div className="min-w-0">
+                <div className="text-xs font-extrabold tracking-[0.2em] text-pink-200 uppercase">📱 Players join on their phone</div>
+                <div className="mt-1 text-sm font-bold text-white/80">The TV shows this QR code, or players type the short link:</div>
+                <div className="mt-1 rounded-xl border border-white/10 bg-black/40 p-2 font-mono text-xs break-all text-cyan-200">{prettyAddress(joinUrl(state.session.code))}</div>
+                <div className="mt-1 text-xs text-white/55">Session code <b className="font-mono text-white">{state.session.code}</b></div>
+                <ShareLinks code={state.session.code} className="mt-2" />
+              </div>
+            </div>
+          </Card>
+          <Button size="xl" variant={state.presence.displays > 0 ? 'success' : 'primary'} onClick={() => setStep(4)}>
+            {state.presence.displays > 0 ? 'TV connected — Continue →' : 'Continue without a TV →'}
+          </Button>
+        </div>
+      )}
+
+      {step === 4 && state && (
+        <div className="anim-rise space-y-3">
+          <div>
+            <h1 className="text-3xl font-black">Pick your first game</h1>
+            <p className="mt-1 text-white/60">Everything is ready. Choose a game below, or open the host panel to fine-tune teams, scores and settings first.</p>
+          </div>
+          <Button
+            size="xl"
+            variant="secondary"
+            onClick={() => navigate('/host')}
+          >
+            Go to Host Panel (lobby, teams, settings) →
+          </Button>
+          <GameLibrary
+            games={games}
+            categories={categories}
+            teams={teams}
+            players={state.session.players}
+            settings={state.session.settings}
+            onStart={async (gameId, config) => {
+              const res = await sock.send({ type: 'start_game', gameId, config });
+              if (!res.ok) {
+                setError(res.error ?? 'Could not start that game.');
+                return false;
+              }
+              navigate('/host');
+              return true;
+            }}
+          />
+        </div>
+      )}
+    </main>
+  );
+}
