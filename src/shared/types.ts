@@ -10,6 +10,7 @@ export type PlayMode = 'controller' | 'all-playing';
 export type PhysicalPref = 'all' | 'low' | 'medium';
 
 export const TEAM_COLORS = [
+  // The original eight colours stay first so existing defaults do not change.
   '#EC4899',
   '#06B6D4',
   '#A3E635',
@@ -18,10 +19,84 @@ export const TEAM_COLORS = [
   '#FB7185',
   '#2DD4BF',
   '#60A5FA',
+  '#EF4444',
+  '#F97316',
+  '#FACC15',
+  '#22C55E',
+  '#14B8A6',
+  '#3B82F6',
+  '#6366F1',
+  '#D946EF',
+  '#FB923C',
+  '#FDE047',
+  '#84CC16',
+  '#10B981',
+  '#0EA5E9',
+  '#A855F7',
+  '#F43F5E',
+  '#DB2777',
+  '#FCA5A5',
+  '#FDBA74',
+  '#FDE68A',
+  '#BEF264',
+  '#86EFAC',
+  '#5EEAD4',
+  '#7DD3FC',
+  '#93C5FD',
+  '#C4B5FD',
+  '#F0ABFC',
+  '#F9A8D4',
+  '#A7F3D0',
+  '#99F6E4',
+  '#FED7AA',
+  '#CBD5E1',
+  '#D6D3D1',
 ];
 
 // Distinct icons give colour-blind players a second way to tell teams apart.
-export const TEAM_ICONS = ['★', '◆', '▲', '●', '■', '♥', '♣', '✦', '☀', '☾'];
+// The original ten stay first so existing defaults do not change.
+export const TEAM_ICONS = [
+  '★',
+  '◆',
+  '▲',
+  '●',
+  '■',
+  '♥',
+  '♣',
+  '✦',
+  '☀',
+  '☾',
+  '☆',
+  '◇',
+  '△',
+  '○',
+  '□',
+  '▼',
+  '◈',
+  '♠',
+  '♡',
+  '⚡',
+  '☁',
+  '☂',
+  '❄',
+  '☘',
+  '✿',
+  '✈',
+  '⚓',
+  '⚑',
+  '⚙',
+  '☯',
+  '♛',
+  '♫',
+  '✂',
+  '✉',
+  '∞',
+  '✔',
+  '⬢',
+  '✚',
+  '☺',
+  '⚽',
+];
 
 export const DEFAULT_TEAM_NAMES = [
   'Team Legends',
@@ -339,7 +414,7 @@ export interface BlanketyControllerView extends BlanketyView {
 export interface FiveSecondView {
   kind: 'five-second';
   title: string;
-  stage: 'ready' | 'playing' | 'result';
+  stage: 'ready' | 'reading' | 'playing' | 'result';
   teamId?: string;
   teamName?: string;
   prompt?: string | null;

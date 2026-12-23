@@ -27,10 +27,19 @@ export function FiveSecondControls({ state, game, view, meta, run }: { state: Co
         <Card className="space-y-3 text-center">
           <div className="text-xs font-extrabold tracking-[0.2em] text-white/55 uppercase">Category (not shown on TV yet)</div>
           <div className="text-2xl font-black">{view.prompt}</div>
-          <p className="text-sm text-white/60">Name three answers before the 5 seconds run out. No repeats, no passing.</p>
+          <p className="text-sm text-white/60">
+            Tap start to show it on the TV. You get 2 seconds to read it out (3 seconds with kids), then the 5-second timer starts.
+          </p>
           <Button size="big" onClick={() => void run({ type: 'begin' })}>
-            <Icon name="play" className="h-5 w-5" /> Start 5 Seconds
+            <Icon name="play" className="h-5 w-5" /> Show Category
           </Button>
+        </Card>
+      )}
+      {view.stage === 'reading' && (
+        <Card className="space-y-3 text-center">
+          <div className="text-xs font-extrabold tracking-[0.2em] text-white/55 uppercase">Read it out loud</div>
+          <div className="text-2xl font-black">{view.prompt}</div>
+          <div className="anim-pulse-soft inline-flex items-center justify-center gap-1.5 text-lg font-black text-amber-200"><Icon name="timer" className="h-5 w-5" /> 5 seconds starts automatically…</div>
         </Card>
       )}
       {view.stage === 'playing' && (

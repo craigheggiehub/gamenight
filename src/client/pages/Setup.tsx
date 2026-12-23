@@ -2,26 +2,34 @@ import { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import type { GameLibraryEntry, GameLibraryResponse } from '../../shared/protocol';
 import {
+  CHILD_AGE_GROUPS,
+  CHILD_AGE_GROUP_INFO,
   DEFAULT_TEAM_NAMES,
   FORMAT_INFO,
   PLAY_MODE_INFO,
   TEAM_COLORS,
   TEAM_ICONS,
+  isChildAgeGroup,
+  type ChildAgeGroup,
   type GameplayFormat,
   type PlayMode,
+  type Player,
+  type PlayerKind,
 } from '../../shared/types';
 import { createSession, fetchGames, fetchServerHealth } from '../lib/api';
 import { useControllerSocket } from '../lib/socket';
 import { saveCreds, type ControllerCreds } from '../lib/storage';
-import { Aurora, Button, Card, LoadingScreen, TeamDot, cn } from '../components/ui';
+import { Aurora, Button, Card, LoadingScreen, Modal, Segmented, TeamDot, cn } from '../components/ui';
 import { QrCode, displayUrl, joinUrl, prettyAddress } from '../components/QrCode';
 import { TvCastCard } from '../components/TvCast';
 import { ShareLinks } from '../components/ShareLinks';
 import { GameLibrary } from '../host/Library';
 import { FormatIcon, Icon } from '../components/Icon';
+import { TeamColourPicker, TeamIconPicker } from '../components/TeamCustomization';
 
 const STEPS = ['Format', 'Teams', 'Players', 'Connect TV', 'Select Game'];
 const FORMATS: GameplayFormat[] = ['teams', 'individual', 'coop', 'quick', 'mixed'];
+const EMPTY_PLAYER_DRAFT: { name: string; kind: PlayerKind; ageGroup: ChildAgeGroup } = { name: '', kind: 'adult', ageGroup: '8-10' };
 
 export function SetupPage() {
   const navigate = useNavigate();
@@ -33,7 +41,15 @@ export function SetupPage() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [newTeam, setNewTeam] = useState('');
-  const [playerDraft, setPlayerDraft] = useState<Record<string, string>>({});
+  const [playerDraft, setPlayerDraft] = useState<Record<string, { name: string; kind: PlayerKind; ageGroup: ChildAgeGroup }>>({});
+  const [editingTeam, setEditingTeam] = useState<{ id: string; name: string; color: string; icon: string } | null>(null);
+  const [editingPlayer, setEditingPlayer] = useState<{
+    playerId: string;
+    name: string;
+    kind: PlayerKind;
+    ageGroup: ChildAgeGroup;
+    teamId: string;
+  } | null>(null);
   const [games, setGames] = useState<GameLibraryEntry[]>([]);
   const [categories, setCategories] = useState<Record<string, string[]>>({});
   const [recoveryCopied, setRecoveryCopied] = useState(false);
@@ -97,6 +113,65 @@ export function SetupPage() {
   const teams = state ? [...state.session.teams].sort((a, b) => a.order - b.order) : [];
   const totalPlayers = state?.session.players.length ?? 0;
   const recoveryCode = state?.session.recovery?.code ?? null;
+
+  const childBand = CHILD_AGE_GROUPS.find((g) => state?.session.players.some((p) => p.kind === 'child' && p.ageGroup === g)) ?? null;
+  const draftFor = (teamId: string) => playerDraft[teamId] ?? EMPTY_PLAYER_DRAFT;
+  const updateDraft = (teamId: string, patch: Partial<{ name: string; kind: PlayerKind; ageGroup: ChildAgeGroup }>) => {
+    setPlayerDraft((d) => ({ ...d, [teamId]: { ...(d[teamId] ?? EMPTY_PLAYER_DRAFT), ...patch } }));
+  };
+
+  const addPlayer = async (teamId: string) => {
+    const draft = draftFor(teamId);
+    const clean = draft.name.trim();
+    if (!clean) return;
+    const res = await act({
+      type: 'add_player',
+      name: clean,
+      teamId,
+      kind: draft.kind,
+      ageGroup: draft.kind === 'child' ? draft.ageGroup : null,
+    });
+    if (res.ok) updateDraft(teamId, { name: '' });
+  };
+
+  const openPlayerEditor = (p: Player) => {
+    setEditingPlayer({
+      playerId: p.id,
+      name: p.name,
+      kind: p.kind === 'child' ? 'child' : 'adult',
+      ageGroup: isChildAgeGroup(p.ageGroup) ? p.ageGroup : '8-10',
+      teamId: p.teamId ?? '',
+    });
+  };
+
+  const savePlayer = async () => {
+    if (!editingPlayer) return;
+    const clean = editingPlayer.name.trim();
+    if (!clean) return;
+    const res = await act({
+      type: 'update_player',
+      playerId: editingPlayer.playerId,
+      name: clean,
+      teamId: editingPlayer.teamId || null,
+      kind: editingPlayer.kind,
+      ageGroup: editingPlayer.kind === 'child' ? editingPlayer.ageGroup : null,
+    });
+    if (res.ok) setEditingPlayer(null);
+  };
+
+  const saveTeam = async () => {
+    if (!editingTeam) return;
+    const clean = editingTeam.name.trim();
+    if (!clean) return;
+    const res = await act({
+      type: 'update_team',
+      teamId: editingTeam.id,
+      name: clean,
+      color: editingTeam.color,
+      icon: editingTeam.icon,
+    });
+    if (res.ok) setEditingTeam(null);
+  };
 
   const copyRecovery = async () => {
     if (!recoveryCode) return;
@@ -245,7 +320,7 @@ export function SetupPage() {
           <div>
             <span className="eyebrow"><Icon name="users" className="h-3.5 w-3.5" /> Build the line-up</span>
             <h1 className="heading-xl mt-2">Create your teams</h1>
-            <p className="mt-2 text-sm leading-relaxed text-white/60">Add as many as you like. Four is a classic quiz night. You can rename, recolour and reorder them later.</p>
+            <p className="mt-2 text-sm leading-relaxed text-white/60">Add as many as you like. Four is a classic quiz night. Tap a team to change its name, colour or icon; use the arrows to reorder.</p>
           </div>
           <form
             className="flex gap-2"
@@ -281,11 +356,38 @@ export function SetupPage() {
           )}
 
           <div className="space-y-2">
-            {teams.map((t) => (
-              <div key={t.id} className="glass anim-pop flex items-center gap-3 rounded-2xl p-3">
+            {teams.map((t, index) => (
+              <div key={t.id} className="glass anim-pop flex items-center gap-2 rounded-2xl p-3">
                 <TeamDot color={t.color} icon={t.icon} size="lg" />
-                <span className="min-w-0 flex-1 truncate text-lg font-extrabold">{t.name}</span>
-                <button type="button" aria-label={`Remove ${t.name}`} onClick={() => void act({ type: 'delete_team', teamId: t.id })} className="flex h-10 w-10 items-center justify-center rounded-xl bg-red-500/15 font-black text-red-200">
+                <button
+                  type="button"
+                  onClick={() => setEditingTeam({ id: t.id, name: t.name, color: t.color, icon: t.icon })}
+                  aria-label={`Edit ${t.name}`}
+                  title="Tap to edit team"
+                  className="flex min-w-0 flex-1 items-center gap-1.5 text-left hover:text-amber-200"
+                >
+                  <span className="truncate text-lg font-extrabold">{t.name}</span>
+                  <Icon name="pencil" className="h-3.5 w-3.5 shrink-0 text-white/35" />
+                </button>
+                <button
+                  type="button"
+                  aria-label={`Move ${t.name} up`}
+                  disabled={index === 0}
+                  onClick={() => void act({ type: 'move_team', teamId: t.id, direction: 'up' })}
+                  className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white/10 text-white/80 disabled:opacity-25"
+                >
+                  <Icon name="arrowUp" className="h-4 w-4" />
+                </button>
+                <button
+                  type="button"
+                  aria-label={`Move ${t.name} down`}
+                  disabled={index === teams.length - 1}
+                  onClick={() => void act({ type: 'move_team', teamId: t.id, direction: 'down' })}
+                  className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white/10 text-white/80 disabled:opacity-25"
+                >
+                  <Icon name="arrowDown" className="h-4 w-4" />
+                </button>
+                <button type="button" aria-label={`Remove ${t.name}`} onClick={() => void act({ type: 'delete_team', teamId: t.id })} className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-red-500/15 font-black text-red-200">
                   <Icon name="x" className="h-4 w-4" strokeWidth={2.4} />
                 </button>
               </div>
@@ -303,7 +405,7 @@ export function SetupPage() {
           <div>
             <span className="eyebrow"><Icon name="user" className="h-3.5 w-3.5" /> Meet the players</span>
             <h1 className="heading-xl mt-2">Add players</h1>
-            <p className="mt-2 text-sm leading-relaxed text-white/60">Players are optional for team-only games. They are needed for Telephone Charades, the guessing-player picker and joined player phones.</p>
+            <p className="mt-2 text-sm leading-relaxed text-white/60">Choose Adult or Child when you add each player. Tap a player to edit their name, team or type. Child players get age-tailored questions and prompts.</p>
           </div>
           {teams.length === 0 && (
             <Card className="text-sm text-white/65">
@@ -323,7 +425,20 @@ export function SetupPage() {
                   if (!p) return null;
                   return (
                     <span key={pid} className="flex items-center gap-1 rounded-full border border-white/15 bg-white/8 py-1 pr-1 pl-3 text-sm font-bold">
-                      {p.name}
+                      <button
+                        type="button"
+                        onClick={() => openPlayerEditor(p)}
+                        aria-label={`Edit ${p.name} (${p.kind === 'child' ? `child, ages ${p.ageGroup}` : 'adult'})`}
+                        title="Tap to edit player"
+                        className="max-w-[8rem] truncate text-left hover:text-amber-200"
+                      >
+                        {p.name}
+                      </button>
+                      {p.kind === 'child' ? (
+                        <span className="inline-flex items-center gap-0.5 rounded-full bg-amber-400/20 px-1.5 py-0.5 text-[0.62rem] font-black text-amber-100"><Icon name="child" className="h-3 w-3" /> {p.ageGroup}</span>
+                      ) : (
+                        <span className="text-[0.6rem] font-bold tracking-wide text-white/35 uppercase">Adult</span>
+                      )}
                       <button type="button" aria-label={`Remove ${p.name}`} onClick={() => void act({ type: 'remove_player', playerId: pid })} className="flex h-6 w-6 items-center justify-center rounded-full bg-white/10 text-xs">
                         ×
                       </button>
@@ -332,30 +447,54 @@ export function SetupPage() {
                 })}
               </div>
               <form
-                className="flex gap-2"
+                className="mt-2 space-y-2"
                 onSubmit={(e) => {
                   e.preventDefault();
-                  const clean = (playerDraft[t.id] ?? '').trim();
-                  if (!clean) return;
-                  void act({ type: 'add_player', name: clean, teamId: t.id }).then((r) => {
-                    if (r.ok) setPlayerDraft((d) => ({ ...d, [t.id]: '' }));
-                  });
+                  void addPlayer(t.id);
                 }}
               >
-                <input
-                  className="input"
-                  placeholder={`Add player to ${t.name}`}
-                  value={playerDraft[t.id] ?? ''}
-                  onChange={(e) => setPlayerDraft((d) => ({ ...d, [t.id]: e.target.value }))}
-                  maxLength={24}
-                  aria-label={`New player for ${t.name}`}
-                />
-                <Button type="submit" variant="secondary" disabled={!(playerDraft[t.id] ?? '').trim()}>
-                  + Add
-                </Button>
+                <div className="flex gap-2">
+                  <input
+                    className="input min-w-0 flex-1"
+                    placeholder={`Add player to ${t.name}`}
+                    value={draftFor(t.id).name}
+                    onChange={(e) => updateDraft(t.id, { name: e.target.value })}
+                    maxLength={24}
+                    aria-label={`New player for ${t.name}`}
+                  />
+                  <Button type="submit" variant="secondary" disabled={!draftFor(t.id).name.trim()}>
+                    + Add
+                  </Button>
+                </div>
+                <label className="flex flex-wrap items-center gap-2 text-xs font-bold text-white/50">
+                  New player is
+                  <select
+                    className="input w-auto py-1.5 text-sm font-bold"
+                    value={draftFor(t.id).kind === 'child' ? `child:${draftFor(t.id).ageGroup}` : 'adult'}
+                    onChange={(e) => {
+                      const value = e.target.value;
+                      if (value === 'adult') updateDraft(t.id, { kind: 'adult' });
+                      else updateDraft(t.id, { kind: 'child', ageGroup: value.split(':')[1] as ChildAgeGroup });
+                    }}
+                    aria-label={`New player type for ${t.name}`}
+                  >
+                    <option value="adult">Adult</option>
+                    {CHILD_AGE_GROUPS.map((g) => (
+                      <option key={g} value={`child:${g}`}>
+                        Child · {CHILD_AGE_GROUP_INFO[g].label}
+                      </option>
+                    ))}
+                  </select>
+                </label>
               </form>
             </Card>
           ))}
+
+          {childBand && (
+            <p className="rounded-2xl border border-amber-300/30 bg-amber-400/10 px-3 py-2 text-xs font-semibold text-amber-100">
+              <span className="inline-flex items-start gap-1.5"><Icon name="child" className="mt-0.5 h-4 w-4 shrink-0" /> <span>Child-tailored content is on: games will use questions and prompts for {CHILD_AGE_GROUP_INFO[childBand].label} (the youngest child in the session).</span></span>
+            </p>
+          )}
 
           <div className="grid grid-cols-2 gap-2">
             <Button variant="secondary" size="lg" onClick={() => setStep(1)}>
@@ -453,6 +592,139 @@ export function SetupPage() {
           />
         </div>
       )}
+
+      <Modal
+        open={!!editingTeam}
+        onClose={() => setEditingTeam(null)}
+        title="Edit team"
+        subtitle="Change the team name, colour or icon."
+        footer={
+          editingTeam ? (
+            <div className="flex gap-2">
+              <Button className="flex-1" onClick={() => void saveTeam()} disabled={!editingTeam.name.trim()}>
+                Save team
+              </Button>
+              <Button variant="ghost" onClick={() => setEditingTeam(null)}>
+                Cancel
+              </Button>
+            </div>
+          ) : undefined
+        }
+      >
+        {editingTeam && (
+          <div className="space-y-4">
+            <label className="block">
+              <span className="mb-1 block text-xs font-bold tracking-wide text-white/60 uppercase">Team name</span>
+              <input
+                className="input"
+                value={editingTeam.name}
+                onChange={(e) => setEditingTeam((t) => (t ? { ...t, name: e.target.value } : t))}
+                maxLength={28}
+                aria-label="Team name"
+              />
+            </label>
+            <TeamColourPicker
+              teamName={editingTeam.name || 'this team'}
+              color={editingTeam.color}
+              onChange={(color) => setEditingTeam((t) => (t ? { ...t, color } : t))}
+            />
+            <TeamIconPicker icon={editingTeam.icon} onChange={(icon) => setEditingTeam((t) => (t ? { ...t, icon } : t))} />
+          </div>
+        )}
+      </Modal>
+
+      <Modal
+        open={!!editingPlayer}
+        onClose={() => setEditingPlayer(null)}
+        title="Edit player"
+        subtitle="Adults are the default. Change to Child to tailor questions and prompts for their age group."
+        footer={
+          editingPlayer ? (
+            <div className="flex gap-2">
+              <Button className="flex-1" onClick={() => void savePlayer()} disabled={!editingPlayer.name.trim()}>
+                Save player
+              </Button>
+              <Button variant="ghost" onClick={() => setEditingPlayer(null)}>
+                Cancel
+              </Button>
+            </div>
+          ) : undefined
+        }
+      >
+        {editingPlayer && (
+          <div className="space-y-4">
+            <label className="block">
+              <span className="mb-1 block text-xs font-bold tracking-wide text-white/60 uppercase">Name</span>
+              <input
+                className="input"
+                value={editingPlayer.name}
+                onChange={(e) => setEditingPlayer((p) => (p ? { ...p, name: e.target.value } : p))}
+                maxLength={24}
+                aria-label="Player name"
+              />
+            </label>
+            <div>
+              <div className="mb-1.5 text-xs font-bold tracking-wide text-white/60 uppercase">Player type</div>
+              <Segmented
+                options={[
+                  { value: 'adult', label: 'Adult', icon: <Icon name="user" className="h-4 w-4" /> },
+                  { value: 'child', label: 'Child', icon: <Icon name="child" className="h-4 w-4" /> },
+                ]}
+                value={editingPlayer.kind}
+                onChange={(v) =>
+                  setEditingPlayer((p) =>
+                    p
+                      ? {
+                          ...p,
+                          kind: v as PlayerKind,
+                          ageGroup: v === 'child' && !isChildAgeGroup(p.ageGroup) ? '8-10' : p.ageGroup,
+                        }
+                      : p,
+                  )
+                }
+              />
+            </div>
+            {editingPlayer.kind === 'child' && (
+              <div className="anim-rise rounded-2xl border border-amber-300/25 bg-amber-400/8 p-3">
+                <div className="mb-1.5 text-xs font-bold tracking-wide text-amber-100/80 uppercase">Age group</div>
+                <div className="grid grid-cols-3 gap-2" role="group" aria-label="Child age group">
+                  {CHILD_AGE_GROUPS.map((g) => (
+                    <button
+                      key={g}
+                      type="button"
+                      aria-pressed={editingPlayer.ageGroup === g}
+                      onClick={() => setEditingPlayer((p) => (p ? { ...p, ageGroup: g } : p))}
+                      className={cn(
+                        'rounded-xl border-2 px-2 py-2 text-center',
+                        editingPlayer.ageGroup === g ? 'border-amber-300 bg-amber-400/20 text-white' : 'border-white/10 bg-black/20 text-white/70',
+                      )}
+                    >
+                      <span className="block text-sm font-black">{CHILD_AGE_GROUP_INFO[g].label}</span>
+                      <span className="block text-[0.65rem] font-bold text-white/50">{CHILD_AGE_GROUP_INFO[g].hint}</span>
+                    </button>
+                  ))}
+                </div>
+                <p className="mt-2 text-xs text-amber-100/70">Questions and prompts will match ages {CHILD_AGE_GROUP_INFO[editingPlayer.ageGroup].short}.</p>
+              </div>
+            )}
+            <label className="block">
+              <span className="mb-1 block text-xs font-bold tracking-wide text-white/60 uppercase">Team</span>
+              <select
+                className="input"
+                value={editingPlayer.teamId}
+                onChange={(e) => setEditingPlayer((p) => (p ? { ...p, teamId: e.target.value } : p))}
+                aria-label="Player team"
+              >
+                {teams.map((t) => (
+                  <option key={t.id} value={t.id}>
+                    {t.name}
+                  </option>
+                ))}
+              </select>
+            </label>
+          </div>
+        )}
+      </Modal>
     </main>
   );
 }

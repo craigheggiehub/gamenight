@@ -59,7 +59,7 @@ export function GamePlay({ state, offset, meta, act, gact, onToast }: GamePlayPr
         <span className="w-[4.8rem] shrink-0" aria-hidden="true" />
       </div>
 
-      {!completed && <HostTimer timer={game.timer} offset={offset} run={run} />}
+      {!completed && <HostTimer timer={game.timer} offset={offset} run={run} readOnly={game.phase === 'reading'} />}
 
       {completed ? (
         <GameCompletePanel state={state} game={game} meta={meta} act={act} onToast={onToast} />

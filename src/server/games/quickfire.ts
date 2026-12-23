@@ -1,11 +1,14 @@
 import type { ContentItem, GameMeta } from '../../shared/types';
 import type { GameModule, GameRuntime, ViewRuntime } from '../engine/types';
 import { GameError } from '../engine/types';
-import { defaultContentFilter, readInt } from './helpers';
+import { childAgeBand, defaultContentFilter, readInt } from './helpers';
 
 export function createFiveSecondModule(meta: GameMeta): GameModule {
   const contentType = 'five-second-challenge';
   const POINTS = 2;
+  const ANSWER_MS = 5000;
+  const ADULT_READ_MS = 2000;
+  const CHILD_READ_MS = 3000;
 
   const module: GameModule = {
     id: meta.id,
@@ -44,8 +47,8 @@ export function createFiveSecondModule(meta: GameMeta): GameModule {
       switch (action.type) {
         case 'begin': {
           if (inst.phase !== 'ready') throw new GameError('This turn has already started.');
-          inst.phase = 'playing';
-          rt.startTimer(5000, '5 seconds');
+          inst.phase = 'reading';
+          rt.startTimer(childAgeBand(rt.session) ? CHILD_READ_MS : ADULT_READ_MS, 'Reading time');
           return;
         }
         case 'judge': {
@@ -74,6 +77,11 @@ export function createFiveSecondModule(meta: GameMeta): GameModule {
     },
     onTimerExpired(rt) {
       const inst = rt.instance;
+      if (inst.phase === 'reading') {
+        inst.phase = 'playing';
+        rt.startTimer(ANSWER_MS, '5 seconds');
+        return;
+      }
       if (inst.phase === 'playing') {
         inst.phase = 'result';
       }
@@ -116,7 +124,8 @@ export function createFiveSecondModule(meta: GameMeta): GameModule {
     if (inst.phase === 'intro' || !item) {
       return { kind: 'five-second' as const, title: meta.name, stage: 'ready' as const, message: meta.tagline, instructions: meta.howToPlay };
     }
-    const stage = inst.phase === 'ready' ? 'ready' : inst.phase === 'playing' ? 'playing' : 'result';
+    const stage =
+      inst.phase === 'ready' ? 'ready' : inst.phase === 'reading' ? 'reading' : inst.phase === 'playing' ? 'playing' : 'result';
     const team = rt.session.teams.find((t) => t.id === inst.activeTeamId);
     const view: Record<string, any> = {
       kind: 'five-second' as const,
@@ -127,7 +136,18 @@ export function createFiveSecondModule(meta: GameMeta): GameModule {
       prompt: stage === 'ready' ? null : item.prompt,
       success: stage === 'result' ? s.success : null,
       points: stage === 'result' ? s.points : undefined,
-      message: stage === 'ready' ? `${team?.name ?? 'Team'}, get ready…` : stage === 'playing' ? 'Name three things!' : s.success ? 'Three answers!' : s.scored ? 'Missed it!' : "Time's up!",
+      message:
+        stage === 'ready'
+          ? `${team?.name ?? 'Team'}, get ready…`
+          : stage === 'reading'
+            ? 'Read the category!'
+            : stage === 'playing'
+              ? 'Name three things!'
+              : s.success
+                ? 'Three answers!'
+                : s.scored
+                  ? 'Missed it!'
+                  : "Time's up!",
       poolExhausted: !!s.poolExhausted,
     };
     if (forController) view.judged = !!s.scored;

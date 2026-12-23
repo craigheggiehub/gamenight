@@ -225,7 +225,7 @@ export const GAME_CATALOG: GameMeta[] = [
     name: '5 Second Challenge',
     tagline: 'Three answers. Five seconds.',
     description:
-      'Name three things in a category before five seconds run out. Fast, loud and very funny.',
+      'Read the category during a short pause, then name three things before five seconds run out. Fast, loud and very funny.',
     category: 'Quickfire',
     minPlayers: 2,
     supportsTeams: true,
@@ -237,7 +237,8 @@ export const GAME_CATALOG: GameMeta[] = [
     icon: '⏱️',
     accent: '#FB7185',
     howToPlay: [
-      'The TV shows a category and a five second countdown starts.',
+      'The TV shows a category for a short reading pause: 2 seconds for adults, or 3 seconds when a child is in the session.',
+      'When the reading pause ends, the five second countdown starts automatically.',
       'The active player must call out three answers before the timer reaches zero.',
       'The host taps "Three answers!" for 2 points, or "Missed" for no points.',
       'Turns rotate to the next team.',

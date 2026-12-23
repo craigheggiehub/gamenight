@@ -176,10 +176,21 @@ describe('server-authoritative timers', () => {
     expect(pub(engine, fx.sessionId).game!.phase).toBe('result');
     act(engine, fx.sessionId, { type: 'abort_game' });
 
-    // 5 Second Challenge: the timer ends the playing phase, host still judges afterwards.
+    // 5 Second Challenge: a short reading pause runs first, then the 5 second answer timer, then the host judges.
     act(engine, fx.sessionId, { type: 'start_game', gameId: 'five-second-challenge', config: { rounds: 1 } });
     gact(engine, fx.sessionId, { type: 'start' });
     gact(engine, fx.sessionId, { type: 'begin' });
+    c = ctrl(engine, fx.sessionId);
+    expect(c.game!.phase).toBe('reading');
+    expect(c.game!.timer.durationMs).toBe(2000);
+    expect(c.game!.timer.label).toBe('Reading time');
+    expect((pub(engine, fx.sessionId).game!.view as any).stage).toBe('reading');
+    expect((pub(engine, fx.sessionId).game!.view as any).prompt).toBeTruthy();
+    vi.advanceTimersByTime(2_010);
+    c = ctrl(engine, fx.sessionId);
+    expect(c.game!.phase).toBe('playing');
+    expect(c.game!.timer.durationMs).toBe(5000);
+    expect(c.game!.timer.status).toBe('running');
     vi.advanceTimersByTime(5_010);
     c = ctrl(engine, fx.sessionId);
     expect(c.game!.phase).toBe('result');
@@ -189,6 +200,24 @@ describe('server-authoritative timers', () => {
     expect(c.session.teams.reduce((sum, t) => sum + t.totalScore, 0) + 2).toBe(
       ctrl(engine, fx.sessionId).session.teams.reduce((sum, t) => sum + t.totalScore, 0),
     );
+  });
+
+  it('gives 5 Second Challenge a 3 second reading pause when a child is playing', () => {
+    const { engine } = makeEngine();
+    const fx = setupSession(engine, { teams: ['Alpha', 'Beta'], playersPerTeam: 1 });
+    act(engine, fx.sessionId, { type: 'update_player', playerId: fx.playerIds[0], kind: 'child', ageGroup: '8-10' });
+    act(engine, fx.sessionId, { type: 'start_game', gameId: 'five-second-challenge', config: { rounds: 1 } });
+    gact(engine, fx.sessionId, { type: 'start' });
+    gact(engine, fx.sessionId, { type: 'begin' });
+    let c = ctrl(engine, fx.sessionId);
+    expect(c.game!.phase).toBe('reading');
+    expect(c.game!.timer.durationMs).toBe(3000);
+    vi.advanceTimersByTime(2_500);
+    expect(ctrl(engine, fx.sessionId).game!.phase).toBe('reading');
+    vi.advanceTimersByTime(600);
+    c = ctrl(engine, fx.sessionId);
+    expect(c.game!.phase).toBe('playing');
+    expect(c.game!.timer.durationMs).toBe(5000);
   });
 
   it('human sculptures prep timer moves to the guessing timer automatically', () => {

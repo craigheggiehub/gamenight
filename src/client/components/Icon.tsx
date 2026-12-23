@@ -464,6 +464,135 @@ const TEAM_GLYPHS: Record<string, ReactNode> = {
     </>
   ),
   '☾': <path d="M19.5 15.2A8.4 8.4 0 0 1 8.8 4.5a8.6 8.6 0 1 0 10.7 10.7z" />,
+  '☆': <path d="M12 2.6l2.8 5.9 6.4.8-4.7 4.4 1.2 6.3L12 17l-5.7 3 1.2-6.3L2.8 9.3l6.4-.8z" fill="none" strokeWidth="1.9" />,
+  '◇': <path d="M12 2.5 21.5 12 12 21.5 2.5 12z" fill="none" strokeWidth="2.1" />,
+  '△': <path d="M12 3.2 21.7 20H2.3z" fill="none" strokeWidth="2.1" />,
+  '○': <circle cx="12" cy="12" r="8.3" fill="none" strokeWidth="2.2" />,
+  '□': <rect x="4.2" y="4.2" width="15.6" height="15.6" rx="3.2" fill="none" strokeWidth="2.2" />,
+  '▼': <path d="M12 21 21.3 4.5H2.7z" />,
+  '◈': (
+    <>
+      <path fillRule="evenodd" d="M12 1.8 22.2 12 12 22.2 1.8 12zM12 5.6 5.6 12l6.4 6.4 6.4-6.4z" />
+      <path d="M12 8.5 15.5 12 12 15.5 8.5 12z" />
+    </>
+  ),
+  '♠': (
+    <>
+      <path d="M12 2.7c-1.3 3.2-7.5 6.8-7.5 11.6 0 2.4 1.7 4.1 4 4.1 1.5 0 2.8-.7 3.5-1.8.7 1.1 2 1.8 3.5 1.8 2.3 0 4-1.7 4-4.1 0-4.8-6.2-8.4-7.5-11.6Z" />
+      <path d="M11 15.6h2l1.4 5.8h-4.8z" />
+    </>
+  ),
+  '♡': <path d="M12 20.5S3.5 15.4 3.5 9.2A4.7 4.7 0 0 1 12 6.3a4.7 4.7 0 0 1 8.5 2.9c0 6.2-8.5 11.3-8.5 11.3z" fill="none" strokeWidth="2" />,
+  '⚡': <path d="M13.2 2.5 4.8 13.2h5.6l-.8 8.3 8.6-11h-5.6l.6-8Z" />,
+  '☁': <path d="M6.8 18.5a4.3 4.3 0 0 1-.5-8.6 5.9 5.9 0 0 1 11.2-1.7 4.9 4.9 0 0 1 1 9.3H6.8Z" />,
+  '☂': (
+    <>
+      <path d="M12 3a9.2 9.2 0 0 0-9.2 8.9h18.4A9.2 9.2 0 0 0 12 3Z" />
+      <path d="M12 11.9v6.5a2.4 2.4 0 0 0 4.8 0" fill="none" strokeWidth="2.1" />
+    </>
+  ),
+  '❄': (
+    <g fill="none" strokeLinecap="round">
+      <path d="M12 2v20M3.3 7l17.4 10M20.7 7 3.3 17" strokeWidth="2" />
+      <path d="M9.7 3.8 12 6l2.3-2.2M9.7 20.2 12 18l2.3 2.2M3.5 10.3l2.8 1.2-1.1 2.8M20.5 13.7l-2.8-1.2 1.1-2.8M20.5 10.3l-2.8 1.2 1.1 2.8M3.5 13.7l2.8-1.2-1.1-2.8" strokeWidth="1.7" />
+    </g>
+  ),
+  '☘': (
+    <>
+      <circle cx="12" cy="8.2" r="4.1" />
+      <circle cx="7.6" cy="13.8" r="4" />
+      <circle cx="16.4" cy="13.8" r="4" />
+      <path d="M12 14c0 3.2-.7 5.8-2.4 7.8" fill="none" strokeWidth="2.3" />
+    </>
+  ),
+  '✿': (
+    <>
+      <g>
+        <ellipse cx="12" cy="6.4" rx="2.7" ry="4.1" />
+        <ellipse cx="12" cy="6.4" rx="2.7" ry="4.1" transform="rotate(72 12 12)" />
+        <ellipse cx="12" cy="6.4" rx="2.7" ry="4.1" transform="rotate(144 12 12)" />
+        <ellipse cx="12" cy="6.4" rx="2.7" ry="4.1" transform="rotate(216 12 12)" />
+        <ellipse cx="12" cy="6.4" rx="2.7" ry="4.1" transform="rotate(288 12 12)" />
+      </g>
+      <circle cx="12" cy="12" r="2.4" fill="none" strokeWidth="1.8" />
+    </>
+  ),
+  '✈': <path d="M21.5 12.3 14 11V5.2a2 2 0 0 0-4 0V11l-7.5 1.3v2.1l7.5-1.2v4.3l-2.5 1.5v1.6l4.5-1 4.5 1V19l-2.5-1.5v-4.3l7.5 1.2z" />,
+  '⚓': (
+    <g fill="none">
+      <circle cx="12" cy="4.4" r="2.1" strokeWidth="2" />
+      <path d="M12 6.5v13.2M8 11h8" strokeWidth="2.2" />
+      <path d="M4 14.2a8 8 0 0 0 16 0" strokeWidth="2.4" />
+      <path d="M2.4 13h4M17.6 13h4" strokeWidth="2" />
+    </g>
+  ),
+  '⚑': (
+    <>
+      <path d="M5.5 21V3.5" fill="none" strokeWidth="2.4" />
+      <path d="M6.5 4h11.2l-2.5 4 2.5 4H6.5z" />
+    </>
+  ),
+  '⚙': (
+    <g fill="none" strokeWidth="1.8">
+      <circle cx="12" cy="12" r="3.1" />
+      <path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3h.1a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9v.1a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z" />
+    </g>
+  ),
+  '☯': (
+    <>
+      <circle cx="12" cy="12" r="9.2" fill="none" strokeWidth="2.2" />
+      <path d="M12 2.8a9.2 9.2 0 0 0 0 18.4 4.6 4.6 0 0 0 0-9.2 4.6 4.6 0 0 1 0-9.2Z" />
+      <circle cx="12" cy="7.4" r="1.5" fill="none" strokeWidth="1.6" />
+      <circle cx="12" cy="16.6" r="1.5" />
+    </>
+  ),
+  '♛': (
+    <>
+      <path d="M4 8l4.2 3.2L12 5l3.8 6.2L20 8l-1.6 9.5H5.6L4 8Z" />
+      <path d="M5.6 20.5h12.8" fill="none" strokeWidth="2.2" />
+    </>
+  ),
+  '♫': (
+    <>
+      <path d="M9.5 17.5V6l9-2v11.5" fill="none" strokeWidth="2.2" />
+      <circle cx="7" cy="17.5" r="2.6" />
+      <circle cx="16" cy="15.5" r="2.6" />
+    </>
+  ),
+  '✂': (
+    <g fill="none">
+      <circle cx="6.5" cy="7" r="2.8" strokeWidth="2" />
+      <circle cx="6.5" cy="17" r="2.8" strokeWidth="2" />
+      <path d="M8.8 8.8 20.5 17M8.8 15.2 20.5 7" strokeWidth="2.2" />
+    </g>
+  ),
+  '✉': (
+    <>
+      <rect x="3" y="5.5" width="18" height="13" rx="2.2" fill="none" strokeWidth="2" />
+      <path d="m4 7.5 8 5.8 8-5.8" fill="none" strokeWidth="1.8" />
+    </>
+  ),
+  '∞': <path d="M6.4 8.6c-2.4 0-4 1.5-4 3.4s1.6 3.4 4 3.4c4.2 0 7-6.8 11.2-6.8 2.4 0 4 1.5 4 3.4s-1.6 3.4-4 3.4c-4.2 0-7-6.8-11.2-6.8Z" fill="none" strokeWidth="2.2" />,
+  '✔': <path d="M4.5 12.5l5 5 10-11" fill="none" strokeWidth="3" />,
+  '⬢': <path d="M12 2 20.8 7v10L12 22 3.2 17V7z" />,
+  '✚': <path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z" />,
+  '☺': (
+    <>
+      <circle cx="12" cy="12" r="9" fill="none" strokeWidth="2" />
+      <circle cx="8.8" cy="9.5" r="1.1" stroke="none" />
+      <circle cx="15.2" cy="9.5" r="1.1" stroke="none" />
+      <path d="M8 14c1 1.8 2.4 2.6 4 2.6s3-.8 4-2.6" fill="none" strokeWidth="2" />
+    </>
+  ),
+  '⚽': (
+    <>
+      <circle cx="12" cy="12" r="9.2" fill="none" strokeWidth="2" />
+      <path d="m12 6.2 4 2.9-1.5 4.6h-5L8 9.1z" />
+      <g fill="none" strokeWidth="1.8">
+        <path d="M12 2.8V6.2M4.4 8.6l3.6.5M19.6 8.5l-3.6.6M6.6 19l2.9-3.9M17.4 19l-2.9-3.9M12 21.2v-2.5" />
+      </g>
+    </>
+  ),
 };
 
 export function TeamGlyph({ icon, className }: { icon?: string; className?: string }) {

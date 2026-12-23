@@ -41,7 +41,7 @@ Want the content admin API? Start with an admin key: `ADMIN_KEY=choose-a-long-ke
 ## How a night works
 
 1. **Open the app on the host phone** → *Start Game Night* (or *Quick Play* to jump straight in with two teams).
-2. **Choose a format and add teams** (four sample teams are one tap away) and optionally players.
+2. **Choose a format and add teams** (four sample teams are one tap away). In setup you can rename, recolour, change the icon and reorder each team. Add players and set each one as Adult or Child (with an age group for children).
 3. **Connect the TV**: on the TV browser open `/display` and enter the session code + pair code shown on the phone, or type the short TV link `/d/<CODE>/<PAIR>`. To cast or mirror from a phone, tap **Open TV-safe screen** (host panel → 📺 or the lobby card): it opens a public-only screen in a new tab that never shows answers — cast or mirror that tab. You can skip the TV and play on the phone alone.
 4. **Pick a game** or let **Smart Game Night** build a balanced playlist (30 / 45 / 60 / 90 minutes, optional shuffled order).
 5. **Play.** The phone shows host controls and private prompts; the TV shows the question, timer and scoreboard. Secret prompts open only after a pass-and-play confirmation ("I'm Ready" → prompt → "Hide My Prompt" → "Return the phone to the host").
@@ -65,7 +65,7 @@ Want the content admin API? Start with an admin key: `ADMIN_KEY=choose-a-long-ke
 | **Human Sculptures** | Acting | 225 prompts | +3 guessing team, +1 sculpting team |
 | **Telephone Charades** | Acting | 188 prompts | +5 for a correct final guess |
 | **Blankety Blank** | Wordplay | 425 statements | Match the Majority (1 point for each other team that matches you), Match the Panel (challenger +2, panel +1), or Verified survey (import your own sourced data) |
-| **5 Second Challenge** | Quickfire | 356 prompts | +2 for three answers in 5 seconds |
+| **5 Second Challenge** | Quickfire | 356 prompts | Short reading pause (2 s adults, 3 s with kids), then +2 for three answers in 5 seconds |
 | **Rapid Categories** | Quickfire | 438 categories | +1 per valid answer in the time limit |
 | **Odd One Out** | Quiz | 236 questions | 10 per correct answer |
 | **Emoji Decoder** | Quiz | 217 puzzles | 10 per correct answer |
@@ -83,7 +83,7 @@ Content totals: **4,363 items** across 18 JSON packs in `content/` (validated by
 - **Share the invite**: the lobby join card, TV pairing modal and setup wizard have a share panel with a **Share…** button (when the device supports the Web Share API), **WhatsApp**, **Email** (opens your mail app with the join link filled in) and **Copy**. The links open the player’s own WhatsApp or email app to send; the app does not send messages itself. Codes avoid ambiguous characters (no 0/O/1/I).
 - **Three separate views**: controller (`/host`), public display (`/display`), restricted player device (`/join`), plus a setup wizard (`/setup`) and content admin console (`/admin`).
 - **Server-authoritative everything**: one state machine in `SessionEngine`; timers store absolute deadlines; actions are idempotent (duplicate action IDs are ignored); every state change has a revision and is broadcast in order.
-- **Teams without a hard-coded maximum**: name, colour, icon, players, order, active state; at least four teams; add more at any time. Colours pair with distinct icons for colour-blind players.
+- **Teams without a hard-coded maximum**: name, colour, icon, players, order, active state; at least four teams; add more at any time. Choose from 40 colours and 40 icons, or use the custom colour picker for any hex colour. Colours pair with distinct icons for colour-blind players, and glyph ink switches between dark and light for readability.
 - **Auditable scoring**: score events are the source of truth with game/reason, undo, corrections; cross-game totals; **native points** or **championship points** (10/7/5/3/2/1 by placement, competition ranking) so one big game does not take over the night.
 - **Fair turns**: rotation with a random starting point, or shuffled cycles with no team acting twice at a cycle boundary.
 - **Smart Game Night**: playlist by duration with introductions, transitions and a Final Showdown, optional randomised middle order.

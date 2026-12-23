@@ -109,16 +109,12 @@ export function FinalShowdownControls({ state, game, view, meta, run }: { state:
           {view.category && <span className="inline-block rounded-full bg-white/8 px-3 py-1 text-xs font-bold text-white/70">{view.category}</span>}
           <h2 className="text-2xl leading-snug font-extrabold">{view.prompt}</h2>
           <div className="grid gap-2">
-            {(view.choices ?? []).map((c, i) => {
-              const isAnswer = c === view.secret?.correctAnswer;
-              return (
-                <div key={c} className={cn('flex items-center gap-3 rounded-2xl border-2 px-4 py-2.5 text-lg font-bold', isAnswer ? 'border-cyan-300/70 bg-cyan-400/10' : 'border-white/12 bg-white/5')}>
-                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white/10 text-sm font-black text-white/70">{String.fromCharCode(65 + i)}</span>
-                  <span className="min-w-0 flex-1">{c}</span>
-                  {isAnswer && <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-cyan-400/20 px-2 py-0.5 text-[0.65rem] font-black text-cyan-100"><Icon name="check" className="h-3 w-3" strokeWidth={2.8} /> ANSWER</span>}
-                </div>
-              );
-            })}
+            {(view.choices ?? []).map((c, i) => (
+              <div key={c} className="flex items-center gap-3 rounded-2xl border-2 border-white/12 bg-white/5 px-4 py-2.5 text-lg font-bold">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white/10 text-sm font-black text-white/70">{String.fromCharCode(65 + i)}</span>
+                <span className="min-w-0 flex-1">{c}</span>
+              </div>
+            ))}
           </div>
           <Button size="xl" variant="cyan" onClick={() => void run({ type: 'reveal' })}>
             <Icon name="sparkles" className="h-5 w-5" /> Reveal Answer

@@ -20,9 +20,9 @@ export function TeamPill({ state, teamId }: { state: ControllerState; teamId?: s
   );
 }
 
-export function HostTimer({ timer, offset, run }: { timer: TimerState; offset: number; run: RunFn }) {
+export function HostTimer({ timer, offset, run, readOnly = false }: { timer: TimerState; offset: number; run: RunFn; readOnly?: boolean }) {
   const cd = useCountdown(timer, offset);
-  useTimerSounds(timer, cd);
+  useTimerSounds(timer, cd, !readOnly);
   if (!timer || timer.status === 'idle') return null;
   const running = timer.status === 'running';
   const paused = timer.status === 'paused';
@@ -42,7 +42,7 @@ export function HostTimer({ timer, offset, run }: { timer: TimerState; offset: n
             <div className={cn('timer-bar-fill', urgent ? 'danger' : cd.progress < 0.34 ? 'warn' : '')} style={{ width: `${Math.round(cd.progress * 100)}%` }} />
           </div>
         </div>
-        {(running || paused) && (
+        {!readOnly && (running || paused) && (
           <div className="flex shrink-0 gap-1.5">
             <Button size="sm" variant="secondary" aria-label={running ? 'Pause timer' : 'Resume timer'} onClick={() => run(running ? { type: 'pause_timer' } : { type: 'resume_timer' })}>
               {running ? <Icon name="pause" className="h-4 w-4" /> : <Icon name="play" className="h-4 w-4" />}

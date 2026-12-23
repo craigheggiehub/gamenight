@@ -12,7 +12,8 @@ import {
   type PlayerKind,
 } from '../../../shared/types';
 import { Button, Card, EmptyState, Modal, SectionTitle, Segmented, TeamDot, cn } from '../../components/ui';
-import { Icon, TeamGlyph } from '../../components/Icon';
+import { Icon } from '../../components/Icon';
+import { TeamColourPicker, TeamIconPicker } from '../../components/TeamCustomization';
 import type { ActFn } from './shared';
 
 // ---------------------------------------------------------------------------
@@ -170,37 +171,8 @@ export function TeamsTab({ state, act }: { state: ControllerState; act: ActFn })
           </div>
 
           <div>
-            <div className="mb-1.5 text-[0.68rem] font-extrabold tracking-[0.2em] text-white/45 uppercase">Colour</div>
-            <div className="flex flex-wrap gap-2">
-              {TEAM_COLORS.map((c) => (
-                <button
-                  key={c}
-                  type="button"
-                  aria-label={`Colour ${c}`}
-                  aria-pressed={team.color === c}
-                  onClick={() => act({ type: 'update_team', teamId: team.id, color: c })}
-                  className={cn('h-9 w-9 rounded-full border-2 transition-transform', team.color === c ? 'scale-110 border-white' : 'border-transparent opacity-80')}
-                  style={{ background: c }}
-                />
-              ))}
-            </div>
-            <div className="mt-2 flex flex-wrap gap-1.5">
-              {TEAM_ICONS.map((ic) => (
-                <button
-                  key={ic}
-                  type="button"
-                  aria-label={`Icon ${ic}`}
-                  aria-pressed={team.icon === ic}
-                  onClick={() => act({ type: 'update_team', teamId: team.id, icon: ic })}
-                  className={cn(
-                    'flex h-9 w-9 items-center justify-center rounded-xl font-black',
-                    team.icon === ic ? 'bg-white text-[#0B1026] shadow-md' : 'bg-white/8 text-white/70 hover:bg-white/14',
-                  )}
-                >
-                  <TeamGlyph icon={ic} />
-                </button>
-              ))}
-            </div>
+            <TeamColourPicker teamName={team.name} color={team.color} onChange={(color) => void act({ type: 'update_team', teamId: team.id, color })} />
+            <TeamIconPicker icon={team.icon} onChange={(icon) => void act({ type: 'update_team', teamId: team.id, icon })} />
           </div>
 
           <div>

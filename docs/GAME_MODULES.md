@@ -80,7 +80,7 @@ Model your game as explicit phases (`instance.phase`) and validate the phase in 
 | `charades` (Reverse, Sound Effects, Human Sculptures) | `intro` → `handoff` → `ready` (prompt hidden) → `acting` → `result`; sculptures: `prep` → `guess` → `result` | `start`, `set_guesser{playerId|null}`, `open_prompt`, `close_prompt`, `begin_turn`, `correct`, `undo_correct`, `finish`, `end_prep`, `finish_guess{guesserTeamId}`, `next` |
 | `telephone` | `intro` → `handoff` → (open/close prompt) → `acting` (actor i) → `final_guess` → `result` | `start`, `open_prompt`, `close_prompt`, `next_actor`, `finish_guess{guess}`, `verdict{correct}`, `next` |
 | `blankety` | `intro` → `submitting` (majority/verified; panel: panel teams) → `challenger` (panel) → `revealed` | `start`, `submit_answer{teamId,text}`, `reveal_answers`, `next` |
-| `quickfire` 5 Second | `intro` → `ready` → `playing` (5 s fixed) → `result` | `start`, `begin`, `judge{success}`, `next` |
+| `quickfire` 5 Second | `intro` → `ready` → `reading` (2 s, or 3 s with kids) → `playing` (5 s fixed) → `result` | `start`, `begin`, `judge{success}`, `next` |
 | `quickfire` Categories | `intro` → `ready` → `playing` → `result` | `start`, `begin`, `add_point`, `remove_point`, `finish`, `next` |
 | `final-showdown` | `intro` → `wagering` → `question` (all wagers locked) → `revealed` (per-team judgments) → `game_complete` | `start`, `set_wager{teamId,amount}`, `lock_wagers`, `reveal`, `judge_team{teamId,correct}`, `next` |
 

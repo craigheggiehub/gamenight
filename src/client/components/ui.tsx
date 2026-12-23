@@ -345,13 +345,27 @@ export function Segmented<T extends string>({
 // ---------------------------------------------------------------------------
 // Small visuals
 // ---------------------------------------------------------------------------
+/** Picks dark or light glyph ink so custom team colours stay readable. */
+function inkFor(hex: string): string {
+  const match = /^#([0-9a-f]{6})$/i.exec(hex);
+  if (!match) return '#07101f';
+  const value = parseInt(match[1], 16);
+  const channels = [Math.floor(value / 65536) % 256, Math.floor(value / 256) % 256, value % 256].map((channel) => {
+    const s = channel / 255;
+    return s <= 0.04045 ? s / 12.92 : Math.pow((s + 0.055) / 1.055, 2.4);
+  });
+  const luminance = 0.2126 * channels[0] + 0.7152 * channels[1] + 0.0722 * channels[2];
+  return luminance > 0.35 ? '#07101f' : '#FFFFFF';
+}
+
 export function TeamDot({ color, icon, size = 'md' }: { color: string; icon?: string; size?: 'sm' | 'md' | 'lg' }) {
   const dim = size === 'sm' ? 'h-7 w-7 rounded-[0.6rem]' : size === 'lg' ? 'h-12 w-12 rounded-2xl' : 'h-9 w-9 rounded-xl';
   return (
     <span
       aria-hidden="true"
-      className={cn('flex shrink-0 items-center justify-center text-[#07101f] shadow-lg', dim)}
+      className={cn('flex shrink-0 items-center justify-center shadow-lg', dim)}
       style={{
+        color: inkFor(color),
         background: `linear-gradient(145deg, ${color} 0%, ${color}e6 58%, ${color}b8 100%)`,
         boxShadow: `0 4px 18px -4px ${color}aa, inset 0 1px 0 rgba(255,255,255,0.4)`,
       }}

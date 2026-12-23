@@ -23,9 +23,9 @@ import { PlayerAvatar, PublicPlayerRows, RankBadge } from '../components/Leaderb
 // ---------------------------------------------------------------------------
 // Shared TV pieces
 // ---------------------------------------------------------------------------
-export function TvTimer({ timer, offset, size = 'lg' }: { timer: TimerState; offset: number; size?: 'md' | 'lg' }) {
+export function TvTimer({ timer, offset, size = 'lg', silent = false }: { timer: TimerState; offset: number; size?: 'md' | 'lg'; silent?: boolean }) {
   const cd = useCountdown(timer, offset);
-  useTimerSounds(timer, cd);
+  useTimerSounds(timer, cd, !silent);
 
   if (!timer || timer.status === 'idle') return null;
   const paused = timer.status === 'paused';
@@ -834,6 +834,13 @@ export function FiveSecondTv({ state, game, view, offset }: { state: PublicState
             </div>
             <h1 className="tv-title text-5xl sm:text-6xl xl:text-7xl">{view.message}</h1>
             <p className="text-xl font-bold text-white/65 sm:text-2xl">Name three answers in five seconds. No repeats, no passing!</p>
+          </>
+        )}
+        {view.stage === 'reading' && (
+          <>
+            <div className="text-sm font-extrabold tracking-[0.35em] text-amber-200 uppercase sm:text-lg">{view.message}</div>
+            <h1 className="tv-title max-w-5xl text-4xl sm:text-5xl xl:text-6xl">{view.prompt}</h1>
+            <TvTimer timer={game.timer} offset={offset} silent />
           </>
         )}
         {view.stage === 'playing' && (

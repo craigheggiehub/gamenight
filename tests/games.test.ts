@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { GAME_CATALOG } from '../src/shared/gameCatalog';
 import { act, ctrl, gact, makeEngine, pub, setupSession, type Fixture } from './helpers';
 import type { SessionEngine } from '../src/server/engine/session';
@@ -461,31 +461,50 @@ describe('Blankety Blank', () => {
 });
 
 describe('Quickfire games', () => {
-  it('5 Second Challenge: 5 second timer, judgement and duplicate protection', () => {
-    const { engine } = makeEngine();
-    const fx = setupSession(engine, { teams: ['Alpha', 'Beta'], playersPerTeam: 0 });
-    act(engine, fx.sessionId, { type: 'start_game', gameId: 'five-second-challenge', config: { rounds: 2 } });
-    gact(engine, fx.sessionId, { type: 'start' });
-    let view = pub(engine, fx.sessionId).game!.view as any;
-    expect(view.stage).toBe('ready');
-    expect(view.prompt).toBeNull();
-    const team = ctrl(engine, fx.sessionId).game!.activeTeamId!;
-    gact(engine, fx.sessionId, { type: 'begin' });
-    view = pub(engine, fx.sessionId).game!.view as any;
-    expect(view.stage).toBe('playing');
-    expect(typeof view.prompt).toBe('string');
-    expect(ctrl(engine, fx.sessionId).game!.timer.endsAt! - ctrl(engine, fx.sessionId).game!.timer.startedAt!).toBe(5000);
-    gact(engine, fx.sessionId, { type: 'judge', success: true });
-    expect(total(engine, fx.sessionId, team)).toBe(2);
-    expect(() => gact(engine, fx.sessionId, { type: 'judge', success: true })).toThrow(/already been judged/i);
-    expect(() => gact(engine, fx.sessionId, { type: 'judge', success: false })).toThrow(/already been judged/i);
-    gact(engine, fx.sessionId, { type: 'next' });
-    expect(ctrl(engine, fx.sessionId).game!.phase).toBe('ready');
-    gact(engine, fx.sessionId, { type: 'begin' });
-    gact(engine, fx.sessionId, { type: 'judge', success: false });
-    gact(engine, fx.sessionId, { type: 'next' });
-    expect(ctrl(engine, fx.sessionId).game!.phase).toBe('game_complete');
-    expect(fx.teamIds.map((id) => total(engine, fx.sessionId, id)).sort()).toEqual([0, 2]);
+  it('5 Second Challenge: 2 second reading pause, 5 second timer, judgement and duplicate protection', () => {
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date('2026-12-23T20:00:00.000Z'));
+    try {
+      const { engine } = makeEngine();
+      const fx = setupSession(engine, { teams: ['Alpha', 'Beta'], playersPerTeam: 0 });
+      act(engine, fx.sessionId, { type: 'start_game', gameId: 'five-second-challenge', config: { rounds: 2 } });
+      gact(engine, fx.sessionId, { type: 'start' });
+      let view = pub(engine, fx.sessionId).game!.view as any;
+      expect(view.stage).toBe('ready');
+      expect(view.prompt).toBeNull();
+      const team = ctrl(engine, fx.sessionId).game!.activeTeamId!;
+      gact(engine, fx.sessionId, { type: 'begin' });
+      view = pub(engine, fx.sessionId).game!.view as any;
+      expect(view.stage).toBe('reading');
+      expect(typeof view.prompt).toBe('string');
+      let game = ctrl(engine, fx.sessionId).game!;
+      expect(game.phase).toBe('reading');
+      expect(game.timer.durationMs).toBe(2000);
+      expect(game.timer.label).toBe('Reading time');
+      expect(() => gact(engine, fx.sessionId, { type: 'judge', success: true })).toThrow(/not available/i);
+      vi.advanceTimersByTime(2_010);
+      view = pub(engine, fx.sessionId).game!.view as any;
+      expect(view.stage).toBe('playing');
+      game = ctrl(engine, fx.sessionId).game!;
+      expect(game.timer.durationMs).toBe(5000);
+      expect(game.timer.endsAt! - game.timer.startedAt!).toBe(5000);
+      gact(engine, fx.sessionId, { type: 'judge', success: true });
+      expect(total(engine, fx.sessionId, team)).toBe(2);
+      expect(() => gact(engine, fx.sessionId, { type: 'judge', success: true })).toThrow(/already been judged/i);
+      expect(() => gact(engine, fx.sessionId, { type: 'judge', success: false })).toThrow(/already been judged/i);
+      gact(engine, fx.sessionId, { type: 'next' });
+      expect(ctrl(engine, fx.sessionId).game!.phase).toBe('ready');
+      gact(engine, fx.sessionId, { type: 'begin' });
+      expect((pub(engine, fx.sessionId).game!.view as any).stage).toBe('reading');
+      vi.advanceTimersByTime(2_010);
+      expect((pub(engine, fx.sessionId).game!.view as any).stage).toBe('playing');
+      gact(engine, fx.sessionId, { type: 'judge', success: false });
+      gact(engine, fx.sessionId, { type: 'next' });
+      expect(ctrl(engine, fx.sessionId).game!.phase).toBe('game_complete');
+      expect(fx.teamIds.map((id) => total(engine, fx.sessionId, id)).sort()).toEqual([0, 2]);
+    } finally {
+      vi.useRealTimers();
+    }
   });
 
   it('Rapid Categories: counts answers, awards points and finishes', () => {

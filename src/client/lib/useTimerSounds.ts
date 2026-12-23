@@ -11,7 +11,7 @@ import { sound } from './sound';
  * not when a page is opened on a timer that had already expired.
  * Sounds are never the only signal: the visible timer and colours always change too.
  */
-export function useTimerSounds(timer: TimerState | undefined | null, cd: Countdown): void {
+export function useTimerSounds(timer: TimerState | undefined | null, cd: Countdown, enabled = true): void {
   const lastTickRef = useRef<number | null>(null);
   const warnedRef = useRef(false);
   const chimedRef = useRef<string | null>(null);
@@ -23,6 +23,14 @@ export function useTimerSounds(timer: TimerState | undefined | null, cd: Countdo
   const deadlineKey = timer?.endsAt ? `endsAt:${timer.endsAt}` : key;
 
   useEffect(() => {
+    if (!enabled) {
+      // Reading-time timers are visual only. Reset the sound state so the answer timer starts with a clean cue.
+      keyRef.current = key;
+      statusRef.current = undefined;
+      lastTickRef.current = null;
+      warnedRef.current = false;
+      return;
+    }
     if (keyRef.current !== key) {
       keyRef.current = key;
       lastTickRef.current = null;
@@ -54,5 +62,5 @@ export function useTimerSounds(timer: TimerState | undefined | null, cd: Countdo
       lastTickRef.current = cd.seconds;
       sound.play(cd.seconds <= 3 ? 'tickUrgent' : 'tick');
     }
-  }, [key, deadlineKey, timer, timer?.status, cd.seconds, cd.expired]);
+  }, [enabled, key, deadlineKey, timer, timer?.status, cd.seconds, cd.expired]);
 }
