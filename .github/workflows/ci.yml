@@ -37,20 +37,3 @@ jobs:
 
       - name: Run tests
         run: npm test
-
-  deploy:
-    needs: build-and-test
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
-      - name: Trigger Render deploy
-        env:
-          RENDER_DEPLOY_HOOK_URL: ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
-        run: |
-          if [ -z "$RENDER_DEPLOY_HOOK_URL" ]; then
-            echo "::warning::RENDER_DEPLOY_HOOK_URL secret is not set; skipping Render deploy."
-            echo "Render deploy skipped: add the RENDER_DEPLOY_HOOK_URL repository secret to enable it." >> "$GITHUB_STEP_SUMMARY"
-            exit 0
-          fi
-          curl --fail --silent --show-error --retry 3 --retry-delay 5 --max-time 30 --request POST "$RENDER_DEPLOY_HOOK_URL"
-          echo "Render deploy triggered."
