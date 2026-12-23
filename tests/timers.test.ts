@@ -31,7 +31,7 @@ describe('server-authoritative timers', () => {
     expect(started.game!.timer.status).toBe('running');
     expect(started.game!.timer.endsAt! - started.game!.timer.startedAt!).toBe(30000);
     const active = started.game!.activeTeamId!;
-    const correct = (started.game!.view as any).secret.correctAnswer;
+    expect((started.game!.view as any).secret.correctAnswer).toBeUndefined();
 
     vi.advanceTimersByTime(10_000);
     let c = ctrl(engine, fx.sessionId);
@@ -48,6 +48,7 @@ describe('server-authoritative timers', () => {
     expect((c.game!.view as any).skipped).toBe(false);
     expect(c.session.teams.find((t) => t.id === active)!.totalScore).toBe(0);
     expect((pub(engine, fx.sessionId).game!.view as any).revealed).toBe(true);
+    const correct = (c.game!.view as any).correctAnswer;
 
     // Late answers are rejected after expiry. In All Playing the host assigns points (or closes the question).
     expect(() => gact(engine, fx.sessionId, { type: 'answer', choice: correct })).toThrow(/closed/i);

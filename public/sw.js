@@ -1,7 +1,7 @@
 // Game Night service worker: makes the app shell installable and fast on repeat visits.
 // Live game traffic (/api, /ws) always goes straight to the network and is never cached.
 
-const CACHE = 'game-night-shell-v1';
+const CACHE = 'game-night-shell-v2';
 const SHELL = ['/', '/manifest.webmanifest', '/icon.svg'];
 
 self.addEventListener('install', (event) => {

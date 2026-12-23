@@ -93,7 +93,9 @@ describe('Controller mode: Quiz Night', () => {
     expect(afterView.awardedPlayerName).toBeNull();
     expect(awarded.session.teams.find((t) => t.id === winner)!.totalScore).toBe(roundPoints);
     expect(awarded.session.teams.find((t) => t.id === before.game!.activeTeamId!)!.totalScore).toBe(0);
-    expect(awarded.game!.activeTeamId).toBe(winner);
+    // The team that was up stays the active team; the winner is recorded separately for the TV line.
+    expect(awarded.game!.activeTeamId).toBe(before.game!.activeTeamId);
+    expect(afterView.awardedTeamId).toBe(winner);
     expect((engine.get(fx.sessionId)!.game!.state.turnLog as any[])[0]).toMatchObject({ teamId: winner, outcome: 'correct', points: roundPoints });
     expect((pub(engine, fx.sessionId).game!.view as any).awardedTeamId).toBe(winner);
     expect((pub(engine, fx.sessionId).game!.view as any).correctAnswer).toBe(correct);
@@ -115,19 +117,22 @@ describe('All Playing mode: Quiz Night', () => {
 
     const started = ctrl(engine, fx.sessionId);
     const view = started.game!.view as any;
-    const correct: string = view.secret.correctAnswer;
-    const explanation: string = view.secret.explanation;
     const prompt: string = view.prompt;
     const activeTeam = started.game!.activeTeamId!;
     expect(view.playMode).toBe('all-playing');
+
+    // In All Playing, no screen gets the answer or explanation before reveal — not even the host phone.
+    expect(view.secret.correctAnswer).toBeUndefined();
+    expect(view.secret.explanation).toBeUndefined();
+    expect(JSON.stringify(started)).not.toContain('"correctAnswer"');
 
     // Public TV and joined phones see the question and choices, but no answer or explanation.
     const pubBefore = pub(engine, fx.sessionId);
     expect((pubBefore.game!.view as any).prompt).toBe(prompt);
     expect((pubBefore.game!.view as any).choices).toEqual(view.choices);
     expect((pubBefore.game!.view as any).correctAnswer).toBeUndefined();
-    expect(JSON.stringify(pubBefore)).not.toContain(explanation);
     expect(JSON.stringify(pubBefore)).not.toContain('"secret"');
+    expect(JSON.stringify(pubBefore)).not.toContain('"correctAnswer"');
     const alphaPlayer = playerState(engine, fx.sessionId, 'Alpha P1');
     expect(alphaPlayer.state.playMode).toBe('all-playing');
     expect(alphaPlayer.state.game?.playMode).toBe('all-playing');
@@ -135,7 +140,6 @@ describe('All Playing mode: Quiz Night', () => {
     expect((alphaPlayer.state.game?.view as any).prompt).toBe(prompt);
     expect((alphaPlayer.state.game?.view as any).choices).toEqual(view.choices);
     expect(JSON.stringify(alphaPlayer.state)).not.toContain('"correctAnswer"');
-    expect(JSON.stringify(alphaPlayer.state)).not.toContain(explanation);
     expect(alphaPlayer.state.game?.timer?.status).toBe('running');
 
     // In All Playing, the host cannot assign points before the answer is revealed.
@@ -154,6 +158,9 @@ describe('All Playing mode: Quiz Night', () => {
     expect(revealedView.skipped).toBe(false);
     expect(revealedView.verdict).toBeNull();
     expect(revealed.session.teams.every((t) => t.totalScore === 0)).toBe(true);
+    const correct: string = revealedView.correctAnswer;
+    expect(typeof correct).toBe('string');
+    expect(revealedView.secret.correctAnswer).toBe(correct);
     expect((pub(engine, fx.sessionId).game!.view as any).correctAnswer).toBe(correct);
     expect((pub(engine, fx.sessionId).game!.view as any).awaitingAssignment).toBe(true);
     expect((playerState(engine, fx.sessionId, 'Alpha P1').state.game?.view as any).revealed).toBe(true);
@@ -167,6 +174,7 @@ describe('All Playing mode: Quiz Night', () => {
     expect((teamAwarded.game!.view as any).awardedTeamId).toBe(winnerTeam);
     expect(teamAwarded.session.teams.find((t) => t.id === winnerTeam)!.totalScore).toBe(points);
     expect(teamAwarded.session.teams.find((t) => t.id === activeTeam)!.totalScore).toBe(0);
+    expect(teamAwarded.game!.activeTeamId).toBe(activeTeam);
     expect((pub(engine, fx.sessionId).game!.view as any).awardedTeamId).toBe(winnerTeam);
     expect((engine.get(fx.sessionId)!.game!.state.turnLog as any[])[0]).toMatchObject({ teamId: winnerTeam, outcome: 'correct', points });
 

@@ -418,7 +418,11 @@ export function QuizTv({ state, game, view, offset }: { state: PublicState; game
   const revealed = !!view.revealed;
   const formatKind = view.formatKind ?? 'choice';
   const activeTeam = state.teams.find((t) => t.id === game.activeTeamId);
+  const awardedTeam = view.awardedTeamId ? state.teams.find((t) => t.id === view.awardedTeamId) : undefined;
+  const winnerName = view.awardedPlayerName ?? awardedTeam?.name ?? activeTeam?.name ?? 'Team';
   const answer = view.correctAnswer ?? '';
+  const answerChoiceIndex = formatKind === 'choice' && view.choices ? view.choices.findIndex((choice) => choice === answer) : -1;
+  const answerDisplay = answerChoiceIndex >= 0 ? `${String.fromCharCode(65 + answerChoiceIndex)}. ${answer}` : answer;
   const longPrompt = (view.prompt ?? '').length > 95;
 
   return (
@@ -521,11 +525,11 @@ export function QuizTv({ state, game, view, offset }: { state: PublicState; game
           <div className="anim-pop mx-auto w-full max-w-4xl space-y-3 text-center">
             <div className="rounded-3xl border-2 border-emerald-300/60 bg-emerald-500/15 px-5 py-4 shadow-[0_0_60px_-14px_rgba(34,197,94,0.8)]">
               <div className="text-xs font-extrabold tracking-[0.3em] text-emerald-200 uppercase sm:text-base">The answer is</div>
-              <div className="tv-title mt-1 text-4xl sm:text-5xl xl:text-6xl">{answer}</div>
+              <div className="tv-title mt-1 text-4xl sm:text-5xl xl:text-6xl">{answerDisplay}</div>
             </div>
             {view.explanation && <p className="mx-auto max-w-3xl text-base text-white/70 sm:text-xl">{view.explanation}</p>}
             {view.skipped && !view.verdict && <p className="text-base font-bold text-white/50 sm:text-lg">No one got it right — no points this round.</p>}
-            {view.verdict === 'correct' && <p className="inline-flex items-center gap-2 text-xl font-black text-emerald-300 sm:text-2xl"><Icon name="check" className="h-7 w-7" strokeWidth={2.6} /> {view.awardedPlayerName ?? activeTeam?.name ?? 'Team'} scores{view.awarded ? ` +${view.awarded}` : ''}!</p>}
+            {view.verdict === 'correct' && <p className="inline-flex items-center gap-2 text-xl font-black text-emerald-300 sm:text-2xl"><Icon name="check" className="h-7 w-7" strokeWidth={2.6} /> {winnerName} scores{view.awarded ? ` +${view.awarded}` : ''}!</p>}
             {view.verdict === 'wrong' && <p className="inline-flex items-center gap-2 text-xl font-black text-rose-300 sm:text-2xl"><Icon name="x" className="h-7 w-7" strokeWidth={2.6} /> Not this time, {activeTeam?.name ?? 'team'}.</p>}
             {view.awaitingAssignment && <p className="anim-pulse-soft text-base font-extrabold tracking-wide text-cyan-200 sm:text-xl">Who got it right? The host is awarding the points.</p>}
           </div>

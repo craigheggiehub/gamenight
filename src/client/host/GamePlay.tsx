@@ -160,6 +160,8 @@ function QuizControls({ state, game, view, run }: { state: ControllerState; game
   const explanation = view.explanation ?? view.secret?.explanation ?? '';
   const allClues = view.secret?.allClues ?? view.clues ?? [];
   const cluesShown = view.clues?.length ?? 0;
+  const answerChoiceIndex = formatKind === 'choice' && view.choices ? view.choices.findIndex((choice) => choice === answerText) : -1;
+  const answerDisplay = answerChoiceIndex >= 0 ? `${String.fromCharCode(65 + answerChoiceIndex)}. ${answerText}` : answerText;
   const awardedTeam = view.awardedTeamId ? teams.find((t) => t.id === view.awardedTeamId) : null;
   const awardedPlayerName = view.awardedPlayerName ?? (view.awardedPlayerId ? players.find((p) => p.id === view.awardedPlayerId)?.name ?? null : null);
   const pointsAvailable = view.pointsAvailable ?? 0;
@@ -240,8 +242,8 @@ function QuizControls({ state, game, view, run }: { state: ControllerState; game
         </div>
       )}
 
-      {/* CHOICE formats — host reference list. Points are assigned with the winner buttons. */}
-      {formatKind === 'choice' && view.choices && (
+      {/* CHOICE formats — host reference list while the answer is still hidden. */}
+      {formatKind === 'choice' && view.choices && !revealed && (
         <>
           {!revealed && <p className="text-sm font-semibold text-white/55">{allPlaying ? 'Read the question aloud. The answer stays hidden everywhere until the timer ends or you reveal it.' : 'Ask the question. The answer stays hidden on the TV until you pick who got it right.'}</p>}
           <div className="grid gap-2">
@@ -357,6 +359,22 @@ function QuizControls({ state, game, view, run }: { state: ControllerState; game
         </Button>
       )}
 
+      {/* Revealed answer for choice and clues: show it before the winner buttons. */}
+      {revealed && formatKind !== 'closest' && (
+        <div className="space-y-3">
+          <div className="rounded-2xl border border-emerald-400/40 bg-emerald-500/15 p-4">
+            <div className="text-xs font-extrabold tracking-[0.2em] text-emerald-200 uppercase">Correct answer</div>
+            <div className="mt-1 text-2xl font-black">{answerDisplay}</div>
+          </div>
+          {explanation && (
+            <div className="rounded-2xl border border-white/10 bg-black/25 p-3 text-sm text-white/75">
+              <span className="font-bold text-white">Why: </span>
+              {explanation}
+            </div>
+          )}
+        </div>
+      )}
+
       {/* Winner buttons: controller mode awards straight from the question; all playing assigns after reveal. */}
       {formatKind !== 'closest' && (allPlaying ? revealed : true) && (
         <Card className="space-y-3">
@@ -366,10 +384,8 @@ function QuizControls({ state, game, view, run }: { state: ControllerState; game
                 <h3 className="text-xl font-black">Who got it right?</h3>
                 <p className="mt-1 text-sm text-white/60">
                   {!revealed
-                    ? 'Tap a team or player. Their points are added and the answer is revealed on the TV.'
-                    : allPlaying
-                      ? 'Tap a team or one player to give them the points. The answer is already on screen.'
-                      : 'Tap a team or one player to give them the points.'}
+                    ? 'Tap a team or one player. The answer appears on every screen and their points are added.'
+                    : 'Tap a team or one player to give them the points. Not right? Choose “No one got it right”.'}
                 </p>
               </div>
               <div className="grid grid-cols-2 gap-2">
@@ -405,22 +421,6 @@ function QuizControls({ state, game, view, run }: { state: ControllerState; game
             <p className="text-center text-sm font-bold text-white/55">No one got it right — no points this turn.</p>
           )}
         </Card>
-      )}
-
-      {/* Revealed answer for choice and clues */}
-      {revealed && formatKind !== 'closest' && (
-        <div className="space-y-3">
-          <div className="rounded-2xl border border-emerald-400/40 bg-emerald-500/15 p-4">
-            <div className="text-xs font-extrabold tracking-[0.2em] text-emerald-200 uppercase">Correct answer</div>
-            <div className="mt-1 text-2xl font-black">{answerText}</div>
-          </div>
-          {explanation && (
-            <div className="rounded-2xl border border-white/10 bg-black/25 p-3 text-sm text-white/75">
-              <span className="font-bold text-white">Why: </span>
-              {explanation}
-            </div>
-          )}
-        </div>
       )}
 
       {view.poolExhausted && <p className="text-xs text-amber-200/80">Every question in this pool has now been served. Used questions may repeat from now on.</p>}
@@ -470,7 +470,7 @@ function CharadeControls({ state, game, view, meta, run }: { state: ControllerSt
           <h3 className="flex items-center gap-2 text-xl font-black"><Icon name="eyeOff" className="h-5 w-5 text-amber-200" /> {allPlaying ? 'Send the secret prompt' : 'Show the secret prompt'}</h3>
           <p className="text-sm text-white/65">
             {allPlaying
-              ? `The secret prompt goes only to ${team?.name ?? 'the acting team'}'s joined phones. The TV and other teams never see it.`
+              ? `The secret prompt goes only to ${team?.name ?? 'the acting team'}'s joined phones. Each player must have joined the session on their own phone. The TV and other teams never see it.`
               : variant === 'reverse-charades'
                 ? 'Pass the phone to the acting team only. Choose the guesser first, and make sure they look away.'
                 : variant === 'sound-effects-charades'
@@ -481,7 +481,7 @@ function CharadeControls({ state, game, view, meta, run }: { state: ControllerSt
             <div>
               <div className="mb-1.5 text-xs font-extrabold tracking-wide text-white/55 uppercase">Who is guessing?</div>
               {teamPlayers.length === 0 ? (
-                <p className="text-sm text-white/50">This team has no player names. Just tell one player to look away.</p>
+                <p className="text-sm text-white/50">This team has no player names. {allPlaying ? 'No team phone can receive the prompt — use “Show on this phone instead” below.' : 'Just tell one player to look away.'}</p>
               ) : (
                 <div className="flex flex-wrap gap-2">
                   {teamPlayers.map((p) => (
@@ -510,13 +510,16 @@ function CharadeControls({ state, game, view, meta, run }: { state: ControllerSt
               {view.guesserName && <p className="mt-2 text-sm text-white/60">Guesser: <span className="font-bold text-white">{view.guesserName}</span> — they must not see the prompt.</p>}
             </div>
           )}
-          <Button size="xl" disabled={!view.canOpenPrompt} onClick={() => void run({ type: 'open_prompt' })}>
+          <Button size="xl" disabled={!view.canOpenPrompt || (allPlaying && teamPlayers.length === 0)} onClick={() => void run({ type: 'open_prompt' })}>
             <Icon name="eye" className="h-5 w-5" /> {allPlaying ? 'Send Prompt to Team Phones' : `Open Private Prompt for ${team?.name ?? 'the team'}`}
           </Button>
           {allPlaying && (
-            <Button variant="secondary" size="lg" className="w-full" disabled={!view.canOpenPrompt} onClick={() => void run({ type: 'open_prompt', onController: true })}>
-              <Icon name="eyeOff" className="h-4 w-4" /> No team phone? Show on this phone instead
-            </Button>
+            <>
+              <p className="text-xs text-white/45">Each team phone will ask the player to tap “Tap to Reveal”.</p>
+              <Button variant="secondary" size="lg" className="w-full" disabled={!view.canOpenPrompt} onClick={() => void run({ type: 'open_prompt', onController: true })}>
+                <Icon name="eyeOff" className="h-4 w-4" /> No team phone? Show on this phone instead
+              </Button>
+            </>
           )}
           {!view.canOpenPrompt && <p className="text-sm font-semibold text-amber-200">Prompt is already open on this phone.</p>}
         </Card>
@@ -526,7 +529,7 @@ function CharadeControls({ state, game, view, meta, run }: { state: ControllerSt
         <Card className="space-y-3">
           <h3 className="flex items-center gap-2 text-xl font-black"><Icon name="check" className="h-5 w-5 text-emerald-300" /> Prompt sent to team phones</h3>
           <p className="text-sm text-white/65">
-            Only {team?.name ?? 'the acting team'} can see the prompt on their phones. The TV stays clean. Start the timer when the team is ready.
+            Only {team?.name ?? 'the acting team'} can see the prompt on their phones after tapping “Tap to Reveal”. The TV stays clean. Start the timer when the team is ready.
           </p>
           <Button size="xl" variant="success" onClick={() => void run({ type: 'begin_turn' })}>
             <Icon name="play" className="h-5 w-5" /> {isSculpture ? 'Start Sculpting Timer' : 'Start Timer & Begin Turn'}
@@ -559,7 +562,7 @@ function CharadeControls({ state, game, view, meta, run }: { state: ControllerSt
           <Button size="xl" variant="cyan" onClick={() => void run({ type: 'finish' })}>
             End Turn & Reveal
           </Button>
-          <p className="text-xs text-white/45">The TV never shows the prompt while the turn is running.</p>
+          <p className="text-xs text-white/45">{allPlaying ? 'The prompt stays only on the acting team’s phones while the turn runs. The TV never shows it.' : 'The TV never shows the prompt while the turn is running.'}</p>
         </Card>
       )}
 
@@ -634,7 +637,7 @@ function TelephoneControls({ state, game, view, meta, run }: { state: Controller
         <Card className="space-y-3">
           <h3 className="flex items-center gap-2 text-xl font-black"><Icon name="phoneHandset" className="h-5 w-5 text-amber-200" /> {view.promptOpen && !promptOnThisPhone ? `${first?.name ?? 'Player 1'}, check your phone` : `${first?.name ?? 'Player 1'}, get ready on your phone`}</h3>
           <p className="text-sm text-white/65">
-            Only {first?.name ?? 'the first player'} sees the secret prompt, on their own phone. They will act it out for {view.players[1]?.name ?? 'the next player'} without words. The TV keeps the chain hidden.
+            Only {first?.name ?? 'the first player'} sees the secret prompt, on their own phone. They must have joined the session on that phone. They will act it out for {view.players[1]?.name ?? 'the next player'} without words. The TV keeps the chain hidden.
           </p>
           {!view.promptOpen && (
             <>
@@ -647,9 +650,12 @@ function TelephoneControls({ state, game, view, meta, run }: { state: Controller
             </>
           )}
           {view.promptOpen && !promptOnThisPhone && view.canStartActing && (
-            <Button size="xl" variant="success" onClick={() => void run({ type: 'begin_acting' })}>
-              <Icon name="play" className="h-5 w-5" /> Start Acting
-            </Button>
+            <>
+              <p className="text-xs text-white/45">The TV shows who is acting. Start acting when {first?.name ?? 'the first player'} has read the prompt.</p>
+              <Button size="xl" variant="success" onClick={() => void run({ type: 'begin_acting' })}>
+                <Icon name="play" className="h-5 w-5" /> Start Acting
+              </Button>
+            </>
           )}
           {view.promptOpen && promptOnThisPhone && (
             <p className="text-sm font-semibold text-amber-200">Hide the prompt on this phone to start acting.</p>

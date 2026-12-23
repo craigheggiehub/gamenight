@@ -354,7 +354,6 @@ export function createChoiceQuizModule(opts: {
           s.awardedTeamId = teamId;
           s.awardedPlayerId = null;
           s.awardedPlayerName = null;
-          inst.activeTeamId = teamId;
           addPoints(rt, teamId, pts, `${meta.name}: correct answer`);
           logTurn(rt, 'correct', pts, teamId);
           return;
@@ -518,13 +517,18 @@ export function createChoiceQuizModule(opts: {
       }
     }
     if (forController) {
-      view.secret = {
-        correctAnswer: item.correctAnswer ?? String(item.numericAnswer ?? ''),
-        explanation: item.explanation ?? '',
-        numericAnswer: item.numericAnswer,
-        unit: item.unit,
-        allClues,
-      };
+      // All Playing hides the answer on every screen, including the host phone,
+      // until the timer ends or the host taps Reveal. Do not send it too early.
+      const hideAnswer = rt.session.settings.playMode === 'all-playing' && !revealed;
+      view.secret = hideAnswer
+        ? { allClues }
+        : {
+            correctAnswer: item.correctAnswer ?? String(item.numericAnswer ?? ''),
+            explanation: item.explanation ?? '',
+            numericAnswer: item.numericAnswer,
+            unit: item.unit,
+            allClues,
+          };
       view.teamAnswer = s.teamAnswer ?? null;
       view.poolExhausted = !!s.poolExhausted;
     }

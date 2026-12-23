@@ -14,7 +14,7 @@ import { PlayerAvatar, RankBadge } from '../components/Leaderboard';
 // Joined player device view (strictly restricted: no host controls, no secrets
 // unless the server targets this player with a private reveal)
 // ---------------------------------------------------------------------------
-function PlayerAllPlayingCard({ game, offset }: { game: NonNullable<PlayerState['game']>; offset: number }) {
+function PlayerAllPlayingCard({ game, offset, teams }: { game: NonNullable<PlayerState['game']>; offset: number; teams: PlayerState['teams'] }) {
   const view = game.view;
   const cd = useCountdown(game.timer, offset);
   if (!view || view.kind !== 'choice-quiz') {
@@ -33,6 +33,9 @@ function PlayerAllPlayingCard({ game, offset }: { game: NonNullable<PlayerState[
   }
   const formatKind = view.formatKind ?? 'choice';
   const answerText = view.correctAnswer ?? '';
+  const answerChoiceIndex = formatKind === 'choice' && view.choices ? view.choices.findIndex((choice) => choice === answerText) : -1;
+  const answerDisplay = answerChoiceIndex >= 0 ? `${String.fromCharCode(65 + answerChoiceIndex)}. ${answerText}` : answerText;
+  const awardedTeam = view.awardedTeamId ? teams.find((t) => t.id === view.awardedTeamId) : undefined;
   const timerLive = game.timer && game.timer.status !== 'idle' && game.timer.status !== 'expired';
   return (
     <Card className="space-y-3">
@@ -75,12 +78,12 @@ function PlayerAllPlayingCard({ game, offset }: { game: NonNullable<PlayerState[
           {(formatKind === 'choice' || formatKind === 'clues') && answerText && (
             <div className="rounded-2xl border border-emerald-400/40 bg-emerald-500/15 p-3">
               <div className="text-[0.65rem] font-extrabold tracking-[0.18em] text-emerald-200 uppercase">Answer</div>
-              <div className="text-lg font-black">{answerText}</div>
+              <div className="text-lg font-black">{answerDisplay}</div>
             </div>
           )}
           {view.verdict === 'correct' && (
             <p className="rounded-2xl border border-emerald-400/40 bg-emerald-500/10 px-3 py-2 text-center text-sm font-extrabold text-emerald-200">
-              {view.awardedPlayerName ? `${view.awardedPlayerName} +${view.awarded ?? 0} points` : `${view.awardedTeamId ? 'A team' : 'Correct'} +${view.awarded ?? 0} points`}
+              {view.awardedPlayerName ? `${view.awardedPlayerName} +${view.awarded ?? 0} points` : `${awardedTeam?.name ?? 'Team'} +${view.awarded ?? 0} points`}
             </p>
           )}
           {!view.scored && !view.skipped && view.verdict === null && <p className="text-center text-sm text-white/65">Answer revealed. The host is choosing who gets the points.</p>}
@@ -94,7 +97,7 @@ function PlayerAllPlayingCard({ game, offset }: { game: NonNullable<PlayerState[
 }
 
 function PlayerHome({ creds, onLeave }: { creds: PlayerCreds; onLeave: () => void }) {
-  const { state, reveal, status, error, setReveal } = usePlayerSocket(creds);
+  const { state, reveal, status, error } = usePlayerSocket(creds);
   const [showSecret, setShowSecret] = useState(false);
   const [board, setBoard] = useState<'teams' | 'players'>('teams');
 
@@ -194,7 +197,7 @@ function PlayerHome({ creds, onLeave }: { creds: PlayerCreds; onLeave: () => voi
         </Card>
       ) : state.game ? (
         state.playMode === 'all-playing' ? (
-          <PlayerAllPlayingCard game={state.game} offset={Date.now() - state.serverNow} />
+          <PlayerAllPlayingCard game={state.game} offset={Date.now() - state.serverNow} teams={teams} />
         ) : (
           <Card>
             <div className="flex items-center justify-between gap-2">
@@ -321,19 +324,9 @@ function PlayerHome({ creds, onLeave }: { creds: PlayerCreds; onLeave: () => voi
                 <Button size="big" variant="cyan" onClick={() => setShowSecret(false)}>
                   <Icon name="eyeOff" className="h-5 w-5" /> Hide Prompt
                 </Button>
+                <p className="text-center text-xs text-white/45">This prompt stays on your phone until the host ends your turn.</p>
               </div>
             )}
-            <Button
-              variant="ghost"
-              size="sm"
-              className="mt-4"
-              onClick={() => {
-                setShowSecret(false);
-                setReveal(null);
-              }}
-            >
-              Dismiss
-            </Button>
           </div>
         </div>
       )}

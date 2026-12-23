@@ -248,10 +248,21 @@ export function createApp(opts: AppOptions = {}): GameNightApp {
   const staticDir = opts.staticDir ?? path.resolve(process.cwd(), 'dist');
   const shouldServeStatic = opts.serveStatic ?? true;
   if (shouldServeStatic && fs.existsSync(path.join(staticDir, 'index.html'))) {
-    app.use(express.static(staticDir, { index: false }));
+    app.use(
+      express.static(staticDir, {
+        index: false,
+        setHeaders(res, filePath) {
+          // The app shell and service worker must refresh so new builds load at once.
+          if (filePath.endsWith('index.html') || filePath.endsWith('sw.js')) {
+            res.setHeader('Cache-Control', 'no-cache');
+          }
+        },
+      }),
+    );
     app.use((req, res, next) => {
       if (req.method !== 'GET') return next();
       if (req.path.startsWith('/api') || req.path.startsWith('/ws')) return next();
+      res.setHeader('Cache-Control', 'no-cache');
       res.sendFile(path.join(staticDir, 'index.html'));
     });
   } else if (shouldServeStatic) {
