@@ -5,7 +5,7 @@ import { usePrefs } from '../lib/prefs';
 import { sound } from '../lib/sound';
 
 /**
- * Shared sound panel: sound effects toggle, intro music toggle, volume slider
+ * Shared sound panel: sound effects toggle, background music toggle, volume slider
  * and test buttons. Used in Home settings, the host header and the TV display.
  */
 export function SoundControls({ onToast }: { onToast?: (msg: string) => void }) {
@@ -19,8 +19,8 @@ export function SoundControls({ onToast }: { onToast?: (msg: string) => void }) 
         onChange={(v) => setPref('sound', v)}
       />
       <Toggle
-        label="Intro music"
-        description="The gameshow theme when a game gets ready and the winner fanfare."
+        label="Background music"
+        description="The soft loop on the lobby and intro screens, and the winner fanfare."
         checked={prefs.music}
         onChange={(v) => setPref('music', v)}
       />
@@ -61,11 +61,11 @@ export function SoundControls({ onToast }: { onToast?: (msg: string) => void }) 
               sound.setMusicEnabled(true);
               if (!prefs.music) setPref('music', true);
               sound.stopMusic();
-              sound.playMusic('intro');
-              onToast?.('Playing the intro music.');
+              sound.playMusic('background');
+              onToast?.('Playing the background music.');
             }}
           >
-            <Icon name="music" className="h-4 w-4" /> Test intro music
+            <Icon name="music" className="h-4 w-4" /> Test background music
           </button>
           <button
             type="button"
@@ -124,7 +124,7 @@ export function SoundButton({
         open={open}
         onClose={() => setOpen(false)}
         title="Sound and music"
-        subtitle="Turn effects and intro music on or off, and set the volume."
+        subtitle="Turn effects and background music on or off, and set the volume."
       >
         <SoundControls onToast={onToast} />
       </Modal>

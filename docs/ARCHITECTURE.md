@@ -19,7 +19,7 @@
 | **React 19 + Vite 8 + Tailwind v4** | Fast dev loop, CSS-first Tailwind theme, small bundle | Next.js (SSR not needed for a realtime app), plain CSS |
 | **Vitest** | Fast TS tests in the same package; fake timers for timer expiry | Jest |
 | **No state library on the client** | Server state + small local state is enough; sockets push complete role-specific snapshots | Redux etc. |
-| **Web Audio synthesis for sound** | No audio downloads, no licensing, no cache misses, respects mute/volume and autoplay rules | Bundled audio files |
+| **Web Audio synthesis for sound, plus optional MP3 background music** | Synthesised effects and fanfare need no downloads or licensing; a single optional loopable lobby/intro track loads from `public/audio/background-music.mp3` and falls back to the synthesised theme when absent; both respect mute, volume and autoplay rules | Bundled audio for every cue |
 
 ### Why the mirror tables duplicate `state_json`
 
@@ -135,10 +135,10 @@ The server never streams per-second ticks. Clients store `offset = serverNow −
 - `display/DisplayViews` — pure renderers for public state: welcome, per-game TV screens, podium and champion screens; no host controls and no secret fields exist in the data they receive.
 - `lib/socket.ts` — `useControllerSocket`, `useDisplaySocket`, `usePlayerSocket`: auth handshake, typed message dispatch, action promise map with timeouts, auto-reconnect with capped exponential backoff (0.5 s → 5 s), fatal handling on `auth_error`.
 - `lib/useCountdown.ts` — server-offset countdown hook.
-- `lib/prefs.tsx` — sound effects, intro music, volume, reduced motion, high contrast, larger/extra-large text, extended timers; applied as `data-*` attributes on `<html>` and CSS.
-- `lib/sound.ts` — Web Audio synthesis of sound effects (welcome, select, click, warn, tick, tickUrgent, time-up, go, correct, wrong, score, round, reveal, winner) and two original music tracks (a gameshow `intro` theme and a `champion` fanfare) built from oscillators and noise, with no audio files. Unlocked on first user gesture; sound effects and music have separate preferences plus a shared volume; never the only carrier of information.
+- `lib/prefs.tsx` — sound effects, background music, volume, reduced motion, high contrast, larger/extra-large text, extended timers; applied as `data-*` attributes on `<html>` and CSS.
+- `lib/sound.ts` — Web Audio synthesis of sound effects (welcome, select, click, warn, tick, tickUrgent, time-up, go, correct, wrong, score, round, reveal, winner) and the `champion` fanfare. The looping `background` music on lobby and intro screens loads `public/audio/background-music.mp3` into the Web Audio API and falls back to the synthesised intro theme if the file is missing. Unlocked on first user gesture; sound effects and music have separate preferences plus a shared volume that updates live; never the only carrier of information.
 - `lib/useTimerSounds.ts` — shared countdown audio hook used by the TV timer (`TvTimer`) and host timer (`HostTimer`): warning beep at 10 seconds, a tick each second for the last five, a sharper tick for the last three, and a time-up buzzer when a running timer expires.
-- `components/SoundControls.tsx` — `SoundControls` panel (effects toggle, intro music toggle, volume slider, test effect, test intro music, stop music) and `SoundButton` opener used in the host header, TV display corner and Home.
+- `components/SoundControls.tsx` — `SoundControls` panel (effects toggle, background music toggle, volume slider, test effect, test background music, stop music) and `SoundButton` opener used in the host header, TV display corner and Home.
 - `components/ErrorBoundary` — shows a friendly recovery screen with reload if a render ever throws.
 
 ### PWA

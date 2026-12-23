@@ -1,5 +1,5 @@
-// Original, synthesised sound effects and music using the Web Audio API.
-// No audio files are downloaded, so there are no licensing or network issues.
+// Synthesised sound effects and music using the Web Audio API, plus an optional
+// loopable background track at public/audio/background-music.mp3.
 
 export type SoundName =
   | 'welcome'
@@ -18,7 +18,12 @@ export type SoundName =
   | 'loser'
   | 'go';
 
-export type MusicName = 'intro' | 'champion';
+export type MusicName = 'background' | 'champion';
+
+/** Optional background track. If the file is missing, the intro theme falls back to synthesis. */
+export const BACKGROUND_MUSIC_URL = '/audio/background-music.mp3';
+const BACKGROUND_MUSIC_LEVEL = 0.55;
+const SYNTH_MUSIC_LEVEL = 0.95;
 
 type Ctx = AudioContext;
 type Source = OscillatorNode | AudioBufferSourceNode;
@@ -85,19 +90,39 @@ class SoundEngine {
   private volume = 0.6;
   private musicStop: (() => void) | null = null;
   private musicPlaying: MusicName | null = null;
+  private requestedMusic: MusicName | null = null;
+  private musicGain: GainNode | null = null;
+  private musicGainScale = SYNTH_MUSIC_LEVEL;
   private musicToken = 0;
   private retrying = false;
+  private backgroundBuffer: AudioBuffer | null = null;
+  private backgroundLoad: Promise<AudioBuffer | null> | null = null;
 
   setEnabled(v: boolean): void {
     this.enabled = v;
   }
   setMusicEnabled(v: boolean): void {
     this.musicEnabled = v;
-    if (!v) this.stopMusic();
+    if (!v) {
+      this.haltMusic();
+    } else if (this.requestedMusic && !this.musicPlaying) {
+      this.playMusic(this.requestedMusic);
+    }
   }
   setVolume(v: number): void {
     this.volume = Math.max(0, Math.min(1, v));
-    if (this.volume <= 0.001) this.stopMusic();
+    if (this.musicGain && this.ctx) {
+      try {
+        this.musicGain.gain.setTargetAtTime(Math.max(0.0001, this.volume * this.musicGainScale), this.ctx.currentTime, 0.04);
+      } catch {
+        /* ignore */
+      }
+    }
+    if (this.volume <= 0.001) {
+      this.haltMusic();
+    } else if (this.musicEnabled && this.requestedMusic && !this.musicPlaying) {
+      this.playMusic(this.requestedMusic);
+    }
   }
   isEnabled(): boolean {
     return this.enabled;
@@ -225,28 +250,81 @@ class SoundEngine {
     return total;
   }
 
-  /** Play intro or champion music. `delay` (seconds) lets a fanfare start after an effect.
-   *  The intro theme loops until stopMusic() is called; the champion fanfare plays once. */
-  playMusic(name: MusicName, delay = 0): void {
-    if (!this.musicEnabled || this.volume <= 0.001) return;
-    this.unlock();
-    const ctx = this.ctx;
-    if (!ctx) return;
-    if (ctx.state !== 'running') {
-      void ctx
-        .resume()
-        .then(() => {
-          if (this.musicEnabled && ctx.state === 'running') this.playMusic(name, delay);
+  private async loadBackgroundMusic(ctx: Ctx): Promise<AudioBuffer | null> {
+    if (this.backgroundBuffer) return this.backgroundBuffer;
+    if (typeof fetch !== 'function') return null;
+    if (!this.backgroundLoad) {
+      this.backgroundLoad = fetch(BACKGROUND_MUSIC_URL)
+        .then((res) => {
+          const type = res.headers.get('content-type') || '';
+          if (!res.ok || (!type.startsWith('audio/') && type !== 'application/octet-stream')) {
+            throw new Error('Background music file not available');
+          }
+          return res.arrayBuffer();
         })
-        .catch(() => undefined);
-      return;
+        .then((data) => ctx.decodeAudioData(data))
+        .then((buffer) => {
+          this.backgroundBuffer = buffer;
+          return buffer;
+        })
+        .catch(() => null)
+        .finally(() => {
+          this.backgroundLoad = null;
+        });
     }
-    if (this.musicPlaying === name && this.musicStop) return;
-    this.stopMusic();
-    const token = ++this.musicToken;
+    return this.backgroundLoad;
+  }
+
+  private startLoopingBuffer(ctx: Ctx, buffer: AudioBuffer, token: number, delay: number): void {
+    const master = ctx.createGain();
+    master.gain.value = Math.max(0.0001, this.volume * BACKGROUND_MUSIC_LEVEL);
+    const source = ctx.createBufferSource();
+    source.buffer = buffer;
+    source.loop = true;
+    source.connect(master).connect(ctx.destination);
+    source.start(ctx.currentTime + 0.05 + Math.max(0, delay));
+    let finished = false;
+    const finish = () => {
+      if (finished) return;
+      finished = true;
+      try {
+        source.stop();
+      } catch {
+        /* already stopped */
+      }
+      try {
+        source.disconnect();
+        master.disconnect();
+      } catch {
+        /* ignore */
+      }
+      if (this.musicGain === master) this.musicGain = null;
+      if (this.musicToken === token && this.musicPlaying === 'background') {
+        this.musicPlaying = null;
+        this.musicStop = null;
+      }
+    };
+    this.musicPlaying = 'background';
+    this.musicGain = master;
+    this.musicGainScale = BACKGROUND_MUSIC_LEVEL;
+    this.musicStop = () => {
+      if (this.musicGain === master) this.musicGain = null;
+      try {
+        const now = ctx.currentTime;
+        master.gain.cancelScheduledValues(now);
+        master.gain.setValueAtTime(Math.max(0.0001, master.gain.value), now);
+        master.gain.exponentialRampToValueAtTime(0.0001, now + 0.2);
+      } catch {
+        /* ignore */
+      }
+      window.setTimeout(finish, 220);
+    };
+  }
+
+  private startSynthMusic(ctx: Ctx, name: MusicName, token: number, delay: number, loop: boolean): void {
     try {
       const master = ctx.createGain();
-      master.gain.value = Math.max(0.0001, this.volume * 0.95);
+      master.gain.value = Math.max(0.0001, this.volume * SYNTH_MUSIC_LEVEL);
       const comp = ctx.createDynamicsCompressor();
       comp.threshold.value = -14;
       comp.knee.value = 20;
@@ -256,11 +334,11 @@ class SoundEngine {
       master.connect(comp).connect(ctx.destination);
       const nodes: Source[] = [];
       const start = ctx.currentTime + 0.06 + Math.max(0, delay);
-      const tune = name === 'intro' ? INTRO_TUNE : CHAMPION_TUNE;
+      const tune = name === 'background' ? INTRO_TUNE : CHAMPION_TUNE;
       let finished = false;
       let endTimer = 0;
       const finish = () => {
-        if (finished || this.musicToken !== token) return;
+        if (finished) return;
         finished = true;
         window.clearTimeout(endTimer);
         try {
@@ -276,9 +354,11 @@ class SoundEngine {
         } catch {
           /* ignore */
         }
-        if (this.musicPlaying === name) {
+        if (this.musicGain === master) this.musicGain = null;
+        if (this.musicToken === token && this.musicPlaying === name) {
           this.musicPlaying = null;
           this.musicStop = null;
+          if (this.requestedMusic === name) this.requestedMusic = null;
         }
       };
       const scheduleChunk = (startAt: number) => {
@@ -286,8 +366,8 @@ class SoundEngine {
         const total = this.scheduleTune(ctx, master, startAt, tune, nodes);
         const nextAt = startAt + total;
         const waitMs = Math.max(0, (nextAt - ctx.currentTime) * 1000);
-        if (name === 'intro') {
-          // Loop the theme while the game intro card is still on screen.
+        if (loop) {
+          // Loop the theme while the lobby or game intro card is still on screen.
           endTimer = window.setTimeout(() => scheduleChunk(nextAt + 0.04), Math.max(0, waitMs - 40));
         } else {
           endTimer = window.setTimeout(finish, Math.max(0, (nextAt - ctx.currentTime + 0.35) * 1000));
@@ -295,8 +375,11 @@ class SoundEngine {
       };
       scheduleChunk(start);
       this.musicPlaying = name;
+      this.musicGain = master;
+      this.musicGainScale = SYNTH_MUSIC_LEVEL;
       this.musicStop = () => {
         window.clearTimeout(endTimer);
+        if (this.musicGain === master) this.musicGain = null;
         try {
           const now = ctx.currentTime;
           master.gain.cancelScheduledValues(now);
@@ -308,18 +391,79 @@ class SoundEngine {
         window.setTimeout(finish, 220);
       };
     } catch {
-      /* never let audio break gameplay */
+      if (this.musicToken === token && this.musicPlaying === name) {
+        this.musicPlaying = null;
+        this.musicStop = null;
+      }
     }
   }
 
-  stopMusic(): void {
+  private async startBackgroundMusic(ctx: Ctx, token: number, delay: number): Promise<void> {
+    this.musicPlaying = 'background';
+    this.musicStop = () => {
+      /* still loading */
+    };
+    let buffer: AudioBuffer | null = null;
+    try {
+      buffer = await this.loadBackgroundMusic(ctx);
+    } catch {
+      buffer = null;
+    }
+    if (token !== this.musicToken || !this.musicEnabled || this.volume <= 0.001 || this.requestedMusic !== 'background') return;
+    if (buffer) {
+      try {
+        this.startLoopingBuffer(ctx, buffer, token, delay);
+        return;
+      } catch {
+        /* fall back to the synthesised theme */
+      }
+    }
+    this.startSynthMusic(ctx, 'background', token, delay, true);
+  }
+
+  /** Play looping background music on the lobby and intro screens, or the one-shot winner fanfare.
+   *  `delay` (seconds) lets a fanfare start after an effect. */
+  playMusic(name: MusicName, delay = 0): void {
+    this.requestedMusic = name;
+    if (!this.musicEnabled || this.volume <= 0.001) return;
+    this.unlock();
+    const ctx = this.ctx;
+    if (!ctx) return;
+    if (ctx.state !== 'running') {
+      void ctx
+        .resume()
+        .then(() => {
+          if (this.musicEnabled && this.volume > 0.001 && this.requestedMusic === name && ctx.state === 'running') this.playMusic(name, delay);
+        })
+        .catch(() => undefined);
+      return;
+    }
+    if (this.musicPlaying === name && this.musicStop) return;
+    this.haltMusic();
+    const token = ++this.musicToken;
+    if (name === 'background') {
+      void this.startBackgroundMusic(ctx, token, delay);
+    } else {
+      this.startSynthMusic(ctx, name, token, delay, false);
+    }
+  }
+
+  private haltMusic(): void {
     this.musicToken++;
+    this.musicGain = null;
     if (this.musicStop) {
       const stop = this.musicStop;
       this.musicStop = null;
       this.musicPlaying = null;
       stop();
+    } else {
+      this.musicPlaying = null;
     }
+  }
+
+  stopMusic(): void {
+    this.requestedMusic = null;
+    this.haltMusic();
   }
 
   isMusicPlaying(): boolean {

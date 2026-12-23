@@ -58,7 +58,7 @@ function TvSoundPrompt() {
       }}
       className="anim-pulse-soft absolute top-2 left-2 z-30 flex items-center gap-2 rounded-full border border-amber-300/50 bg-amber-400/20 px-4 py-2 text-sm font-extrabold text-amber-100 backdrop-blur hover:bg-amber-400/30 sm:text-base"
     >
-      <Icon name="volume" className="h-4 w-4" /> Tap for intro music &amp; timer sounds
+      <Icon name="volume" className="h-4 w-4" /> Tap for background music &amp; timer sounds
     </button>
   );
 }
@@ -233,11 +233,11 @@ export function DisplayPage() {
       sound.playMusic('champion', 0.9);
     }
     if (!ended && prev.ended) sound.stopMusic();
-    if (g && gameKey !== prev.gameKey && g.phase === 'intro') {
-      sound.play('select');
-      sound.playMusic('intro');
+    if (g && gameKey !== prev.gameKey && g.phase === 'intro') sound.play('select');
+    if (!ended) {
+      if (!g || g.phase === 'intro') sound.playMusic('background');
+      else sound.stopMusic();
     }
-    if (prev.phase === 'intro' && (!g || g.phase !== 'intro')) sound.stopMusic();
     if (g && g.phase === 'game_complete' && prev.phase !== 'game_complete') {
       sound.play('round');
       sound.stopMusic();

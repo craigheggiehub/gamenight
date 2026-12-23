@@ -254,11 +254,11 @@ export function HostPage() {
       sound.playMusic('champion', 0.9);
     }
     if (!ended && prev.ended) sound.stopMusic();
-    if (g && g.phase === 'intro' && prev.phase !== 'intro') {
-      sound.play('select');
-      sound.playMusic('intro');
+    if (g && g.phase === 'intro' && prev.phase !== 'intro') sound.play('select');
+    if (!ended) {
+      if (!g || g.phase === 'intro') sound.playMusic('background');
+      else sound.stopMusic();
     }
-    if (prev.phase === 'intro' && (!g || g.phase !== 'intro')) sound.stopMusic();
     if (g && g.phase === 'game_complete' && prev.phase !== 'game_complete') {
       sound.play('round');
       sound.stopMusic();

@@ -29,7 +29,7 @@ Updated: 23 December 2026.
 - Server-authoritative absolute deadlines; start/pause/resume/extend (+15 s)/finish; automatic expiry as a state transition; late actions rejected against expired state; rearmed after restart; clients render locally from server offset.
 
 **Clients**
-- Home (hero, Start, Quick Play, How It Works, Settings modal: sound effects, intro music, volume, reduced motion/high contrast/large text/extra-large/extended timers, recover host, links; speaker button in the nav).
+- Home (hero, Start, Quick Play, How It Works, Settings modal: sound effects, background music, volume, reduced motion/high contrast/large text/extra-large/extended timers, recover host, links; speaker button in the nav).
 - Setup wizard: Format → Teams → Players → Connect TV (code, pair code, QR, link, live status, skip allowed) → Select Game (library reused).
 - Host panel: Scores tab (pairing card with QR, live TV/player status, ranked scoreboard, tap-to-adjust score sheet with +1/+5/+10/+25, deductions, custom, undo, history), Teams tab (CRUD, colours, icons, reorder, player assignment, two-tap delete), Games tab (search/filter, metadata, content counts, config sheet), Night tab (Smart Night, settings, recovery code, resets, end session).
 - Gameplay: controller components for all seven view families, shared timer bar, game-complete podium with next playlist stage / play again / another game / end night, leave confirmation, quick score sheet, toasts, reconnect banner, ended-champion screen with reopen/fresh night.
