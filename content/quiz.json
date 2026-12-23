@@ -12,8 +12,8 @@
       "choices": [
         "Au",
         "Ag",
-        "Gd",
-        "Go"
+        "Go",
+        "Gd"
       ],
       "correctAnswer": "Au",
       "explanation": "Au comes from 'aurum', the Latin word for gold. Ag is the symbol for silver."
@@ -26,9 +26,9 @@
       "format": "multiple-choice",
       "prompt": "Which is the largest planet in our Solar System?",
       "choices": [
-        "Saturn",
-        "Jupiter",
         "Neptune",
+        "Jupiter",
+        "Saturn",
         "Earth"
       ],
       "correctAnswer": "Jupiter",
@@ -58,10 +58,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Second World War end?",
       "choices": [
+        "1950",
         "1918",
         "1939",
-        "1945",
-        "1950"
+        "1945"
       ],
       "correctAnswer": "1945",
       "explanation": "The Second World War ended in 1945. Germany surrendered in May and Japan in August and September."
@@ -74,10 +74,10 @@
       "format": "multiple-choice",
       "prompt": "What is the largest organ of the human body?",
       "choices": [
-        "Liver",
         "Skin",
+        "Heart",
         "Lungs",
-        "Heart"
+        "Liver"
       ],
       "correctAnswer": "Skin",
       "explanation": "Skin is the largest organ. The liver is the largest internal organ."
@@ -90,10 +90,10 @@
       "format": "multiple-choice",
       "prompt": "Who wrote the play 'Romeo and Juliet'?",
       "choices": [
-        "Charles Dickens",
+        "William Wordsworth",
         "William Shakespeare",
-        "Jane Austen",
-        "William Wordsworth"
+        "Charles Dickens",
+        "Jane Austen"
       ],
       "correctAnswer": "William Shakespeare",
       "explanation": "William Shakespeare wrote 'Romeo and Juliet' in the 1590s."
@@ -107,9 +107,9 @@
       "prompt": "Which is the largest ocean on Earth?",
       "choices": [
         "Atlantic Ocean",
-        "Indian Ocean",
         "Arctic Ocean",
-        "Pacific Ocean"
+        "Pacific Ocean",
+        "Indian Ocean"
       ],
       "correctAnswer": "Pacific Ocean",
       "explanation": "The Pacific is the largest and deepest ocean. It covers about a third of the planet."
@@ -122,10 +122,10 @@
       "format": "multiple-choice",
       "prompt": "What is the main ingredient in guacamole?",
       "choices": [
-        "Tomato",
-        "Avocado",
         "Courgette",
-        "Pea"
+        "Pea",
+        "Tomato",
+        "Avocado"
       ],
       "correctAnswer": "Avocado",
       "explanation": "Guacamole is made from mashed avocado. The name comes from the Aztec word 'ahuacamolli'."
@@ -138,10 +138,10 @@
       "format": "multiple-choice",
       "prompt": "How many players does a football (soccer) team have on the pitch at kick-off?",
       "choices": [
-        "9",
-        "10",
         "11",
-        "12"
+        "12",
+        "10",
+        "9"
       ],
       "correctAnswer": "11",
       "explanation": "Each team starts with 11 players, including the goalkeeper."
@@ -155,9 +155,9 @@
       "prompt": "Who was the drummer in The Beatles?",
       "choices": [
         "John Lennon",
-        "Paul McCartney",
+        "Ringo Starr",
         "George Harrison",
-        "Ringo Starr"
+        "Paul McCartney"
       ],
       "correctAnswer": "Ringo Starr",
       "explanation": "Ringo Starr joined The Beatles in 1962 and played drums on their recordings."
@@ -170,10 +170,10 @@
       "format": "multiple-choice",
       "prompt": "Which is the fastest land animal?",
       "choices": [
+        "Ostrich",
         "Lion",
         "Cheetah",
-        "Greyhound",
-        "Ostrich"
+        "Greyhound"
       ],
       "correctAnswer": "Cheetah",
       "explanation": "A cheetah can reach about 110 km/h (70 mph) in short bursts."
@@ -187,9 +187,9 @@
       "prompt": "What is the hardest naturally occurring substance on Earth?",
       "choices": [
         "Quartz",
-        "Diamond",
+        "Iron",
         "Granite",
-        "Iron"
+        "Diamond"
       ],
       "correctAnswer": "Diamond",
       "explanation": "Diamond is the hardest natural material. It scores 10 on the Mohs hardness scale."
@@ -202,10 +202,10 @@
       "format": "multiple-choice",
       "prompt": "Which is the smallest country in the world by area?",
       "choices": [
-        "Monaco",
-        "San Marino",
         "Vatican City",
-        "Liechtenstein"
+        "Liechtenstein",
+        "Monaco",
+        "San Marino"
       ],
       "correctAnswer": "Vatican City",
       "explanation": "Vatican City is the smallest sovereign state, at about 0.44 square kilometres."
@@ -234,9 +234,9 @@
       "format": "multiple-choice",
       "prompt": "What does 'HTTP' stand for?",
       "choices": [
-        "HyperText Transfer Protocol",
-        "High Transfer Text Process",
         "Hyperlink Text Transfer Program",
+        "High Transfer Text Process",
+        "HyperText Transfer Protocol",
         "Home Tool Transfer Protocol"
       ],
       "correctAnswer": "HyperText Transfer Protocol",
@@ -251,9 +251,9 @@
       "prompt": "Who was the first woman in space?",
       "choices": [
         "Yuri Gagarin",
-        "Valentina Tereshkova",
         "Sally Ride",
-        "Mae Jemison"
+        "Mae Jemison",
+        "Valentina Tereshkova"
       ],
       "correctAnswer": "Valentina Tereshkova",
       "explanation": "Soviet cosmonaut Valentina Tereshkova flew on Vostok 6 in 1963."
@@ -266,9 +266,9 @@
       "format": "multiple-choice",
       "prompt": "What is the capital city of Wales?",
       "choices": [
-        "Swansea",
         "Cardiff",
         "Newport",
+        "Swansea",
         "Wrexham"
       ],
       "correctAnswer": "Cardiff",
@@ -282,10 +282,10 @@
       "format": "multiple-choice",
       "prompt": "What is the highest mountain in the United Kingdom?",
       "choices": [
-        "Ben Macdui",
+        "Scafell Pike",
         "Ben Nevis",
         "Snowdon",
-        "Scafell Pike"
+        "Ben Macdui"
       ],
       "correctAnswer": "Ben Nevis",
       "explanation": "Ben Nevis in the Scottish Highlands is the highest peak in the UK, at 1,345 metres (4,413 feet)."
@@ -298,10 +298,10 @@
       "format": "multiple-choice",
       "prompt": "Which flower does the spice saffron come from?",
       "choices": [
-        "Tulip",
-        "Crocus",
         "Daffodil",
-        "Iris"
+        "Iris",
+        "Crocus",
+        "Tulip"
       ],
       "correctAnswer": "Crocus",
       "explanation": "Saffron is made from the dried threads (stigmas) of the saffron crocus flower."
@@ -314,10 +314,10 @@
       "format": "multiple-choice",
       "prompt": "Which instrument has 88 keys?",
       "choices": [
+        "Accordion",
         "Organ",
-        "Piano",
         "Harpsichord",
-        "Accordion"
+        "Piano"
       ],
       "correctAnswer": "Piano",
       "explanation": "A standard full-size piano has 88 keys: 52 white keys and 36 black keys."
@@ -330,10 +330,10 @@
       "format": "multiple-choice",
       "prompt": "Who directed the 1975 film 'Jaws'?",
       "choices": [
-        "George Lucas",
         "Steven Spielberg",
-        "Francis Ford Coppola",
-        "Martin Scorsese"
+        "George Lucas",
+        "Martin Scorsese",
+        "Francis Ford Coppola"
       ],
       "correctAnswer": "Steven Spielberg",
       "explanation": "'Jaws' was directed by Steven Spielberg and is often called the first summer blockbuster."
@@ -346,10 +346,10 @@
       "format": "multiple-choice",
       "prompt": "What is the name of the coffee shop in the TV series 'Friends'?",
       "choices": [
-        "Central Perk",
-        "The Grind",
         "Java Joes",
-        "Monk's"
+        "Central Perk",
+        "Monk's",
+        "The Grind"
       ],
       "correctAnswer": "Central Perk",
       "explanation": "The friends met at Central Perk, the coffee shop below Rachel and Monica's apartment building."
@@ -362,10 +362,10 @@
       "format": "multiple-choice",
       "prompt": "How many squares are on a standard chessboard?",
       "choices": [
-        "36",
-        "64",
+        "100",
         "81",
-        "100"
+        "64",
+        "36"
       ],
       "correctAnswer": "64",
       "explanation": "A chessboard has 8 rows and 8 columns, giving 64 squares."
@@ -378,10 +378,10 @@
       "format": "multiple-choice",
       "prompt": "Who wrote 'The Gruffalo'?",
       "choices": [
-        "Roald Dahl",
-        "Julia Donaldson",
         "Michael Morpurgo",
-        "Jacqueline Wilson"
+        "Roald Dahl",
+        "Jacqueline Wilson",
+        "Julia Donaldson"
       ],
       "correctAnswer": "Julia Donaldson",
       "explanation": "'The Gruffalo' was written by Julia Donaldson and illustrated by Axel Scheffler."
@@ -394,10 +394,10 @@
       "format": "multiple-choice",
       "prompt": "Who is credited with inventing the telephone?",
       "choices": [
-        "Thomas Edison",
-        "Nikola Tesla",
         "Alexander Graham Bell",
-        "Guglielmo Marconi"
+        "Thomas Edison",
+        "Guglielmo Marconi",
+        "Nikola Tesla"
       ],
       "correctAnswer": "Alexander Graham Bell",
       "explanation": "Alexander Graham Bell is credited with inventing the telephone and received a patent for it in 1876."
@@ -410,10 +410,10 @@
       "format": "multiple-choice",
       "prompt": "What is the capital of New Zealand?",
       "choices": [
-        "Auckland",
+        "Dunedin",
         "Wellington",
-        "Christchurch",
-        "Dunedin"
+        "Auckland",
+        "Christchurch"
       ],
       "correctAnswer": "Wellington",
       "explanation": "Wellington is the capital of New Zealand. Auckland is the country's largest city."
@@ -427,9 +427,9 @@
       "prompt": "Which is the longest river in the United Kingdom?",
       "choices": [
         "River Thames",
+        "River Clyde",
         "River Severn",
-        "River Trent",
-        "River Clyde"
+        "River Trent"
       ],
       "correctAnswer": "River Severn",
       "explanation": "The River Severn is about 354 km long, making it the longest river in the UK."
@@ -442,10 +442,10 @@
       "format": "multiple-choice",
       "prompt": "Which gas do plants absorb from the air for photosynthesis?",
       "choices": [
-        "Oxygen",
         "Nitrogen",
-        "Carbon dioxide",
-        "Hydrogen"
+        "Hydrogen",
+        "Oxygen",
+        "Carbon dioxide"
       ],
       "correctAnswer": "Carbon dioxide",
       "explanation": "Plants take in carbon dioxide and water, and release oxygen, during photosynthesis."
@@ -458,9 +458,9 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Berlin Wall fall?",
       "choices": [
+        "1989",
         "1961",
         "1975",
-        "1989",
         "1991"
       ],
       "correctAnswer": "1989",
@@ -476,8 +476,8 @@
       "choices": [
         "Four",
         "Five",
-        "Six",
-        "Seven"
+        "Seven",
+        "Six"
       ],
       "correctAnswer": "Five",
       "explanation": "The Olympic flag has five interlocking rings, representing the union of five continents."
@@ -490,10 +490,10 @@
       "format": "multiple-choice",
       "prompt": "How many planets are there in our Solar System?",
       "choices": [
+        "Ten",
         "Seven",
         "Eight",
-        "Nine",
-        "Ten"
+        "Nine"
       ],
       "correctAnswer": "Eight",
       "explanation": "There are eight planets. Pluto was reclassified as a dwarf planet in 2006."
@@ -507,9 +507,9 @@
       "prompt": "Which country does paella come from?",
       "choices": [
         "Italy",
-        "Spain",
+        "Greece",
         "Portugal",
-        "Greece"
+        "Spain"
       ],
       "correctAnswer": "Spain",
       "explanation": "Paella is a rice dish from Valencia in Spain."
@@ -522,10 +522,10 @@
       "format": "multiple-choice",
       "prompt": "Who was the first person to walk on the Moon?",
       "choices": [
-        "Buzz Aldrin",
-        "Yuri Gagarin",
         "Neil Armstrong",
-        "Michael Collins"
+        "Michael Collins",
+        "Buzz Aldrin",
+        "Yuri Gagarin"
       ],
       "correctAnswer": "Neil Armstrong",
       "explanation": "Neil Armstrong stepped onto the Moon on 20 July 1969 during the Apollo 11 mission."
@@ -539,9 +539,9 @@
       "prompt": "Mount Everest lies on the border of Nepal and which other country?",
       "choices": [
         "India",
-        "Bhutan",
         "China",
-        "Pakistan"
+        "Pakistan",
+        "Bhutan"
       ],
       "correctAnswer": "China",
       "explanation": "Mount Everest sits on the border of Nepal and China (Tibet)."
@@ -554,8 +554,8 @@
       "format": "multiple-choice",
       "prompt": "How many hearts does an octopus have?",
       "choices": [
-        "One",
         "Two",
+        "One",
         "Three",
         "Four"
       ],
@@ -571,9 +571,9 @@
       "prompt": "Which is the only bird that can fly backwards?",
       "choices": [
         "Sparrow",
-        "Hummingbird",
         "Kingfisher",
-        "Swallow"
+        "Swallow",
+        "Hummingbird"
       ],
       "correctAnswer": "Hummingbird",
       "explanation": "Hummingbirds can hover and fly backwards because of the way their wings rotate."
@@ -586,9 +586,9 @@
       "format": "multiple-choice",
       "prompt": "Who played Jack Dawson in the 1997 film 'Titanic'?",
       "choices": [
-        "Brad Pitt",
         "Leonardo DiCaprio",
         "Matt Damon",
+        "Brad Pitt",
         "Johnny Depp"
       ],
       "correctAnswer": "Leonardo DiCaprio",
@@ -618,9 +618,9 @@
       "format": "multiple-choice",
       "prompt": "In computing, what does 'RAM' stand for?",
       "choices": [
+        "Rapid Access Module",
         "Read Access Memory",
         "Random Access Memory",
-        "Rapid Access Module",
         "Runtime Access Memory"
       ],
       "correctAnswer": "Random Access Memory",
@@ -634,10 +634,10 @@
       "format": "multiple-choice",
       "prompt": "Who is generally regarded as the first Prime Minister of the United Kingdom?",
       "choices": [
+        "Clement Attlee",
         "Winston Churchill",
-        "Robert Walpole",
         "William Pitt the Younger",
-        "Clement Attlee"
+        "Robert Walpole"
       ],
       "correctAnswer": "Robert Walpole",
       "explanation": "Robert Walpole is generally regarded as the first Prime Minister, holding office from 1721 to 1742."
@@ -650,10 +650,10 @@
       "format": "multiple-choice",
       "prompt": "Which type of tree is the tallest living tree species?",
       "choices": [
-        "Oak",
         "Coast redwood",
-        "Douglas fir",
-        "Eucalyptus"
+        "Oak",
+        "Eucalyptus",
+        "Douglas fir"
       ],
       "correctAnswer": "Coast redwood",
       "explanation": "Coast redwoods in California include the tallest living trees on Earth, reaching over 115 metres."
@@ -666,10 +666,10 @@
       "format": "multiple-choice",
       "prompt": "What did Johannes Gutenberg introduce to Europe in the 15th century?",
       "choices": [
-        "Steam engine",
+        "Telescope",
         "Printing press",
-        "Compass",
-        "Telescope"
+        "Steam engine",
+        "Compass"
       ],
       "correctAnswer": "Printing press",
       "explanation": "Gutenberg's movable-type printing press (around 1440) made books much faster to produce."
@@ -683,9 +683,9 @@
       "prompt": "The Statue of Liberty was a gift to the United States from which country?",
       "choices": [
         "United Kingdom",
+        "Netherlands",
         "France",
-        "Spain",
-        "Netherlands"
+        "Spain"
       ],
       "correctAnswer": "France",
       "explanation": "France gave the Statue of Liberty to the United States. It was dedicated in 1886."
@@ -698,10 +698,10 @@
       "format": "multiple-choice",
       "prompt": "What is the nickname of the Great Bell inside the Elizabeth Tower at Westminster?",
       "choices": [
-        "Big Ben",
-        "Big Bob",
         "Great Tom",
-        "Old Ben"
+        "Big Bob",
+        "Old Ben",
+        "Big Ben"
       ],
       "correctAnswer": "Big Ben",
       "explanation": "Big Ben is the nickname of the Great Bell. The tower itself was renamed the Elizabeth Tower in 2012."
@@ -716,8 +716,8 @@
       "choices": [
         "Tartan",
         "Houndstooth",
-        "Paisley",
-        "Gingham"
+        "Gingham",
+        "Paisley"
       ],
       "correctAnswer": "Tartan",
       "explanation": "Tartan is the criss-crossed pattern used for kilts and other Scottish cloth."
@@ -730,9 +730,9 @@
       "format": "multiple-choice",
       "prompt": "In which sport would you perform a slam dunk?",
       "choices": [
-        "Volleyball",
-        "Basketball",
         "Handball",
+        "Basketball",
+        "Volleyball",
         "Netball"
       ],
       "correctAnswer": "Basketball",
@@ -762,10 +762,10 @@
       "format": "multiple-choice",
       "prompt": "Who invented the World Wide Web?",
       "choices": [
-        "Bill Gates",
-        "Tim Berners-Lee",
         "Steve Jobs",
-        "Vint Cerf"
+        "Bill Gates",
+        "Vint Cerf",
+        "Tim Berners-Lee"
       ],
       "correctAnswer": "Tim Berners-Lee",
       "explanation": "Tim Berners-Lee invented the World Wide Web at CERN in 1989."
@@ -778,8 +778,8 @@
       "format": "multiple-choice",
       "prompt": "Lake Baikal, the world's deepest lake, is in which country?",
       "choices": [
-        "Mongolia",
         "Russia",
+        "Mongolia",
         "Kazakhstan",
         "China"
       ],
@@ -796,8 +796,8 @@
       "choices": [
         "Filo",
         "Choux",
-        "Shortcrust",
-        "Puff"
+        "Puff",
+        "Shortcrust"
       ],
       "correctAnswer": "Choux",
       "explanation": "Profiteroles are made from choux pastry, a light pastry that rises in the oven."
@@ -808,12 +808,12 @@
       "category": "Movies",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Which 1994 animated film features a lion cub named Simba?",
+      "prompt": "Which 1994 Disney animated film features a cub named Simba?",
       "choices": [
+        "Madagascar",
         "The Jungle Book",
         "The Lion King",
-        "Tarzan",
-        "Madagascar"
+        "Tarzan"
       ],
       "correctAnswer": "The Lion King",
       "explanation": "'The Lion King' tells the story of Simba, a lion cub who grows up to reclaim his kingdom."
@@ -827,9 +827,9 @@
       "prompt": "In which BBC science-fiction series does the TARDIS appear?",
       "choices": [
         "Blake's 7",
-        "Doctor Who",
+        "Torchwood",
         "Red Dwarf",
-        "Torchwood"
+        "Doctor Who"
       ],
       "correctAnswer": "Doctor Who",
       "explanation": "The TARDIS is the Doctor's time machine in 'Doctor Who', first broadcast in 1963."
@@ -842,10 +842,10 @@
       "format": "multiple-choice",
       "prompt": "What is the largest animal on Earth?",
       "choices": [
-        "African elephant",
         "Blue whale",
-        "Giraffe",
-        "Whale shark"
+        "Whale shark",
+        "African elephant",
+        "Giraffe"
       ],
       "correctAnswer": "Blue whale",
       "explanation": "The blue whale is the largest animal known to have lived, reaching around 30 metres long."
@@ -858,10 +858,10 @@
       "format": "multiple-choice",
       "prompt": "What is the pH value of pure water at room temperature?",
       "choices": [
-        "5",
-        "6",
+        "8",
         "7",
-        "8"
+        "6",
+        "5"
       ],
       "correctAnswer": "7",
       "explanation": "Pure water is neutral and has a pH of 7 at room temperature."
@@ -874,10 +874,10 @@
       "format": "multiple-choice",
       "prompt": "How often are the Summer Olympic Games normally held?",
       "choices": [
-        "Every two years",
         "Every three years",
+        "Every five years",
         "Every four years",
-        "Every five years"
+        "Every two years"
       ],
       "correctAnswer": "Every four years",
       "explanation": "The Summer Olympics normally take place every four years."
@@ -890,10 +890,10 @@
       "format": "multiple-choice",
       "prompt": "Which Scottish loch is famous for its mythical monster?",
       "choices": [
-        "Loch Lomond",
-        "Loch Ness",
+        "Loch Tay",
         "Loch Awe",
-        "Loch Tay"
+        "Loch Lomond",
+        "Loch Ness"
       ],
       "correctAnswer": "Loch Ness",
       "explanation": "Loch Ness is famous for the legend of 'Nessie', the Loch Ness Monster."
@@ -906,10 +906,10 @@
       "format": "multiple-choice",
       "prompt": "In which country would you find the city of Kyoto?",
       "choices": [
-        "China",
         "Japan",
         "South Korea",
-        "Vietnam"
+        "Vietnam",
+        "China"
       ],
       "correctAnswer": "Japan",
       "explanation": "Kyoto is a city in Japan. It was the country's capital for over a thousand years."
@@ -922,10 +922,10 @@
       "format": "multiple-choice",
       "prompt": "In music, what does 'forte' mean?",
       "choices": [
-        "Soft",
+        "Slow",
         "Loud",
         "Fast",
-        "Slow"
+        "Soft"
       ],
       "correctAnswer": "Loud",
       "explanation": "'Forte' is an Italian musical term meaning loud or strong. Its opposite is 'piano', meaning soft."
@@ -938,10 +938,10 @@
       "format": "multiple-choice",
       "prompt": "In tennis, what word is used for a score of zero?",
       "choices": [
-        "Nil",
-        "Love",
         "Duck",
-        "Zero"
+        "Zero",
+        "Love",
+        "Nil"
       ],
       "correctAnswer": "Love",
       "explanation": "In tennis, a score of zero is called 'love'."
@@ -954,10 +954,10 @@
       "format": "multiple-choice",
       "prompt": "Which novel begins: 'It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.'?",
       "choices": [
+        "Wuthering Heights",
         "Emma",
-        "Pride and Prejudice",
         "Jane Eyre",
-        "Wuthering Heights"
+        "Pride and Prejudice"
       ],
       "correctAnswer": "Pride and Prejudice",
       "explanation": "That famous opening line belongs to Jane Austen's 'Pride and Prejudice', published in 1813."
@@ -970,10 +970,10 @@
       "format": "multiple-choice",
       "prompt": "Which part of a cell is often called the 'powerhouse'?",
       "choices": [
-        "Nucleus",
         "Mitochondria",
-        "Ribosome",
-        "Chloroplast"
+        "Nucleus",
+        "Chloroplast",
+        "Ribosome"
       ],
       "correctAnswer": "Mitochondria",
       "explanation": "Mitochondria are called the powerhouse of the cell because they release energy from food."
@@ -986,10 +986,10 @@
       "format": "multiple-choice",
       "prompt": "The Great Barrier Reef lies off the coast of which Australian state?",
       "choices": [
-        "New South Wales",
-        "Victoria",
+        "Western Australia",
         "Queensland",
-        "Western Australia"
+        "New South Wales",
+        "Victoria"
       ],
       "correctAnswer": "Queensland",
       "explanation": "The Great Barrier Reef is in the Coral Sea, off the coast of Queensland in north-east Australia."
@@ -1003,9 +1003,9 @@
       "prompt": "How many points is a try worth in rugby union before any conversion?",
       "choices": [
         "3",
-        "4",
+        "7",
         "5",
-        "7"
+        "4"
       ],
       "correctAnswer": "5",
       "explanation": "A try is worth 5 points. A successful conversion adds 2 more."
@@ -1018,10 +1018,10 @@
       "format": "multiple-choice",
       "prompt": "Which company developed the Java programming language?",
       "choices": [
+        "Apple",
         "Microsoft",
-        "Sun Microsystems",
         "IBM",
-        "Apple"
+        "Sun Microsystems"
       ],
       "correctAnswer": "Sun Microsystems",
       "explanation": "Java was developed at Sun Microsystems and released in 1995. Oracle later bought Sun."
@@ -1034,10 +1034,10 @@
       "format": "multiple-choice",
       "prompt": "Which Roman emperor ordered a wall to be built across northern Britain?",
       "choices": [
-        "Julius Caesar",
         "Hadrian",
+        "Nero",
         "Augustus",
-        "Nero"
+        "Julius Caesar"
       ],
       "correctAnswer": "Hadrian",
       "explanation": "Emperor Hadrian ordered the wall built in AD 122. It is known as Hadrian's Wall."
@@ -1050,10 +1050,10 @@
       "format": "multiple-choice",
       "prompt": "Which film won the first Academy Award for Best Picture?",
       "choices": [
-        "Wings",
-        "Gone with the Wind",
         "Sunrise",
-        "Metropolis"
+        "Wings",
+        "Metropolis",
+        "Gone with the Wind"
       ],
       "correctAnswer": "Wings",
       "explanation": "'Wings', a 1927 silent film about First World War pilots, won the first Best Picture award at the 1929 ceremony."
@@ -1066,10 +1066,10 @@
       "format": "multiple-choice",
       "prompt": "What is a group of lions called?",
       "choices": [
-        "Pack",
-        "Pride",
+        "Flock",
         "Herd",
-        "Flock"
+        "Pride",
+        "Pack"
       ],
       "correctAnswer": "Pride",
       "explanation": "A group of lions is called a pride."
@@ -1082,10 +1082,10 @@
       "format": "multiple-choice",
       "prompt": "Which Scottish dish is made from sheep's offal, oatmeal and suet, boiled in a stomach?",
       "choices": [
-        "Black pudding",
-        "Haggis",
         "Cullen skink",
-        "Stovies"
+        "Stovies",
+        "Black pudding",
+        "Haggis"
       ],
       "correctAnswer": "Haggis",
       "explanation": "Haggis is a traditional Scottish dish, often served with 'neeps and tatties' (turnips and potatoes)."
@@ -1098,8 +1098,8 @@
       "format": "multiple-choice",
       "prompt": "What is the unit of electrical resistance?",
       "choices": [
-        "Volt",
         "Ohm",
+        "Volt",
         "Ampere",
         "Watt"
       ],
@@ -1116,8 +1116,8 @@
       "choices": [
         "Andromeda",
         "Milky Way",
-        "Whirlpool",
-        "Sombrero"
+        "Sombrero",
+        "Whirlpool"
       ],
       "correctAnswer": "Milky Way",
       "explanation": "Earth is in the Milky Way galaxy, which contains hundreds of billions of stars."
@@ -1130,10 +1130,10 @@
       "format": "multiple-choice",
       "prompt": "Which mountain range separates Europe from Asia?",
       "choices": [
+        "Pyrenees",
         "Alps",
         "Urals",
-        "Caucasus",
-        "Pyrenees"
+        "Caucasus"
       ],
       "correctAnswer": "Urals",
       "explanation": "The Ural Mountains run north to south through Russia and are often used as the boundary between Europe and Asia."
@@ -1147,9 +1147,9 @@
       "prompt": "Which suffragette died after stepping in front of the King's horse at the 1913 Derby?",
       "choices": [
         "Emmeline Pankhurst",
-        "Emily Davison",
+        "Edith Rigby",
         "Millicent Fawcett",
-        "Edith Rigby"
+        "Emily Davison"
       ],
       "correctAnswer": "Emily Davison",
       "explanation": "Emily Davison died four days after she was struck by the King's horse at the Epsom Derby in June 1913."
@@ -1162,9 +1162,9 @@
       "format": "multiple-choice",
       "prompt": "What is the capital of Canada?",
       "choices": [
-        "Toronto",
-        "Vancouver",
         "Ottawa",
+        "Vancouver",
+        "Toronto",
         "Montreal"
       ],
       "correctAnswer": "Ottawa",
@@ -1178,10 +1178,10 @@
       "format": "multiple-choice",
       "prompt": "What is the main flavour in traditional pesto?",
       "choices": [
-        "Parsley",
+        "Rocket",
         "Basil",
         "Spinach",
-        "Rocket"
+        "Parsley"
       ],
       "correctAnswer": "Basil",
       "explanation": "Traditional pesto is made with basil, pine nuts, garlic, olive oil and cheese."
@@ -1194,10 +1194,10 @@
       "format": "multiple-choice",
       "prompt": "What does 'CPU' stand for?",
       "choices": [
-        "Central Program Unit",
-        "Central Processing Unit",
         "Computer Power Unit",
-        "Core Processing Utility"
+        "Core Processing Utility",
+        "Central Processing Unit",
+        "Central Program Unit"
       ],
       "correctAnswer": "Central Processing Unit",
       "explanation": "CPU stands for Central Processing Unit, the main chip that carries out a computer's instructions."
@@ -1325,8 +1325,8 @@
         "True",
         "False"
       ],
-      "correctAnswer": "True",
-      "explanation": "Every penguin species lives in the Southern Hemisphere. The Galapagos penguin lives furthest north, but still south of the equator."
+      "correctAnswer": "False",
+      "explanation": "Most penguins live in the Southern Hemisphere, but the Galapagos penguin lives on the equator and just north of it."
     },
     {
       "id": "q-tf-010",
@@ -1777,7 +1777,7 @@
       "category": "Animals",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "A blue whale can weigh about 150 tonnes. Is an African bush elephant heavier or lighter?",
+      "prompt": "A blue whale can weigh about 150 tonnes. Is the weight of an African bush elephant higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -1805,7 +1805,7 @@
       "category": "Geography",
       "difficulty": "hard",
       "format": "higher-or-lower",
-      "prompt": "The Pacific is the deepest ocean. Is the Atlantic deeper or shallower on average?",
+      "prompt": "The Pacific is the deepest ocean. Is the Atlantic's average depth higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -1965,9 +1965,9 @@
       "format": "multiple-choice",
       "prompt": "Which is the longest river in Europe?",
       "choices": [
+        "Seine",
         "Danube",
         "Rhine",
-        "Seine",
         "Volga"
       ],
       "correctAnswer": "Volga",
@@ -1982,10 +1982,10 @@
       "format": "multiple-choice",
       "prompt": "Which is the largest desert in the world?",
       "choices": [
-        "Gobi Desert",
-        "Arabian Desert",
         "Antarctic Desert",
-        "Sahara Desert"
+        "Gobi Desert",
+        "Sahara Desert",
+        "Arabian Desert"
       ],
       "correctAnswer": "Antarctic Desert",
       "explanation": "The Antarctic Desert is the largest desert. Deserts are defined by low rainfall, not heat.",
@@ -1999,10 +1999,10 @@
       "format": "multiple-choice",
       "prompt": "Which country has the most natural lakes?",
       "choices": [
-        "Brazil",
-        "Canada",
         "Russia",
-        "USA"
+        "Canada",
+        "USA",
+        "Brazil"
       ],
       "correctAnswer": "Canada",
       "explanation": "Canada has more lakes than any other country, most of them in the north.",
@@ -2016,9 +2016,9 @@
       "format": "multiple-choice",
       "prompt": "What is the smallest country in the world by area?",
       "choices": [
-        "Vatican City",
         "Monaco",
         "Nauru",
+        "Vatican City",
         "San Marino"
       ],
       "correctAnswer": "Vatican City",
@@ -2033,8 +2033,8 @@
       "format": "multiple-choice",
       "prompt": "Which country is known as the Land of the Rising Sun?",
       "choices": [
-        "China",
         "Thailand",
+        "China",
         "South Korea",
         "Japan"
       ],
@@ -2050,9 +2050,9 @@
       "format": "multiple-choice",
       "prompt": "On the border of which two countries is Mount Everest?",
       "choices": [
+        "Nepal and China",
         "China and India",
         "Bhutan and China",
-        "Nepal and China",
         "Nepal and India"
       ],
       "correctAnswer": "Nepal and China",
@@ -2067,10 +2067,10 @@
       "format": "multiple-choice",
       "prompt": "Which body of water is the saltiest?",
       "choices": [
-        "Mediterranean Sea",
-        "Dead Sea",
         "Red Sea",
-        "Caspian Sea"
+        "Dead Sea",
+        "Caspian Sea",
+        "Mediterranean Sea"
       ],
       "correctAnswer": "Dead Sea",
       "explanation": "The Dead Sea is several times saltier than the ocean, so swimmers float easily.",
@@ -2085,9 +2085,9 @@
       "prompt": "Which continent has the most countries?",
       "choices": [
         "Asia",
-        "Europe",
         "South America",
-        "Africa"
+        "Africa",
+        "Europe"
       ],
       "correctAnswer": "Africa",
       "explanation": "Africa has 54 countries, more than any other continent.",
@@ -2101,10 +2101,10 @@
       "format": "multiple-choice",
       "prompt": "Which is the deepest ocean?",
       "choices": [
-        "Indian Ocean",
         "Arctic Ocean",
-        "Pacific Ocean",
-        "Atlantic Ocean"
+        "Indian Ocean",
+        "Atlantic Ocean",
+        "Pacific Ocean"
       ],
       "correctAnswer": "Pacific Ocean",
       "explanation": "The Pacific Ocean is the deepest, containing the Mariana Trench.",
@@ -2118,8 +2118,8 @@
       "format": "multiple-choice",
       "prompt": "In which county is Land’s End?",
       "choices": [
-        "Somerset",
         "Cornwall",
+        "Somerset",
         "Devon",
         "Dorset"
       ],
@@ -2135,9 +2135,9 @@
       "format": "multiple-choice",
       "prompt": "What is the capital of Wales?",
       "choices": [
+        "Newport",
         "Cardiff",
         "Swansea",
-        "Newport",
         "Wrexham"
       ],
       "correctAnswer": "Cardiff",
@@ -2154,8 +2154,8 @@
       "choices": [
         "Russia",
         "USA",
-        "China",
-        "France"
+        "France",
+        "China"
       ],
       "correctAnswer": "France",
       "explanation": "France has 12 time zones because of its overseas territories. Russia has 11.",
@@ -2169,10 +2169,10 @@
       "format": "multiple-choice",
       "prompt": "Which is the largest island in the world?",
       "choices": [
-        "Borneo",
         "Madagascar",
-        "Greenland",
-        "New Guinea"
+        "Borneo",
+        "New Guinea",
+        "Greenland"
       ],
       "correctAnswer": "Greenland",
       "explanation": "Greenland is the largest island in the world. Australia is counted as a continent, not an island.",
@@ -2186,10 +2186,10 @@
       "format": "multiple-choice",
       "prompt": "Which gas do plants absorb from the air during photosynthesis?",
       "choices": [
-        "Hydrogen",
         "Carbon dioxide",
+        "Nitrogen",
         "Oxygen",
-        "Nitrogen"
+        "Hydrogen"
       ],
       "correctAnswer": "Carbon dioxide",
       "explanation": "Plants take in carbon dioxide and water and use sunlight to make glucose and oxygen.",
@@ -2203,10 +2203,10 @@
       "format": "multiple-choice",
       "prompt": "Which planet is closest to the Sun?",
       "choices": [
-        "Mercury",
-        "Venus",
         "Earth",
-        "Mars"
+        "Mercury",
+        "Mars",
+        "Venus"
       ],
       "correctAnswer": "Mercury",
       "explanation": "Mercury is the closest planet to the Sun.",
@@ -2220,10 +2220,10 @@
       "format": "multiple-choice",
       "prompt": "What is the hardest natural substance?",
       "choices": [
-        "Granite",
         "Steel",
+        "Quartz",
         "Diamond",
-        "Quartz"
+        "Granite"
       ],
       "correctAnswer": "Diamond",
       "explanation": "Diamond is the hardest natural substance.",
@@ -2237,10 +2237,10 @@
       "format": "multiple-choice",
       "prompt": "How many chromosomes do humans typically have?",
       "choices": [
+        "44",
         "48",
-        "46",
         "23",
-        "44"
+        "46"
       ],
       "correctAnswer": "46",
       "explanation": "A human cell usually has 46 chromosomes, in 23 pairs.",
@@ -2256,8 +2256,8 @@
       "choices": [
         "32°F",
         "0°F",
-        "100°F",
-        "64°F"
+        "64°F",
+        "100°F"
       ],
       "correctAnswer": "32°F",
       "explanation": "Water freezes at 32°F and boils at 212°F.",
@@ -2271,10 +2271,10 @@
       "format": "multiple-choice",
       "prompt": "Which vitamin do our bodies make from sunlight?",
       "choices": [
-        "Vitamin C",
         "Vitamin B12",
-        "Vitamin K",
-        "Vitamin D"
+        "Vitamin D",
+        "Vitamin C",
+        "Vitamin K"
       ],
       "correctAnswer": "Vitamin D",
       "explanation": "Sunlight on the skin helps the body make vitamin D.",
@@ -2289,9 +2289,9 @@
       "prompt": "Which is the largest bone in the human body?",
       "choices": [
         "Humerus",
-        "Spine",
+        "Tibia",
         "Femur",
-        "Tibia"
+        "Spine"
       ],
       "correctAnswer": "Femur",
       "explanation": "The femur, or thigh bone, is the largest bone in the body.",
@@ -2305,10 +2305,10 @@
       "format": "multiple-choice",
       "prompt": "Which gas is most abundant in Earth’s atmosphere?",
       "choices": [
-        "Argon",
-        "Nitrogen",
         "Oxygen",
-        "Carbon dioxide"
+        "Carbon dioxide",
+        "Argon",
+        "Nitrogen"
       ],
       "correctAnswer": "Nitrogen",
       "explanation": "About 78% of the air is nitrogen. Oxygen is about 21%.",
@@ -2323,9 +2323,9 @@
       "prompt": "Which force pulls objects towards the Earth?",
       "choices": [
         "Gravity",
-        "Magnetism",
+        "Inertia",
         "Friction",
-        "Inertia"
+        "Magnetism"
       ],
       "correctAnswer": "Gravity",
       "explanation": "Gravity pulls objects with mass towards each other.",
@@ -2339,10 +2339,10 @@
       "format": "multiple-choice",
       "prompt": "Which vitamin is found in citrus fruits?",
       "choices": [
-        "Vitamin D",
-        "Vitamin B12",
         "Vitamin K",
-        "Vitamin C"
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin B12"
       ],
       "correctAnswer": "Vitamin C",
       "explanation": "Oranges, lemons and other citrus fruits are rich in vitamin C.",
@@ -2357,9 +2357,9 @@
       "prompt": "What is the centre of an atom called?",
       "choices": [
         "Shell",
-        "Electron",
+        "Core",
         "Nucleus",
-        "Core"
+        "Electron"
       ],
       "correctAnswer": "Nucleus",
       "explanation": "Protons and neutrons make up the nucleus at the centre of an atom.",
@@ -2373,10 +2373,10 @@
       "format": "multiple-choice",
       "prompt": "Which metal is liquid at room temperature?",
       "choices": [
-        "Zinc",
-        "Mercury",
         "Iron",
-        "Lead"
+        "Lead",
+        "Zinc",
+        "Mercury"
       ],
       "correctAnswer": "Mercury",
       "explanation": "Mercury is the only metal that is liquid at normal room temperature.",
@@ -2391,9 +2391,9 @@
       "prompt": "Which gas is the most common in the Sun?",
       "choices": [
         "Hydrogen",
-        "Helium",
+        "Nitrogen",
         "Oxygen",
-        "Nitrogen"
+        "Helium"
       ],
       "correctAnswer": "Hydrogen",
       "explanation": "The Sun is mostly hydrogen. Nuclear fusion turns hydrogen into helium.",
@@ -2408,9 +2408,9 @@
       "prompt": "What is the study of living things called?",
       "choices": [
         "Geology",
-        "Physics",
+        "Biology",
         "Astronomy",
-        "Biology"
+        "Physics"
       ],
       "correctAnswer": "Biology",
       "explanation": "Biology is the study of living things.",
@@ -2424,10 +2424,10 @@
       "format": "multiple-choice",
       "prompt": "Which wall was built in Roman Britain to keep out the northern tribes?",
       "choices": [
+        "The Great Wall",
         "The Berlin Wall",
-        "Offa’s Dyke",
         "Hadrian’s Wall",
-        "The Great Wall"
+        "Offa’s Dyke"
       ],
       "correctAnswer": "Hadrian’s Wall",
       "explanation": "Hadrian’s Wall was built from AD 122 to mark the northern edge of the Roman Empire.",
@@ -2441,10 +2441,10 @@
       "format": "multiple-choice",
       "prompt": "Who was the first President of the United States?",
       "choices": [
-        "George Washington",
+        "John Adams",
         "Abraham Lincoln",
         "Thomas Jefferson",
-        "John Adams"
+        "George Washington"
       ],
       "correctAnswer": "George Washington",
       "explanation": "George Washington was the first President of the USA, from 1789 to 1797.",
@@ -2456,12 +2456,12 @@
       "category": "History",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Which British queen reigned for 63 years in the 1800s?",
+      "prompt": "Which British monarch reigned for 63 years in the 1800s?",
       "choices": [
-        "Anne",
-        "Mary I",
         "Queen Victoria",
-        "Elizabeth I"
+        "Queen Mary I",
+        "Queen Anne",
+        "Queen Elizabeth I"
       ],
       "correctAnswer": "Queen Victoria",
       "explanation": "Queen Victoria reigned from 1837 to 1901, for 63 years.",
@@ -2477,8 +2477,8 @@
       "choices": [
         "Victory",
         "Mayflower",
-        "Beagle",
-        "Endeavour"
+        "Endeavour",
+        "Beagle"
       ],
       "correctAnswer": "Mayflower",
       "explanation": "The Mayflower carried about 102 passengers to what is now Massachusetts in 1620.",
@@ -2492,10 +2492,10 @@
       "format": "multiple-choice",
       "prompt": "Which country did the Thirteen Colonies fight against in the American Revolutionary War?",
       "choices": [
-        "France",
-        "Spain",
         "Canada",
-        "Britain"
+        "Spain",
+        "Britain",
+        "France"
       ],
       "correctAnswer": "Britain",
       "explanation": "The Thirteen Colonies won independence from Britain in the Revolutionary War.",
@@ -2509,10 +2509,10 @@
       "format": "multiple-choice",
       "prompt": "Which Roman general invaded Britain in 55 BC?",
       "choices": [
-        "Nero",
         "Hadrian",
-        "Julius Caesar",
-        "Augustus"
+        "Augustus",
+        "Nero",
+        "Julius Caesar"
       ],
       "correctAnswer": "Julius Caesar",
       "explanation": "Julius Caesar led two expeditions to Britain in 55 and 54 BC.",
@@ -2524,12 +2524,12 @@
       "category": "History",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Which London cathedral was destroyed in the Great Fire of 1666?",
+      "prompt": "Which London building was destroyed in the Great Fire of 1666?",
       "choices": [
-        "Buckingham Palace",
         "Old St Paul’s Cathedral",
-        "Tower of London",
-        "Westminster Abbey"
+        "Westminster Abbey",
+        "Buckingham Palace",
+        "Tower of London"
       ],
       "correctAnswer": "Old St Paul’s Cathedral",
       "explanation": "Old St Paul’s Cathedral was destroyed in the Great Fire of London in 1666.",
@@ -2543,10 +2543,10 @@
       "format": "multiple-choice",
       "prompt": "Who directed the film Jaws?",
       "choices": [
-        "Steven Spielberg",
         "George Lucas",
-        "Martin Scorsese",
-        "Francis Ford Coppola"
+        "Steven Spielberg",
+        "Francis Ford Coppola",
+        "Martin Scorsese"
       ],
       "correctAnswer": "Steven Spielberg",
       "explanation": "Steven Spielberg directed Jaws, released in 1975.",
@@ -2560,10 +2560,10 @@
       "format": "multiple-choice",
       "prompt": "In which film would you find the character Jack Dawson?",
       "choices": [
-        "Avatar",
-        "Gladiator",
         "Inception",
-        "Titanic"
+        "Avatar",
+        "Titanic",
+        "Gladiator"
       ],
       "correctAnswer": "Titanic",
       "explanation": "Jack Dawson, played by Leonardo DiCaprio, is a main character in Titanic.",
@@ -2577,10 +2577,10 @@
       "format": "multiple-choice",
       "prompt": "What is the name of the snowman in Frozen?",
       "choices": [
-        "Kristoff",
+        "Sven",
         "Marshmallow",
-        "Olaf",
-        "Sven"
+        "Kristoff",
+        "Olaf"
       ],
       "correctAnswer": "Olaf",
       "explanation": "Olaf is the friendly snowman in Frozen. Sven is the reindeer.",
@@ -2594,10 +2594,10 @@
       "format": "multiple-choice",
       "prompt": "Which animated TV show is set in the town of Springfield?",
       "choices": [
-        "Futurama",
         "The Simpsons",
         "South Park",
-        "Family Guy"
+        "Family Guy",
+        "Futurama"
       ],
       "correctAnswer": "The Simpsons",
       "explanation": "The Simpsons live in the fictional town of Springfield.",
@@ -2611,10 +2611,10 @@
       "format": "multiple-choice",
       "prompt": "Which film series features Hermione Granger?",
       "choices": [
+        "The Chronicles of Narnia",
         "Harry Potter",
-        "The Hunger Games",
         "Twilight",
-        "The Chronicles of Narnia"
+        "The Hunger Games"
       ],
       "correctAnswer": "Harry Potter",
       "explanation": "Hermione Granger is one of the main characters in the Harry Potter series.",
@@ -2628,10 +2628,10 @@
       "format": "multiple-choice",
       "prompt": "What is the name of the toy cowboy in Toy Story?",
       "choices": [
-        "Buzz Lightyear",
         "Rex",
         "Hamm",
-        "Woody"
+        "Woody",
+        "Buzz Lightyear"
       ],
       "correctAnswer": "Woody",
       "explanation": "Woody is the pull-string cowboy in Toy Story.",
@@ -2645,10 +2645,10 @@
       "format": "multiple-choice",
       "prompt": "Which actor played Iron Man in the Marvel films?",
       "choices": [
-        "Mark Ruffalo",
+        "Chris Evans",
         "Chris Hemsworth",
-        "Robert Downey Jr.",
-        "Chris Evans"
+        "Mark Ruffalo",
+        "Robert Downey Jr."
       ],
       "correctAnswer": "Robert Downey Jr.",
       "explanation": "Robert Downey Jr. played Tony Stark, also known as Iron Man.",
@@ -2660,12 +2660,12 @@
       "category": "Television",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "What is the surname of the animated family in The Simpsons?",
+      "prompt": "What surname do Homer, Marge, Bart, Lisa and Maggie share?",
       "choices": [
-        "Bundy",
         "Simpson",
         "Griffin",
-        "Flintstone"
+        "Flintstone",
+        "Bundy"
       ],
       "correctAnswer": "Simpson",
       "explanation": "Homer, Marge, Bart, Lisa and Maggie are the Simpsons.",
@@ -2679,8 +2679,8 @@
       "format": "multiple-choice",
       "prompt": "In Home Alone, where is the McCallister family flying to when Kevin is left behind?",
       "choices": [
-        "Paris",
         "London",
+        "Paris",
         "New York",
         "Florida"
       ],
@@ -2697,9 +2697,9 @@
       "prompt": "Which film features the spaceship Nostromo?",
       "choices": [
         "Star Wars",
-        "Blade Runner",
         "The Matrix",
-        "Alien"
+        "Alien",
+        "Blade Runner"
       ],
       "correctAnswer": "Alien",
       "explanation": "The crew of the Nostromo meets the alien in the 1979 film Alien.",
@@ -2713,10 +2713,10 @@
       "format": "multiple-choice",
       "prompt": "Which singer is known as the “Queen of Soul”?",
       "choices": [
-        "Diana Ross",
         "Tina Turner",
-        "Aretha Franklin",
-        "Whitney Houston"
+        "Diana Ross",
+        "Whitney Houston",
+        "Aretha Franklin"
       ],
       "correctAnswer": "Aretha Franklin",
       "explanation": "Aretha Franklin is known as the Queen of Soul.",
@@ -2730,8 +2730,8 @@
       "format": "multiple-choice",
       "prompt": "Which band recorded “Bohemian Rhapsody”?",
       "choices": [
-        "Pink Floyd",
         "Queen",
+        "Pink Floyd",
         "The Beatles",
         "Led Zeppelin"
       ],
@@ -2747,9 +2747,9 @@
       "format": "multiple-choice",
       "prompt": "Which instrument has 47 strings and pedals?",
       "choices": [
+        "Piano",
         "Harp",
         "Cello",
-        "Piano",
         "Lute"
       ],
       "correctAnswer": "Harp",
@@ -2764,10 +2764,10 @@
       "format": "multiple-choice",
       "prompt": "Which singer released the album “21” in 2011?",
       "choices": [
-        "Beyoncé",
-        "Taylor Swift",
         "Lady Gaga",
-        "Adele"
+        "Taylor Swift",
+        "Adele",
+        "Beyoncé"
       ],
       "correctAnswer": "Adele",
       "explanation": "Adele released the album 21 in 2011.",
@@ -2781,10 +2781,10 @@
       "format": "multiple-choice",
       "prompt": "How many lines are in a standard musical staff?",
       "choices": [
+        "Four",
         "Six",
         "Three",
-        "Five",
-        "Four"
+        "Five"
       ],
       "correctAnswer": "Five",
       "explanation": "Music is written on a staff of five lines and four spaces.",
@@ -2798,10 +2798,10 @@
       "format": "multiple-choice",
       "prompt": "Which is the highest-pitched member of the string family?",
       "choices": [
-        "Double bass",
         "Violin",
-        "Viola",
-        "Cello"
+        "Double bass",
+        "Cello",
+        "Viola"
       ],
       "correctAnswer": "Violin",
       "explanation": "The violin has the highest pitch of the standard orchestral string instruments.",
@@ -2815,10 +2815,10 @@
       "format": "multiple-choice",
       "prompt": "Which British band released “Wonderwall”?",
       "choices": [
+        "Coldplay",
         "Oasis",
         "Blur",
-        "Radiohead",
-        "Coldplay"
+        "Radiohead"
       ],
       "correctAnswer": "Oasis",
       "explanation": "Oasis released Wonderwall in 1995 on the album (What’s the Story) Morning Glory?",
@@ -2832,10 +2832,10 @@
       "format": "multiple-choice",
       "prompt": "Which Swedish pop group sang “Dancing Queen”?",
       "choices": [
-        "Ace of Base",
-        "Roxette",
         "A-ha",
-        "ABBA"
+        "Roxette",
+        "ABBA",
+        "Ace of Base"
       ],
       "correctAnswer": "ABBA",
       "explanation": "ABBA released Dancing Queen in 1976.",
@@ -2849,10 +2849,10 @@
       "format": "multiple-choice",
       "prompt": "Which singer is known as the “Material Girl”?",
       "choices": [
-        "Cyndi Lauper",
         "Kylie Minogue",
-        "Madonna",
-        "Cher"
+        "Cher",
+        "Cyndi Lauper",
+        "Madonna"
       ],
       "correctAnswer": "Madonna",
       "explanation": "Madonna is known as the Material Girl, after her 1984 song.",
@@ -2866,10 +2866,10 @@
       "format": "multiple-choice",
       "prompt": "Who wrote Romeo and Juliet?",
       "choices": [
-        "Jane Austen",
         "William Shakespeare",
-        "Charles Dickens",
-        "Geoffrey Chaucer"
+        "Geoffrey Chaucer",
+        "Jane Austen",
+        "Charles Dickens"
       ],
       "correctAnswer": "William Shakespeare",
       "explanation": "William Shakespeare wrote Romeo and Juliet in the 1590s.",
@@ -2883,10 +2883,10 @@
       "format": "multiple-choice",
       "prompt": "Who wrote the Percy Jackson book series?",
       "choices": [
-        "Rick Riordan",
         "J.K. Rowling",
-        "Roald Dahl",
-        "David Walliams"
+        "Rick Riordan",
+        "David Walliams",
+        "Roald Dahl"
       ],
       "correctAnswer": "Rick Riordan",
       "explanation": "Rick Riordan wrote Percy Jackson and the Olympians.",
@@ -2900,10 +2900,10 @@
       "format": "multiple-choice",
       "prompt": "What is the name of the lion in The Lion, the Witch and the Wardrobe?",
       "choices": [
-        "Simba",
-        "Caspian",
         "Mufasa",
-        "Aslan"
+        "Simba",
+        "Aslan",
+        "Caspian"
       ],
       "correctAnswer": "Aslan",
       "explanation": "Aslan is the great lion in C.S. Lewis’s Narnia books.",
@@ -2918,9 +2918,9 @@
       "prompt": "Who wrote the novel Nineteen Eighty-Four?",
       "choices": [
         "H.G. Wells",
+        "Aldous Huxley",
         "Ray Bradbury",
-        "George Orwell",
-        "Aldous Huxley"
+        "George Orwell"
       ],
       "correctAnswer": "George Orwell",
       "explanation": "George Orwell published Nineteen Eighty-Four in 1949.",
@@ -2934,9 +2934,9 @@
       "format": "multiple-choice",
       "prompt": "In which book does a girl fall down a rabbit hole?",
       "choices": [
-        "Matilda",
         "Alice’s Adventures in Wonderland",
         "Peter Pan",
+        "Matilda",
         "The Wizard of Oz"
       ],
       "correctAnswer": "Alice’s Adventures in Wonderland",
@@ -2951,8 +2951,8 @@
       "format": "multiple-choice",
       "prompt": "Who wrote The Very Hungry Caterpillar?",
       "choices": [
-        "Eric Carle",
         "Julia Donaldson",
+        "Eric Carle",
         "Roald Dahl",
         "Dr. Seuss"
       ],
@@ -2968,10 +2968,10 @@
       "format": "multiple-choice",
       "prompt": "What is the name of the wizarding school in Harry Potter?",
       "choices": [
-        "Beauxbatons",
         "Durmstrang",
-        "Narnia",
-        "Hogwarts"
+        "Beauxbatons",
+        "Hogwarts",
+        "Narnia"
       ],
       "correctAnswer": "Hogwarts",
       "explanation": "Harry Potter attends Hogwarts School of Witchcraft and Wizardry.",
@@ -2987,8 +2987,8 @@
       "choices": [
         "Mark Twain",
         "Oscar Wilde",
-        "Charles Dickens",
-        "Jane Austen"
+        "Jane Austen",
+        "Charles Dickens"
       ],
       "correctAnswer": "Charles Dickens",
       "explanation": "Charles Dickens published A Christmas Carol in 1843.",
@@ -3002,10 +3002,10 @@
       "format": "multiple-choice",
       "prompt": "What is the name of the pig in Charlotte’s Web?",
       "choices": [
-        "Napoleon",
         "Wilbur",
         "Babe",
-        "Porky"
+        "Porky",
+        "Napoleon"
       ],
       "correctAnswer": "Wilbur",
       "explanation": "Wilbur is the pig in E.B. White’s Charlotte’s Web.",
@@ -3019,10 +3019,10 @@
       "format": "multiple-choice",
       "prompt": "What is the tallest animal in the world?",
       "choices": [
+        "Camel",
         "Giraffe",
-        "Elephant",
         "Ostrich",
-        "Camel"
+        "Elephant"
       ],
       "correctAnswer": "Giraffe",
       "explanation": "Giraffes are the tallest living animals, reaching up to about 5.5 metres.",
@@ -3037,9 +3037,9 @@
       "prompt": "Which bird is a traditional symbol of wisdom?",
       "choices": [
         "Eagle",
-        "Parrot",
         "Crow",
-        "Owl"
+        "Owl",
+        "Parrot"
       ],
       "correctAnswer": "Owl",
       "explanation": "Owls are often used as a symbol of wisdom, linked to the goddess Athena.",
@@ -3053,10 +3053,10 @@
       "format": "multiple-choice",
       "prompt": "How many legs does a lobster have?",
       "choices": [
-        "Six",
         "Twelve",
-        "Ten",
-        "Eight"
+        "Six",
+        "Eight",
+        "Ten"
       ],
       "correctAnswer": "Ten",
       "explanation": "Lobsters are decapods, which means “ten legs”.",
@@ -3070,10 +3070,10 @@
       "format": "multiple-choice",
       "prompt": "What is the fastest land animal?",
       "choices": [
-        "Greyhound",
         "Cheetah",
-        "Lion",
-        "Horse"
+        "Greyhound",
+        "Horse",
+        "Lion"
       ],
       "correctAnswer": "Cheetah",
       "explanation": "The cheetah can reach about 110 km/h in short bursts.",
@@ -3087,10 +3087,10 @@
       "format": "multiple-choice",
       "prompt": "What is a young sheep called?",
       "choices": [
+        "Kid",
         "Lamb",
         "Calf",
-        "Foal",
-        "Kid"
+        "Foal"
       ],
       "correctAnswer": "Lamb",
       "explanation": "A young sheep is a lamb. A calf is a young cow and a kid is a young goat.",
@@ -3105,9 +3105,9 @@
       "prompt": "Which animal is known as the “ship of the desert”?",
       "choices": [
         "Horse",
-        "Donkey",
         "Llama",
-        "Camel"
+        "Camel",
+        "Donkey"
       ],
       "correctAnswer": "Camel",
       "explanation": "Camels carry people and goods across deserts and can go a long time without water.",
@@ -3121,10 +3121,10 @@
       "format": "multiple-choice",
       "prompt": "What is the largest land animal?",
       "choices": [
+        "White rhino",
         "Giraffe",
         "Hippo",
-        "African elephant",
-        "White rhino"
+        "African elephant"
       ],
       "correctAnswer": "African elephant",
       "explanation": "The African elephant is the largest land animal.",
@@ -3138,10 +3138,10 @@
       "format": "multiple-choice",
       "prompt": "Which insect produces honey?",
       "choices": [
-        "Butterfly",
         "Bee",
+        "Ant",
         "Wasp",
-        "Ant"
+        "Butterfly"
       ],
       "correctAnswer": "Bee",
       "explanation": "Honeybees make honey from flower nectar.",
@@ -3155,10 +3155,10 @@
       "format": "multiple-choice",
       "prompt": "Which continent has no native species of ant?",
       "choices": [
-        "Antarctica",
-        "Australia",
         "Europe",
-        "Africa"
+        "Antarctica",
+        "Africa",
+        "Australia"
       ],
       "correctAnswer": "Antarctica",
       "explanation": "Antarctica has no native ants, partly because its ground is frozen for most of the year.",
@@ -3172,10 +3172,10 @@
       "format": "multiple-choice",
       "prompt": "What is the largest species of shark?",
       "choices": [
-        "Great white shark",
-        "Tiger shark",
         "Hammerhead shark",
-        "Whale shark"
+        "Tiger shark",
+        "Whale shark",
+        "Great white shark"
       ],
       "correctAnswer": "Whale shark",
       "explanation": "The whale shark is the largest fish in the sea, growing up to about 18 metres long.",
@@ -3189,10 +3189,10 @@
       "format": "multiple-choice",
       "prompt": "What colour is a polar bear’s skin?",
       "choices": [
-        "Pink",
         "Grey",
-        "Black",
-        "White"
+        "White",
+        "Pink",
+        "Black"
       ],
       "correctAnswer": "Black",
       "explanation": "A polar bear has black skin under its white-translucent fur.",
@@ -3206,10 +3206,10 @@
       "format": "multiple-choice",
       "prompt": "How many players from each football team are on the pitch at kick-off?",
       "choices": [
-        "Nine",
         "Eleven",
-        "Ten",
-        "Twelve"
+        "Twelve",
+        "Nine",
+        "Ten"
       ],
       "correctAnswer": "Eleven",
       "explanation": "A football team starts with eleven players, including the goalkeeper.",
@@ -3223,10 +3223,10 @@
       "format": "multiple-choice",
       "prompt": "Which sport uses a shuttlecock?",
       "choices": [
-        "Badminton",
         "Tennis",
-        "Squash",
-        "Table tennis"
+        "Badminton",
+        "Table tennis",
+        "Squash"
       ],
       "correctAnswer": "Badminton",
       "explanation": "Badminton players hit a shuttlecock over a net.",
@@ -3240,9 +3240,9 @@
       "format": "multiple-choice",
       "prompt": "Which Grand Slam tennis tournament is played on grass?",
       "choices": [
+        "French Open",
         "Australian Open",
         "Wimbledon",
-        "French Open",
         "US Open"
       ],
       "correctAnswer": "Wimbledon",
@@ -3257,10 +3257,10 @@
       "format": "multiple-choice",
       "prompt": "Which sport is traditionally described as Japan’s national sport?",
       "choices": [
-        "Sumo",
         "Judo",
         "Karate",
-        "Baseball"
+        "Baseball",
+        "Sumo"
       ],
       "correctAnswer": "Sumo",
       "explanation": "Sumo wrestling is often called Japan’s national sport.",
@@ -3274,10 +3274,10 @@
       "format": "multiple-choice",
       "prompt": "How many points is a try worth in rugby union?",
       "choices": [
-        "Three",
-        "Seven",
+        "Five",
         "Two",
-        "Five"
+        "Three",
+        "Seven"
       ],
       "correctAnswer": "Five",
       "explanation": "A try is worth five points in rugby union.",
@@ -3292,9 +3292,9 @@
       "prompt": "In chess, which piece can only move diagonally?",
       "choices": [
         "Knight",
-        "Queen",
         "Bishop",
-        "Rook"
+        "Rook",
+        "Queen"
       ],
       "correctAnswer": "Bishop",
       "explanation": "The bishop moves any number of squares diagonally.",
@@ -3308,10 +3308,10 @@
       "format": "multiple-choice",
       "prompt": "Which board game involves buying streets in London?",
       "choices": [
-        "Scrabble",
-        "Monopoly",
         "Cluedo",
-        "Risk"
+        "Risk",
+        "Monopoly",
+        "Scrabble"
       ],
       "correctAnswer": "Monopoly",
       "explanation": "In Monopoly, players can buy London streets such as Mayfair and Park Lane.",
@@ -3325,10 +3325,10 @@
       "format": "multiple-choice",
       "prompt": "In snooker, which colour ball is worth the most points?",
       "choices": [
-        "Black",
         "Pink",
         "Blue",
-        "Red"
+        "Red",
+        "Black"
       ],
       "correctAnswer": "Black",
       "explanation": "The black ball is worth seven points, the highest value on the table.",
@@ -3342,10 +3342,10 @@
       "format": "multiple-choice",
       "prompt": "In darts, what is the highest score with a single dart?",
       "choices": [
+        "60",
         "50",
-        "57",
         "59",
-        "60"
+        "57"
       ],
       "correctAnswer": "60",
       "explanation": "Triple 20 scores 60, the highest score with one dart.",
@@ -3359,10 +3359,10 @@
       "format": "multiple-choice",
       "prompt": "How many squares are on a chessboard?",
       "choices": [
-        "81",
-        "72",
+        "100",
         "64",
-        "100"
+        "81",
+        "72"
       ],
       "correctAnswer": "64",
       "explanation": "A chessboard has 8 rows of 8 squares, which makes 64 squares.",
@@ -3377,9 +3377,9 @@
       "prompt": "How many players take part in a doubles tennis match?",
       "choices": [
         "Three",
+        "Six",
         "Four",
-        "Two",
-        "Six"
+        "Two"
       ],
       "correctAnswer": "Four",
       "explanation": "Doubles tennis has two players on each side, so four in total.",
@@ -3393,10 +3393,10 @@
       "format": "multiple-choice",
       "prompt": "Which ingredient is the main base of guacamole?",
       "choices": [
-        "Avocado",
+        "Courgette",
         "Tomato",
         "Cucumber",
-        "Courgette"
+        "Avocado"
       ],
       "correctAnswer": "Avocado",
       "explanation": "Guacamole is made mainly from mashed avocado.",
@@ -3410,10 +3410,10 @@
       "format": "multiple-choice",
       "prompt": "In which country did paella originate?",
       "choices": [
+        "Spain",
         "Italy",
-        "Portugal",
         "Mexico",
-        "Spain"
+        "Portugal"
       ],
       "correctAnswer": "Spain",
       "explanation": "Paella comes from Valencia in Spain.",
@@ -3427,9 +3427,9 @@
       "format": "multiple-choice",
       "prompt": "Which spice comes from the crocus flower?",
       "choices": [
-        "Paprika",
         "Cumin",
         "Saffron",
+        "Paprika",
         "Turmeric"
       ],
       "correctAnswer": "Saffron",
@@ -3445,8 +3445,8 @@
       "prompt": "Which nut is used to make marzipan?",
       "choices": [
         "Hazelnut",
-        "Almond",
         "Cashew",
+        "Almond",
         "Walnut"
       ],
       "correctAnswer": "Almond",
@@ -3461,10 +3461,10 @@
       "format": "multiple-choice",
       "prompt": "What is the main ingredient in hummus?",
       "choices": [
-        "Chickpeas",
-        "Lentils",
         "Kidney beans",
-        "Peas"
+        "Lentils",
+        "Peas",
+        "Chickpeas"
       ],
       "correctAnswer": "Chickpeas",
       "explanation": "Hummus is made from cooked chickpeas, tahini, olive oil, lemon and garlic.",
@@ -3478,10 +3478,10 @@
       "format": "multiple-choice",
       "prompt": "Which drink is made from fermented tea?",
       "choices": [
+        "Kombucha",
         "Sherry",
         "Cider",
-        "Lassi",
-        "Kombucha"
+        "Lassi"
       ],
       "correctAnswer": "Kombucha",
       "explanation": "Kombucha is sweetened tea fermented with a culture of bacteria and yeast.",
@@ -3544,7 +3544,7 @@
         "False"
       ],
       "correctAnswer": "False",
-      "explanation": "Penguins live in the Southern Hemisphere. There are none at the North Pole.",
+      "explanation": "Most penguins live in the Southern Hemisphere. The Galapagos penguin lives near the equator, but no penguins live at the North Pole.",
       "familyFriendly": true
     },
     {
@@ -3763,7 +3763,7 @@
       "category": "Space",
       "difficulty": "medium",
       "format": "true-false",
-      "prompt": "A year on Mercury is shorter than a day on Mercury.",
+      "prompt": "A year on Mercury is shorter than a solar day on Mercury.",
       "choices": [
         "True",
         "False"
@@ -4695,7 +4695,7 @@
       "format": "who-am-i",
       "prompt": "Who am I?",
       "clues": [
-        "I was born in Scotland in 1882.",
+        "I was born in Scotland in 1850.",
         "I wrote Treasure Island.",
         "I wrote The Strange Case of Dr Jekyll and Mr Hyde.",
         "I wrote the poem “My Shadow” and A Child’s Garden of Verses."
@@ -4740,7 +4740,7 @@
       "category": "Geography",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The River Thames is about 346 km long. Is the River Severn higher or lower?",
+      "prompt": "The River Thames is about 346 km long. Is the length of the River Severn higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4755,7 +4755,7 @@
       "category": "Space",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The Moon is about 384,400 km from Earth. Is the Sun further away: is its distance higher or lower?",
+      "prompt": "The Moon is about 384,400 km from Earth. Is the Sun's distance from Earth higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4785,7 +4785,7 @@
       "category": "Animals",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "A blue whale can grow to about 30 metres long. Is an African elephant higher or lower?",
+      "prompt": "A blue whale can grow to about 30 metres long. Is the length of an African elephant higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4815,7 +4815,7 @@
       "category": "Geography",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "Lake Superior covers about 82,100 km². Is the Caspian Sea higher or lower?",
+      "prompt": "Lake Superior covers about 82,100 km². Is the area of the Caspian Sea higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4830,7 +4830,7 @@
       "category": "Science",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The human body has 206 bones. Is a shark’s skeleton made of about that many bones, higher or lower?",
+      "prompt": "The human body has 206 bones. Does a shark’s skeleton have a higher or lower number of bones?",
       "choices": [
         "Higher",
         "Lower"
@@ -4860,7 +4860,7 @@
       "category": "Sports",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "A marathon is 42.195 km. Is a half marathon higher or lower?",
+      "prompt": "A marathon is 42.195 km. Is the distance of a half marathon higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4875,7 +4875,7 @@
       "category": "Sports",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "A standard football pitch is about 105 metres long. Is a rugby pitch higher or lower?",
+      "prompt": "A standard football pitch is about 105 metres long. Is the length of a rugby pitch higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4890,7 +4890,7 @@
       "category": "Technology",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "The first iPhone had a 3.5-inch screen. Is an iPad’s screen higher or lower?",
+      "prompt": "The first iPhone had a 3.5-inch screen. Is the screen size of an iPad higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4905,7 +4905,7 @@
       "category": "Technology",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "A single-layer DVD holds about 4.7 GB. Is a Blu-ray disc higher or lower?",
+      "prompt": "A single-layer DVD holds about 4.7 GB. Is the storage capacity of a Blu-ray disc higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4920,7 +4920,7 @@
       "category": "Movies",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The film Titanic runs 194 minutes. Is The Lion King higher or lower?",
+      "prompt": "The film Titanic runs 194 minutes. Is the running time of The Lion King higher or lower?",
       "choices": [
         "Higher",
         "Lower"

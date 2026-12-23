@@ -50,6 +50,16 @@ export function validateContentItem(item: unknown, index?: number): ValidationIs
     if (it.format === 'higher-or-lower' && typeof it.prompt === 'string' && /\([^)]*\d[^)]*\)/.test(it.prompt)) {
       add('prompt', 'higher-or-lower prompt must not give the comparison value in brackets — it gives the answer away');
     }
+    if (it.gameType === 'quiz-night' && it.format === 'multiple-choice' && typeof it.prompt === 'string' && typeof it.correctAnswer === 'string') {
+      const promptText = it.prompt.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+      const answerText = it.correctAnswer.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+      if (answerText.length >= 4) {
+        const escaped = answerText.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        if (new RegExp(`(^| )${escaped}s?( |$)`).test(promptText)) {
+          add('prompt', 'multiple-choice prompt must not contain the correct answer');
+        }
+      }
+    }
   }
   if (it.format === undefined && it.correctAnswer !== undefined && it.choices && !it.choices.includes(it.correctAnswer)) {
     add('correctAnswer', 'correctAnswer must be one of the choices');

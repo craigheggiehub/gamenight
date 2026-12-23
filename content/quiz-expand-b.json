@@ -335,7 +335,7 @@
       "clues": [
         "I was born in Greenwich in 1533.",
         "I was the daughter of Henry VIII and Anne Boleyn.",
-        "I ruled England for 45 years from 1558.",
+        "I ruled England from 1558 until 1603.",
         "I was queen when the Spanish Armada was defeated in 1588."
       ],
       "correctAnswer": "Elizabeth I",
@@ -668,7 +668,7 @@
       "category": "Sports",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "A marathon is 42.195 km. Is an Olympic 10,000 metre race higher or lower?",
+      "prompt": "A marathon is 42.195 km. Is the distance of the longest Olympic track race higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -938,7 +938,7 @@
       "category": "Sports",
       "difficulty": "easy",
       "format": "closest-answer",
-      "prompt": "How many players are on a volleyball team on court?",
+      "prompt": "How many players are on an indoor volleyball team on court?",
       "numericAnswer": 6,
       "unit": "players",
       "explanation": "A volleyball team has six players on court.",
@@ -1070,7 +1070,7 @@
       "category": "Sports",
       "difficulty": "easy",
       "format": "closest-answer",
-      "prompt": "How many pins are set up in ten-pin bowling?",
+      "prompt": "How many pins are set up at the start of a standard game of bowling?",
       "numericAnswer": 10,
       "unit": "pins",
       "explanation": "Ten-pin bowling uses ten pins.",

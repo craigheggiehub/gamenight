@@ -8,12 +8,12 @@
       "category": "Food and Drink",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Apple, Orange, Banana, Potato — which is the odd one out?",
+      "prompt": "Apple, Orange, Potato, Banana — which is the odd one out?",
       "choices": [
         "Apple",
         "Orange",
-        "Banana",
-        "Potato"
+        "Potato",
+        "Banana"
       ],
       "correctAnswer": "Potato",
       "explanation": "A potato is a vegetable. The others are fruits.",
@@ -25,10 +25,10 @@
       "category": "Food and Drink",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Cheddar, Mozzarella, Parmesan, Yoghurt — which is the odd one out?",
+      "prompt": "Mozzarella, Cheddar, Parmesan, Yoghurt — which is the odd one out?",
       "choices": [
-        "Cheddar",
         "Mozzarella",
+        "Cheddar",
         "Parmesan",
         "Yoghurt"
       ],
@@ -42,12 +42,12 @@
       "category": "Food and Drink",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Bread, Cake, Pastry, Steak — which is the odd one out?",
+      "prompt": "Steak, Bread, Cake, Pastry — which is the odd one out?",
       "choices": [
+        "Steak",
         "Bread",
         "Cake",
-        "Pastry",
-        "Steak"
+        "Pastry"
       ],
       "correctAnswer": "Steak",
       "explanation": "Steak is meat and is not baked. The others are baked foods.",
@@ -59,12 +59,12 @@
       "category": "Food and Drink",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Basil, Parsley, Mint, Cinnamon — which is the odd one out?",
+      "prompt": "Parsley, Cinnamon, Basil, Mint — which is the odd one out?",
       "choices": [
-        "Basil",
         "Parsley",
-        "Mint",
-        "Cinnamon"
+        "Cinnamon",
+        "Basil",
+        "Mint"
       ],
       "correctAnswer": "Cinnamon",
       "explanation": "Cinnamon is a spice made from tree bark. The others are soft green herbs.",
@@ -76,12 +76,12 @@
       "category": "Food and Drink",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Butter, Olive oil, Sunflower oil, Flour — which is the odd one out?",
+      "prompt": "Butter, Sunflower oil, Flour, Olive oil — which is the odd one out?",
       "choices": [
         "Butter",
-        "Olive oil",
         "Sunflower oil",
-        "Flour"
+        "Flour",
+        "Olive oil"
       ],
       "correctAnswer": "Flour",
       "explanation": "Flour is not a fat or oil. The others are fats used in cooking.",
@@ -93,12 +93,12 @@
       "category": "Food and Drink",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Grapes, Raisins, Sultanas, Currants — which is the odd one out?",
+      "prompt": "Currants, Raisins, Sultanas, Grapes — which is the odd one out?",
       "choices": [
-        "Grapes",
+        "Currants",
         "Raisins",
         "Sultanas",
-        "Currants"
+        "Grapes"
       ],
       "correctAnswer": "Grapes",
       "explanation": "Grapes are fresh fruit. The others are dried grapes.",
@@ -110,12 +110,12 @@
       "category": "Food and Drink",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Almonds, Cashews, Walnuts, Chocolate — which is the odd one out?",
+      "prompt": "Chocolate, Almonds, Walnuts, Cashews — which is the odd one out?",
       "choices": [
+        "Chocolate",
         "Almonds",
-        "Cashews",
         "Walnuts",
-        "Chocolate"
+        "Cashews"
       ],
       "correctAnswer": "Chocolate",
       "explanation": "Chocolate is a sweet treat, not a nut. The others are nuts.",
@@ -127,12 +127,12 @@
       "category": "Food and Drink",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Lasagne, Spaghetti, Ravioli, Paella — which is the odd one out?",
+      "prompt": "Ravioli, Paella, Lasagne, Spaghetti — which is the odd one out?",
       "choices": [
-        "Lasagne",
-        "Spaghetti",
         "Ravioli",
-        "Paella"
+        "Paella",
+        "Lasagne",
+        "Spaghetti"
       ],
       "correctAnswer": "Paella",
       "explanation": "Paella is a rice dish. The others are pasta dishes.",
@@ -144,12 +144,12 @@
       "category": "Food and Drink",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Croissant, Baguette, Brioche, Cheddar — which is the odd one out?",
+      "prompt": "Croissant, Brioche, Cheddar, Baguette — which is the odd one out?",
       "choices": [
         "Croissant",
-        "Baguette",
         "Brioche",
-        "Cheddar"
+        "Cheddar",
+        "Baguette"
       ],
       "correctAnswer": "Cheddar",
       "explanation": "Cheddar is a cheese. The others are types of bread.",
@@ -178,12 +178,12 @@
       "category": "Food and Drink",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Carrot, Celery, Lettuce, Tomato — which is the odd one out?",
+      "prompt": "Tomato, Celery, Carrot, Lettuce — which is the odd one out?",
       "choices": [
-        "Carrot",
+        "Tomato",
         "Celery",
-        "Lettuce",
-        "Tomato"
+        "Carrot",
+        "Lettuce"
       ],
       "correctAnswer": "Tomato",
       "explanation": "Botanically a tomato is a fruit. The others are vegetables.",
@@ -195,12 +195,12 @@
       "category": "Animals",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Dog, Wolf, Fox, Bear — which is the odd one out?",
+      "prompt": "Fox, Bear, Wolf, Dog — which is the odd one out?",
       "choices": [
-        "Dog",
-        "Wolf",
         "Fox",
-        "Bear"
+        "Bear",
+        "Wolf",
+        "Dog"
       ],
       "correctAnswer": "Bear",
       "explanation": "A bear is not in the dog family. Dogs, wolves and foxes are all canids.",
@@ -212,12 +212,12 @@
       "category": "Animals",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Horse, Zebra, Donkey, Giraffe — which is the odd one out?",
+      "prompt": "Zebra, Donkey, Giraffe, Horse — which is the odd one out?",
       "choices": [
-        "Horse",
         "Zebra",
         "Donkey",
-        "Giraffe"
+        "Giraffe",
+        "Horse"
       ],
       "correctAnswer": "Giraffe",
       "explanation": "A giraffe is not an equid. Horses, zebras and donkeys are in the horse family.",
@@ -229,11 +229,11 @@
       "category": "Animals",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Whale, Dolphin, Porpoise, Penguin — which is the odd one out?",
+      "prompt": "Whale, Porpoise, Dolphin, Penguin — which is the odd one out?",
       "choices": [
         "Whale",
-        "Dolphin",
         "Porpoise",
+        "Dolphin",
         "Penguin"
       ],
       "correctAnswer": "Penguin",
@@ -246,12 +246,12 @@
       "category": "Animals",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Ostrich, Emu, Penguin, Eagle — which is the odd one out?",
+      "prompt": "Eagle, Emu, Ostrich, Penguin — which is the odd one out?",
       "choices": [
-        "Ostrich",
+        "Eagle",
         "Emu",
-        "Penguin",
-        "Eagle"
+        "Ostrich",
+        "Penguin"
       ],
       "correctAnswer": "Eagle",
       "explanation": "An eagle can fly. The others are flightless birds.",
@@ -263,11 +263,11 @@
       "category": "Animals",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Crocodile, Alligator, Iguana, Caiman — which is the odd one out?",
+      "prompt": "Crocodile, Iguana, Alligator, Caiman — which is the odd one out?",
       "choices": [
         "Crocodile",
-        "Alligator",
         "Iguana",
+        "Alligator",
         "Caiman"
       ],
       "correctAnswer": "Iguana",
@@ -280,12 +280,12 @@
       "category": "Animals",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Koala, Kangaroo, Possum, Panda — which is the odd one out?",
+      "prompt": "Kangaroo, Koala, Panda, Possum — which is the odd one out?",
       "choices": [
-        "Koala",
         "Kangaroo",
-        "Possum",
-        "Panda"
+        "Koala",
+        "Panda",
+        "Possum"
       ],
       "correctAnswer": "Panda",
       "explanation": "A panda is not a marsupial. Koalas, kangaroos and possums are marsupials.",
@@ -297,11 +297,11 @@
       "category": "Animals",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Owl, Hawk, Eagle, Bat — which is the odd one out?",
+      "prompt": "Owl, Eagle, Hawk, Bat — which is the odd one out?",
       "choices": [
         "Owl",
-        "Hawk",
         "Eagle",
+        "Hawk",
         "Bat"
       ],
       "correctAnswer": "Bat",
@@ -314,12 +314,12 @@
       "category": "Animals",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Sheep, Goat, Cow, Pig — which is the odd one out?",
+      "prompt": "Pig, Cow, Sheep, Goat — which is the odd one out?",
       "choices": [
-        "Sheep",
-        "Goat",
+        "Pig",
         "Cow",
-        "Pig"
+        "Sheep",
+        "Goat"
       ],
       "correctAnswer": "Pig",
       "explanation": "A pig is not a ruminant. Sheep, goats and cows chew the cud.",
@@ -331,12 +331,12 @@
       "category": "Animals",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Deer, Moose, Reindeer, Badger — which is the odd one out?",
+      "prompt": "Moose, Badger, Deer, Reindeer — which is the odd one out?",
       "choices": [
-        "Deer",
         "Moose",
-        "Reindeer",
-        "Badger"
+        "Badger",
+        "Deer",
+        "Reindeer"
       ],
       "correctAnswer": "Badger",
       "explanation": "A badger is not a deer. Deer, moose and reindeer all belong to the deer family.",
@@ -348,12 +348,12 @@
       "category": "Animals",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Octopus, Squid, Cuttlefish, Jellyfish — which is the odd one out?",
+      "prompt": "Octopus, Squid, Jellyfish, Cuttlefish — which is the odd one out?",
       "choices": [
         "Octopus",
         "Squid",
-        "Cuttlefish",
-        "Jellyfish"
+        "Jellyfish",
+        "Cuttlefish"
       ],
       "correctAnswer": "Jellyfish",
       "explanation": "A jellyfish is not a cephalopod. Octopuses, squid and cuttlefish are cephalopods.",
@@ -365,10 +365,10 @@
       "category": "Animals",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Salmon, Trout, Cod, Dolphin — which is the odd one out?",
+      "prompt": "Trout, Salmon, Cod, Dolphin — which is the odd one out?",
       "choices": [
-        "Salmon",
         "Trout",
+        "Salmon",
         "Cod",
         "Dolphin"
       ],
@@ -382,12 +382,12 @@
       "category": "Science",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Oxygen, Hydrogen, Carbon, Water — which is the odd one out?",
+      "prompt": "Water, Oxygen, Hydrogen, Carbon — which is the odd one out?",
       "choices": [
+        "Water",
         "Oxygen",
         "Hydrogen",
-        "Carbon",
-        "Water"
+        "Carbon"
       ],
       "correctAnswer": "Water",
       "explanation": "Water is a compound of hydrogen and oxygen. The others are chemical elements.",
@@ -399,12 +399,12 @@
       "category": "Science",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Metre, Kilogram, Second, Litre — which is the odd one out?",
+      "prompt": "Kilogram, Litre, Second, Metre — which is the odd one out?",
       "choices": [
-        "Metre",
         "Kilogram",
+        "Litre",
         "Second",
-        "Litre"
+        "Metre"
       ],
       "correctAnswer": "Litre",
       "explanation": "A litre is not an SI base unit; it is a unit of volume. The others are SI base units.",
@@ -416,12 +416,12 @@
       "category": "Science",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Heart, Lungs, Kidney, Rib — which is the odd one out?",
+      "prompt": "Kidney, Lungs, Rib, Heart — which is the odd one out?",
       "choices": [
-        "Heart",
-        "Lungs",
         "Kidney",
-        "Rib"
+        "Lungs",
+        "Rib",
+        "Heart"
       ],
       "correctAnswer": "Rib",
       "explanation": "A rib is a bone. The others are organs.",
@@ -433,12 +433,12 @@
       "category": "Science",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Photosynthesis, Respiration, Evaporation, Digestion — which is the odd one out?",
+      "prompt": "Respiration, Digestion, Photosynthesis, Evaporation — which is the odd one out?",
       "choices": [
-        "Photosynthesis",
         "Respiration",
-        "Evaporation",
-        "Digestion"
+        "Digestion",
+        "Photosynthesis",
+        "Evaporation"
       ],
       "correctAnswer": "Evaporation",
       "explanation": "Evaporation is not a life process. The others take place in living things.",
@@ -450,12 +450,12 @@
       "category": "Science",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Proton, Neutron, Electron, Nucleus — which is the odd one out?",
+      "prompt": "Nucleus, Electron, Neutron, Proton — which is the odd one out?",
       "choices": [
-        "Proton",
-        "Neutron",
+        "Nucleus",
         "Electron",
-        "Nucleus"
+        "Neutron",
+        "Proton"
       ],
       "correctAnswer": "Nucleus",
       "explanation": "A nucleus is made of protons and neutrons. The others are subatomic particles.",
@@ -467,12 +467,12 @@
       "category": "Science",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Copper, Silver, Gold, Quartz — which is the odd one out?",
+      "prompt": "Gold, Quartz, Copper, Silver — which is the odd one out?",
       "choices": [
-        "Copper",
-        "Silver",
         "Gold",
-        "Quartz"
+        "Quartz",
+        "Copper",
+        "Silver"
       ],
       "correctAnswer": "Quartz",
       "explanation": "Quartz is a mineral, not a metal. The others are metals.",
@@ -484,12 +484,12 @@
       "category": "Science",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Boiling, Melting, Freezing, Friction — which is the odd one out?",
+      "prompt": "Freezing, Melting, Friction, Boiling — which is the odd one out?",
       "choices": [
-        "Boiling",
-        "Melting",
         "Freezing",
-        "Friction"
+        "Melting",
+        "Friction",
+        "Boiling"
       ],
       "correctAnswer": "Friction",
       "explanation": "Friction is a force. The others are changes of state.",
@@ -501,11 +501,11 @@
       "category": "Science",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Iron, Steel, Bronze, Plastic — which is the odd one out?",
+      "prompt": "Bronze, Steel, Iron, Plastic — which is the odd one out?",
       "choices": [
-        "Iron",
-        "Steel",
         "Bronze",
+        "Steel",
+        "Iron",
         "Plastic"
       ],
       "correctAnswer": "Plastic",
@@ -518,12 +518,12 @@
       "category": "Science",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "DNA, Gene, Chromosome, Fossil — which is the odd one out?",
+      "prompt": "Fossil, Gene, Chromosome, DNA — which is the odd one out?",
       "choices": [
-        "DNA",
+        "Fossil",
         "Gene",
         "Chromosome",
-        "Fossil"
+        "DNA"
       ],
       "correctAnswer": "Fossil",
       "explanation": "A fossil is preserved remains, not genetic material. The others carry genetic information.",
@@ -535,12 +535,12 @@
       "category": "Space",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Mercury, Venus, Earth, Ceres — which is the odd one out?",
+      "prompt": "Mercury, Ceres, Venus, Earth — which is the odd one out?",
       "choices": [
         "Mercury",
+        "Ceres",
         "Venus",
-        "Earth",
-        "Ceres"
+        "Earth"
       ],
       "correctAnswer": "Ceres",
       "explanation": "Ceres is a dwarf planet. The others are planets.",
@@ -552,12 +552,12 @@
       "category": "Space",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Sun, Sirius, Polaris, Jupiter — which is the odd one out?",
+      "prompt": "Sirius, Polaris, Jupiter, Sun — which is the odd one out?",
       "choices": [
-        "Sun",
         "Sirius",
         "Polaris",
-        "Jupiter"
+        "Jupiter",
+        "Sun"
       ],
       "correctAnswer": "Jupiter",
       "explanation": "Jupiter is a planet. The others are stars.",
@@ -586,12 +586,12 @@
       "category": "Space",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Rocket, Shuttle, Capsule, Telescope — which is the odd one out?",
+      "prompt": "Telescope, Shuttle, Rocket, Capsule — which is the odd one out?",
       "choices": [
-        "Rocket",
+        "Telescope",
         "Shuttle",
-        "Capsule",
-        "Telescope"
+        "Rocket",
+        "Capsule"
       ],
       "correctAnswer": "Telescope",
       "explanation": "A telescope is an instrument for looking at the sky. The others are spacecraft or launch vehicles.",
@@ -603,12 +603,12 @@
       "category": "Space",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Mars, Jupiter, Saturn, Andromeda — which is the odd one out?",
+      "prompt": "Mars, Andromeda, Jupiter, Saturn — which is the odd one out?",
       "choices": [
         "Mars",
+        "Andromeda",
         "Jupiter",
-        "Saturn",
-        "Andromeda"
+        "Saturn"
       ],
       "correctAnswer": "Andromeda",
       "explanation": "Andromeda is a galaxy. The others are planets.",
@@ -620,12 +620,12 @@
       "category": "Space",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Milky Way, Andromeda, Whirlpool, Sirius — which is the odd one out?",
+      "prompt": "Andromeda, Milky Way, Sirius, Whirlpool — which is the odd one out?",
       "choices": [
-        "Milky Way",
         "Andromeda",
-        "Whirlpool",
-        "Sirius"
+        "Milky Way",
+        "Sirius",
+        "Whirlpool"
       ],
       "correctAnswer": "Sirius",
       "explanation": "Sirius is a star. The others are galaxies.",
@@ -637,11 +637,11 @@
       "category": "Maths",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "2, 4, 8, 9 — which is the odd one out?",
+      "prompt": "2, 8, 4, 9 — which is the odd one out?",
       "choices": [
         "2",
-        "4",
         "8",
+        "4",
         "9"
       ],
       "correctAnswer": "9",
@@ -654,12 +654,12 @@
       "category": "Maths",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "3, 6, 9, 10 — which is the odd one out?",
+      "prompt": "10, 9, 3, 6 — which is the odd one out?",
       "choices": [
-        "3",
-        "6",
+        "10",
         "9",
-        "10"
+        "3",
+        "6"
       ],
       "correctAnswer": "10",
       "explanation": "10 is not a multiple of 3. The others are.",
@@ -671,12 +671,12 @@
       "category": "Maths",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "5, 10, 15, 21 — which is the odd one out?",
+      "prompt": "10, 21, 15, 5 — which is the odd one out?",
       "choices": [
-        "5",
         "10",
+        "21",
         "15",
-        "21"
+        "5"
       ],
       "correctAnswer": "21",
       "explanation": "21 is not a multiple of 5. The others are.",
@@ -688,12 +688,12 @@
       "category": "Maths",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "1, 3, 5, 8 — which is the odd one out?",
+      "prompt": "1, 3, 8, 5 — which is the odd one out?",
       "choices": [
         "1",
         "3",
-        "5",
-        "8"
+        "8",
+        "5"
       ],
       "correctAnswer": "8",
       "explanation": "8 is even. The others are odd numbers.",
@@ -705,10 +705,10 @@
       "category": "Maths",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "7, 14, 21, 25 — which is the odd one out?",
+      "prompt": "14, 7, 21, 25 — which is the odd one out?",
       "choices": [
-        "7",
         "14",
+        "7",
         "21",
         "25"
       ],
@@ -722,12 +722,12 @@
       "category": "Maths",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "12, 24, 36, 50 — which is the odd one out?",
+      "prompt": "50, 12, 24, 36 — which is the odd one out?",
       "choices": [
+        "50",
         "12",
         "24",
-        "36",
-        "50"
+        "36"
       ],
       "correctAnswer": "50",
       "explanation": "50 is not a multiple of 12. The others are.",
@@ -739,12 +739,12 @@
       "category": "Maths",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "4, 9, 16, 20 — which is the odd one out?",
+      "prompt": "9, 20, 16, 4 — which is the odd one out?",
       "choices": [
-        "4",
         "9",
+        "20",
         "16",
-        "20"
+        "4"
       ],
       "correctAnswer": "20",
       "explanation": "20 is not a square number. 4, 9 and 16 are the squares of 2, 3 and 4.",
@@ -756,12 +756,12 @@
       "category": "Maths",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "4, 6, 8, 11 — which is the odd one out?",
+      "prompt": "8, 6, 11, 4 — which is the odd one out?",
       "choices": [
-        "4",
-        "6",
         "8",
-        "11"
+        "6",
+        "11",
+        "4"
       ],
       "correctAnswer": "11",
       "explanation": "11 is odd. The others are even numbers.",
@@ -773,12 +773,12 @@
       "category": "Maths",
       "difficulty": "hard",
       "format": "multiple-choice",
-      "prompt": "1/2, 1/4, 1/3, 3/4 — which is the odd one out?",
+      "prompt": "1/4, 3/4, 1/2, 1/3 — which is the odd one out?",
       "choices": [
-        "1/2",
         "1/4",
-        "1/3",
-        "3/4"
+        "3/4",
+        "1/2",
+        "1/3"
       ],
       "correctAnswer": "1/3",
       "explanation": "1/3 has a denominator of 3. The others are halves or quarters.",
@@ -790,12 +790,12 @@
       "category": "Maths",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "10, 20, 30, 35 — which is the odd one out?",
+      "prompt": "35, 30, 20, 10 — which is the odd one out?",
       "choices": [
-        "10",
-        "20",
+        "35",
         "30",
-        "35"
+        "20",
+        "10"
       ],
       "correctAnswer": "35",
       "explanation": "35 is not a multiple of 10. The others are.",
@@ -807,12 +807,12 @@
       "category": "Music",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Drums, Cymbals, Triangle, Violin — which is the odd one out?",
+      "prompt": "Triangle, Violin, Drums, Cymbals — which is the odd one out?",
       "choices": [
-        "Drums",
-        "Cymbals",
         "Triangle",
-        "Violin"
+        "Violin",
+        "Drums",
+        "Cymbals"
       ],
       "correctAnswer": "Violin",
       "explanation": "A violin is a string instrument. The others are percussion instruments.",
@@ -824,12 +824,12 @@
       "category": "Music",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Flute, Oboe, Clarinet, Trumpet — which is the odd one out?",
+      "prompt": "Flute, Clarinet, Trumpet, Oboe — which is the odd one out?",
       "choices": [
         "Flute",
-        "Oboe",
         "Clarinet",
-        "Trumpet"
+        "Trumpet",
+        "Oboe"
       ],
       "correctAnswer": "Trumpet",
       "explanation": "A trumpet is a brass instrument. The others are woodwind instruments.",
@@ -858,12 +858,12 @@
       "category": "Music",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Orchestra, Choir, Band, Concerto — which is the odd one out?",
+      "prompt": "Concerto, Choir, Band, Orchestra — which is the odd one out?",
       "choices": [
-        "Orchestra",
+        "Concerto",
         "Choir",
         "Band",
-        "Concerto"
+        "Orchestra"
       ],
       "correctAnswer": "Concerto",
       "explanation": "A concerto is a piece of music. The others are groups of musicians.",
@@ -875,12 +875,12 @@
       "category": "Music",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Aria, Ballad, Concerto, Piano — which is the odd one out?",
+      "prompt": "Concerto, Piano, Ballad, Aria — which is the odd one out?",
       "choices": [
-        "Aria",
-        "Ballad",
         "Concerto",
-        "Piano"
+        "Piano",
+        "Ballad",
+        "Aria"
       ],
       "correctAnswer": "Piano",
       "explanation": "A piano is an instrument. The others are types of musical piece.",
@@ -892,12 +892,12 @@
       "category": "Music",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Harp, Bell, Tambourine, Xylophone — which is the odd one out?",
+      "prompt": "Tambourine, Xylophone, Harp, Bell — which is the odd one out?",
       "choices": [
-        "Harp",
-        "Bell",
         "Tambourine",
-        "Xylophone"
+        "Xylophone",
+        "Harp",
+        "Bell"
       ],
       "correctAnswer": "Harp",
       "explanation": "A harp is a string instrument. The others are percussion instruments.",
@@ -909,12 +909,12 @@
       "category": "Music",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Adele, Ed Sheeran, Coldplay, Beyoncé — which is the odd one out?",
+      "prompt": "Beyoncé, Ed Sheeran, Adele, Coldplay — which is the odd one out?",
       "choices": [
-        "Adele",
+        "Beyoncé",
         "Ed Sheeran",
-        "Coldplay",
-        "Beyoncé"
+        "Adele",
+        "Coldplay"
       ],
       "correctAnswer": "Coldplay",
       "explanation": "Coldplay is a band. The others are solo singers.",
@@ -926,12 +926,12 @@
       "category": "Music",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Gig, Concert, Festival, Album — which is the odd one out?",
+      "prompt": "Album, Concert, Festival, Gig — which is the odd one out?",
       "choices": [
-        "Gig",
+        "Album",
         "Concert",
         "Festival",
-        "Album"
+        "Gig"
       ],
       "correctAnswer": "Album",
       "explanation": "An album is a recording. The others are live events.",
@@ -943,12 +943,12 @@
       "category": "Sports",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Tennis, Badminton, Squash, Rugby — which is the odd one out?",
+      "prompt": "Tennis, Rugby, Squash, Badminton — which is the odd one out?",
       "choices": [
         "Tennis",
-        "Badminton",
+        "Rugby",
         "Squash",
-        "Rugby"
+        "Badminton"
       ],
       "correctAnswer": "Rugby",
       "explanation": "Rugby is not a racket sport. Tennis, badminton and squash are played with rackets.",
@@ -960,12 +960,12 @@
       "category": "Sports",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Snooker, Pool, Darts, Billiards — which is the odd one out?",
+      "prompt": "Billiards, Snooker, Darts, Pool — which is the odd one out?",
       "choices": [
+        "Billiards",
         "Snooker",
-        "Pool",
         "Darts",
-        "Billiards"
+        "Pool"
       ],
       "correctAnswer": "Darts",
       "explanation": "Darts is played by throwing at a board. The others are cue sports played on a table.",
@@ -977,11 +977,11 @@
       "category": "Sports",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Marathon, Sprint, Relay, Volleyball — which is the odd one out?",
+      "prompt": "Marathon, Relay, Sprint, Volleyball — which is the odd one out?",
       "choices": [
         "Marathon",
-        "Sprint",
         "Relay",
+        "Sprint",
         "Volleyball"
       ],
       "correctAnswer": "Volleyball",
@@ -994,12 +994,12 @@
       "category": "Sports",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Goalkeeper, Striker, Winger, Umpire — which is the odd one out?",
+      "prompt": "Umpire, Winger, Goalkeeper, Striker — which is the odd one out?",
       "choices": [
-        "Goalkeeper",
-        "Striker",
+        "Umpire",
         "Winger",
-        "Umpire"
+        "Goalkeeper",
+        "Striker"
       ],
       "correctAnswer": "Umpire",
       "explanation": "An umpire is an official. The others are football players.",
@@ -1011,12 +1011,12 @@
       "category": "Sports",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Gold, Silver, Bronze, Plastic — which is the odd one out?",
+      "prompt": "Silver, Plastic, Gold, Bronze — which is the odd one out?",
       "choices": [
-        "Gold",
         "Silver",
-        "Bronze",
-        "Plastic"
+        "Plastic",
+        "Gold",
+        "Bronze"
       ],
       "correctAnswer": "Plastic",
       "explanation": "Plastic is not a medal. The others are medal colours.",
@@ -1028,12 +1028,12 @@
       "category": "Sports",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Boxing, Judo, Karate, Cycling — which is the odd one out?",
+      "prompt": "Boxing, Judo, Cycling, Karate — which is the odd one out?",
       "choices": [
         "Boxing",
         "Judo",
-        "Karate",
-        "Cycling"
+        "Cycling",
+        "Karate"
       ],
       "correctAnswer": "Cycling",
       "explanation": "Cycling is not a combat sport. The others are combat sports.",
@@ -1045,11 +1045,11 @@
       "category": "Sports",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Cricket, Baseball, Rounders, Hockey — which is the odd one out?",
+      "prompt": "Baseball, Rounders, Cricket, Hockey — which is the odd one out?",
       "choices": [
-        "Cricket",
         "Baseball",
         "Rounders",
+        "Cricket",
         "Hockey"
       ],
       "correctAnswer": "Hockey",
@@ -1062,12 +1062,12 @@
       "category": "Sports",
       "difficulty": "hard",
       "format": "multiple-choice",
-      "prompt": "Wimbledon, Roland Garros, US Open, Wembley — which is the odd one out?",
+      "prompt": "Wembley, Wimbledon, Roland Garros, US Open — which is the odd one out?",
       "choices": [
+        "Wembley",
         "Wimbledon",
         "Roland Garros",
-        "US Open",
-        "Wembley"
+        "US Open"
       ],
       "correctAnswer": "Wembley",
       "explanation": "Wembley is a stadium. The others are tennis Grand Slam tournaments.",
@@ -1079,12 +1079,12 @@
       "category": "Geography",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "London, Paris, Berlin, Spain — which is the odd one out?",
+      "prompt": "Berlin, Spain, London, Paris — which is the odd one out?",
       "choices": [
-        "London",
-        "Paris",
         "Berlin",
-        "Spain"
+        "Spain",
+        "London",
+        "Paris"
       ],
       "correctAnswer": "Spain",
       "explanation": "Spain is a country. The others are capital cities.",
@@ -1096,12 +1096,12 @@
       "category": "Geography",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Everest, Alps, Rockies, Andes — which is the odd one out?",
+      "prompt": "Alps, Andes, Everest, Rockies — which is the odd one out?",
       "choices": [
-        "Everest",
         "Alps",
-        "Rockies",
-        "Andes"
+        "Andes",
+        "Everest",
+        "Rockies"
       ],
       "correctAnswer": "Everest",
       "explanation": "Everest is a mountain peak. The others are mountain ranges.",
@@ -1113,10 +1113,10 @@
       "category": "Geography",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "India, China, Japan, Europe — which is the odd one out?",
+      "prompt": "China, India, Japan, Europe — which is the odd one out?",
       "choices": [
-        "India",
         "China",
+        "India",
         "Japan",
         "Europe"
       ],
@@ -1130,12 +1130,12 @@
       "category": "Geography",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Tokyo, Kyoto, Osaka, Seoul — which is the odd one out?",
+      "prompt": "Seoul, Tokyo, Osaka, Kyoto — which is the odd one out?",
       "choices": [
+        "Seoul",
         "Tokyo",
-        "Kyoto",
         "Osaka",
-        "Seoul"
+        "Kyoto"
       ],
       "correctAnswer": "Seoul",
       "explanation": "Seoul is in South Korea. The others are cities in Japan.",
@@ -1147,12 +1147,12 @@
       "category": "Geography",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Italy, Spain, Greece, USA — which is the odd one out?",
+      "prompt": "Greece, USA, Italy, Spain — which is the odd one out?",
       "choices": [
-        "Italy",
-        "Spain",
         "Greece",
-        "USA"
+        "USA",
+        "Italy",
+        "Spain"
       ],
       "correctAnswer": "USA",
       "explanation": "The USA is not in Europe. The others are European countries.",
@@ -1164,12 +1164,12 @@
       "category": "Geography",
       "difficulty": "hard",
       "format": "multiple-choice",
-      "prompt": "France, Germany, Belgium, Switzerland — which is the odd one out?",
+      "prompt": "France, Belgium, Switzerland, Germany — which is the odd one out?",
       "choices": [
         "France",
-        "Germany",
         "Belgium",
-        "Switzerland"
+        "Switzerland",
+        "Germany"
       ],
       "correctAnswer": "Switzerland",
       "explanation": "Switzerland is not in the European Union. The others are EU member states.",
@@ -1198,12 +1198,12 @@
       "category": "Geography",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Greenland, Madagascar, Japan, Africa — which is the odd one out?",
+      "prompt": "Africa, Madagascar, Japan, Greenland — which is the odd one out?",
       "choices": [
-        "Greenland",
+        "Africa",
         "Madagascar",
         "Japan",
-        "Africa"
+        "Greenland"
       ],
       "correctAnswer": "Africa",
       "explanation": "Africa is a continent. The others are islands or island countries.",
@@ -1215,12 +1215,12 @@
       "category": "Geography",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Severn, Trent, Thames, Snowdon — which is the odd one out?",
+      "prompt": "Severn, Snowdon, Trent, Thames — which is the odd one out?",
       "choices": [
         "Severn",
+        "Snowdon",
         "Trent",
-        "Thames",
-        "Snowdon"
+        "Thames"
       ],
       "correctAnswer": "Snowdon",
       "explanation": "Snowdon is a mountain. The others are rivers.",
@@ -1232,12 +1232,12 @@
       "category": "United Kingdom",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Edinburgh, Glasgow, Aberdeen, Cardiff — which is the odd one out?",
+      "prompt": "Glasgow, Edinburgh, Cardiff, Aberdeen — which is the odd one out?",
       "choices": [
-        "Edinburgh",
         "Glasgow",
-        "Aberdeen",
-        "Cardiff"
+        "Edinburgh",
+        "Cardiff",
+        "Aberdeen"
       ],
       "correctAnswer": "Cardiff",
       "explanation": "Cardiff is in Wales. The others are cities in Scotland.",
@@ -1249,11 +1249,11 @@
       "category": "Literature",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Hamlet, Macbeth, King Lear, Ulysses — which is the odd one out?",
+      "prompt": "King Lear, Macbeth, Hamlet, Ulysses — which is the odd one out?",
       "choices": [
-        "Hamlet",
-        "Macbeth",
         "King Lear",
+        "Macbeth",
+        "Hamlet",
         "Ulysses"
       ],
       "correctAnswer": "Ulysses",
@@ -1266,12 +1266,12 @@
       "category": "Literature",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Novel, Sonnet, Limerick, Haiku — which is the odd one out?",
+      "prompt": "Novel, Limerick, Haiku, Sonnet — which is the odd one out?",
       "choices": [
         "Novel",
-        "Sonnet",
         "Limerick",
-        "Haiku"
+        "Haiku",
+        "Sonnet"
       ],
       "correctAnswer": "Novel",
       "explanation": "A novel is long prose. The others are short poetic forms.",
@@ -1283,12 +1283,12 @@
       "category": "Literature",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Author, Novelist, Poet, Library — which is the odd one out?",
+      "prompt": "Poet, Library, Novelist, Author — which is the odd one out?",
       "choices": [
-        "Author",
-        "Novelist",
         "Poet",
-        "Library"
+        "Library",
+        "Novelist",
+        "Author"
       ],
       "correctAnswer": "Library",
       "explanation": "A library is a place. The others are people who write.",
@@ -1300,12 +1300,12 @@
       "category": "Literature",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Chapter, Page, Cover, Riddle — which is the odd one out?",
+      "prompt": "Page, Cover, Riddle, Chapter — which is the odd one out?",
       "choices": [
-        "Chapter",
         "Page",
         "Cover",
-        "Riddle"
+        "Riddle",
+        "Chapter"
       ],
       "correctAnswer": "Riddle",
       "explanation": "A riddle is a puzzle. The others are parts of a book.",
@@ -1317,11 +1317,11 @@
       "category": "Literature",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Fiction, Poetry, Drama, Library — which is the odd one out?",
+      "prompt": "Fiction, Drama, Poetry, Library — which is the odd one out?",
       "choices": [
         "Fiction",
-        "Poetry",
         "Drama",
+        "Poetry",
         "Library"
       ],
       "correctAnswer": "Library",
@@ -1334,12 +1334,12 @@
       "category": "Literature",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Beatrix Potter, Roald Dahl, Julia Donaldson, Monet — which is the odd one out?",
+      "prompt": "Monet, Julia Donaldson, Beatrix Potter, Roald Dahl — which is the odd one out?",
       "choices": [
-        "Beatrix Potter",
-        "Roald Dahl",
+        "Monet",
         "Julia Donaldson",
-        "Monet"
+        "Beatrix Potter",
+        "Roald Dahl"
       ],
       "correctAnswer": "Monet",
       "explanation": "Monet was a painter. The others are children’s authors.",
@@ -1351,12 +1351,12 @@
       "category": "Everyday",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Toothbrush, Toothpaste, Floss, Comb — which is the odd one out?",
+      "prompt": "Toothpaste, Comb, Toothbrush, Floss — which is the odd one out?",
       "choices": [
-        "Toothbrush",
         "Toothpaste",
-        "Floss",
-        "Comb"
+        "Comb",
+        "Toothbrush",
+        "Floss"
       ],
       "correctAnswer": "Comb",
       "explanation": "A comb is for hair. The others are for cleaning teeth.",
@@ -1368,12 +1368,12 @@
       "category": "Everyday",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Sweater, Scarf, Gloves, Sandals — which is the odd one out?",
+      "prompt": "Sweater, Scarf, Sandals, Gloves — which is the odd one out?",
       "choices": [
         "Sweater",
         "Scarf",
-        "Gloves",
-        "Sandals"
+        "Sandals",
+        "Gloves"
       ],
       "correctAnswer": "Sandals",
       "explanation": "Sandals are for warm weather. The others are warm clothes for winter.",
@@ -1385,10 +1385,10 @@
       "category": "Everyday",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Kettle, Toaster, Fridge, Bookshelf — which is the odd one out?",
+      "prompt": "Toaster, Kettle, Fridge, Bookshelf — which is the odd one out?",
       "choices": [
-        "Kettle",
         "Toaster",
+        "Kettle",
         "Fridge",
         "Bookshelf"
       ],
@@ -1402,12 +1402,12 @@
       "category": "Everyday",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Hammer, Drill, Screwdriver, Carrot — which is the odd one out?",
+      "prompt": "Carrot, Hammer, Drill, Screwdriver — which is the odd one out?",
       "choices": [
+        "Carrot",
         "Hammer",
         "Drill",
-        "Screwdriver",
-        "Carrot"
+        "Screwdriver"
       ],
       "correctAnswer": "Carrot",
       "explanation": "A carrot is a vegetable. The others are DIY tools.",
@@ -1419,12 +1419,12 @@
       "category": "Everyday",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Umbrella, Raincoat, Wellington boots, Sunglasses — which is the odd one out?",
+      "prompt": "Wellington boots, Sunglasses, Umbrella, Raincoat — which is the odd one out?",
       "choices": [
-        "Umbrella",
-        "Raincoat",
         "Wellington boots",
-        "Sunglasses"
+        "Sunglasses",
+        "Umbrella",
+        "Raincoat"
       ],
       "correctAnswer": "Sunglasses",
       "explanation": "Sunglasses are for sunshine. The others are for rain.",
@@ -1436,12 +1436,12 @@
       "category": "Everyday",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Pillow, Duvet, Mattress, Teapot — which is the odd one out?",
+      "prompt": "Pillow, Mattress, Teapot, Duvet — which is the odd one out?",
       "choices": [
         "Pillow",
-        "Duvet",
         "Mattress",
-        "Teapot"
+        "Teapot",
+        "Duvet"
       ],
       "correctAnswer": "Teapot",
       "explanation": "A teapot is used in the kitchen. The others are bedding.",
@@ -1453,11 +1453,11 @@
       "category": "Everyday",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Envelope, Stamp, Postcard, Kettle — which is the odd one out?",
+      "prompt": "Postcard, Envelope, Stamp, Kettle — which is the odd one out?",
       "choices": [
+        "Postcard",
         "Envelope",
         "Stamp",
-        "Postcard",
         "Kettle"
       ],
       "correctAnswer": "Kettle",
@@ -1470,12 +1470,12 @@
       "category": "Everyday",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Shampoo, Conditioner, Soap, Bread — which is the odd one out?",
+      "prompt": "Bread, Shampoo, Soap, Conditioner — which is the odd one out?",
       "choices": [
+        "Bread",
         "Shampoo",
-        "Conditioner",
         "Soap",
-        "Bread"
+        "Conditioner"
       ],
       "correctAnswer": "Bread",
       "explanation": "Bread is food. The others are washing products.",
@@ -1487,12 +1487,12 @@
       "category": "Everyday",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Candle, Torch, Lamp, Mirror — which is the odd one out?",
+      "prompt": "Lamp, Mirror, Candle, Torch — which is the odd one out?",
       "choices": [
-        "Candle",
-        "Torch",
         "Lamp",
-        "Mirror"
+        "Mirror",
+        "Candle",
+        "Torch"
       ],
       "correctAnswer": "Mirror",
       "explanation": "A mirror is not a light source. The others give out light.",
@@ -1504,12 +1504,12 @@
       "category": "Everyday",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Spoon, Fork, Knife, Kettle — which is the odd one out?",
+      "prompt": "Knife, Fork, Kettle, Spoon — which is the odd one out?",
       "choices": [
-        "Spoon",
-        "Fork",
         "Knife",
-        "Kettle"
+        "Fork",
+        "Kettle",
+        "Spoon"
       ],
       "correctAnswer": "Kettle",
       "explanation": "A kettle is not cutlery. The others are used for eating.",
@@ -1521,11 +1521,11 @@
       "category": "United Kingdom",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Tesco, Sainsbury’s, Asda, Nike — which is the odd one out?",
+      "prompt": "Asda, Sainsbury’s, Tesco, Nike — which is the odd one out?",
       "choices": [
-        "Tesco",
-        "Sainsbury’s",
         "Asda",
+        "Sainsbury’s",
+        "Tesco",
         "Nike"
       ],
       "correctAnswer": "Nike",
@@ -1538,12 +1538,12 @@
       "category": "United Kingdom",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Thames, Severn, Mersey, Snowdon — which is the odd one out?",
+      "prompt": "Snowdon, Severn, Mersey, Thames — which is the odd one out?",
       "choices": [
-        "Thames",
+        "Snowdon",
         "Severn",
         "Mersey",
-        "Snowdon"
+        "Thames"
       ],
       "correctAnswer": "Snowdon",
       "explanation": "Snowdon is a mountain. The others are rivers.",
@@ -1555,12 +1555,12 @@
       "category": "United Kingdom",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Cardiff, Swansea, Newport, Glasgow — which is the odd one out?",
+      "prompt": "Newport, Glasgow, Swansea, Cardiff — which is the odd one out?",
       "choices": [
-        "Cardiff",
-        "Swansea",
         "Newport",
-        "Glasgow"
+        "Glasgow",
+        "Swansea",
+        "Cardiff"
       ],
       "correctAnswer": "Glasgow",
       "explanation": "Glasgow is in Scotland. The others are cities in Wales.",
@@ -1572,12 +1572,12 @@
       "category": "United Kingdom",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Belfast, Derry, Lisburn, Dundee — which is the odd one out?",
+      "prompt": "Derry, Lisburn, Dundee, Belfast — which is the odd one out?",
       "choices": [
-        "Belfast",
         "Derry",
         "Lisburn",
-        "Dundee"
+        "Dundee",
+        "Belfast"
       ],
       "correctAnswer": "Dundee",
       "explanation": "Dundee is in Scotland. The others are cities in Northern Ireland.",
@@ -1606,12 +1606,12 @@
       "category": "United Kingdom",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "BBC, ITV, Channel 4, Netflix — which is the odd one out?",
+      "prompt": "Netflix, ITV, BBC, Channel 4 — which is the odd one out?",
       "choices": [
-        "BBC",
+        "Netflix",
         "ITV",
-        "Channel 4",
-        "Netflix"
+        "BBC",
+        "Channel 4"
       ],
       "correctAnswer": "Netflix",
       "explanation": "Netflix is a global streaming service. The others are UK broadcasters.",
@@ -1623,12 +1623,12 @@
       "category": "United Kingdom",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Fish and chips, Sunday roast, Full English breakfast, Pizza — which is the odd one out?",
+      "prompt": "Fish and chips, Pizza, Sunday roast, Full English breakfast — which is the odd one out?",
       "choices": [
         "Fish and chips",
+        "Pizza",
         "Sunday roast",
-        "Full English breakfast",
-        "Pizza"
+        "Full English breakfast"
       ],
       "correctAnswer": "Pizza",
       "explanation": "Pizza is Italian. The others are traditional British dishes.",
@@ -1640,12 +1640,12 @@
       "category": "United Kingdom",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Pound, Pence, Shilling, Cent — which is the odd one out?",
+      "prompt": "Pence, Pound, Cent, Shilling — which is the odd one out?",
       "choices": [
-        "Pound",
         "Pence",
-        "Shilling",
-        "Cent"
+        "Pound",
+        "Cent",
+        "Shilling"
       ],
       "correctAnswer": "Cent",
       "explanation": "A cent is not British currency. The others are British currency, past or present.",
@@ -1657,11 +1657,11 @@
       "category": "Movies",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Director, Producer, Actor, Camera — which is the odd one out?",
+      "prompt": "Director, Actor, Producer, Camera — which is the odd one out?",
       "choices": [
         "Director",
-        "Producer",
         "Actor",
+        "Producer",
         "Camera"
       ],
       "correctAnswer": "Camera",
@@ -1674,12 +1674,12 @@
       "category": "Television",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Friends, Frasier, Seinfeld, Titanic — which is the odd one out?",
+      "prompt": "Titanic, Seinfeld, Friends, Frasier — which is the odd one out?",
       "choices": [
-        "Friends",
-        "Frasier",
+        "Titanic",
         "Seinfeld",
-        "Titanic"
+        "Friends",
+        "Frasier"
       ],
       "correctAnswer": "Titanic",
       "explanation": "Titanic is a film. The others are sitcoms.",
@@ -1691,12 +1691,12 @@
       "category": "Television",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Sherlock, Doctor Who, Luther, James Bond — which is the odd one out?",
+      "prompt": "Sherlock, James Bond, Luther, Doctor Who — which is the odd one out?",
       "choices": [
         "Sherlock",
-        "Doctor Who",
+        "James Bond",
         "Luther",
-        "James Bond"
+        "Doctor Who"
       ],
       "correctAnswer": "James Bond",
       "explanation": "James Bond is a film and book character. The others are BBC television series.",
@@ -1708,10 +1708,10 @@
       "category": "Movies",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Mickey Mouse, Donald Duck, Spider-Man, Winnie the Pooh — which is the odd one out?",
+      "prompt": "Donald Duck, Mickey Mouse, Spider-Man, Winnie the Pooh — which is the odd one out?",
       "choices": [
-        "Mickey Mouse",
         "Donald Duck",
+        "Mickey Mouse",
         "Spider-Man",
         "Winnie the Pooh"
       ],
@@ -1725,11 +1725,11 @@
       "category": "History",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Julius Caesar, Augustus, Nero, Cleopatra — which is the odd one out?",
+      "prompt": "Julius Caesar, Nero, Augustus, Cleopatra — which is the odd one out?",
       "choices": [
         "Julius Caesar",
-        "Augustus",
         "Nero",
+        "Augustus",
         "Cleopatra"
       ],
       "correctAnswer": "Cleopatra",
@@ -1742,12 +1742,12 @@
       "category": "History",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Titanic, Mayflower, Cutty Sark, Wright Flyer — which is the odd one out?",
+      "prompt": "Wright Flyer, Cutty Sark, Titanic, Mayflower — which is the odd one out?",
       "choices": [
-        "Titanic",
-        "Mayflower",
+        "Wright Flyer",
         "Cutty Sark",
-        "Wright Flyer"
+        "Titanic",
+        "Mayflower"
       ],
       "correctAnswer": "Wright Flyer",
       "explanation": "The Wright Flyer was an aeroplane. The others were ships.",
@@ -1759,12 +1759,12 @@
       "category": "History",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "World War I, World War II, Cold War, Ice Age — which is the odd one out?",
+      "prompt": "World War I, Ice Age, Cold War, World War II — which is the odd one out?",
       "choices": [
         "World War I",
-        "World War II",
+        "Ice Age",
         "Cold War",
-        "Ice Age"
+        "World War II"
       ],
       "correctAnswer": "Ice Age",
       "explanation": "The Ice Age was a prehistoric climate period. The others were human conflicts.",
@@ -1776,12 +1776,12 @@
       "category": "Nature",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Oak, Pine, Rose, Birch — which is the odd one out?",
+      "prompt": "Birch, Oak, Rose, Pine — which is the odd one out?",
       "choices": [
+        "Birch",
         "Oak",
-        "Pine",
         "Rose",
-        "Birch"
+        "Pine"
       ],
       "correctAnswer": "Rose",
       "explanation": "A rose is a flowering shrub, not a tree. The others are trees.",
@@ -1793,11 +1793,11 @@
       "category": "Nature",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "River, Lake, Sea, Mountain — which is the odd one out?",
+      "prompt": "Sea, Lake, River, Mountain — which is the odd one out?",
       "choices": [
-        "River",
-        "Lake",
         "Sea",
+        "Lake",
+        "River",
         "Mountain"
       ],
       "correctAnswer": "Mountain",
@@ -1810,12 +1810,12 @@
       "category": "Nature",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Rainbow, Thunder, Lightning, Volcano — which is the odd one out?",
+      "prompt": "Volcano, Thunder, Lightning, Rainbow — which is the odd one out?",
       "choices": [
-        "Rainbow",
+        "Volcano",
         "Thunder",
         "Lightning",
-        "Volcano"
+        "Rainbow"
       ],
       "correctAnswer": "Volcano",
       "explanation": "A volcano is a geological feature. The others are weather or sky phenomena.",
@@ -1827,12 +1827,12 @@
       "category": "Wordplay",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Noun, Verb, Adjective, Comma — which is the odd one out?",
+      "prompt": "Adjective, Comma, Verb, Noun — which is the odd one out?",
       "choices": [
-        "Noun",
-        "Verb",
         "Adjective",
-        "Comma"
+        "Comma",
+        "Verb",
+        "Noun"
       ],
       "correctAnswer": "Comma",
       "explanation": "A comma is punctuation. The others are parts of speech.",
@@ -1844,12 +1844,12 @@
       "category": "Wordplay",
       "difficulty": "hard",
       "format": "multiple-choice",
-      "prompt": "Prefix, Suffix, Synonym, Full stop — which is the odd one out?",
+      "prompt": "Suffix, Synonym, Full stop, Prefix — which is the odd one out?",
       "choices": [
-        "Prefix",
         "Suffix",
         "Synonym",
-        "Full stop"
+        "Full stop",
+        "Prefix"
       ],
       "correctAnswer": "Full stop",
       "explanation": "A full stop is punctuation. The others are word parts or a word relationship.",
@@ -1861,11 +1861,11 @@
       "category": "Christmas",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Turkey, Pigs in blankets, Christmas pudding, Easter egg — which is the odd one out?",
+      "prompt": "Pigs in blankets, Christmas pudding, Turkey, Easter egg — which is the odd one out?",
       "choices": [
-        "Turkey",
         "Pigs in blankets",
         "Christmas pudding",
+        "Turkey",
         "Easter egg"
       ],
       "correctAnswer": "Easter egg",
@@ -1878,12 +1878,12 @@
       "category": "Christmas",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Santa’s sleigh, Reindeer, Elves, Easter Bunny — which is the odd one out?",
+      "prompt": "Easter Bunny, Elves, Reindeer, Santa’s sleigh — which is the odd one out?",
       "choices": [
-        "Santa’s sleigh",
-        "Reindeer",
+        "Easter Bunny",
         "Elves",
-        "Easter Bunny"
+        "Reindeer",
+        "Santa’s sleigh"
       ],
       "correctAnswer": "Easter Bunny",
       "explanation": "The Easter Bunny belongs to Easter. The others are part of Christmas.",
@@ -1895,12 +1895,12 @@
       "category": "Art",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Mona Lisa, The Last Supper, Starry Night, Hamlet — which is the odd one out?",
+      "prompt": "Starry Night, Hamlet, Mona Lisa, The Last Supper — which is the odd one out?",
       "choices": [
-        "Mona Lisa",
-        "The Last Supper",
         "Starry Night",
-        "Hamlet"
+        "Hamlet",
+        "Mona Lisa",
+        "The Last Supper"
       ],
       "correctAnswer": "Hamlet",
       "explanation": "Hamlet is a play by Shakespeare. The others are famous paintings.",
@@ -1912,12 +1912,12 @@
       "category": "Art",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Oil paint, Watercolour, Easel, Violin — which is the odd one out?",
+      "prompt": "Oil paint, Easel, Violin, Watercolour — which is the odd one out?",
       "choices": [
         "Oil paint",
-        "Watercolour",
         "Easel",
-        "Violin"
+        "Violin",
+        "Watercolour"
       ],
       "correctAnswer": "Violin",
       "explanation": "A violin is a musical instrument. The others are painting materials or equipment.",
@@ -1929,11 +1929,11 @@
       "category": "Gaming",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Minecraft, Tetris, Pac-Man, Monopoly — which is the odd one out?",
+      "prompt": "Pac-Man, Minecraft, Tetris, Monopoly — which is the odd one out?",
       "choices": [
+        "Pac-Man",
         "Minecraft",
         "Tetris",
-        "Pac-Man",
         "Monopoly"
       ],
       "correctAnswer": "Monopoly",
@@ -1946,12 +1946,12 @@
       "category": "Gaming",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Controller, Keyboard, Mouse, Dice — which is the odd one out?",
+      "prompt": "Dice, Controller, Mouse, Keyboard — which is the odd one out?",
       "choices": [
+        "Dice",
         "Controller",
-        "Keyboard",
         "Mouse",
-        "Dice"
+        "Keyboard"
       ],
       "correctAnswer": "Dice",
       "explanation": "Dice are used in tabletop games. The others are computer gaming input devices.",
@@ -1966,9 +1966,9 @@
       "prompt": "🏠🎄👦 — which film is this?",
       "choices": [
         "Home Alone",
+        "Luca",
         "Coco",
-        "Kung Fu Panda",
-        "Luca"
+        "Kung Fu Panda"
       ],
       "correctAnswer": "Home Alone",
       "explanation": "A boy is left at home on his own at Christmas.",
@@ -1982,10 +1982,10 @@
       "format": "multiple-choice",
       "prompt": "🧝🎄🍝 — which film is this?",
       "choices": [
-        "Tangled",
+        "Planes",
         "Elf",
         "Mulan",
-        "Planes"
+        "Tangled"
       ],
       "correctAnswer": "Elf",
       "explanation": "Buddy the elf goes to New York and eats spaghetti with sweets.",
@@ -1999,10 +1999,10 @@
       "format": "multiple-choice",
       "prompt": "🚂❄️🎅 — which film is this?",
       "choices": [
-        "Rio",
         "Trolls",
+        "Tom and Jerry",
         "The Polar Express",
-        "Tom and Jerry"
+        "Rio"
       ],
       "correctAnswer": "The Polar Express",
       "explanation": "A magical train takes children to the North Pole to meet Santa.",
@@ -2017,8 +2017,8 @@
       "prompt": "🎶⛰️👧 — which film is this?",
       "choices": [
         "Tarzan",
-        "The Secret Garden",
         "Paddington",
+        "The Secret Garden",
         "The Sound of Music"
       ],
       "correctAnswer": "The Sound of Music",
@@ -2034,8 +2034,8 @@
       "prompt": "🚗💃🎤 — which film is this?",
       "choices": [
         "Grease",
-        "Rango",
         "Toy Story",
+        "Rango",
         "Brave"
       ],
       "correctAnswer": "Grease",
@@ -2052,8 +2052,8 @@
       "choices": [
         "Sonic the Hedgehog",
         "Bedknobs and Broomsticks",
-        "Cars",
-        "Finding Nemo"
+        "Finding Nemo",
+        "Cars"
       ],
       "correctAnswer": "Bedknobs and Broomsticks",
       "explanation": "A flying bed and a trainee witch help win the war.",
@@ -2067,10 +2067,10 @@
       "format": "multiple-choice",
       "prompt": "🚗🎈🎶 — which film is this?",
       "choices": [
+        "WALL-E",
         "Jaws",
-        "Home Alone",
         "Chitty Chitty Bang Bang",
-        "WALL-E"
+        "Home Alone"
       ],
       "correctAnswer": "Chitty Chitty Bang Bang",
       "explanation": "A magical flying car and a catchy musical.",
@@ -2102,8 +2102,8 @@
       "prompt": "👧🐕🎭 — which film is this?",
       "choices": [
         "Annie",
-        "Ratatouille",
         "Aladdin",
+        "Ratatouille",
         "Beethoven"
       ],
       "correctAnswer": "Annie",
@@ -2118,10 +2118,10 @@
       "format": "multiple-choice",
       "prompt": "📚👧✨ — which film is this?",
       "choices": [
-        "Zootopia",
+        "The Lion King",
         "Matilda",
-        "Minions",
-        "The Lion King"
+        "Zootopia",
+        "Minions"
       ],
       "correctAnswer": "Matilda",
       "explanation": "A clever little girl who loves books and has secret powers.",
@@ -2136,9 +2136,9 @@
       "prompt": "🍫🏭🎟️ — which film is this?",
       "choices": [
         "Luca",
-        "The Iron Giant",
+        "Matilda",
         "Charlie and the Chocolate Factory",
-        "Matilda"
+        "The Iron Giant"
       ],
       "correctAnswer": "Charlie and the Chocolate Factory",
       "explanation": "A golden ticket wins a tour of a chocolate factory.",
@@ -2152,9 +2152,9 @@
       "format": "multiple-choice",
       "prompt": "👹👧🛌 — which film is this?",
       "choices": [
+        "Sing",
         "Planes",
         "Shrek",
-        "Sing",
         "The BFG"
       ],
       "correctAnswer": "The BFG",
@@ -2171,8 +2171,8 @@
       "choices": [
         "James and the Giant Peach",
         "Tom and Jerry",
-        "Moana",
-        "The Incredibles"
+        "The Incredibles",
+        "Moana"
       ],
       "correctAnswer": "James and the Giant Peach",
       "explanation": "A boy travels inside a giant peach with insect friends.",
@@ -2186,10 +2186,10 @@
       "format": "multiple-choice",
       "prompt": "🧙‍♀️🐭👦 — which film is this?",
       "choices": [
-        "Paddington",
-        "The Witches",
         "Jumanji",
-        "Dumbo"
+        "The Witches",
+        "Dumbo",
+        "Paddington"
       ],
       "correctAnswer": "The Witches",
       "explanation": "Witches turn a boy into a mouse.",
@@ -2203,10 +2203,10 @@
       "format": "multiple-choice",
       "prompt": "🐭🦡🚣 — which film is this?",
       "choices": [
-        "Brave",
+        "Onward",
         "Bolt",
         "The Wind in the Willows",
-        "Onward"
+        "Brave"
       ],
       "correctAnswer": "The Wind in the Willows",
       "explanation": "Mole, Rat and Badger have river adventures.",
@@ -2220,9 +2220,9 @@
       "format": "multiple-choice",
       "prompt": "🚂👧👦 — which film is this?",
       "choices": [
-        "Finding Nemo",
         "Hercules",
         "Matilda",
+        "Finding Nemo",
         "The Railway Children"
       ],
       "correctAnswer": "The Railway Children",
@@ -2238,9 +2238,9 @@
       "prompt": "☂️🧙‍♀️👶 — which film is this?",
       "choices": [
         "Nanny McPhee",
-        "WALL-E",
+        "Frozen",
         "Coraline",
-        "Frozen"
+        "WALL-E"
       ],
       "correctAnswer": "Nanny McPhee",
       "explanation": "A magical nanny with a walking stick sorts out seven children.",
@@ -2254,9 +2254,9 @@
       "format": "multiple-choice",
       "prompt": "🐸👻🎄 — which film is this?",
       "choices": [
-        "Soul",
-        "The Muppet Christmas Carol",
         "The Lego Movie",
+        "The Muppet Christmas Carol",
+        "Soul",
         "Up"
       ],
       "correctAnswer": "The Muppet Christmas Carol",
@@ -2289,8 +2289,8 @@
       "prompt": "🐸🏴‍☠️🗺️ — which film is this?",
       "choices": [
         "The Lion King",
-        "Coco",
         "Kung Fu Panda",
+        "Coco",
         "Muppet Treasure Island"
       ],
       "correctAnswer": "Muppet Treasure Island",
@@ -2306,9 +2306,9 @@
       "prompt": "🪝🏴‍☠️🧚 — which film is this?",
       "choices": [
         "Hook",
+        "Mulan",
         "Matilda",
-        "Tangled",
-        "Mulan"
+        "Tangled"
       ],
       "correctAnswer": "Hook",
       "explanation": "Captain Hook meets Peter Pan again in Neverland.",
@@ -2324,8 +2324,8 @@
       "choices": [
         "Sing",
         "Jumanji",
-        "Rio",
-        "Trolls"
+        "Trolls",
+        "Rio"
       ],
       "correctAnswer": "Jumanji",
       "explanation": "A board game brings jungle animals to life.",
@@ -2339,8 +2339,8 @@
       "format": "multiple-choice",
       "prompt": "🐋👦🌊 — which film is this?",
       "choices": [
-        "The Incredibles",
         "Tarzan",
+        "The Incredibles",
         "Free Willy",
         "The Secret Garden"
       ],
@@ -2374,8 +2374,8 @@
       "prompt": "🐕🐈🏔️ — which film is this?",
       "choices": [
         "Homeward Bound",
-        "Onward",
         "Sonic the Hedgehog",
+        "Onward",
         "Cars"
       ],
       "correctAnswer": "Homeward Bound",
@@ -2407,8 +2407,8 @@
       "format": "multiple-choice",
       "prompt": "🥋👦🧹 — which film is this?",
       "choices": [
-        "Frozen",
         "Encanto",
+        "Frozen",
         "The Karate Kid",
         "How to Train Your Dragon"
       ],
@@ -2442,9 +2442,9 @@
       "prompt": "👑📓👸 — which film is this?",
       "choices": [
         "The Princess Diaries",
-        "Elf",
         "Zootopia",
-        "Minions"
+        "Minions",
+        "Elf"
       ],
       "correctAnswer": "The Princess Diaries",
       "explanation": "A teenager discovers she is a princess and must learn royal manners.",
@@ -2458,10 +2458,10 @@
       "format": "multiple-choice",
       "prompt": "👸🌀🏙️ — which film is this?",
       "choices": [
-        "Kung Fu Panda",
+        "The Iron Giant",
         "Enchanted",
-        "Luca",
-        "The Iron Giant"
+        "Kung Fu Panda",
+        "Luca"
       ],
       "correctAnswer": "Enchanted",
       "explanation": "A fairy-tale princess lands in modern New York.",
@@ -2476,9 +2476,9 @@
       "prompt": "💄⚖️👱‍♀️ — which film is this?",
       "choices": [
         "Mulan",
-        "Planes",
+        "Shrek",
         "Legally Blonde",
-        "Shrek"
+        "Planes"
       ],
       "correctAnswer": "Legally Blonde",
       "explanation": "A fashion-loving student goes to law school.",
@@ -2492,9 +2492,9 @@
       "format": "multiple-choice",
       "prompt": "📚🏠🌹 — which film is this?",
       "choices": [
-        "Trolls",
         "Tom and Jerry",
         "Moana",
+        "Trolls",
         "Notting Hill"
       ],
       "correctAnswer": "Notting Hill",
@@ -2510,9 +2510,9 @@
       "prompt": "🧀🐶🐇 — which film is this?",
       "choices": [
         "Wallace & Gromit: The Curse of the Were-Rabbit",
-        "The Secret Garden",
+        "Jumanji",
         "Paddington",
-        "Jumanji"
+        "The Secret Garden"
       ],
       "correctAnswer": "Wallace & Gromit: The Curse of the Were-Rabbit",
       "explanation": "An inventor and his dog hunt a giant rabbit that eats prize vegetables.",
@@ -2526,9 +2526,9 @@
       "format": "multiple-choice",
       "prompt": "🐭🌊🚽 — which film is this?",
       "choices": [
-        "Toy Story",
-        "Flushed Away",
         "Brave",
+        "Flushed Away",
+        "Toy Story",
         "Bolt"
       ],
       "correctAnswer": "Flushed Away",
@@ -2544,9 +2544,9 @@
       "prompt": "🐺🦈🐍 — which film is this?",
       "choices": [
         "Cars",
-        "Finding Nemo",
+        "Hercules",
         "The Bad Guys",
-        "Hercules"
+        "Finding Nemo"
       ],
       "correctAnswer": "The Bad Guys",
       "explanation": "A gang of animal criminals tries to go straight.",
@@ -2560,9 +2560,9 @@
       "format": "multiple-choice",
       "prompt": "🐨🐭🐷🎤 — which film is this?",
       "choices": [
+        "Coraline",
         "Home Alone",
         "WALL-E",
-        "Coraline",
         "Sing"
       ],
       "correctAnswer": "Sing",
@@ -2579,8 +2579,8 @@
       "choices": [
         "Despicable Me",
         "How to Train Your Dragon",
-        "Soul",
-        "The Lego Movie"
+        "The Lego Movie",
+        "Soul"
       ],
       "correctAnswer": "Despicable Me",
       "explanation": "A supervillain tries to steal the Moon, helped by three girls.",
@@ -2594,9 +2594,9 @@
       "format": "multiple-choice",
       "prompt": "🍌👷💛 — which film is this?",
       "choices": [
-        "Aladdin",
-        "Minions",
         "Beethoven",
+        "Minions",
+        "Aladdin",
         "Titanic"
       ],
       "correctAnswer": "Minions",
@@ -2629,8 +2629,8 @@
       "prompt": "🐘👂🌸 — which film is this?",
       "choices": [
         "The Iron Giant",
-        "Matilda",
         "Tangled",
+        "Matilda",
         "Horton Hears a Who!"
       ],
       "correctAnswer": "Horton Hears a Who!",
@@ -2646,9 +2646,9 @@
       "prompt": "🎩🐱👧 — which film is this?",
       "choices": [
         "The Cat in the Hat",
+        "Rio",
         "Shrek",
-        "Sing",
-        "Rio"
+        "Sing"
       ],
       "correctAnswer": "The Cat in the Hat",
       "explanation": "A mischievous cat in a striped hat visits two children.",
@@ -2664,8 +2664,8 @@
       "choices": [
         "Moana",
         "Cloudy with a Chance of Meatballs",
-        "The Incredibles",
-        "Tarzan"
+        "Tarzan",
+        "The Incredibles"
       ],
       "correctAnswer": "Cloudy with a Chance of Meatballs",
       "explanation": "Food rains from the sky over a town.",
@@ -2679,10 +2679,10 @@
       "format": "multiple-choice",
       "prompt": "🧛👹🏨 — which film is this?",
       "choices": [
+        "Rango",
         "Jumanji",
-        "Dumbo",
         "Hotel Transylvania",
-        "Rango"
+        "Dumbo"
       ],
       "correctAnswer": "Hotel Transylvania",
       "explanation": "Count Dracula runs a hotel for monsters.",
@@ -2696,9 +2696,9 @@
       "format": "multiple-choice",
       "prompt": "📖👻👦 — which film is this?",
       "choices": [
-        "Bolt",
-        "Onward",
         "Sonic the Hedgehog",
+        "Onward",
+        "Bolt",
         "Goosebumps"
       ],
       "correctAnswer": "Goosebumps",
@@ -2714,9 +2714,9 @@
       "prompt": "👧🔘🚪 — which film is this?",
       "choices": [
         "Coraline",
-        "Hercules",
         "Matilda",
-        "Jaws"
+        "Jaws",
+        "Hercules"
       ],
       "correctAnswer": "Coraline",
       "explanation": "A girl finds a secret door to a world where people have button eyes.",
@@ -2730,10 +2730,10 @@
       "format": "multiple-choice",
       "prompt": "🎃🎄💀 — which film is this?",
       "choices": [
-        "Coraline",
+        "Encanto",
         "The Nightmare Before Christmas",
         "Frozen",
-        "Encanto"
+        "Coraline"
       ],
       "correctAnswer": "The Nightmare Before Christmas",
       "explanation": "The king of Halloween tries to take over Christmas.",
@@ -2747,10 +2747,10 @@
       "format": "multiple-choice",
       "prompt": "🦎🤠🏜️ — which film is this?",
       "choices": [
-        "The Lego Movie",
         "Up",
+        "Ratatouille",
         "Rango",
-        "Ratatouille"
+        "The Lego Movie"
       ],
       "correctAnswer": "Rango",
       "explanation": "A pet chameleon becomes sheriff of a desert town.",
@@ -2782,9 +2782,9 @@
       "prompt": "🧌🌈🎤 — which film is this?",
       "choices": [
         "Trolls",
-        "Coco",
         "Kung Fu Panda",
-        "Luca"
+        "Luca",
+        "Coco"
       ],
       "correctAnswer": "Trolls",
       "explanation": "Small colourful trolls sing and hug.",
@@ -2798,10 +2798,10 @@
       "format": "multiple-choice",
       "prompt": "🦴🔥👨‍👩‍👧 — which film is this?",
       "choices": [
-        "Tangled",
+        "Planes",
         "The Croods",
-        "Mulan",
-        "Planes"
+        "Tangled",
+        "Mulan"
       ],
       "correctAnswer": "The Croods",
       "explanation": "A prehistoric family goes on a journey with a new friend.",
@@ -2815,10 +2815,10 @@
       "format": "multiple-choice",
       "prompt": "👦🐟🍝 — which film is this?",
       "choices": [
-        "Rio",
+        "Tom and Jerry",
         "Trolls",
         "Luca",
-        "Tom and Jerry"
+        "Rio"
       ],
       "correctAnswer": "Luca",
       "explanation": "Two sea monsters become boys and explore an Italian town.",
@@ -2832,9 +2832,9 @@
       "format": "multiple-choice",
       "prompt": "🎹👻✨ — which film is this?",
       "choices": [
+        "Paddington",
         "Tarzan",
         "The Secret Garden",
-        "Paddington",
         "Soul"
       ],
       "correctAnswer": "Soul",
@@ -2851,8 +2851,8 @@
       "choices": [
         "Onward",
         "Rango",
-        "Toy Story",
-        "Brave"
+        "Brave",
+        "Toy Story"
       ],
       "correctAnswer": "Onward",
       "explanation": "Two elf brothers go on a quest in a camper van.",
@@ -2866,10 +2866,10 @@
       "format": "multiple-choice",
       "prompt": "👧🐼❤️ — which film is this?",
       "choices": [
-        "Sonic the Hedgehog",
+        "Finding Nemo",
         "Turning Red",
-        "Cars",
-        "Finding Nemo"
+        "Sonic the Hedgehog",
+        "Cars"
       ],
       "correctAnswer": "Turning Red",
       "explanation": "A girl turns into a giant red panda when she gets excited.",
@@ -2884,9 +2884,9 @@
       "prompt": "🔥💧🌆 — which film is this?",
       "choices": [
         "Jaws",
-        "Home Alone",
+        "WALL-E",
         "Elemental",
-        "WALL-E"
+        "Home Alone"
       ],
       "correctAnswer": "Elemental",
       "explanation": "A fire girl and a water boy meet in a city of elements.",
@@ -2900,8 +2900,8 @@
       "format": "multiple-choice",
       "prompt": "😊😢😡 — which film is this?",
       "choices": [
-        "Encanto",
         "How to Train Your Dragon",
+        "Encanto",
         "Soul",
         "Inside Out"
       ],
@@ -2934,9 +2934,9 @@
       "format": "multiple-choice",
       "prompt": "👹🎓📚 — which film is this?",
       "choices": [
-        "Zootopia",
-        "Monsters University",
         "Minions",
+        "Monsters University",
+        "Zootopia",
         "The Lion King"
       ],
       "correctAnswer": "Monsters University",
@@ -2968,9 +2968,9 @@
       "format": "multiple-choice",
       "prompt": "🏹👸🐻 — which film is this?",
       "choices": [
-        "Planes",
-        "Shrek",
         "Sing",
+        "Shrek",
+        "Planes",
         "Brave"
       ],
       "correctAnswer": "Brave",
@@ -2986,9 +2986,9 @@
       "prompt": "🐉🗡️👸 — which film is this?",
       "choices": [
         "Raya and the Last Dragon",
+        "The Incredibles",
         "Tom and Jerry",
-        "Moana",
-        "The Incredibles"
+        "Moana"
       ],
       "correctAnswer": "Raya and the Last Dragon",
       "explanation": "A warrior princess searches for the last dragon.",
@@ -3004,8 +3004,8 @@
       "choices": [
         "Paddington",
         "Mulan",
-        "Jumanji",
-        "Dumbo"
+        "Dumbo",
+        "Jumanji"
       ],
       "correctAnswer": "Mulan",
       "explanation": "A young woman takes her father’s place in the army.",
@@ -3019,10 +3019,10 @@
       "format": "multiple-choice",
       "prompt": "🧞‍♂️🪔👑 — which film is this?",
       "choices": [
+        "Onward",
         "Brave",
-        "Bolt",
         "Aladdin",
-        "Onward"
+        "Bolt"
       ],
       "correctAnswer": "Aladdin",
       "explanation": "A street boy finds a lamp with a genie inside.",
@@ -3036,9 +3036,9 @@
       "format": "multiple-choice",
       "prompt": "🔔👨‍🦲🏰 — which film is this?",
       "choices": [
-        "Finding Nemo",
-        "Hercules",
         "Matilda",
+        "Hercules",
+        "Finding Nemo",
         "The Hunchback of Notre Dame"
       ],
       "correctAnswer": "The Hunchback of Notre Dame",
@@ -3054,9 +3054,9 @@
       "prompt": "💪⚡🏛️ — which film is this?",
       "choices": [
         "Hercules",
-        "WALL-E",
         "Coraline",
-        "Frozen"
+        "Frozen",
+        "WALL-E"
       ],
       "correctAnswer": "Hercules",
       "explanation": "A Greek hero with godlike strength proves himself.",
@@ -3070,10 +3070,10 @@
       "format": "multiple-choice",
       "prompt": "👦🦍🌿 — which film is this?",
       "choices": [
-        "Soul",
+        "Up",
         "Tarzan",
         "The Lego Movie",
-        "Up"
+        "Soul"
       ],
       "correctAnswer": "Tarzan",
       "explanation": "A boy raised by apes swings through the jungle.",
@@ -3087,10 +3087,10 @@
       "format": "multiple-choice",
       "prompt": "🐭🦅💎 — which film is this?",
       "choices": [
-        "Beethoven",
         "Titanic",
+        "Elf",
         "The Rescuers",
-        "Elf"
+        "Beethoven"
       ],
       "correctAnswer": "The Rescuers",
       "explanation": "Two brave mice rescue a kidnapped orphan girl.",
@@ -3122,8 +3122,8 @@
       "prompt": "🐶🍝🐶 — which film is this?",
       "choices": [
         "Lady and the Tramp",
-        "Matilda",
         "Tangled",
+        "Matilda",
         "Mulan"
       ],
       "correctAnswer": "Lady and the Tramp",
@@ -3138,10 +3138,10 @@
       "format": "multiple-choice",
       "prompt": "🗡️🪨👦 — which film is this?",
       "choices": [
-        "Sing",
+        "Trolls",
         "The Sword in the Stone",
-        "Rio",
-        "Trolls"
+        "Sing",
+        "Rio"
       ],
       "correctAnswer": "The Sword in the Stone",
       "explanation": "Young Arthur pulls a sword from a stone to become king.",
@@ -3155,10 +3155,10 @@
       "format": "multiple-choice",
       "prompt": "🐭🕵️‍♂️🎩 — which film is this?",
       "choices": [
-        "The Incredibles",
+        "The Secret Garden",
         "Tarzan",
         "The Great Mouse Detective",
-        "The Secret Garden"
+        "The Incredibles"
       ],
       "correctAnswer": "The Great Mouse Detective",
       "explanation": "A mouse detective solves crimes in London.",
@@ -3172,9 +3172,9 @@
       "format": "multiple-choice",
       "prompt": "🦙👑🧪 — which film is this?",
       "choices": [
-        "Dumbo",
         "Rango",
         "Toy Story",
+        "Dumbo",
         "The Emperor’s New Groove"
       ],
       "correctAnswer": "The Emperor’s New Groove",
@@ -3190,9 +3190,9 @@
       "prompt": "👧👽🌺 — which film is this?",
       "choices": [
         "Lilo & Stitch",
-        "Onward",
+        "Cars",
         "Sonic the Hedgehog",
-        "Cars"
+        "Onward"
       ],
       "correctAnswer": "Lilo & Stitch",
       "explanation": "A Hawaiian girl adopts a strange blue alien.",
@@ -3206,10 +3206,10 @@
       "format": "multiple-choice",
       "prompt": "🧚‍♀️✨🌸 — which film is this?",
       "choices": [
-        "Matilda",
-        "Tinker Bell",
         "Jaws",
-        "Home Alone"
+        "Tinker Bell",
+        "Home Alone",
+        "Matilda"
       ],
       "correctAnswer": "Tinker Bell",
       "explanation": "Tinker Bell the fairy learns about her talent.",
@@ -3223,10 +3223,10 @@
       "format": "multiple-choice",
       "prompt": "✈️🚜🏁 — which film is this?",
       "choices": [
-        "Frozen",
+        "How to Train Your Dragon",
         "Encanto",
         "Planes",
-        "How to Train Your Dragon"
+        "Frozen"
       ],
       "correctAnswer": "Planes",
       "explanation": "A crop-dusting plane enters a race around the world.",
@@ -3240,8 +3240,8 @@
       "format": "multiple-choice",
       "prompt": "💚🎄😾 — which film is this?",
       "choices": [
-        "Up",
         "Ratatouille",
+        "Up",
         "Aladdin",
         "How the Grinch Stole Christmas"
       ],
@@ -3274,9 +3274,9 @@
       "format": "multiple-choice",
       "prompt": "❄️🎤🎄 — which film is this?",
       "choices": [
-        "Kung Fu Panda",
-        "White Christmas",
         "Luca",
+        "White Christmas",
+        "Kung Fu Panda",
         "The Iron Giant"
       ],
       "correctAnswer": "White Christmas",
@@ -3309,8 +3309,8 @@
       "prompt": "🎄🧸🏃 — which film is this?",
       "choices": [
         "Trolls",
-        "Tom and Jerry",
         "Moana",
+        "Tom and Jerry",
         "Jingle All the Way"
       ],
       "correctAnswer": "Jingle All the Way",
@@ -3326,9 +3326,9 @@
       "prompt": "🎅👨‍👦🛷 — which film is this?",
       "choices": [
         "The Santa Clause",
+        "Jumanji",
         "The Secret Garden",
-        "Paddington",
-        "Jumanji"
+        "Paddington"
       ],
       "correctAnswer": "The Santa Clause",
       "explanation": "A dad accidentally becomes Santa.",
@@ -3342,10 +3342,10 @@
       "format": "multiple-choice",
       "prompt": "🎅🎁🛷 — which film is this?",
       "choices": [
-        "Toy Story",
+        "Bolt",
         "Arthur Christmas",
         "Brave",
-        "Bolt"
+        "Toy Story"
       ],
       "correctAnswer": "Arthur Christmas",
       "explanation": "Santa’s son tries to deliver one forgotten present.",
@@ -3359,10 +3359,10 @@
       "format": "multiple-choice",
       "prompt": "🎄🏫🎭 — which film is this?",
       "choices": [
+        "Hercules",
         "Cars",
-        "Finding Nemo",
         "Nativity!",
-        "Hercules"
+        "Finding Nemo"
       ],
       "correctAnswer": "Nativity!",
       "explanation": "A teacher puts on a primary-school Christmas show.",
@@ -3394,8 +3394,8 @@
       "prompt": "🤖👦⭐ — which film is this?",
       "choices": [
         "The Iron Giant",
-        "How to Train Your Dragon",
         "Soul",
+        "How to Train Your Dragon",
         "The Lego Movie"
       ],
       "correctAnswer": "The Iron Giant",
@@ -3412,8 +3412,8 @@
       "choices": [
         "Aladdin",
         "The Secret Garden",
-        "Beethoven",
-        "Titanic"
+        "Titanic",
+        "Beethoven"
       ],
       "correctAnswer": "The Secret Garden",
       "explanation": "A girl finds a hidden walled garden.",
@@ -3427,8 +3427,8 @@
       "format": "multiple-choice",
       "prompt": "👸📚🏫 — which film is this?",
       "choices": [
-        "Minions",
         "The Lion King",
+        "Minions",
         "A Little Princess",
         "Coco"
       ],
@@ -3462,8 +3462,8 @@
       "prompt": "🏒🦆👦 — which film is this?",
       "choices": [
         "The Mighty Ducks",
-        "Shrek",
         "Sing",
+        "Shrek",
         "Rio"
       ],
       "correctAnswer": "The Mighty Ducks",
@@ -3478,10 +3478,10 @@
       "format": "multiple-choice",
       "prompt": "🏀👽🏆 — which film is this?",
       "choices": [
-        "Moana",
+        "Tarzan",
         "Space Jam",
-        "The Incredibles",
-        "Tarzan"
+        "Moana",
+        "The Incredibles"
       ],
       "correctAnswer": "Space Jam",
       "explanation": "Basketball and cartoon aliens team up for a game.",
@@ -3496,9 +3496,9 @@
       "prompt": "🔬👨‍👩‍👧‍👦🐜 — which film is this?",
       "choices": [
         "Jumanji",
-        "Dumbo",
+        "Rango",
         "Honey, I Shrunk the Kids",
-        "Rango"
+        "Dumbo"
       ],
       "correctAnswer": "Honey, I Shrunk the Kids",
       "explanation": "A scientist accidentally shrinks his children.",
@@ -3512,8 +3512,8 @@
       "format": "multiple-choice",
       "prompt": "🦴🚗🪨 — which film is this?",
       "choices": [
-        "Bolt",
         "Onward",
+        "Bolt",
         "Sonic the Hedgehog",
         "The Flintstones"
       ],
@@ -3531,8 +3531,8 @@
       "choices": [
         "Casper",
         "Hercules",
-        "Matilda",
-        "Jaws"
+        "Jaws",
+        "Matilda"
       ],
       "correctAnswer": "Casper",
       "explanation": "A friendly ghost lives in a spooky mansion.",
@@ -3546,10 +3546,10 @@
       "format": "multiple-choice",
       "prompt": "💰👦🏠 — which film is this?",
       "choices": [
-        "Coraline",
-        "Richie Rich",
         "Frozen",
-        "Encanto"
+        "Richie Rich",
+        "Encanto",
+        "Coraline"
       ],
       "correctAnswer": "Richie Rich",
       "explanation": "A rich boy uses his fortune for adventures.",
@@ -3563,10 +3563,10 @@
       "format": "multiple-choice",
       "prompt": "🧙‍♂️🔵🍄 — which film is this?",
       "choices": [
-        "The Lego Movie",
+        "Ratatouille",
         "Up",
         "The Smurfs",
-        "Ratatouille"
+        "The Lego Movie"
       ],
       "correctAnswer": "The Smurfs",
       "explanation": "Small blue creatures live in mushroom houses.",
@@ -3580,9 +3580,9 @@
       "format": "multiple-choice",
       "prompt": "🧱👷🎬 — which film is this?",
       "choices": [
+        "Zootopia",
         "Titanic",
         "Elf",
-        "Zootopia",
         "The Lego Movie"
       ],
       "correctAnswer": "The Lego Movie",
@@ -3599,8 +3599,8 @@
       "choices": [
         "The Lego Batman Movie",
         "Coco",
-        "Kung Fu Panda",
-        "Luca"
+        "Luca",
+        "Kung Fu Panda"
       ],
       "correctAnswer": "The Lego Batman Movie",
       "explanation": "Batman returns in a brick-built comedy.",
@@ -3614,9 +3614,9 @@
       "format": "multiple-choice",
       "prompt": "📦👹👧 — which film is this?",
       "choices": [
-        "Tangled",
-        "The Boxtrolls",
         "Mulan",
+        "The Boxtrolls",
+        "Tangled",
         "Planes"
       ],
       "correctAnswer": "The Boxtrolls",
@@ -3648,9 +3648,9 @@
       "format": "multiple-choice",
       "prompt": "⚽🦴🏔️ — which film is this?",
       "choices": [
-        "Tarzan",
         "The Secret Garden",
         "Paddington",
+        "Tarzan",
         "Early Man"
       ],
       "correctAnswer": "Early Man",
@@ -3666,9 +3666,9 @@
       "prompt": "🐦💥🐷 — which film is this?",
       "choices": [
         "The Angry Birds Movie",
-        "Rango",
+        "Brave",
         "Toy Story",
-        "Brave"
+        "Rango"
       ],
       "correctAnswer": "The Angry Birds Movie",
       "explanation": "Angry birds try to stop green pigs.",
@@ -3682,9 +3682,9 @@
       "format": "multiple-choice",
       "prompt": "⚡🕵️‍♂️🟡 — which film is this?",
       "choices": [
-        "Sonic the Hedgehog",
-        "Pokémon Detective Pikachu",
         "Cars",
+        "Pokémon Detective Pikachu",
+        "Sonic the Hedgehog",
         "Finding Nemo"
       ],
       "correctAnswer": "Pokémon Detective Pikachu",
@@ -3716,9 +3716,9 @@
       "format": "multiple-choice",
       "prompt": "🐕🔴👧 — which film is this?",
       "choices": [
+        "Soul",
         "Encanto",
         "How to Train Your Dragon",
-        "Soul",
         "Clifford the Big Red Dog"
       ],
       "correctAnswer": "Clifford the Big Red Dog",
@@ -3734,9 +3734,9 @@
       "prompt": "🐱🐭🏠 — which film is this?",
       "choices": [
         "Tom and Jerry",
-        "Ratatouille",
+        "Beethoven",
         "Aladdin",
-        "Beethoven"
+        "Ratatouille"
       ],
       "correctAnswer": "Tom and Jerry",
       "explanation": "A cat chases a mouse inside a house.",

@@ -10,10 +10,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was Magna Carta sealed by King John?",
       "choices": [
-        "1210",
-        "1213",
-        "1215",
-        "1218"
+        "1204",
+        "1205",
+        "1206",
+        "1215"
       ],
       "correctAnswer": "1215",
       "explanation": "This happened in 1215.",
@@ -27,10 +27,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the Spanish Armada defeated?",
       "choices": [
-        "1583",
-        "1586",
         "1588",
-        "1591"
+        "1589",
+        "1595",
+        "1597"
       ],
       "correctAnswer": "1588",
       "explanation": "This happened in 1588.",
@@ -44,10 +44,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did Shakespeare’s Globe Theatre open in London?",
       "choices": [
-        "1594",
-        "1597",
+        "1598",
         "1599",
-        "1602"
+        "1603",
+        "1605"
       ],
       "correctAnswer": "1599",
       "explanation": "This happened in 1599.",
@@ -61,10 +61,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did Isaac Newton publish his Principia Mathematica?",
       "choices": [
-        "1682",
+        "1683",
         "1685",
         "1687",
-        "1690"
+        "1694"
       ],
       "correctAnswer": "1687",
       "explanation": "This happened in 1687.",
@@ -80,8 +80,8 @@
       "choices": [
         "1768",
         "1771",
-        "1773",
-        "1776"
+        "1772",
+        "1773"
       ],
       "correctAnswer": "1773",
       "explanation": "This happened in 1773.",
@@ -95,10 +95,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first passenger railway line opened between Stockton and Darlington?",
       "choices": [
-        "1820",
-        "1823",
         "1825",
-        "1828"
+        "1826",
+        "1828",
+        "1832"
       ],
       "correctAnswer": "1825",
       "explanation": "This happened in 1825.",
@@ -112,10 +112,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Great Exhibition open in the Crystal Palace?",
       "choices": [
-        "1846",
-        "1849",
+        "1848",
         "1851",
-        "1854"
+        "1859",
+        "1861"
       ],
       "correctAnswer": "1851",
       "explanation": "This happened in 1851.",
@@ -129,10 +129,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was Charles Darwin’s On the Origin of Species published?",
       "choices": [
-        "1854",
-        "1857",
+        "1850",
+        "1851",
         "1859",
-        "1862"
+        "1864"
       ],
       "correctAnswer": "1859",
       "explanation": "This happened in 1859.",
@@ -146,10 +146,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the American Civil War end?",
       "choices": [
-        "1860",
+        "1858",
         "1863",
-        "1865",
-        "1868"
+        "1864",
+        "1865"
       ],
       "correctAnswer": "1865",
       "explanation": "This happened in 1865.",
@@ -163,10 +163,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was Alexander Graham Bell granted a patent for the telephone?",
       "choices": [
-        "1871",
-        "1874",
         "1876",
-        "1879"
+        "1878",
+        "1880",
+        "1882"
       ],
       "correctAnswer": "1876",
       "explanation": "This happened in 1876.",
@@ -180,10 +180,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the first Tour de France take place?",
       "choices": [
-        "1898",
         "1901",
         "1903",
-        "1906"
+        "1906",
+        "1912"
       ],
       "correctAnswer": "1903",
       "explanation": "This happened in 1903.",
@@ -200,7 +200,7 @@
         "1898",
         "1901",
         "1903",
-        "1906"
+        "1915"
       ],
       "correctAnswer": "1903",
       "explanation": "This happened in 1903.",
@@ -214,10 +214,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the San Francisco earthquake strike?",
       "choices": [
-        "1901",
+        "1896",
+        "1902",
         "1904",
-        "1906",
-        "1909"
+        "1906"
       ],
       "correctAnswer": "1906",
       "explanation": "This happened in 1906.",
@@ -231,10 +231,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Representation of the People Act give some women in the UK the right to vote?",
       "choices": [
-        "1913",
-        "1916",
         "1918",
-        "1921"
+        "1922",
+        "1927",
+        "1930"
       ],
       "correctAnswer": "1918",
       "explanation": "This happened in 1918.",
@@ -248,10 +248,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Wall Street Crash happen?",
       "choices": [
-        "1924",
-        "1927",
+        "1923",
         "1929",
-        "1932"
+        "1935",
+        "1938"
       ],
       "correctAnswer": "1929",
       "explanation": "This happened in 1929.",
@@ -265,10 +265,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Empire State Building open?",
       "choices": [
-        "1926",
-        "1929",
+        "1922",
+        "1928",
         "1931",
-        "1934"
+        "1941"
       ],
       "correctAnswer": "1931",
       "explanation": "This happened in 1931.",
@@ -282,10 +282,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the BBC begin regular television broadcasts?",
       "choices": [
-        "1931",
+        "1928",
+        "1932",
         "1934",
-        "1936",
-        "1939"
+        "1936"
       ],
       "correctAnswer": "1936",
       "explanation": "This happened in 1936.",
@@ -299,10 +299,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Second World War begin?",
       "choices": [
-        "1934",
-        "1937",
         "1939",
-        "1942"
+        "1941",
+        "1945",
+        "1950"
       ],
       "correctAnswer": "1939",
       "explanation": "This happened in 1939.",
@@ -316,10 +316,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the Battle of Britain fought?",
       "choices": [
-        "1935",
         "1938",
         "1940",
-        "1943"
+        "1943",
+        "1950"
       ],
       "correctAnswer": "1940",
       "explanation": "This happened in 1940.",
@@ -333,10 +333,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the D-Day landings take place in Normandy?",
       "choices": [
-        "1939",
+        "1940",
         "1942",
         "1944",
-        "1947"
+        "1953"
       ],
       "correctAnswer": "1944",
       "explanation": "This happened in 1944.",
@@ -350,10 +350,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the State of Israel founded?",
       "choices": [
-        "1943",
-        "1946",
-        "1948",
-        "1951"
+        "1937",
+        "1939",
+        "1945",
+        "1948"
       ],
       "correctAnswer": "1948",
       "explanation": "This happened in 1948.",
@@ -367,10 +367,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Korean War begin?",
       "choices": [
-        "1945",
-        "1948",
         "1950",
-        "1953"
+        "1951",
+        "1953",
+        "1961"
       ],
       "correctAnswer": "1950",
       "explanation": "This happened in 1950.",
@@ -384,10 +384,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was Queen Elizabeth II crowned?",
       "choices": [
-        "1948",
-        "1951",
+        "1952",
         "1953",
-        "1956"
+        "1959",
+        "1961"
       ],
       "correctAnswer": "1953",
       "explanation": "This happened in 1953.",
@@ -401,8 +401,8 @@
       "format": "multiple-choice",
       "prompt": "In which year did Rosa Parks refuse to give up her seat on a bus in Montgomery?",
       "choices": [
+        "1946",
         "1950",
-        "1953",
         "1955",
         "1958"
       ],
@@ -418,10 +418,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the Treaty of Rome signed?",
       "choices": [
+        "1951",
         "1952",
-        "1955",
-        "1957",
-        "1960"
+        "1956",
+        "1957"
       ],
       "correctAnswer": "1957",
       "explanation": "This happened in 1957.",
@@ -435,10 +435,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did Hawaii become a US state?",
       "choices": [
-        "1954",
-        "1957",
         "1959",
-        "1962"
+        "1962",
+        "1964",
+        "1966"
       ],
       "correctAnswer": "1959",
       "explanation": "This happened in 1959.",
@@ -452,10 +452,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the first televised US presidential debate take place?",
       "choices": [
-        "1955",
-        "1958",
+        "1951",
         "1960",
-        "1963"
+        "1963",
+        "1964"
       ],
       "correctAnswer": "1960",
       "explanation": "This happened in 1960.",
@@ -469,8 +469,8 @@
       "format": "multiple-choice",
       "prompt": "In which year was President John F. Kennedy assassinated?",
       "choices": [
-        "1958",
-        "1961",
+        "1955",
+        "1956",
         "1963",
         "1966"
       ],
@@ -486,10 +486,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did Martin Luther King Jr deliver his I Have a Dream speech?",
       "choices": [
-        "1958",
-        "1961",
-        "1963",
-        "1966"
+        "1952",
+        "1954",
+        "1956",
+        "1963"
       ],
       "correctAnswer": "1963",
       "explanation": "This happened in 1963.",
@@ -503,10 +503,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did Match of the Day first appear on BBC television?",
       "choices": [
-        "1959",
-        "1962",
         "1964",
-        "1967"
+        "1971",
+        "1973",
+        "1975"
       ],
       "correctAnswer": "1964",
       "explanation": "This happened in 1964.",
@@ -520,9 +520,9 @@
       "format": "multiple-choice",
       "prompt": "In which year did Winston Churchill die?",
       "choices": [
-        "1960",
-        "1963",
+        "1961",
         "1965",
+        "1966",
         "1968"
       ],
       "correctAnswer": "1965",
@@ -537,10 +537,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the world’s first human heart transplant performed?",
       "choices": [
-        "1962",
-        "1965",
+        "1958",
+        "1963",
         "1967",
-        "1970"
+        "1971"
       ],
       "correctAnswer": "1967",
       "explanation": "This happened in 1967.",
@@ -554,10 +554,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Stonewall riots take place in New York?",
       "choices": [
-        "1964",
+        "1959",
+        "1963",
         "1967",
-        "1969",
-        "1972"
+        "1969"
       ],
       "correctAnswer": "1969",
       "explanation": "This happened in 1969.",
@@ -571,10 +571,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did Monty Python’s Flying Circus first appear on television?",
       "choices": [
-        "1964",
-        "1967",
         "1969",
-        "1972"
+        "1972",
+        "1973",
+        "1975"
       ],
       "correctAnswer": "1969",
       "explanation": "This happened in 1969.",
@@ -588,10 +588,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Apollo 13 mission launch?",
       "choices": [
-        "1965",
-        "1968",
+        "1966",
         "1970",
-        "1973"
+        "1975",
+        "1978"
       ],
       "correctAnswer": "1970",
       "explanation": "This happened in 1970.",
@@ -605,10 +605,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the United Kingdom join the European Economic Community?",
       "choices": [
+        "1962",
         "1968",
-        "1971",
         "1973",
-        "1976"
+        "1975"
       ],
       "correctAnswer": "1973",
       "explanation": "This happened in 1973.",
@@ -622,10 +622,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first episode of Fawlty Towers broadcast?",
       "choices": [
-        "1970",
+        "1965",
+        "1971",
         "1973",
-        "1975",
-        "1978"
+        "1975"
       ],
       "correctAnswer": "1975",
       "explanation": "This happened in 1975.",
@@ -639,10 +639,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Sex Pistols release the single God Save the Queen?",
       "choices": [
-        "1972",
-        "1975",
         "1977",
-        "1980"
+        "1979",
+        "1980",
+        "1981"
       ],
       "correctAnswer": "1977",
       "explanation": "This happened in 1977.",
@@ -656,10 +656,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first episode of Top Gear broadcast?",
       "choices": [
-        "1972",
         "1975",
         "1977",
-        "1980"
+        "1978",
+        "1982"
       ],
       "correctAnswer": "1977",
       "explanation": "This happened in 1977.",
@@ -673,10 +673,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the world’s first baby conceived by IVF born?",
       "choices": [
-        "1973",
-        "1976",
+        "1966",
+        "1968",
         "1978",
-        "1981"
+        "1985"
       ],
       "correctAnswer": "1978",
       "explanation": "This happened in 1978.",
@@ -690,10 +690,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was John Lennon shot in New York?",
       "choices": [
+        "1969",
+        "1971",
         "1975",
-        "1978",
-        "1980",
-        "1983"
+        "1980"
       ],
       "correctAnswer": "1980",
       "explanation": "This happened in 1980.",
@@ -707,10 +707,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did Prince Charles marry Lady Diana Spencer?",
       "choices": [
-        "1976",
-        "1979",
         "1981",
-        "1984"
+        "1982",
+        "1984",
+        "1986"
       ],
       "correctAnswer": "1981",
       "explanation": "This happened in 1981.",
@@ -724,10 +724,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the Commodore 64 home computer released?",
       "choices": [
-        "1977",
-        "1980",
+        "1979",
         "1982",
-        "1985"
+        "1983",
+        "1988"
       ],
       "correctAnswer": "1982",
       "explanation": "This happened in 1982.",
@@ -741,10 +741,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first episode of Blackadder broadcast?",
       "choices": [
+        "1975",
         "1978",
-        "1981",
         "1983",
-        "1986"
+        "1984"
       ],
       "correctAnswer": "1983",
       "explanation": "This happened in 1983.",
@@ -758,10 +758,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the Band Aid single Do They Know It’s Christmas released?",
       "choices": [
-        "1979",
+        "1981",
         "1982",
-        "1984",
-        "1987"
+        "1983",
+        "1984"
       ],
       "correctAnswer": "1984",
       "explanation": "This happened in 1984.",
@@ -775,10 +775,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the wreck of the Titanic discovered?",
       "choices": [
-        "1980",
-        "1983",
         "1985",
-        "1988"
+        "1986",
+        "1988",
+        "1996"
       ],
       "correctAnswer": "1985",
       "explanation": "This happened in 1985.",
@@ -792,10 +792,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Tiananmen Square protests take place in Beijing?",
       "choices": [
-        "1984",
-        "1987",
+        "1988",
         "1989",
-        "1992"
+        "1994",
+        "1996"
       ],
       "correctAnswer": "1989",
       "explanation": "This happened in 1989.",
@@ -809,10 +809,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first episode of The X-Files broadcast?",
       "choices": [
-        "1988",
-        "1991",
+        "1981",
+        "1983",
         "1993",
-        "1996"
+        "2004"
       ],
       "correctAnswer": "1993",
       "explanation": "This happened in 1993.",
@@ -827,9 +827,9 @@
       "prompt": "In which year did the Channel Tunnel open?",
       "choices": [
         "1989",
+        "1991",
         "1992",
-        "1994",
-        "1997"
+        "1994"
       ],
       "correctAnswer": "1994",
       "explanation": "This happened in 1994.",
@@ -843,10 +843,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first episode of Friends broadcast?",
       "choices": [
-        "1989",
-        "1992",
         "1994",
-        "1997"
+        "1998",
+        "1999",
+        "2005"
       ],
       "correctAnswer": "1994",
       "explanation": "This happened in 1994.",
@@ -860,10 +860,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first episode of Teletubbies broadcast?",
       "choices": [
-        "1992",
         "1995",
         "1997",
-        "2000"
+        "2003",
+        "2008"
       ],
       "correctAnswer": "1997",
       "explanation": "This happened in 1997.",
@@ -877,10 +877,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did Diana, Princess of Wales die?",
       "choices": [
-        "1992",
-        "1995",
+        "1986",
+        "1996",
         "1997",
-        "2000"
+        "2005"
       ],
       "correctAnswer": "1997",
       "explanation": "This happened in 1997.",
@@ -894,10 +894,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the Good Friday Agreement signed?",
       "choices": [
-        "1993",
+        "1992",
+        "1994",
         "1996",
-        "1998",
-        "2001"
+        "1998"
       ],
       "correctAnswer": "1998",
       "explanation": "This happened in 1998.",
@@ -911,10 +911,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the quiz show Who Wants to Be a Millionaire first appear on British television?",
       "choices": [
-        "1993",
-        "1996",
         "1998",
-        "2001"
+        "1999",
+        "2000",
+        "2006"
       ],
       "correctAnswer": "1998",
       "explanation": "This happened in 1998.",
@@ -928,10 +928,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Millennium Dome open in London?",
       "choices": [
-        "1995",
-        "1998",
+        "1989",
         "2000",
-        "2003"
+        "2003",
+        "2009"
       ],
       "correctAnswer": "2000",
       "explanation": "This happened in 2000.",
@@ -946,7 +946,7 @@
       "prompt": "In which year did the first episode of The Office first air on BBC Two?",
       "choices": [
         "1996",
-        "1999",
+        "2000",
         "2001",
         "2004"
       ],
@@ -962,10 +962,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first episode of the revived Top Gear broadcast?",
       "choices": [
-        "1997",
-        "2000",
-        "2002",
-        "2005"
+        "1992",
+        "1996",
+        "1998",
+        "2002"
       ],
       "correctAnswer": "2002",
       "explanation": "This happened in 2002.",
@@ -979,10 +979,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Space Shuttle Columbia break apart on re-entry?",
       "choices": [
-        "1998",
-        "2001",
         "2003",
-        "2006"
+        "2004",
+        "2005",
+        "2007"
       ],
       "correctAnswer": "2003",
       "explanation": "This happened in 2003.",
@@ -996,10 +996,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did Strictly Come Dancing first appear on BBC television?",
       "choices": [
-        "1999",
-        "2002",
+        "1995",
         "2004",
-        "2007"
+        "2007",
+        "2011"
       ],
       "correctAnswer": "2004",
       "explanation": "This happened in 2004.",
@@ -1014,7 +1014,7 @@
       "prompt": "In which year was the first episode of the revived Doctor Who shown?",
       "choices": [
         "2000",
-        "2003",
+        "2001",
         "2005",
         "2008"
       ],
@@ -1030,10 +1030,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first tweet posted on Twitter?",
       "choices": [
-        "2001",
-        "2004",
-        "2006",
-        "2009"
+        "1997",
+        "1999",
+        "2003",
+        "2006"
       ],
       "correctAnswer": "2006",
       "explanation": "This happened in 2006.",
@@ -1047,10 +1047,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Large Hadron Collider first start up?",
       "choices": [
-        "2003",
-        "2006",
         "2008",
-        "2011"
+        "2009",
+        "2011",
+        "2012"
       ],
       "correctAnswer": "2008",
       "explanation": "This happened in 2008.",
@@ -1065,9 +1065,9 @@
       "prompt": "In which year did Lehman Brothers collapse?",
       "choices": [
         "2003",
-        "2006",
         "2008",
-        "2011"
+        "2010",
+        "2014"
       ],
       "correctAnswer": "2008",
       "explanation": "This happened in 2008.",
@@ -1081,10 +1081,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was Barack Obama elected President of the United States?",
       "choices": [
-        "2003",
+        "1998",
         "2006",
         "2008",
-        "2011"
+        "2015"
       ],
       "correctAnswer": "2008",
       "explanation": "This happened in 2008.",
@@ -1098,10 +1098,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did Prince William marry Catherine Middleton?",
       "choices": [
-        "2006",
-        "2009",
-        "2011",
-        "2014"
+        "2000",
+        "2002",
+        "2010",
+        "2011"
       ],
       "correctAnswer": "2011",
       "explanation": "This happened in 2011.",
@@ -1115,10 +1115,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Curiosity rover land on Mars?",
       "choices": [
-        "2007",
-        "2010",
         "2012",
-        "2015"
+        "2017",
+        "2019",
+        "2021"
       ],
       "correctAnswer": "2012",
       "explanation": "This happened in 2012.",
@@ -1132,10 +1132,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did same-sex marriage become legal in England and Wales?",
       "choices": [
-        "2009",
-        "2012",
+        "2007",
         "2014",
-        "2017"
+        "2017",
+        "2018"
       ],
       "correctAnswer": "2014",
       "explanation": "This happened in 2014.",
@@ -1149,10 +1149,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the Paris Agreement on climate change adopted?",
       "choices": [
-        "2010",
-        "2013",
+        "2004",
+        "2009",
         "2015",
-        "2018"
+        "2024"
       ],
       "correctAnswer": "2015",
       "explanation": "This happened in 2015.",
@@ -1166,10 +1166,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first episode of The Great British Bake Off broadcast?",
       "choices": [
-        "2005",
-        "2008",
-        "2010",
-        "2013"
+        "2006",
+        "2007",
+        "2009",
+        "2010"
       ],
       "correctAnswer": "2010",
       "explanation": "This happened in 2010.",
@@ -1183,10 +1183,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first episode of Downton Abbey broadcast?",
       "choices": [
-        "2005",
-        "2008",
         "2010",
-        "2013"
+        "2012",
+        "2014",
+        "2017"
       ],
       "correctAnswer": "2010",
       "explanation": "This happened in 2010.",
@@ -1200,9 +1200,9 @@
       "format": "multiple-choice",
       "prompt": "In which year did the United Kingdom vote to leave the European Union?",
       "choices": [
-        "2011",
-        "2014",
+        "2007",
         "2016",
+        "2018",
         "2019"
       ],
       "correctAnswer": "2016",
@@ -1217,10 +1217,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first episode of Line of Duty broadcast?",
       "choices": [
-        "2007",
-        "2010",
+        "2001",
+        "2011",
         "2012",
-        "2015"
+        "2014"
       ],
       "correctAnswer": "2012",
       "explanation": "This happened in 2012.",
@@ -1234,10 +1234,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first episode of Peaky Blinders broadcast?",
       "choices": [
-        "2008",
+        "2003",
+        "2009",
         "2011",
-        "2013",
-        "2016"
+        "2013"
       ],
       "correctAnswer": "2013",
       "explanation": "This happened in 2013.",
@@ -1251,10 +1251,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first episode of Taskmaster broadcast?",
       "choices": [
-        "2010",
-        "2013",
         "2015",
-        "2018"
+        "2016",
+        "2018",
+        "2026"
       ],
       "correctAnswer": "2015",
       "explanation": "This happened in 2015.",
@@ -1269,8 +1269,8 @@
       "prompt": "In which year was the first episode of Squid Game released on Netflix?",
       "choices": [
         "2016",
-        "2019",
         "2021",
+        "2023",
         "2024"
       ],
       "correctAnswer": "2021",
@@ -1285,10 +1285,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first episode of Ted Lasso released?",
       "choices": [
-        "2015",
-        "2018",
+        "2009",
+        "2017",
         "2020",
-        "2023"
+        "2022"
       ],
       "correctAnswer": "2020",
       "explanation": "This happened in 2020.",
@@ -1302,10 +1302,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the UK’s first series of The Traitors begin?",
       "choices": [
-        "2017",
-        "2020",
-        "2022",
-        "2025"
+        "2011",
+        "2015",
+        "2018",
+        "2022"
       ],
       "correctAnswer": "2022",
       "explanation": "This happened in 2022.",
@@ -1319,10 +1319,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did Ukraine win the Eurovision Song Contest with the song Stefania?",
       "choices": [
-        "2017",
-        "2020",
         "2022",
-        "2025"
+        "2024",
+        "2025",
+        "2026"
       ],
       "correctAnswer": "2022",
       "explanation": "This happened in 2022.",
@@ -1336,9 +1336,9 @@
       "format": "multiple-choice",
       "prompt": "In which year was King Charles III crowned?",
       "choices": [
-        "2018",
-        "2021",
+        "2014",
         "2023",
+        "2025",
         "2026"
       ],
       "correctAnswer": "2023",
@@ -1353,10 +1353,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the Women’s Institute founded in the UK?",
       "choices": [
-        "1910",
+        "1909",
         "1913",
         "1915",
-        "1918"
+        "1924"
       ],
       "correctAnswer": "1915",
       "explanation": "This happened in 1915.",
@@ -1370,10 +1370,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first Guinness Book of Records published?",
       "choices": [
+        "1948",
         "1950",
-        "1953",
-        "1955",
-        "1958"
+        "1954",
+        "1955"
       ],
       "correctAnswer": "1955",
       "explanation": "This happened in 1955.",
@@ -1387,10 +1387,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first episode of Panorama broadcast on the BBC?",
       "choices": [
-        "1948",
-        "1951",
         "1953",
-        "1956"
+        "1954",
+        "1956",
+        "1964"
       ],
       "correctAnswer": "1953",
       "explanation": "This happened in 1953.",
@@ -1404,10 +1404,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did Hurricane Katrina strike the US Gulf Coast?",
       "choices": [
-        "2000",
-        "2003",
+        "2002",
         "2005",
-        "2008"
+        "2006",
+        "2007"
       ],
       "correctAnswer": "2005",
       "explanation": "This happened in 2005.",
@@ -1421,10 +1421,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first episode of Only Fools and Horses broadcast?",
       "choices": [
-        "1976",
-        "1979",
+        "1972",
+        "1977",
         "1981",
-        "1984"
+        "1988"
       ],
       "correctAnswer": "1981",
       "explanation": "This happened in 1981.",
@@ -1438,10 +1438,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first episode of Dad’s Army broadcast?",
       "choices": [
-        "1963",
+        "1965",
         "1966",
-        "1968",
-        "1971"
+        "1967",
+        "1968"
       ],
       "correctAnswer": "1968",
       "explanation": "This happened in 1968.",
@@ -1455,10 +1455,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first edition of Top of the Pops shown on BBC television?",
       "choices": [
-        "1959",
-        "1962",
         "1964",
-        "1967"
+        "1966",
+        "1967",
+        "1971"
       ],
       "correctAnswer": "1964",
       "explanation": "This happened in 1964.",
@@ -2955,7 +2955,7 @@
       "category": "History",
       "difficulty": "medium",
       "format": "true-false",
-      "prompt": "The first Olympic Games were held in Paris in 1900.",
+      "prompt": "The first modern Olympic Games were held in Paris in 1900.",
       "choices": [
         "True",
         "False"
@@ -3501,7 +3501,7 @@
         "False"
       ],
       "correctAnswer": "False",
-      "explanation": "A player collects $200 for passing Go in the standard UK and US rules.",
+      "explanation": "A player collects $200 for passing Go in the US rules, or £200 in the UK rules.",
       "familyFriendly": true
     },
     {
@@ -3780,7 +3780,7 @@
       "category": "Space",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "Light from the Sun takes about 8 minutes to reach Earth. Is light from the Moon higher or lower?",
+      "prompt": "Light from the Sun takes about 8 minutes to reach Earth. Is the time light from the Moon takes to reach Earth higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -3900,7 +3900,7 @@
       "category": "Geography",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The United Kingdom covers about 243,000 km². Is France higher or lower?",
+      "prompt": "The United Kingdom covers about 243,000 km². Is the area of France higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -3915,7 +3915,7 @@
       "category": "United Kingdom",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "Scotland covers about 77,900 km². Is England higher or lower?",
+      "prompt": "Scotland covers about 77,900 km². Is the area of England higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -3930,7 +3930,7 @@
       "category": "United Kingdom",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "Wales covers about 20,800 km². Is Northern Ireland higher or lower?",
+      "prompt": "Wales covers about 20,800 km². Is the area of Northern Ireland higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4065,7 +4065,7 @@
       "category": "Geography",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The city of Paris has about 2.1 million residents. Is the city of Rome higher or lower?",
+      "prompt": "The city of Paris has about 2.1 million residents. Is the population of the city of Rome higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4080,7 +4080,7 @@
       "category": "Geography",
       "difficulty": "hard",
       "format": "higher-or-lower",
-      "prompt": "Vatican City covers about 0.5 km². Is Monaco higher or lower?",
+      "prompt": "Vatican City covers about 0.5 km². Is the area of Monaco higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4110,7 +4110,7 @@
       "category": "Geography",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "Egypt has about 105 million people. Is Nigeria higher or lower?",
+      "prompt": "Egypt has about 105 million people. Is the population of Nigeria higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4125,7 +4125,7 @@
       "category": "Geography",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The Sahara covers about 9.2 million km². Is Antarctica higher or lower?",
+      "prompt": "The Sahara covers about 9.2 million km². Is the area of Antarctica higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4215,7 +4215,7 @@
       "category": "Geography",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The Atlantic Ocean covers about 106 million km². Is the Pacific Ocean higher or lower?",
+      "prompt": "The Atlantic Ocean covers about 106 million km². Is the area of the Pacific Ocean higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4230,7 +4230,7 @@
       "category": "Geography",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The Dead Sea is about 430 m below sea level. Is the Caspian Sea higher or lower?",
+      "prompt": "The Dead Sea is about 430 m below sea level. Is the surface of the Caspian Sea higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4260,7 +4260,7 @@
       "category": "Geography",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The Colosseum could seat about 50,000 people. Is Wembley Stadium higher or lower?",
+      "prompt": "The Colosseum could seat about 50,000 people. Is the capacity of Wembley Stadium higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4455,7 +4455,7 @@
       "category": "Animals",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "A blue whale’s tongue can weigh about 2.7 tonnes. Is an adult human higher or lower?",
+      "prompt": "A blue whale’s tongue can weigh about 2.7 tonnes. Is the weight of an adult human higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4590,7 +4590,7 @@
       "category": "Science",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "Iron melts at about 1,538°C. Is lava from a typical volcano higher or lower?",
+      "prompt": "Iron melts at about 1,538°C. Is the temperature of lava from a typical volcano higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4620,13 +4620,13 @@
       "category": "Science",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "Light travels at about 300,000 km per second. Is sound in air higher or lower?",
+      "prompt": "A commercial jet flies at about 900 km/h. Is the top speed of a high-speed train higher or lower?",
       "choices": [
         "Higher",
         "Lower"
       ],
       "correctAnswer": "Lower",
-      "explanation": "Sound travels about 343 metres per second in air.",
+      "explanation": "High-speed trains usually top out at about 300–350 km/h, slower than a jet.",
       "familyFriendly": true
     },
     {
@@ -4755,13 +4755,13 @@
       "category": "Sports",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "Usain Bolt’s 100 m world record is 9.58 seconds. Is the men’s 200 m world record higher or lower?",
+      "prompt": "Usain Bolt’s 100 m world record is 9.58 seconds. Is the women’s 100 m world record time higher or lower?",
       "choices": [
         "Higher",
         "Lower"
       ],
       "correctAnswer": "Higher",
-      "explanation": "The 200 m record is 19.19 seconds.",
+      "explanation": "The women’s 100 m world record is 10.49 seconds.",
       "familyFriendly": true
     },
     {
@@ -4845,7 +4845,7 @@
       "category": "Sports",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The first modern Olympic Games in 1896 had about 280 athletes. Is a recent Summer Olympics higher or lower?",
+      "prompt": "The first modern Olympic Games in 1896 had about 280 athletes. Is the number of athletes at a recent Summer Olympics higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4905,7 +4905,7 @@
       "category": "History",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "Queen Elizabeth II reigned for 70 years. Is Queen Victoria’s reign higher or lower?",
+      "prompt": "Queen Elizabeth II reigned for 70 years. Is the length of Queen Victoria’s reign higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4920,7 +4920,7 @@
       "category": "History",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The Titanic was about 269 m long. Is the cruise ship Icon of the Seas higher or lower?",
+      "prompt": "The Titanic was about 269 m long. Is the length of the cruise ship Icon of the Seas higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -5085,13 +5085,13 @@
       "category": "Technology",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The Wright brothers’ first powered flight covered about 36.5 m. Is the wingspan of a Boeing 747 higher or lower?",
+      "prompt": "The Wright brothers’ first powered flight covered about 36.5 m. Is the length of a Boeing 747 higher or lower?",
       "choices": [
         "Higher",
         "Lower"
       ],
       "correctAnswer": "Higher",
-      "explanation": "A Boeing 747 has a wingspan of about 68 metres.",
+      "explanation": "A Boeing 747 is about 70 metres long.",
       "familyFriendly": true
     }
   ]

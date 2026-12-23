@@ -33,7 +33,11 @@ async function request<T>(url: string, init?: RequestInit): Promise<T> {
     data = null;
   }
   if (!response.ok) {
-    throw new ApiError(data?.error || `Request failed (${response.status})`, response.status);
+    const hint =
+      response.status === 404 && !data
+        ? ' This web link has no Game Night server. Open the deployed server link, or run the app locally.'
+        : '';
+    throw new ApiError(`${data?.error || `Request failed (${response.status})`}${hint}`, response.status);
   }
   return data as T;
 }

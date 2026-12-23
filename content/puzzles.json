@@ -8,12 +8,12 @@
       "category": "Food and Drink",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Apple, Banana, Carrot, Cherry — which is the odd one out?",
+      "prompt": "Cherry, Carrot, Apple, Banana — which is the odd one out?",
       "choices": [
-        "Apple",
-        "Banana",
+        "Cherry",
         "Carrot",
-        "Cherry"
+        "Apple",
+        "Banana"
       ],
       "correctAnswer": "Carrot",
       "explanation": "A carrot is a vegetable. The others are all fruits."
@@ -24,12 +24,12 @@
       "category": "Animals",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Dog, Cat, Eagle, Rabbit — which is the odd one out?",
+      "prompt": "Dog, Rabbit, Eagle, Cat — which is the odd one out?",
       "choices": [
         "Dog",
-        "Cat",
+        "Rabbit",
         "Eagle",
-        "Rabbit"
+        "Cat"
       ],
       "correctAnswer": "Eagle",
       "explanation": "An eagle is a bird. The others are mammals."
@@ -40,12 +40,12 @@
       "category": "Science",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Copper, Iron, Plastic, Silver — which is the odd one out?",
+      "prompt": "Silver, Copper, Iron, Plastic — which is the odd one out?",
       "choices": [
+        "Silver",
         "Copper",
         "Iron",
-        "Plastic",
-        "Silver"
+        "Plastic"
       ],
       "correctAnswer": "Plastic",
       "explanation": "Plastic is not a metal. Copper, iron and silver are all metals."
@@ -56,12 +56,12 @@
       "category": "Space",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Jupiter, Mars, Moon, Venus — which is the odd one out?",
+      "prompt": "Moon, Venus, Mars, Jupiter — which is the odd one out?",
       "choices": [
-        "Jupiter",
-        "Mars",
         "Moon",
-        "Venus"
+        "Venus",
+        "Mars",
+        "Jupiter"
       ],
       "correctAnswer": "Moon",
       "explanation": "The Moon is a natural satellite. The others are planets."
@@ -72,12 +72,12 @@
       "category": "Maths",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Triangle, Square, Circle, Rectangle — which is the odd one out?",
+      "prompt": "Square, Circle, Rectangle, Triangle — which is the odd one out?",
       "choices": [
-        "Triangle",
         "Square",
         "Circle",
-        "Rectangle"
+        "Rectangle",
+        "Triangle"
       ],
       "correctAnswer": "Circle",
       "explanation": "A circle has no straight sides. The others are all polygons with straight sides."
@@ -88,12 +88,12 @@
       "category": "Music",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Guitar, Violin, Cello, Flute — which is the odd one out?",
+      "prompt": "Cello, Violin, Flute, Guitar — which is the odd one out?",
       "choices": [
-        "Guitar",
-        "Violin",
         "Cello",
-        "Flute"
+        "Violin",
+        "Flute",
+        "Guitar"
       ],
       "correctAnswer": "Flute",
       "explanation": "A flute is a woodwind instrument. The others are string instruments."
@@ -104,12 +104,12 @@
       "category": "Sports",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Football, Tennis, Chess, Rugby — which is the odd one out?",
+      "prompt": "Tennis, Rugby, Football, Chess — which is the odd one out?",
       "choices": [
-        "Football",
         "Tennis",
-        "Chess",
-        "Rugby"
+        "Rugby",
+        "Football",
+        "Chess"
       ],
       "correctAnswer": "Chess",
       "explanation": "Chess is a board game, not a sport played with a ball."
@@ -120,10 +120,10 @@
       "category": "Geography",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Nile, Everest, Thames, Danube — which is the odd one out?",
+      "prompt": "Everest, Nile, Thames, Danube — which is the odd one out?",
       "choices": [
-        "Nile",
         "Everest",
+        "Nile",
         "Thames",
         "Danube"
       ],
@@ -136,12 +136,12 @@
       "category": "Animals",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Owl, Penguin, Ostrich, Bat — which is the odd one out?",
+      "prompt": "Penguin, Bat, Owl, Ostrich — which is the odd one out?",
       "choices": [
-        "Owl",
         "Penguin",
-        "Ostrich",
-        "Bat"
+        "Bat",
+        "Owl",
+        "Ostrich"
       ],
       "correctAnswer": "Bat",
       "explanation": "A bat is a flying mammal. The others are birds."
@@ -152,12 +152,12 @@
       "category": "Food and Drink",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Tomato, Potato, Lettuce, Onion — which is the odd one out?",
+      "prompt": "Onion, Potato, Tomato, Lettuce — which is the odd one out?",
       "choices": [
-        "Tomato",
+        "Onion",
         "Potato",
-        "Lettuce",
-        "Onion"
+        "Tomato",
+        "Lettuce"
       ],
       "correctAnswer": "Tomato",
       "explanation": "Botanically, a tomato is a fruit because it contains seeds. The others are vegetables."
@@ -168,11 +168,11 @@
       "category": "Space",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Mercury, Venus, Earth, Titan — which is the odd one out?",
+      "prompt": "Mercury, Earth, Venus, Titan — which is the odd one out?",
       "choices": [
         "Mercury",
-        "Venus",
         "Earth",
+        "Venus",
         "Titan"
       ],
       "correctAnswer": "Titan",
@@ -184,12 +184,12 @@
       "category": "Literature",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Shakespeare, Dickens, Mozart, Austen — which is the odd one out?",
+      "prompt": "Mozart, Dickens, Austen, Shakespeare — which is the odd one out?",
       "choices": [
-        "Shakespeare",
-        "Dickens",
         "Mozart",
-        "Austen"
+        "Dickens",
+        "Austen",
+        "Shakespeare"
       ],
       "correctAnswer": "Mozart",
       "explanation": "Mozart was a composer. The others were writers."
@@ -200,12 +200,12 @@
       "category": "Everyday",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Monday, March, Friday, Sunday — which is the odd one out?",
+      "prompt": "Sunday, March, Friday, Monday — which is the odd one out?",
       "choices": [
-        "Monday",
+        "Sunday",
         "March",
         "Friday",
-        "Sunday"
+        "Monday"
       ],
       "correctAnswer": "March",
       "explanation": "March is a month. The others are days of the week."
@@ -216,12 +216,12 @@
       "category": "United Kingdom",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "London, Cardiff, Edinburgh, Dublin — which is the odd one out?",
+      "prompt": "Cardiff, Edinburgh, Dublin, London — which is the odd one out?",
       "choices": [
-        "London",
         "Cardiff",
         "Edinburgh",
-        "Dublin"
+        "Dublin",
+        "London"
       ],
       "correctAnswer": "Dublin",
       "explanation": "Dublin is in the Republic of Ireland. The others are capital cities of the United Kingdom nations."
@@ -232,12 +232,12 @@
       "category": "Animals",
       "difficulty": "hard",
       "format": "multiple-choice",
-      "prompt": "Spider, Octopus, Scorpion, Beetle — which is the odd one out?",
+      "prompt": "Beetle, Scorpion, Spider, Octopus — which is the odd one out?",
       "choices": [
-        "Spider",
-        "Octopus",
+        "Beetle",
         "Scorpion",
-        "Beetle"
+        "Spider",
+        "Octopus"
       ],
       "correctAnswer": "Octopus",
       "explanation": "An octopus is a mollusc. The others are arthropods."
@@ -248,12 +248,12 @@
       "category": "Science",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Gold, Silver, Iron, Oxygen — which is the odd one out?",
+      "prompt": "Oxygen, Silver, Gold, Iron — which is the odd one out?",
       "choices": [
-        "Gold",
+        "Oxygen",
         "Silver",
-        "Iron",
-        "Oxygen"
+        "Gold",
+        "Iron"
       ],
       "correctAnswer": "Oxygen",
       "explanation": "Oxygen is a gas. The others are solid metals."
@@ -280,10 +280,10 @@
       "category": "Animals",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Swan, Duck, Chicken, Pelican — which is the odd one out?",
+      "prompt": "Duck, Swan, Chicken, Pelican — which is the odd one out?",
       "choices": [
-        "Swan",
         "Duck",
+        "Swan",
         "Chicken",
         "Pelican"
       ],
@@ -312,12 +312,12 @@
       "category": "Maths",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "64, 81, 100, 110 — which is the odd one out?",
+      "prompt": "110, 100, 81, 64 — which is the odd one out?",
       "choices": [
-        "64",
-        "81",
+        "110",
         "100",
-        "110"
+        "81",
+        "64"
       ],
       "correctAnswer": "110",
       "explanation": "110 is not a square number. 64 = 8², 81 = 9² and 100 = 10²."
@@ -328,12 +328,12 @@
       "category": "Around the World",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Cairo, Madrid, Tokyo, Kenya — which is the odd one out?",
+      "prompt": "Tokyo, Kenya, Cairo, Madrid — which is the odd one out?",
       "choices": [
-        "Cairo",
-        "Madrid",
         "Tokyo",
-        "Kenya"
+        "Kenya",
+        "Cairo",
+        "Madrid"
       ],
       "correctAnswer": "Kenya",
       "explanation": "Kenya is a country. The others are capital cities."
@@ -344,12 +344,12 @@
       "category": "Sports",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Football, Basketball, Tennis, Swimming — which is the odd one out?",
+      "prompt": "Tennis, Basketball, Swimming, Football — which is the odd one out?",
       "choices": [
-        "Football",
-        "Basketball",
         "Tennis",
-        "Swimming"
+        "Basketball",
+        "Swimming",
+        "Football"
       ],
       "correctAnswer": "Swimming",
       "explanation": "Swimming is not played with a ball. The others are ball sports."
@@ -360,12 +360,12 @@
       "category": "Food and Drink",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Carrot, Broccoli, Strawberry, Pea — which is the odd one out?",
+      "prompt": "Broccoli, Pea, Carrot, Strawberry — which is the odd one out?",
       "choices": [
-        "Carrot",
         "Broccoli",
-        "Strawberry",
-        "Pea"
+        "Pea",
+        "Carrot",
+        "Strawberry"
       ],
       "correctAnswer": "Strawberry",
       "explanation": "A strawberry is a fruit. The others are vegetables."
@@ -376,12 +376,12 @@
       "category": "Music",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Violin, Trumpet, Flute, Clarinet — which is the odd one out?",
+      "prompt": "Violin, Clarinet, Flute, Trumpet — which is the odd one out?",
       "choices": [
         "Violin",
-        "Trumpet",
+        "Clarinet",
         "Flute",
-        "Clarinet"
+        "Trumpet"
       ],
       "correctAnswer": "Violin",
       "explanation": "A violin is a string instrument. The others are wind instruments."
@@ -394,10 +394,10 @@
       "format": "multiple-choice",
       "prompt": "🦁👑 — which film is this?",
       "choices": [
-        "The Lion King",
         "Madagascar",
+        "The Jungle Book",
         "Tarzan",
-        "The Jungle Book"
+        "The Lion King"
       ],
       "correctAnswer": "The Lion King",
       "explanation": "A lion and a crown point to 'The Lion King'."
@@ -410,10 +410,10 @@
       "format": "multiple-choice",
       "prompt": "🚢🧊 — which film is this?",
       "choices": [
-        "The Perfect Storm",
         "Titanic",
-        "Life of Pi",
-        "Dunkirk"
+        "Dunkirk",
+        "The Perfect Storm",
+        "Life of Pi"
       ],
       "correctAnswer": "Titanic",
       "explanation": "A ship and an iceberg point to 'Titanic'."
@@ -428,8 +428,8 @@
       "choices": [
         "Harry Potter",
         "The Lord of the Rings",
-        "The Chronicles of Narnia",
-        "Eragon"
+        "Eragon",
+        "The Chronicles of Narnia"
       ],
       "correctAnswer": "The Lord of the Rings",
       "explanation": "A wizard and a ring point to 'The Lord of the Rings'."
@@ -442,10 +442,10 @@
       "format": "multiple-choice",
       "prompt": "🕷️🧑 — which superhero film is this?",
       "choices": [
+        "The Flash",
         "Batman",
         "Spider-Man",
-        "Iron Man",
-        "The Flash"
+        "Iron Man"
       ],
       "correctAnswer": "Spider-Man",
       "explanation": "A spider and a person point to 'Spider-Man'."
@@ -458,10 +458,10 @@
       "format": "multiple-choice",
       "prompt": "🦖🏝️ — which film is this?",
       "choices": [
-        "King Kong",
-        "Jurassic Park",
+        "Planet of the Apes",
         "Godzilla",
-        "Planet of the Apes"
+        "King Kong",
+        "Jurassic Park"
       ],
       "correctAnswer": "Jurassic Park",
       "explanation": "A dinosaur and an island point to 'Jurassic Park'."
@@ -475,9 +475,9 @@
       "prompt": "🧸🤠🚀 — which animated film is this?",
       "choices": [
         "Toy Story",
-        "Cars",
         "Robots",
-        "The Incredibles"
+        "The Incredibles",
+        "Cars"
       ],
       "correctAnswer": "Toy Story",
       "explanation": "A teddy bear, a cowboy and a space ranger point to 'Toy Story'."
@@ -490,10 +490,10 @@
       "format": "multiple-choice",
       "prompt": "🐠🔍 — which animated film is this?",
       "choices": [
-        "Shark Tale",
+        "Moana",
         "Finding Nemo",
         "The Little Mermaid",
-        "Moana"
+        "Shark Tale"
       ],
       "correctAnswer": "Finding Nemo",
       "explanation": "A fish and a search point to 'Finding Nemo'."
@@ -506,10 +506,10 @@
       "format": "multiple-choice",
       "prompt": "🧑‍🚀🌌⏳ — which film is this?",
       "choices": [
-        "Gravity",
-        "Interstellar",
         "The Martian",
-        "Arrival"
+        "Arrival",
+        "Interstellar",
+        "Gravity"
       ],
       "correctAnswer": "Interstellar",
       "explanation": "An astronaut, space and time point to 'Interstellar'."
@@ -522,10 +522,10 @@
       "format": "multiple-choice",
       "prompt": "🏠🎈 — which animated film is this?",
       "choices": [
-        "Up",
-        "Coco",
+        "Onward",
         "The Incredibles",
-        "Onward"
+        "Coco",
+        "Up"
       ],
       "correctAnswer": "Up",
       "explanation": "A house lifted by balloons points to 'Up'."
@@ -538,10 +538,10 @@
       "format": "multiple-choice",
       "prompt": "🐼🥋 — which animated film is this?",
       "choices": [
-        "Mulan",
         "Kung Fu Panda",
-        "Zootropolis",
-        "The Karate Kid"
+        "Mulan",
+        "The Karate Kid",
+        "Zootropolis"
       ],
       "correctAnswer": "Kung Fu Panda",
       "explanation": "A panda and martial arts point to 'Kung Fu Panda'."
@@ -554,10 +554,10 @@
       "format": "multiple-choice",
       "prompt": "🤖🌱 — which animated film is this?",
       "choices": [
+        "The Iron Giant",
         "WALL-E",
         "Big Hero 6",
-        "Robots",
-        "The Iron Giant"
+        "Robots"
       ],
       "correctAnswer": "WALL-E",
       "explanation": "A small robot and a plant point to 'WALL-E'."
@@ -570,10 +570,10 @@
       "format": "multiple-choice",
       "prompt": "🦈🌊 — which film is this?",
       "choices": [
+        "Jurassic Park",
+        "The Lion King",
         "Jaws",
-        "The Meg",
-        "Deep Blue Sea",
-        "Finding Nemo"
+        "Frozen"
       ],
       "correctAnswer": "Jaws",
       "explanation": "A shark and the sea point to 'Jaws'."
@@ -586,10 +586,10 @@
       "format": "multiple-choice",
       "prompt": "👑❄️⛄ — which animated film is this?",
       "choices": [
-        "Frozen",
-        "Tangled",
         "Brave",
-        "Moana"
+        "Tangled",
+        "Moana",
+        "Frozen"
       ],
       "correctAnswer": "Frozen",
       "explanation": "A crown, ice and a snowman point to 'Frozen'."
@@ -603,9 +603,9 @@
       "prompt": "🧜‍♀️🔱 — which film is this?",
       "choices": [
         "The Little Mermaid",
-        "Aquaman",
+        "Splash",
         "Finding Nemo",
-        "Splash"
+        "Aquaman"
       ],
       "correctAnswer": "The Little Mermaid",
       "explanation": "A mermaid and a trident point to 'The Little Mermaid'."
@@ -618,10 +618,10 @@
       "format": "multiple-choice",
       "prompt": "🐀👨‍🍳 — which animated film is this?",
       "choices": [
+        "Over the Hedge",
         "Ratatouille",
         "The Hundred-Foot Journey",
-        "Cloudy with a Chance of Meatballs",
-        "Over the Hedge"
+        "Cloudy with a Chance of Meatballs"
       ],
       "correctAnswer": "Ratatouille",
       "explanation": "A rat and a chef point to 'Ratatouille'."
@@ -634,10 +634,10 @@
       "format": "multiple-choice",
       "prompt": "🚗⚡🏁 — which animated film is this?",
       "choices": [
-        "Cars",
         "Turbo",
-        "Planes",
-        "Speed"
+        "Speed",
+        "Cars",
+        "Planes"
       ],
       "correctAnswer": "Cars",
       "explanation": "A racing car and a lightning bolt point to 'Cars'."
@@ -650,10 +650,10 @@
       "format": "multiple-choice",
       "prompt": "🐘🎪 — which animated film is this?",
       "choices": [
-        "Dumbo",
+        "Sing",
         "Madagascar",
         "Zootropolis",
-        "Sing"
+        "Dumbo"
       ],
       "correctAnswer": "Dumbo",
       "explanation": "An elephant and a circus point to 'Dumbo'."
@@ -667,9 +667,9 @@
       "prompt": "🐻📖🌴 — which film is this?",
       "choices": [
         "The Jungle Book",
-        "Baloo",
+        "The Lion King",
         "Tarzan",
-        "The Lion King"
+        "Baloo"
       ],
       "correctAnswer": "The Jungle Book",
       "explanation": "A bear, a book and the jungle point to 'The Jungle Book'."
@@ -682,10 +682,10 @@
       "format": "multiple-choice",
       "prompt": "🦇🦸‍♂️🌃 — which superhero film is this?",
       "choices": [
-        "The Dark Knight",
-        "Batman Begins",
         "Spider-Man",
-        "Watchmen"
+        "The Dark Knight",
+        "Watchmen",
+        "Iron Man"
       ],
       "correctAnswer": "The Dark Knight",
       "explanation": "A bat, a superhero and a city at night point to 'The Dark Knight'."
@@ -698,10 +698,10 @@
       "format": "multiple-choice",
       "prompt": "🕵️‍♂️🎩🔍 — which film is this?",
       "choices": [
-        "Sherlock Holmes",
+        "Johnny English",
         "Knives Out",
-        "The Pink Panther",
-        "Johnny English"
+        "Sherlock Holmes",
+        "The Pink Panther"
       ],
       "correctAnswer": "Sherlock Holmes",
       "explanation": "A detective, a hat and a magnifying glass point to 'Sherlock Holmes'."
@@ -714,10 +714,10 @@
       "format": "multiple-choice",
       "prompt": "🦸‍♀️🛡️ — which superhero film is this?",
       "choices": [
-        "Wonder Woman",
         "Captain Marvel",
+        "Black Widow",
         "Supergirl",
-        "Black Widow"
+        "Wonder Woman"
       ],
       "correctAnswer": "Wonder Woman",
       "explanation": "A female superhero with a shield points to 'Wonder Woman'."
@@ -731,9 +731,9 @@
       "prompt": "⚡🧙‍♂️🏰 — which film is this?",
       "choices": [
         "Harry Potter",
+        "Merlin",
         "Percy Jackson",
-        "The Worst Witch",
-        "Merlin"
+        "The Worst Witch"
       ],
       "correctAnswer": "Harry Potter",
       "explanation": "A lightning bolt, a wizard and a castle point to 'Harry Potter'."
@@ -746,10 +746,10 @@
       "format": "multiple-choice",
       "prompt": "🦍🏙️ — which film is this?",
       "choices": [
-        "King Kong",
         "Rampage",
-        "Godzilla",
-        "Planet of the Apes"
+        "King Kong",
+        "Planet of the Apes",
+        "Godzilla"
       ],
       "correctAnswer": "King Kong",
       "explanation": "A giant ape in a city points to 'King Kong'."
@@ -762,9 +762,9 @@
       "format": "multiple-choice",
       "prompt": "👽📞🏠 — which film is this?",
       "choices": [
-        "E.T. the Extra-Terrestrial",
-        "Close Encounters of the Third Kind",
         "Paul",
+        "Close Encounters of the Third Kind",
+        "E.T. the Extra-Terrestrial",
         "Signs"
       ],
       "correctAnswer": "E.T. the Extra-Terrestrial",
@@ -778,10 +778,10 @@
       "format": "multiple-choice",
       "prompt": "🐧💃 — which animated film is this?",
       "choices": [
-        "Happy Feet",
         "March of the Penguins",
         "Surf's Up",
-        "Rio"
+        "Rio",
+        "Happy Feet"
       ],
       "correctAnswer": "Happy Feet",
       "explanation": "A tap-dancing penguin points to 'Happy Feet'."
@@ -795,9 +795,9 @@
       "prompt": "In which year did the Berlin Wall fall?",
       "choices": [
         "1985",
+        "1991",
         "1987",
-        "1989",
-        "1991"
+        "1989"
       ],
       "correctAnswer": "1989",
       "explanation": "The Berlin Wall fell on 9 November 1989."
@@ -810,10 +810,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Titanic sink?",
       "choices": [
-        "1905",
         "1912",
-        "1918",
-        "1921"
+        "1921",
+        "1905",
+        "1918"
       ],
       "correctAnswer": "1912",
       "explanation": "The Titanic sank on 15 April 1912 after hitting an iceberg."
@@ -827,9 +827,9 @@
       "prompt": "In which year did humans first land on the Moon?",
       "choices": [
         "1961",
-        "1965",
         "1969",
-        "1972"
+        "1972",
+        "1965"
       ],
       "correctAnswer": "1969",
       "explanation": "Apollo 11 landed on the Moon on 20 July 1969."
@@ -842,10 +842,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first episode of Doctor Who broadcast?",
       "choices": [
-        "1959",
-        "1963",
         "1967",
-        "1971"
+        "1971",
+        "1963",
+        "1959"
       ],
       "correctAnswer": "1963",
       "explanation": "The first episode of Doctor Who was broadcast on 23 November 1963."
@@ -858,10 +858,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the first iPhone go on sale?",
       "choices": [
-        "2005",
-        "2007",
+        "2010",
         "2009",
-        "2010"
+        "2005",
+        "2007"
       ],
       "correctAnswer": "2007",
       "explanation": "The first iPhone went on sale on 29 June 2007."
@@ -874,10 +874,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Great Fire of London happen?",
       "choices": [
-        "1605",
-        "1642",
         "1666",
-        "1707"
+        "1642",
+        "1707",
+        "1605"
       ],
       "correctAnswer": "1666",
       "explanation": "The Great Fire of London began on 2 September 1666."
@@ -890,10 +890,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Second World War end?",
       "choices": [
-        "1943",
-        "1944",
+        "1946",
         "1945",
-        "1946"
+        "1944",
+        "1943"
       ],
       "correctAnswer": "1945",
       "explanation": "The Second World War ended in 1945."
@@ -906,10 +906,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the Battle of Hastings fought?",
       "choices": [
-        "1066",
-        "1215",
         "1314",
-        "1415"
+        "1415",
+        "1066",
+        "1215"
       ],
       "correctAnswer": "1066",
       "explanation": "The Battle of Hastings was fought on 14 October 1066."
@@ -923,9 +923,9 @@
       "prompt": "In which year was the first Harry Potter book published?",
       "choices": [
         "1995",
-        "1997",
         "1999",
-        "2001"
+        "2001",
+        "1997"
       ],
       "correctAnswer": "1997",
       "explanation": "'Harry Potter and the Philosopher's Stone' was published in 1997."
@@ -938,8 +938,8 @@
       "format": "multiple-choice",
       "prompt": "In which year did ABBA win the Eurovision Song Contest with 'Waterloo'?",
       "choices": [
-        "1970",
         "1974",
+        "1970",
         "1978",
         "1982"
       ],
@@ -954,9 +954,9 @@
       "format": "multiple-choice",
       "prompt": "In which year did England win the FIFA World Cup?",
       "choices": [
-        "1962",
-        "1966",
         "1970",
+        "1966",
+        "1962",
         "1974"
       ],
       "correctAnswer": "1966",
@@ -971,8 +971,8 @@
       "prompt": "In which year did the Soviet Union launch Sputnik 1, the first artificial satellite?",
       "choices": [
         "1955",
-        "1957",
         "1959",
+        "1957",
         "1961"
       ],
       "correctAnswer": "1957",
@@ -986,10 +986,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was Nelson Mandela released from prison?",
       "choices": [
-        "1985",
         "1988",
-        "1990",
-        "1994"
+        "1985",
+        "1994",
+        "1990"
       ],
       "correctAnswer": "1990",
       "explanation": "Nelson Mandela was released on 11 February 1990 after 27 years in prison."
@@ -1002,10 +1002,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did euro coins and banknotes first enter circulation?",
       "choices": [
-        "1999",
-        "2000",
         "2002",
-        "2004"
+        "1999",
+        "2004",
+        "2000"
       ],
       "correctAnswer": "2002",
       "explanation": "Euro notes and coins entered circulation on 1 January 2002."
@@ -1018,10 +1018,10 @@
       "format": "multiple-choice",
       "prompt": "In which year were the first modern Olympic Games held in Athens?",
       "choices": [
-        "1888",
+        "1904",
         "1896",
-        "1900",
-        "1904"
+        "1888",
+        "1900"
       ],
       "correctAnswer": "1896",
       "explanation": "The first modern Olympic Games were held in Athens in 1896."
@@ -1035,9 +1035,9 @@
       "prompt": "In which year were Edmund Hillary and Tenzing Norgay the first to reach the summit of Mount Everest?",
       "choices": [
         "1938",
-        "1947",
+        "1960",
         "1953",
-        "1960"
+        "1947"
       ],
       "correctAnswer": "1953",
       "explanation": "Hillary and Tenzing reached the summit of Everest on 29 May 1953."
@@ -1050,10 +1050,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the final episode of Friends first shown?",
       "choices": [
+        "2006",
         "2000",
         "2002",
-        "2004",
-        "2006"
+        "2004"
       ],
       "correctAnswer": "2004",
       "explanation": "The final episode of Friends aired on 6 May 2004."
@@ -1066,10 +1066,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first text message sent?",
       "choices": [
-        "1987",
         "1992",
+        "2000",
         "1996",
-        "2000"
+        "1987"
       ],
       "correctAnswer": "1992",
       "explanation": "The first text message was sent on 3 December 1992 by Neil Papworth."
@@ -1082,10 +1082,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did Queen Elizabeth II die?",
       "choices": [
-        "2019",
         "2020",
         "2022",
-        "2023"
+        "2023",
+        "2019"
       ],
       "correctAnswer": "2022",
       "explanation": "Queen Elizabeth II died on 8 September 2022 at Balmoral Castle."
@@ -1096,12 +1096,12 @@
       "category": "Movies",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "In which year was the first Star Wars film first released?",
+      "prompt": "In which year was the first Star Wars film released?",
       "choices": [
+        "1983",
         "1973",
         "1977",
-        "1980",
-        "1983"
+        "1980"
       ],
       "correctAnswer": "1977",
       "explanation": "'Star Wars' (later titled 'Star Wars: Episode IV – A New Hope') was released in 1977."
@@ -1126,7 +1126,7 @@
       "category": "Space",
       "difficulty": "medium",
       "format": "true-false",
-      "prompt": "A day on Venus lasts longer than a year on Venus.",
+      "prompt": "Venus takes longer to spin once on its axis than to orbit the Sun.",
       "choices": [
         "True",
         "False"
@@ -1300,7 +1300,7 @@
         "False"
       ],
       "correctAnswer": "True",
-      "explanation": "A group of pugs is called a grumble. A group of pugs in a larger group is sometimes called a 'grumble of pugs'."
+      "explanation": "A group of pugs is called a grumble."
     },
     {
       "id": "fof-015",
@@ -1420,7 +1420,7 @@
       "category": "Space",
       "difficulty": "easy",
       "format": "true-false",
-      "prompt": "A day on Mercury lasts longer than a year on Mercury.",
+      "prompt": "Mercury takes longer to spin once on its axis than to orbit the Sun.",
       "choices": [
         "True",
         "False"
@@ -1714,7 +1714,7 @@
       "category": "United Kingdom",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The River Thames is about 346 km long. Is the River Severn longer or shorter?",
+      "prompt": "The River Thames is about 346 km long. Is the length of the River Severn higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -1896,7 +1896,7 @@
       "category": "Science",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "Absolute zero is 0 kelvin. Is the boiling point of water at sea level higher or lower than its freezing point in kelvin?",
+      "prompt": "Water freezes at about 273 kelvin at sea level. Is its boiling point higher or lower in kelvin?",
       "choices": [
         "Higher",
         "Lower"
@@ -1938,7 +1938,7 @@
       "category": "Geography",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "An Olympic swimming pool is 50 metres long. Is the height of the Eiffel Tower higher or lower in metres?",
+      "prompt": "An Olympic swimming pool is 50 metres long. Is the height of the Eiffel Tower higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -1952,12 +1952,12 @@
       "category": "Food and Drink",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Cheddar, Brie, Stilton, Carrot — which is the odd one out?",
+      "prompt": "Stilton, Carrot, Cheddar, Brie — which is the odd one out?",
       "choices": [
-        "Cheddar",
-        "Brie",
         "Stilton",
-        "Carrot"
+        "Carrot",
+        "Cheddar",
+        "Brie"
       ],
       "correctAnswer": "Carrot",
       "explanation": "Cheddar, Brie and Stilton are cheeses. Carrot is a vegetable.",
@@ -1969,12 +1969,12 @@
       "category": "Food and Drink",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Apple, Pear, Plum, Leek — which is the odd one out?",
+      "prompt": "Plum, Pear, Leek, Apple — which is the odd one out?",
       "choices": [
-        "Apple",
-        "Pear",
         "Plum",
-        "Leek"
+        "Pear",
+        "Leek",
+        "Apple"
       ],
       "correctAnswer": "Leek",
       "explanation": "Apple, pear and plum are fruits. Leek is a vegetable.",
@@ -1986,11 +1986,11 @@
       "category": "Food and Drink",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Bread, Pasta, Rice, Milk — which is the odd one out?",
+      "prompt": "Pasta, Rice, Bread, Milk — which is the odd one out?",
       "choices": [
-        "Bread",
         "Pasta",
         "Rice",
+        "Bread",
         "Milk"
       ],
       "correctAnswer": "Milk",
@@ -2003,12 +2003,12 @@
       "category": "Food and Drink",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Omelette, Scrambled eggs, Poached egg, Cheese — which is the odd one out?",
+      "prompt": "Cheese, Omelette, Poached egg, Scrambled eggs — which is the odd one out?",
       "choices": [
+        "Cheese",
         "Omelette",
-        "Scrambled eggs",
         "Poached egg",
-        "Cheese"
+        "Scrambled eggs"
       ],
       "correctAnswer": "Cheese",
       "explanation": "The first three are egg dishes. Cheese is made from milk.",
@@ -2020,12 +2020,12 @@
       "category": "Food and Drink",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Strawberry, Raspberry, Blackberry, Rhubarb — which is the odd one out?",
+      "prompt": "Blackberry, Rhubarb, Strawberry, Raspberry — which is the odd one out?",
       "choices": [
-        "Strawberry",
-        "Raspberry",
         "Blackberry",
-        "Rhubarb"
+        "Rhubarb",
+        "Strawberry",
+        "Raspberry"
       ],
       "correctAnswer": "Rhubarb",
       "explanation": "Strawberries, raspberries and blackberries are berries. Rhubarb is a vegetable eaten like a fruit.",
@@ -2037,12 +2037,12 @@
       "category": "Food and Drink",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Honey, Jam, Marmalade, Butter — which is the odd one out?",
+      "prompt": "Honey, Marmalade, Butter, Jam — which is the odd one out?",
       "choices": [
         "Honey",
-        "Jam",
         "Marmalade",
-        "Butter"
+        "Butter",
+        "Jam"
       ],
       "correctAnswer": "Butter",
       "explanation": "Honey, jam and marmalade are sweet spreads. Butter is made from cream.",
@@ -2054,11 +2054,11 @@
       "category": "Food and Drink",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Basmati, Arborio, Jasmine, Ciabatta — which is the odd one out?",
+      "prompt": "Jasmine, Basmati, Arborio, Ciabatta — which is the odd one out?",
       "choices": [
+        "Jasmine",
         "Basmati",
         "Arborio",
-        "Jasmine",
         "Ciabatta"
       ],
       "correctAnswer": "Ciabatta",
@@ -2071,12 +2071,12 @@
       "category": "Food and Drink",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Ginger, Turmeric, Paprika, Parsnip — which is the odd one out?",
+      "prompt": "Parsnip, Ginger, Turmeric, Paprika — which is the odd one out?",
       "choices": [
+        "Parsnip",
         "Ginger",
         "Turmeric",
-        "Paprika",
-        "Parsnip"
+        "Paprika"
       ],
       "correctAnswer": "Parsnip",
       "explanation": "Ginger, turmeric and paprika are spices. Parsnip is a root vegetable.",
@@ -2088,12 +2088,12 @@
       "category": "Food and Drink",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Tea, Coffee, Hot chocolate, Lemonade — which is the odd one out?",
+      "prompt": "Coffee, Lemonade, Tea, Hot chocolate — which is the odd one out?",
       "choices": [
-        "Tea",
         "Coffee",
-        "Hot chocolate",
-        "Lemonade"
+        "Lemonade",
+        "Tea",
+        "Hot chocolate"
       ],
       "correctAnswer": "Lemonade",
       "explanation": "Tea, coffee and hot chocolate are usually served hot. Lemonade is served cold.",
@@ -2105,12 +2105,12 @@
       "category": "Food and Drink",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Beef, Lamb, Pork, Salmon — which is the odd one out?",
+      "prompt": "Pork, Beef, Salmon, Lamb — which is the odd one out?",
       "choices": [
-        "Beef",
-        "Lamb",
         "Pork",
-        "Salmon"
+        "Beef",
+        "Salmon",
+        "Lamb"
       ],
       "correctAnswer": "Salmon",
       "explanation": "Beef, lamb and pork are meats. Salmon is a fish.",
@@ -2122,11 +2122,11 @@
       "category": "Animals",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Lion, Tiger, Leopard, Hyena — which is the odd one out?",
+      "prompt": "Leopard, Tiger, Lion, Hyena — which is the odd one out?",
       "choices": [
-        "Lion",
-        "Tiger",
         "Leopard",
+        "Tiger",
+        "Lion",
         "Hyena"
       ],
       "correctAnswer": "Hyena",
@@ -2139,12 +2139,12 @@
       "category": "Animals",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Dolphin, Whale, Orca, Seal — which is the odd one out?",
+      "prompt": "Seal, Orca, Dolphin, Whale — which is the odd one out?",
       "choices": [
-        "Dolphin",
-        "Whale",
+        "Seal",
         "Orca",
-        "Seal"
+        "Dolphin",
+        "Whale"
       ],
       "correctAnswer": "Seal",
       "explanation": "Dolphins, whales and orcas are cetaceans. A seal is a pinniped.",
@@ -2156,12 +2156,12 @@
       "category": "Animals",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Sparrow, Robin, Wren, Squirrel — which is the odd one out?",
+      "prompt": "Sparrow, Squirrel, Wren, Robin — which is the odd one out?",
       "choices": [
         "Sparrow",
-        "Robin",
+        "Squirrel",
         "Wren",
-        "Squirrel"
+        "Robin"
       ],
       "correctAnswer": "Squirrel",
       "explanation": "Sparrows, robins and wrens are birds. A squirrel is a mammal.",
@@ -2173,12 +2173,12 @@
       "category": "Animals",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Crocodile, Alligator, Caiman, Snake — which is the odd one out?",
+      "prompt": "Alligator, Caiman, Snake, Crocodile — which is the odd one out?",
       "choices": [
-        "Crocodile",
         "Alligator",
         "Caiman",
-        "Snake"
+        "Snake",
+        "Crocodile"
       ],
       "correctAnswer": "Snake",
       "explanation": "Crocodiles, alligators and caimans are crocodilians. A snake is not.",
@@ -2190,11 +2190,11 @@
       "category": "Animals",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Butterfly, Moth, Bee, Spider — which is the odd one out?",
+      "prompt": "Bee, Moth, Butterfly, Spider — which is the odd one out?",
       "choices": [
-        "Butterfly",
-        "Moth",
         "Bee",
+        "Moth",
+        "Butterfly",
         "Spider"
       ],
       "correctAnswer": "Spider",
@@ -2207,12 +2207,12 @@
       "category": "Animals",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Horse, Donkey, Zebra, Giraffe — which is the odd one out?",
+      "prompt": "Giraffe, Donkey, Zebra, Horse — which is the odd one out?",
       "choices": [
-        "Horse",
+        "Giraffe",
         "Donkey",
         "Zebra",
-        "Giraffe"
+        "Horse"
       ],
       "correctAnswer": "Giraffe",
       "explanation": "Horses, donkeys and zebras are in the horse family. A giraffe is not.",
@@ -2224,12 +2224,12 @@
       "category": "Animals",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Penguin, Emu, Ostrich, Owl — which is the odd one out?",
+      "prompt": "Ostrich, Owl, Emu, Penguin — which is the odd one out?",
       "choices": [
-        "Penguin",
-        "Emu",
         "Ostrich",
-        "Owl"
+        "Owl",
+        "Emu",
+        "Penguin"
       ],
       "correctAnswer": "Owl",
       "explanation": "Penguins, emus and ostriches cannot fly. Owls can.",
@@ -2241,12 +2241,12 @@
       "category": "Animals",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Frog, Toad, Newt, Lizard — which is the odd one out?",
+      "prompt": "Toad, Frog, Lizard, Newt — which is the odd one out?",
       "choices": [
-        "Frog",
         "Toad",
-        "Newt",
-        "Lizard"
+        "Frog",
+        "Lizard",
+        "Newt"
       ],
       "correctAnswer": "Lizard",
       "explanation": "Frogs, toads and newts are amphibians. A lizard is a reptile.",
@@ -2275,12 +2275,12 @@
       "category": "Animals",
       "difficulty": "hard",
       "format": "multiple-choice",
-      "prompt": "Honeybee, Wasp, Ant, Termite — which is the odd one out?",
+      "prompt": "Termite, Ant, Wasp, Honeybee — which is the odd one out?",
       "choices": [
-        "Honeybee",
-        "Wasp",
+        "Termite",
         "Ant",
-        "Termite"
+        "Wasp",
+        "Honeybee"
       ],
       "correctAnswer": "Termite",
       "explanation": "Bees, wasps and ants are related insects. Termites are not.",
@@ -2292,12 +2292,12 @@
       "category": "Science",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Oxygen, Nitrogen, Helium, Iron — which is the odd one out?",
+      "prompt": "Nitrogen, Iron, Helium, Oxygen — which is the odd one out?",
       "choices": [
-        "Oxygen",
         "Nitrogen",
+        "Iron",
         "Helium",
-        "Iron"
+        "Oxygen"
       ],
       "correctAnswer": "Iron",
       "explanation": "Oxygen, nitrogen and helium are gases at room temperature. Iron is a solid metal.",
@@ -2309,12 +2309,12 @@
       "category": "Science",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Proton, Neutron, Electron, Photon — which is the odd one out?",
+      "prompt": "Electron, Neutron, Photon, Proton — which is the odd one out?",
       "choices": [
-        "Proton",
-        "Neutron",
         "Electron",
-        "Photon"
+        "Neutron",
+        "Photon",
+        "Proton"
       ],
       "correctAnswer": "Photon",
       "explanation": "Protons, neutrons and electrons are parts of an atom. A photon is a particle of light.",
@@ -2326,11 +2326,11 @@
       "category": "Science",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Mercury, Venus, Earth, Halley — which is the odd one out?",
+      "prompt": "Venus, Earth, Mercury, Halley — which is the odd one out?",
       "choices": [
-        "Mercury",
         "Venus",
         "Earth",
+        "Mercury",
         "Halley"
       ],
       "correctAnswer": "Halley",
@@ -2343,12 +2343,12 @@
       "category": "Science",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Artery, Vein, Capillary, Nerve — which is the odd one out?",
+      "prompt": "Nerve, Artery, Capillary, Vein — which is the odd one out?",
       "choices": [
+        "Nerve",
         "Artery",
-        "Vein",
         "Capillary",
-        "Nerve"
+        "Vein"
       ],
       "correctAnswer": "Nerve",
       "explanation": "Arteries, veins and capillaries are blood vessels. A nerve carries signals.",
@@ -2360,12 +2360,12 @@
       "category": "Science",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Solid, Liquid, Gas, Energy — which is the odd one out?",
+      "prompt": "Gas, Energy, Solid, Liquid — which is the odd one out?",
       "choices": [
-        "Solid",
-        "Liquid",
         "Gas",
-        "Energy"
+        "Energy",
+        "Solid",
+        "Liquid"
       ],
       "correctAnswer": "Energy",
       "explanation": "Solid, liquid and gas are states of matter. Energy is not a state of matter.",
@@ -2377,12 +2377,12 @@
       "category": "Science",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Iron, Copper, Gold, Diamond — which is the odd one out?",
+      "prompt": "Iron, Gold, Diamond, Copper — which is the odd one out?",
       "choices": [
         "Iron",
-        "Copper",
         "Gold",
-        "Diamond"
+        "Diamond",
+        "Copper"
       ],
       "correctAnswer": "Diamond",
       "explanation": "Iron, copper and gold are metals. Diamond is a form of carbon.",
@@ -2394,11 +2394,11 @@
       "category": "Science",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Cell, Tissue, Organ, Solar system — which is the odd one out?",
+      "prompt": "Organ, Cell, Tissue, Solar system — which is the odd one out?",
       "choices": [
+        "Organ",
         "Cell",
         "Tissue",
-        "Organ",
         "Solar system"
       ],
       "correctAnswer": "Solar system",
@@ -2411,12 +2411,12 @@
       "category": "Science",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Celsius, Fahrenheit, Kelvin, Metre — which is the odd one out?",
+      "prompt": "Metre, Celsius, Kelvin, Fahrenheit — which is the odd one out?",
       "choices": [
+        "Metre",
         "Celsius",
-        "Fahrenheit",
         "Kelvin",
-        "Metre"
+        "Fahrenheit"
       ],
       "correctAnswer": "Metre",
       "explanation": "Celsius, Fahrenheit and Kelvin measure temperature. A metre measures length.",
@@ -2428,12 +2428,12 @@
       "category": "Science",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Gravity, Magnetism, Friction, Echo — which is the odd one out?",
+      "prompt": "Magnetism, Echo, Gravity, Friction — which is the odd one out?",
       "choices": [
-        "Gravity",
         "Magnetism",
-        "Friction",
-        "Echo"
+        "Echo",
+        "Gravity",
+        "Friction"
       ],
       "correctAnswer": "Echo",
       "explanation": "Gravity, magnetism and friction are forces. An echo is reflected sound.",
@@ -2445,12 +2445,12 @@
       "category": "Space",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Mars, Venus, Mercury, Europa — which is the odd one out?",
+      "prompt": "Venus, Mercury, Europa, Mars — which is the odd one out?",
       "choices": [
-        "Mars",
         "Venus",
         "Mercury",
-        "Europa"
+        "Europa",
+        "Mars"
       ],
       "correctAnswer": "Europa",
       "explanation": "Mars, Venus and Mercury are planets. Europa is a moon of Jupiter.",
@@ -2462,11 +2462,11 @@
       "category": "Space",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Asteroid, Comet, Meteor, Galaxy — which is the odd one out?",
+      "prompt": "Meteor, Comet, Asteroid, Galaxy — which is the odd one out?",
       "choices": [
-        "Asteroid",
-        "Comet",
         "Meteor",
+        "Comet",
+        "Asteroid",
         "Galaxy"
       ],
       "correctAnswer": "Galaxy",
@@ -2479,12 +2479,12 @@
       "category": "Space",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Hubble, Voyager, Cassini, Milky Way — which is the odd one out?",
+      "prompt": "Milky Way, Voyager, Cassini, Hubble — which is the odd one out?",
       "choices": [
-        "Hubble",
+        "Milky Way",
         "Voyager",
         "Cassini",
-        "Milky Way"
+        "Hubble"
       ],
       "correctAnswer": "Milky Way",
       "explanation": "Hubble, Voyager and Cassini are spacecraft or telescopes. The Milky Way is our galaxy.",
@@ -2496,11 +2496,11 @@
       "category": "Space",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Apollo 11, Apollo 13, Sputnik 1, Apollo 17 — which is the odd one out?",
+      "prompt": "Apollo 11, Sputnik 1, Apollo 13, Apollo 17 — which is the odd one out?",
       "choices": [
         "Apollo 11",
-        "Apollo 13",
         "Sputnik 1",
+        "Apollo 13",
         "Apollo 17"
       ],
       "correctAnswer": "Sputnik 1",
@@ -2513,12 +2513,12 @@
       "category": "Space",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Neil Armstrong, Buzz Aldrin, Yuri Gagarin, Michael Collins — which is the odd one out?",
+      "prompt": "Michael Collins, Neil Armstrong, Yuri Gagarin, Buzz Aldrin — which is the odd one out?",
       "choices": [
+        "Michael Collins",
         "Neil Armstrong",
-        "Buzz Aldrin",
         "Yuri Gagarin",
-        "Michael Collins"
+        "Buzz Aldrin"
       ],
       "correctAnswer": "Yuri Gagarin",
       "explanation": "Armstrong, Aldrin and Collins flew on Apollo 11. Gagarin was the first human in space.",
@@ -2530,12 +2530,12 @@
       "category": "Space",
       "difficulty": "hard",
       "format": "multiple-choice",
-      "prompt": "Andromeda, Orion, Sirius, Betelgeuse — which is the odd one out?",
+      "prompt": "Orion, Betelgeuse, Sirius, Andromeda — which is the odd one out?",
       "choices": [
-        "Andromeda",
         "Orion",
+        "Betelgeuse",
         "Sirius",
-        "Betelgeuse"
+        "Andromeda"
       ],
       "correctAnswer": "Andromeda",
       "explanation": "Orion is a constellation and Sirius and Betelgeuse are stars. Andromeda is a galaxy.",
@@ -2547,12 +2547,12 @@
       "category": "Maths",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "2, 4, 6, 9 — which is the odd one out?",
+      "prompt": "9, 4, 6, 2 — which is the odd one out?",
       "choices": [
-        "2",
+        "9",
         "4",
         "6",
-        "9"
+        "2"
       ],
       "correctAnswer": "9",
       "explanation": "2, 4 and 6 are even numbers. 9 is odd.",
@@ -2564,12 +2564,12 @@
       "category": "Maths",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "3, 5, 7, 9 — which is the odd one out?",
+      "prompt": "7, 9, 5, 3 — which is the odd one out?",
       "choices": [
-        "3",
-        "5",
         "7",
-        "9"
+        "9",
+        "5",
+        "3"
       ],
       "correctAnswer": "9",
       "explanation": "3, 5 and 7 are prime numbers. 9 is not prime.",
@@ -2581,12 +2581,12 @@
       "category": "Maths",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Triangle, Pentagon, Hexagon, Cube — which is the odd one out?",
+      "prompt": "Pentagon, Triangle, Cube, Hexagon — which is the odd one out?",
       "choices": [
-        "Triangle",
         "Pentagon",
-        "Hexagon",
-        "Cube"
+        "Triangle",
+        "Cube",
+        "Hexagon"
       ],
       "correctAnswer": "Cube",
       "explanation": "Triangles, pentagons and hexagons are flat 2D shapes. A cube is a 3D solid.",
@@ -2598,11 +2598,11 @@
       "category": "Maths",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "1, 4, 9, 12 — which is the odd one out?",
+      "prompt": "1, 9, 4, 12 — which is the odd one out?",
       "choices": [
         "1",
-        "4",
         "9",
+        "4",
         "12"
       ],
       "correctAnswer": "12",
@@ -2615,12 +2615,12 @@
       "category": "Maths",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "0.5, 1/2, 50%, 0.25 — which is the odd one out?",
+      "prompt": "0.25, 50%, 1/2, 0.5 — which is the odd one out?",
       "choices": [
-        "0.5",
-        "1/2",
+        "0.25",
         "50%",
-        "0.25"
+        "1/2",
+        "0.5"
       ],
       "correctAnswer": "0.25",
       "explanation": "0.5, 1/2 and 50% are all equal to one half. 0.25 is one quarter.",
@@ -2632,12 +2632,12 @@
       "category": "Maths",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "11, 13, 17, 21 — which is the odd one out?",
+      "prompt": "13, 21, 17, 11 — which is the odd one out?",
       "choices": [
-        "11",
         "13",
+        "21",
         "17",
-        "21"
+        "11"
       ],
       "correctAnswer": "21",
       "explanation": "11, 13 and 17 are prime numbers. 21 is not.",
@@ -2649,12 +2649,12 @@
       "category": "Music",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Violin, Viola, Cello, Harp — which is the odd one out?",
+      "prompt": "Cello, Viola, Harp, Violin — which is the odd one out?",
       "choices": [
-        "Violin",
-        "Viola",
         "Cello",
-        "Harp"
+        "Viola",
+        "Harp",
+        "Violin"
       ],
       "correctAnswer": "Harp",
       "explanation": "Violins, violas and cellos are played with a bow. A harp is plucked.",
@@ -2666,11 +2666,11 @@
       "category": "Music",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Piano, Organ, Keyboard, Drums — which is the odd one out?",
+      "prompt": "Organ, Keyboard, Piano, Drums — which is the odd one out?",
       "choices": [
-        "Piano",
         "Organ",
         "Keyboard",
+        "Piano",
         "Drums"
       ],
       "correctAnswer": "Drums",
@@ -2683,12 +2683,12 @@
       "category": "Music",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Piccolo, Flute, Recorder, Trumpet — which is the odd one out?",
+      "prompt": "Trumpet, Piccolo, Flute, Recorder — which is the odd one out?",
       "choices": [
+        "Trumpet",
         "Piccolo",
         "Flute",
-        "Recorder",
-        "Trumpet"
+        "Recorder"
       ],
       "correctAnswer": "Trumpet",
       "explanation": "Piccolos, flutes and recorders are woodwind instruments. A trumpet is brass.",
@@ -2700,12 +2700,12 @@
       "category": "Music",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Guitar, Banjo, Ukulele, Saxophone — which is the odd one out?",
+      "prompt": "Banjo, Saxophone, Ukulele, Guitar — which is the odd one out?",
       "choices": [
-        "Guitar",
         "Banjo",
+        "Saxophone",
         "Ukulele",
-        "Saxophone"
+        "Guitar"
       ],
       "correctAnswer": "Saxophone",
       "explanation": "Guitars, banjos and ukuleles have strings. A saxophone is a wind instrument.",
@@ -2717,12 +2717,12 @@
       "category": "Music",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Bass, Tenor, Alto, Piano — which is the odd one out?",
+      "prompt": "Bass, Tenor, Piano, Alto — which is the odd one out?",
       "choices": [
         "Bass",
         "Tenor",
-        "Alto",
-        "Piano"
+        "Piano",
+        "Alto"
       ],
       "correctAnswer": "Piano",
       "explanation": "Bass, tenor and alto are singing voices. A piano is an instrument.",
@@ -2734,10 +2734,10 @@
       "category": "Music",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Crotchet, Minim, Quaver, Overture — which is the odd one out?",
+      "prompt": "Minim, Crotchet, Quaver, Overture — which is the odd one out?",
       "choices": [
-        "Crotchet",
         "Minim",
+        "Crotchet",
         "Quaver",
         "Overture"
       ],
@@ -2751,12 +2751,12 @@
       "category": "Sports",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Tennis, Badminton, Squash, Golf — which is the odd one out?",
+      "prompt": "Golf, Tennis, Badminton, Squash — which is the odd one out?",
       "choices": [
+        "Golf",
         "Tennis",
         "Badminton",
-        "Squash",
-        "Golf"
+        "Squash"
       ],
       "correctAnswer": "Golf",
       "explanation": "Tennis, badminton and squash are played with a racket. Golf uses clubs.",
@@ -2768,12 +2768,12 @@
       "category": "Sports",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Swimming, Cycling, Running, Chess — which is the odd one out?",
+      "prompt": "Cycling, Chess, Swimming, Running — which is the odd one out?",
       "choices": [
-        "Swimming",
         "Cycling",
-        "Running",
-        "Chess"
+        "Chess",
+        "Swimming",
+        "Running"
       ],
       "correctAnswer": "Chess",
       "explanation": "Swimming, cycling and running are the three parts of a triathlon. Chess is a board game.",
@@ -2785,12 +2785,12 @@
       "category": "Sports",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Striker, Goalkeeper, Defender, Referee — which is the odd one out?",
+      "prompt": "Defender, Striker, Referee, Goalkeeper — which is the odd one out?",
       "choices": [
-        "Striker",
-        "Goalkeeper",
         "Defender",
-        "Referee"
+        "Striker",
+        "Referee",
+        "Goalkeeper"
       ],
       "correctAnswer": "Referee",
       "explanation": "Striker, goalkeeper and defender are player positions. A referee runs the match.",
@@ -2802,11 +2802,11 @@
       "category": "Sports",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Rugby union, Rugby league, American football, Cricket — which is the odd one out?",
+      "prompt": "American football, Rugby league, Rugby union, Cricket — which is the odd one out?",
       "choices": [
-        "Rugby union",
-        "Rugby league",
         "American football",
+        "Rugby league",
+        "Rugby union",
         "Cricket"
       ],
       "correctAnswer": "Cricket",
@@ -2819,12 +2819,12 @@
       "category": "Sports",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Wembley, Wimbledon, Old Trafford, Anfield — which is the odd one out?",
+      "prompt": "Wimbledon, Anfield, Wembley, Old Trafford — which is the odd one out?",
       "choices": [
-        "Wembley",
         "Wimbledon",
-        "Old Trafford",
-        "Anfield"
+        "Anfield",
+        "Wembley",
+        "Old Trafford"
       ],
       "correctAnswer": "Wimbledon",
       "explanation": "Wembley, Old Trafford and Anfield are football stadiums. Wimbledon is famous for tennis.",
@@ -2836,12 +2836,12 @@
       "category": "Sports",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Birdie, Eagle, Bogey, Love — which is the odd one out?",
+      "prompt": "Birdie, Love, Bogey, Eagle — which is the odd one out?",
       "choices": [
         "Birdie",
-        "Eagle",
+        "Love",
         "Bogey",
-        "Love"
+        "Eagle"
       ],
       "correctAnswer": "Love",
       "explanation": "A birdie, eagle and bogey are golf scores. Love means zero in tennis.",
@@ -2853,12 +2853,12 @@
       "category": "Sports",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Gold, Silver, Bronze, Copper — which is the odd one out?",
+      "prompt": "Bronze, Gold, Copper, Silver — which is the odd one out?",
       "choices": [
-        "Gold",
-        "Silver",
         "Bronze",
-        "Copper"
+        "Gold",
+        "Copper",
+        "Silver"
       ],
       "correctAnswer": "Copper",
       "explanation": "Gold, silver and bronze are Olympic medals. Copper is not a medal.",
@@ -2870,11 +2870,11 @@
       "category": "Sports",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Serve, Volley, Smash, Putt — which is the odd one out?",
+      "prompt": "Serve, Smash, Volley, Putt — which is the odd one out?",
       "choices": [
         "Serve",
-        "Volley",
         "Smash",
+        "Volley",
         "Putt"
       ],
       "correctAnswer": "Putt",
@@ -2887,12 +2887,12 @@
       "category": "Geography",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "France, Spain, Portugal, Switzerland — which is the odd one out?",
+      "prompt": "Switzerland, Spain, France, Portugal — which is the odd one out?",
       "choices": [
-        "France",
+        "Switzerland",
         "Spain",
-        "Portugal",
-        "Switzerland"
+        "France",
+        "Portugal"
       ],
       "correctAnswer": "Switzerland",
       "explanation": "France, Spain and Portugal have coastlines. Switzerland is landlocked.",
@@ -2904,12 +2904,12 @@
       "category": "Geography",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Nile, Amazon, Mississippi, Alps — which is the odd one out?",
+      "prompt": "Nile, Alps, Amazon, Mississippi — which is the odd one out?",
       "choices": [
         "Nile",
+        "Alps",
         "Amazon",
-        "Mississippi",
-        "Alps"
+        "Mississippi"
       ],
       "correctAnswer": "Alps",
       "explanation": "The Nile, Amazon and Mississippi are rivers. The Alps are mountains.",
@@ -2921,12 +2921,12 @@
       "category": "Geography",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "London, Paris, Madrid, Europe — which is the odd one out?",
+      "prompt": "Paris, London, Europe, Madrid — which is the odd one out?",
       "choices": [
-        "London",
         "Paris",
-        "Madrid",
-        "Europe"
+        "London",
+        "Europe",
+        "Madrid"
       ],
       "correctAnswer": "Europe",
       "explanation": "London, Paris and Madrid are capital cities. Europe is a continent.",
@@ -2938,12 +2938,12 @@
       "category": "Geography",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Everest, Kilimanjaro, Andes, Fuji — which is the odd one out?",
+      "prompt": "Everest, Kilimanjaro, Fuji, Andes — which is the odd one out?",
       "choices": [
         "Everest",
         "Kilimanjaro",
-        "Andes",
-        "Fuji"
+        "Fuji",
+        "Andes"
       ],
       "correctAnswer": "Andes",
       "explanation": "Everest, Kilimanjaro and Fuji are individual mountains. The Andes is a mountain range.",
@@ -2955,12 +2955,12 @@
       "category": "Geography",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Pacific, Atlantic, Indian, Sahara — which is the odd one out?",
+      "prompt": "Sahara, Indian, Atlantic, Pacific — which is the odd one out?",
       "choices": [
-        "Pacific",
-        "Atlantic",
+        "Sahara",
         "Indian",
-        "Sahara"
+        "Atlantic",
+        "Pacific"
       ],
       "correctAnswer": "Sahara",
       "explanation": "The Pacific, Atlantic and Indian are oceans. The Sahara is a desert.",
@@ -2972,12 +2972,12 @@
       "category": "Geography",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Canada, Brazil, China, Africa — which is the odd one out?",
+      "prompt": "Brazil, Africa, China, Canada — which is the odd one out?",
       "choices": [
-        "Canada",
         "Brazil",
+        "Africa",
         "China",
-        "Africa"
+        "Canada"
       ],
       "correctAnswer": "Africa",
       "explanation": "Canada, Brazil and China are countries. Africa is a continent.",
@@ -2989,12 +2989,12 @@
       "category": "Geography",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Italy, Greece, Spain, Norway — which is the odd one out?",
+      "prompt": "Italy, Spain, Norway, Greece — which is the odd one out?",
       "choices": [
         "Italy",
-        "Greece",
         "Spain",
-        "Norway"
+        "Norway",
+        "Greece"
       ],
       "correctAnswer": "Norway",
       "explanation": "Italy, Greece and Spain are Mediterranean countries. Norway is not.",
@@ -3006,11 +3006,11 @@
       "category": "Geography",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Thames, Severn, Clyde, Snowdon — which is the odd one out?",
+      "prompt": "Clyde, Thames, Severn, Snowdon — which is the odd one out?",
       "choices": [
+        "Clyde",
         "Thames",
         "Severn",
-        "Clyde",
         "Snowdon"
       ],
       "correctAnswer": "Snowdon",
@@ -3023,12 +3023,12 @@
       "category": "United Kingdom",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Scotland, Wales, England, France — which is the odd one out?",
+      "prompt": "France, Scotland, Wales, England — which is the odd one out?",
       "choices": [
+        "France",
         "Scotland",
         "Wales",
-        "England",
-        "France"
+        "England"
       ],
       "correctAnswer": "France",
       "explanation": "Scotland, Wales and England are nations of Great Britain. France is not.",
@@ -3040,12 +3040,12 @@
       "category": "Literature",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Roald Dahl, J.K. Rowling, Charles Dickens, Adele — which is the odd one out?",
+      "prompt": "J.K. Rowling, Adele, Charles Dickens, Roald Dahl — which is the odd one out?",
       "choices": [
-        "Roald Dahl",
         "J.K. Rowling",
+        "Adele",
         "Charles Dickens",
-        "Adele"
+        "Roald Dahl"
       ],
       "correctAnswer": "Adele",
       "explanation": "Roald Dahl, J.K. Rowling and Charles Dickens are authors. Adele is a singer.",
@@ -3057,12 +3057,12 @@
       "category": "Literature",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Novel, Poem, Play, Symphony — which is the odd one out?",
+      "prompt": "Play, Poem, Symphony, Novel — which is the odd one out?",
       "choices": [
-        "Novel",
-        "Poem",
         "Play",
-        "Symphony"
+        "Poem",
+        "Symphony",
+        "Novel"
       ],
       "correctAnswer": "Symphony",
       "explanation": "A novel, poem and play are forms of writing. A symphony is music.",
@@ -3074,11 +3074,11 @@
       "category": "Literature",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Hamlet, Macbeth, Othello, Ulysses — which is the odd one out?",
+      "prompt": "Macbeth, Othello, Hamlet, Ulysses — which is the odd one out?",
       "choices": [
-        "Hamlet",
         "Macbeth",
         "Othello",
+        "Hamlet",
         "Ulysses"
       ],
       "correctAnswer": "Ulysses",
@@ -3091,12 +3091,12 @@
       "category": "Literature",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Simile, Metaphor, Onomatopoeia, Chapter — which is the odd one out?",
+      "prompt": "Chapter, Simile, Metaphor, Onomatopoeia — which is the odd one out?",
       "choices": [
+        "Chapter",
         "Simile",
         "Metaphor",
-        "Onomatopoeia",
-        "Chapter"
+        "Onomatopoeia"
       ],
       "correctAnswer": "Chapter",
       "explanation": "A simile, metaphor and onomatopoeia are writing techniques. A chapter is a part of a book.",
@@ -3108,12 +3108,12 @@
       "category": "Literature",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Agatha Christie, Jane Austen, Enid Blyton, Vincent van Gogh — which is the odd one out?",
+      "prompt": "Jane Austen, Vincent van Gogh, Agatha Christie, Enid Blyton — which is the odd one out?",
       "choices": [
-        "Agatha Christie",
         "Jane Austen",
-        "Enid Blyton",
-        "Vincent van Gogh"
+        "Vincent van Gogh",
+        "Agatha Christie",
+        "Enid Blyton"
       ],
       "correctAnswer": "Vincent van Gogh",
       "explanation": "Christie, Austen and Blyton are authors. Van Gogh was a painter.",
@@ -3125,12 +3125,12 @@
       "category": "Everyday",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Fork, Spoon, Knife, Cup — which is the odd one out?",
+      "prompt": "Knife, Fork, Cup, Spoon — which is the odd one out?",
       "choices": [
-        "Fork",
-        "Spoon",
         "Knife",
-        "Cup"
+        "Fork",
+        "Cup",
+        "Spoon"
       ],
       "correctAnswer": "Cup",
       "explanation": "A fork, spoon and knife are cutlery. A cup is not cutlery.",
@@ -3142,15 +3142,15 @@
       "category": "Everyday",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Sofa, Chair, Table, Wardrobe — which is the odd one out?",
+      "prompt": "Stool, Chair, Sofa, Table — which is the odd one out?",
       "choices": [
-        "Sofa",
+        "Stool",
         "Chair",
-        "Table",
-        "Wardrobe"
+        "Sofa",
+        "Table"
       ],
       "correctAnswer": "Table",
-      "explanation": "Sofas, chairs and wardrobes are not for sitting? No: sofa and chair are seats; wardrobe stores clothes. Use: a table is not a seat.",
+      "explanation": "A sofa, chair and stool are seats. A table is not a seat.",
       "familyFriendly": true
     },
     {
@@ -3159,12 +3159,12 @@
       "category": "Everyday",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Hammer, Screwdriver, Saw, Nail — which is the odd one out?",
+      "prompt": "Nail, Screwdriver, Saw, Hammer — which is the odd one out?",
       "choices": [
-        "Hammer",
+        "Nail",
         "Screwdriver",
         "Saw",
-        "Nail"
+        "Hammer"
       ],
       "correctAnswer": "Nail",
       "explanation": "Hammers, screwdrivers and saws are tools. A nail is a fastener.",
@@ -3176,12 +3176,12 @@
       "category": "Everyday",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Shampoo, Soap, Toothpaste, Towel — which is the odd one out?",
+      "prompt": "Toothpaste, Towel, Soap, Shampoo — which is the odd one out?",
       "choices": [
-        "Shampoo",
-        "Soap",
         "Toothpaste",
-        "Towel"
+        "Towel",
+        "Soap",
+        "Shampoo"
       ],
       "correctAnswer": "Towel",
       "explanation": "Shampoo, soap and toothpaste are toiletries you wash with. A towel dries you.",
@@ -3193,12 +3193,12 @@
       "category": "Everyday",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Rain, Snow, Hail, Sunshine — which is the odd one out?",
+      "prompt": "Snow, Hail, Sunshine, Rain — which is the odd one out?",
       "choices": [
-        "Rain",
         "Snow",
         "Hail",
-        "Sunshine"
+        "Sunshine",
+        "Rain"
       ],
       "correctAnswer": "Sunshine",
       "explanation": "Rain, snow and hail fall from clouds. Sunshine does not.",
@@ -3227,12 +3227,12 @@
       "category": "Everyday",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Envelope, Stamp, Postcard, Telephone — which is the odd one out?",
+      "prompt": "Telephone, Stamp, Envelope, Postcard — which is the odd one out?",
       "choices": [
-        "Envelope",
+        "Telephone",
         "Stamp",
-        "Postcard",
-        "Telephone"
+        "Envelope",
+        "Postcard"
       ],
       "correctAnswer": "Telephone",
       "explanation": "An envelope, stamp and postcard are used to send post. A telephone is not.",
@@ -3244,12 +3244,12 @@
       "category": "Everyday",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Monday, Tuesday, Friday, August — which is the odd one out?",
+      "prompt": "Monday, August, Tuesday, Friday — which is the odd one out?",
       "choices": [
         "Monday",
+        "August",
         "Tuesday",
-        "Friday",
-        "August"
+        "Friday"
       ],
       "correctAnswer": "August",
       "explanation": "Monday, Tuesday and Friday are days of the week. August is a month.",
@@ -3261,12 +3261,12 @@
       "category": "United Kingdom",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Big Ben, Tower Bridge, Stonehenge, Colosseum — which is the odd one out?",
+      "prompt": "Tower Bridge, Big Ben, Colosseum, Stonehenge — which is the odd one out?",
       "choices": [
-        "Big Ben",
         "Tower Bridge",
-        "Stonehenge",
-        "Colosseum"
+        "Big Ben",
+        "Colosseum",
+        "Stonehenge"
       ],
       "correctAnswer": "Colosseum",
       "explanation": "Big Ben, Tower Bridge and Stonehenge are in the UK. The Colosseum is in Rome.",
@@ -3278,12 +3278,12 @@
       "category": "United Kingdom",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Pound, Penny, Euro, Pence — which is the odd one out?",
+      "prompt": "Pound, Penny, Pence, Euro — which is the odd one out?",
       "choices": [
         "Pound",
         "Penny",
-        "Euro",
-        "Pence"
+        "Pence",
+        "Euro"
       ],
       "correctAnswer": "Euro",
       "explanation": "Pounds, pennies and pence are UK currency. The euro is not.",
@@ -3295,12 +3295,12 @@
       "category": "United Kingdom",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Thistle, Rose, Daffodil, Tulip — which is the odd one out?",
+      "prompt": "Tulip, Daffodil, Rose, Thistle — which is the odd one out?",
       "choices": [
-        "Thistle",
-        "Rose",
+        "Tulip",
         "Daffodil",
-        "Tulip"
+        "Rose",
+        "Thistle"
       ],
       "correctAnswer": "Tulip",
       "explanation": "Thistle, rose and daffodil are national flower emblems of Scotland, England and Wales. Tulip is not.",
@@ -3312,12 +3312,12 @@
       "category": "United Kingdom",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Edinburgh, Cardiff, Belfast, Glasgow — which is the odd one out?",
+      "prompt": "Cardiff, Glasgow, Belfast, Edinburgh — which is the odd one out?",
       "choices": [
-        "Edinburgh",
         "Cardiff",
+        "Glasgow",
         "Belfast",
-        "Glasgow"
+        "Edinburgh"
       ],
       "correctAnswer": "Glasgow",
       "explanation": "Edinburgh, Cardiff and Belfast are UK capital cities. Glasgow is not a capital.",
@@ -3329,12 +3329,12 @@
       "category": "Around the World",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Euros, Dollars, Pesos, Kilometres — which is the odd one out?",
+      "prompt": "Pesos, Dollars, Kilometres, Euros — which is the odd one out?",
       "choices": [
-        "Euros",
-        "Dollars",
         "Pesos",
-        "Kilometres"
+        "Dollars",
+        "Kilometres",
+        "Euros"
       ],
       "correctAnswer": "Kilometres",
       "explanation": "Euros, dollars and pesos are currencies. Kilometres measure distance.",
@@ -3346,11 +3346,11 @@
       "category": "Around the World",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Sahara, Gobi, Kalahari, Everest — which is the odd one out?",
+      "prompt": "Gobi, Kalahari, Sahara, Everest — which is the odd one out?",
       "choices": [
-        "Sahara",
         "Gobi",
         "Kalahari",
+        "Sahara",
         "Everest"
       ],
       "correctAnswer": "Everest",
@@ -3363,12 +3363,12 @@
       "category": "Around the World",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Spanish, French, German, Brazil — which is the odd one out?",
+      "prompt": "Brazil, Spanish, German, French — which is the odd one out?",
       "choices": [
+        "Brazil",
         "Spanish",
-        "French",
         "German",
-        "Brazil"
+        "French"
       ],
       "correctAnswer": "Brazil",
       "explanation": "Spanish, French and German are languages. Brazil is a country.",
@@ -3380,12 +3380,12 @@
       "category": "Around the World",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "Asia, Africa, Europe, Atlantic — which is the odd one out?",
+      "prompt": "Europe, Atlantic, Asia, Africa — which is the odd one out?",
       "choices": [
-        "Asia",
-        "Africa",
         "Europe",
-        "Atlantic"
+        "Atlantic",
+        "Asia",
+        "Africa"
       ],
       "correctAnswer": "Atlantic",
       "explanation": "Asia, Africa and Europe are continents. The Atlantic is an ocean.",
@@ -3400,9 +3400,9 @@
       "prompt": "🕶️🕶️🕶️ — which film is this?",
       "choices": [
         "Men in Black",
+        "Skyfall",
         "Ghostbusters",
-        "Mission: Impossible",
-        "Skyfall"
+        "Mission: Impossible"
       ],
       "correctAnswer": "Men in Black",
       "explanation": "Clue: two secret agents in black suits and sunglasses.",
@@ -3416,10 +3416,10 @@
       "format": "multiple-choice",
       "prompt": "🚗⏰ — which film is this?",
       "choices": [
+        "Groundhog Day",
         "Back to the Future",
-        "The Fast and the Furious",
         "Cars",
-        "Groundhog Day"
+        "The Fast and the Furious"
       ],
       "correctAnswer": "Back to the Future",
       "explanation": "Clue: a time-travelling car.",
@@ -3433,10 +3433,10 @@
       "format": "multiple-choice",
       "prompt": "🌊🛶🐯 — which film is this?",
       "choices": [
-        "Life of Pi",
-        "Cast Away",
         "Moana",
-        "The Jungle Book"
+        "The Jungle Book",
+        "Life of Pi",
+        "Cast Away"
       ],
       "correctAnswer": "Life of Pi",
       "explanation": "Clue: a boy sharing a boat with a tiger.",
@@ -3450,10 +3450,10 @@
       "format": "multiple-choice",
       "prompt": "🐻🍯 — which film is this?",
       "choices": [
-        "Winnie the Pooh",
-        "Paddington",
+        "The Jungle Book",
         "Brother Bear",
-        "The Jungle Book"
+        "Paddington",
+        "Winnie the Pooh"
       ],
       "correctAnswer": "Winnie the Pooh",
       "explanation": "Clue: a bear who loves honey.",
@@ -3468,9 +3468,9 @@
       "prompt": "🦊🐰 — which film is this?",
       "choices": [
         "Zootopia",
-        "Sing",
         "The Secret Life of Pets",
-        "Chicken Little"
+        "Chicken Little",
+        "Sing"
       ],
       "correctAnswer": "Zootopia",
       "explanation": "Clue: a fox and a rabbit working as police officers.",
@@ -3484,8 +3484,8 @@
       "format": "multiple-choice",
       "prompt": "🐉🛡️ — which film is this?",
       "choices": [
-        "How to Train Your Dragon",
         "Eragon",
+        "How to Train Your Dragon",
         "Pete’s Dragon",
         "Shang-Chi"
       ],
@@ -3501,9 +3501,9 @@
       "format": "multiple-choice",
       "prompt": "🐷🕸️ — which film is this?",
       "choices": [
-        "Charlotte’s Web",
-        "Babe",
         "Chicken Run",
+        "Babe",
+        "Charlotte’s Web",
         "The Rescuers"
       ],
       "correctAnswer": "Charlotte’s Web",
@@ -3518,10 +3518,10 @@
       "format": "multiple-choice",
       "prompt": "🐜🎬 — which film is this?",
       "choices": [
-        "A Bug’s Life",
         "Antz",
         "Bee Movie",
-        "Minions"
+        "Minions",
+        "A Bug’s Life"
       ],
       "correctAnswer": "A Bug’s Life",
       "explanation": "Clue: an ant who invents things for his colony.",
@@ -3536,8 +3536,8 @@
       "prompt": "🐝👱 — which film is this?",
       "choices": [
         "Bee Movie",
-        "Antz",
         "A Bug’s Life",
+        "Antz",
         "Minions"
       ],
       "correctAnswer": "Bee Movie",
@@ -3552,10 +3552,10 @@
       "format": "multiple-choice",
       "prompt": "🧌👸 — which film is this?",
       "choices": [
-        "Shrek",
-        "Tangled",
         "Frozen",
-        "Brave"
+        "Shrek",
+        "Brave",
+        "Tangled"
       ],
       "correctAnswer": "Shrek",
       "explanation": "Clue: a grumpy ogre and a princess.",
@@ -3569,10 +3569,10 @@
       "format": "multiple-choice",
       "prompt": "🏰👸💇‍♀️ — which film is this?",
       "choices": [
-        "Tangled",
-        "Frozen",
+        "Cinderella",
         "Brave",
-        "Cinderella"
+        "Tangled",
+        "Frozen"
       ],
       "correctAnswer": "Tangled",
       "explanation": "Clue: a princess with very long hair in a tower.",
@@ -3586,10 +3586,10 @@
       "format": "multiple-choice",
       "prompt": "🌺🌊🎶 — which film is this?",
       "choices": [
-        "Moana",
-        "The Little Mermaid",
         "Lilo & Stitch",
-        "Surf’s Up"
+        "Surf’s Up",
+        "The Little Mermaid",
+        "Moana"
       ],
       "correctAnswer": "Moana",
       "explanation": "Clue: a girl who sails across the ocean.",
@@ -3604,9 +3604,9 @@
       "prompt": "🤖🦸 — which film is this?",
       "choices": [
         "Big Hero 6",
-        "WALL-E",
+        "Robots",
         "The Iron Giant",
-        "Robots"
+        "WALL-E"
       ],
       "correctAnswer": "Big Hero 6",
       "explanation": "Clue: a boy and his inflatable robot.",
@@ -3620,10 +3620,10 @@
       "format": "multiple-choice",
       "prompt": "🐶🐶🐶 — which film is this?",
       "choices": [
+        "Oliver & Company",
         "101 Dalmatians",
         "Lady and the Tramp",
-        "The Rescuers",
-        "Oliver & Company"
+        "The Rescuers"
       ],
       "correctAnswer": "101 Dalmatians",
       "explanation": "Clue: lots of spotty puppies.",
@@ -3637,10 +3637,10 @@
       "format": "multiple-choice",
       "prompt": "👑🐸 — which film is this?",
       "choices": [
-        "The Princess and the Frog",
         "Tangled",
-        "Cinderella",
-        "Shrek"
+        "Shrek",
+        "The Princess and the Frog",
+        "Cinderella"
       ],
       "correctAnswer": "The Princess and the Frog",
       "explanation": "Clue: a princess and a frog in New Orleans.",
@@ -3654,10 +3654,10 @@
       "format": "multiple-choice",
       "prompt": "👠🎃 — which film is this?",
       "choices": [
-        "Cinderella",
+        "The Little Mermaid",
         "Sleeping Beauty",
         "Snow White and the Seven Dwarfs",
-        "The Little Mermaid"
+        "Cinderella"
       ],
       "correctAnswer": "Cinderella",
       "explanation": "Clue: a glass slipper and a pumpkin coach.",
@@ -3673,8 +3673,8 @@
       "choices": [
         "Sleeping Beauty",
         "Snow White and the Seven Dwarfs",
-        "Cinderella",
-        "Brave"
+        "Brave",
+        "Cinderella"
       ],
       "correctAnswer": "Sleeping Beauty",
       "explanation": "Clue: a princess who sleeps for a hundred years.",
@@ -3688,9 +3688,9 @@
       "format": "multiple-choice",
       "prompt": "🍎🪞 — which film is this?",
       "choices": [
+        "Cinderella",
         "Snow White and the Seven Dwarfs",
         "Sleeping Beauty",
-        "Cinderella",
         "Tangled"
       ],
       "correctAnswer": "Snow White and the Seven Dwarfs",
@@ -3705,9 +3705,9 @@
       "format": "multiple-choice",
       "prompt": "🚗🤖 — which film is this?",
       "choices": [
+        "Cars",
+        "The Incredibles",
         "Transformers",
-        "Bumblebee",
-        "Real Steel",
         "Iron Man"
       ],
       "correctAnswer": "Transformers",
@@ -3722,10 +3722,10 @@
       "format": "multiple-choice",
       "prompt": "🐢🥋 — which film is this?",
       "choices": [
-        "Teenage Mutant Ninja Turtles",
-        "Kung Fu Panda",
+        "Finding Nemo",
         "Surf’s Up",
-        "Finding Nemo"
+        "Kung Fu Panda",
+        "Teenage Mutant Ninja Turtles"
       ],
       "correctAnswer": "Teenage Mutant Ninja Turtles",
       "explanation": "Clue: four pizza-loving turtles trained in martial arts.",
@@ -3740,9 +3740,9 @@
       "prompt": "🦸👨‍👩‍👧‍👦 — which film is this?",
       "choices": [
         "The Incredibles",
-        "The Avengers",
         "Sky High",
-        "Monsters, Inc."
+        "Monsters, Inc.",
+        "The Avengers"
       ],
       "correctAnswer": "The Incredibles",
       "explanation": "Clue: a family of superheroes.",
@@ -3756,10 +3756,10 @@
       "format": "multiple-choice",
       "prompt": "👾🍄 — which film is this?",
       "choices": [
+        "Wreck-It Ralph",
         "The Super Mario Bros. Movie",
-        "Sonic the Hedgehog",
         "Pixels",
-        "Wreck-It Ralph"
+        "Sonic the Hedgehog"
       ],
       "correctAnswer": "The Super Mario Bros. Movie",
       "explanation": "Clue: a plumber, a mushroom and a video game.",
@@ -3773,10 +3773,10 @@
       "format": "multiple-choice",
       "prompt": "🕶️💊 — which film is this?",
       "choices": [
-        "The Matrix",
-        "Inception",
         "Men in Black",
-        "Tenet"
+        "Tenet",
+        "The Matrix",
+        "Inception"
       ],
       "correctAnswer": "The Matrix",
       "explanation": "Clue: a hacker who discovers the world is a simulation.",
@@ -3790,10 +3790,10 @@
       "format": "multiple-choice",
       "prompt": "🚀🌕 — which film is this?",
       "choices": [
-        "Apollo 13",
-        "First Man",
         "Gravity",
-        "The Martian"
+        "The Martian",
+        "Interstellar",
+        "Apollo 13"
       ],
       "correctAnswer": "Apollo 13",
       "explanation": "Clue: a Moon mission that has to get home safely.",
@@ -3808,8 +3808,8 @@
       "prompt": "🥔🪐 — which film is this?",
       "choices": [
         "The Martian",
-        "Gravity",
         "Apollo 13",
+        "Gravity",
         "Interstellar"
       ],
       "correctAnswer": "The Martian",
@@ -3824,8 +3824,8 @@
       "format": "multiple-choice",
       "prompt": "🛡️⭐ — which film is this?",
       "choices": [
-        "Captain America: The First Avenger",
         "Iron Man",
+        "Captain America: The First Avenger",
         "Thor",
         "Black Panther"
       ],
@@ -3841,9 +3841,9 @@
       "format": "multiple-choice",
       "prompt": "🔨⚡ — which film is this?",
       "choices": [
-        "Thor",
-        "Captain America",
         "The Avengers",
+        "Captain America",
+        "Thor",
         "Aquaman"
       ],
       "correctAnswer": "Thor",
@@ -3858,10 +3858,10 @@
       "format": "multiple-choice",
       "prompt": "🐾🖤 — which film is this?",
       "choices": [
-        "Black Panther",
         "Black Adam",
+        "Aquaman",
         "The Batman",
-        "Aquaman"
+        "Black Panther"
       ],
       "correctAnswer": "Black Panther",
       "explanation": "Clue: a superhero from Wakanda.",
@@ -3876,8 +3876,8 @@
       "prompt": "🔱🌊 — which film is this?",
       "choices": [
         "Aquaman",
-        "Moana",
         "The Little Mermaid",
+        "Moana",
         "Avatar: The Way of Water"
       ],
       "correctAnswer": "Aquaman",
@@ -3892,10 +3892,10 @@
       "format": "multiple-choice",
       "prompt": "🐜👨 — which film is this?",
       "choices": [
-        "Ant-Man",
-        "Spider-Man",
         "The Flash",
-        "Iron Man"
+        "Ant-Man",
+        "Iron Man",
+        "Spider-Man"
       ],
       "correctAnswer": "Ant-Man",
       "explanation": "Clue: a superhero who shrinks to the size of an insect.",
@@ -3909,10 +3909,10 @@
       "format": "multiple-choice",
       "prompt": "🍸🔫🇬🇧 — which film is this?",
       "choices": [
-        "Skyfall",
-        "Kingsman: The Secret Service",
+        "The Bourne Identity",
         "Mission: Impossible",
-        "The Bourne Identity"
+        "Skyfall",
+        "Kingsman: The Secret Service"
       ],
       "correctAnswer": "Skyfall",
       "explanation": "Clue: a British spy, a martini and a gun.",
@@ -3926,10 +3926,10 @@
       "format": "multiple-choice",
       "prompt": "🏴‍☠️⚓🗺️ — which film is this?",
       "choices": [
-        "Pirates of the Caribbean",
-        "Treasure Island",
-        "The Goonies",
-        "Hook"
+        "The Mummy",
+        "King Kong",
+        "Indiana Jones and the Raiders of the Lost Ark",
+        "Pirates of the Caribbean"
       ],
       "correctAnswer": "Pirates of the Caribbean",
       "explanation": "Clue: a pirate captain looking for treasure.",
@@ -3960,9 +3960,9 @@
       "format": "multiple-choice",
       "prompt": "🎩☂️🧳 — which film is this?",
       "choices": [
+        "Chitty Chitty Bang Bang",
         "Mary Poppins",
         "The Sound of Music",
-        "Chitty Chitty Bang Bang",
         "Bedknobs and Broomsticks"
       ],
       "correctAnswer": "Mary Poppins",
@@ -3977,9 +3977,9 @@
       "format": "multiple-choice",
       "prompt": "🎶💍👰 — which film is this?",
       "choices": [
-        "Mamma Mia!",
         "Grease",
         "Hairspray",
+        "Mamma Mia!",
         "La La Land"
       ],
       "correctAnswer": "Mamma Mia!",
@@ -3994,10 +3994,10 @@
       "format": "multiple-choice",
       "prompt": "🕰️🔁💥 — which film is this?",
       "choices": [
-        "Groundhog Day",
-        "Palm Springs",
-        "Edge of Tomorrow",
-        "Free Guy"
+        "Ghostbusters",
+        "The Truman Show",
+        "Jurassic Park",
+        "Groundhog Day"
       ],
       "correctAnswer": "Groundhog Day",
       "explanation": "Clue: a weatherman who lives the same day again and again.",
@@ -4028,9 +4028,9 @@
       "format": "multiple-choice",
       "prompt": "🎸🎤🏫 — which film is this?",
       "choices": [
+        "Camp Rock",
         "School of Rock",
         "High School Musical",
-        "Camp Rock",
         "The Blues Brothers"
       ],
       "correctAnswer": "School of Rock",
@@ -4045,10 +4045,10 @@
       "format": "multiple-choice",
       "prompt": "👻🚐🐕 — which film is this?",
       "choices": [
-        "Scooby-Doo",
         "Casper",
-        "Ghostbusters",
-        "The Addams Family"
+        "The Addams Family",
+        "Scooby-Doo",
+        "Ghostbusters"
       ],
       "correctAnswer": "Scooby-Doo",
       "explanation": "Clue: a talking dog, a van and a mystery gang.",
@@ -4062,10 +4062,10 @@
       "format": "multiple-choice",
       "prompt": "🧽🍔🌊 — which film is this?",
       "choices": [
-        "The SpongeBob SquarePants Movie",
-        "Shark Tale",
+        "Surf’s Up",
         "Finding Nemo",
-        "Surf’s Up"
+        "Shark Tale",
+        "The SpongeBob SquarePants Movie"
       ],
       "correctAnswer": "The SpongeBob SquarePants Movie",
       "explanation": "Clue: a sea sponge who works at a burger restaurant.",
@@ -4080,9 +4080,9 @@
       "prompt": "🚪🦁❄️ — which film is this?",
       "choices": [
         "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
-        "The Golden Compass",
         "Percy Jackson",
-        "Bridge to Terabithia"
+        "Bridge to Terabithia",
+        "The Golden Compass"
       ],
       "correctAnswer": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
       "explanation": "Clue: a wardrobe that leads to a snowy land with a lion.",
@@ -4096,8 +4096,8 @@
       "format": "multiple-choice",
       "prompt": "🐇🕳️👑 — which film is this?",
       "choices": [
-        "Alice in Wonderland",
         "Matilda",
+        "Alice in Wonderland",
         "The Wizard of Oz",
         "Peter Pan"
       ],
@@ -4111,12 +4111,12 @@
       "category": "Movies",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "🧚‍♀️🐊🪝 — which film is this?",
+      "prompt": "🧚‍♀️🐊✨ — which film is this?",
       "choices": [
+        "Alice in Wonderland",
+        "The Wizard of Oz",
         "Peter Pan",
-        "Hook",
-        "The NeverEnding Story",
-        "Alice in Wonderland"
+        "The NeverEnding Story"
       ],
       "correctAnswer": "Peter Pan",
       "explanation": "Clue: a flying boy, a fairy and a crocodile.",
@@ -4130,10 +4130,10 @@
       "format": "multiple-choice",
       "prompt": "🏐🌊🏝️ — which film is this?",
       "choices": [
-        "Cast Away",
         "The Martian",
+        "Swiss Family Robinson",
         "Life of Pi",
-        "Swiss Family Robinson"
+        "Cast Away"
       ],
       "correctAnswer": "Cast Away",
       "explanation": "Clue: a man stranded on an island with a volleyball.",
@@ -4148,9 +4148,9 @@
       "prompt": "🥀🏰📚 — which film is this?",
       "choices": [
         "Beauty and the Beast",
+        "Enchanted",
         "Cinderella",
-        "The Hunchback of Notre Dame",
-        "Enchanted"
+        "The Hunchback of Notre Dame"
       ],
       "correctAnswer": "Beauty and the Beast",
       "explanation": "Clue: a rose, a castle and a curse.",
@@ -4164,10 +4164,10 @@
       "format": "multiple-choice",
       "prompt": "🏃‍♂️🍫 — which film is this?",
       "choices": [
+        "The Blind Side",
         "Forrest Gump",
-        "The Terminal",
         "Cast Away",
-        "The Blind Side"
+        "The Terminal"
       ],
       "correctAnswer": "Forrest Gump",
       "explanation": "Clue: a man who runs across America and loves chocolates.",
@@ -4181,10 +4181,10 @@
       "format": "multiple-choice",
       "prompt": "🌆🎹🎤 — which film is this?",
       "choices": [
-        "La La Land",
-        "The Greatest Showman",
         "Chicago",
-        "Moulin Rouge!"
+        "Moulin Rouge!",
+        "La La Land",
+        "The Greatest Showman"
       ],
       "correctAnswer": "La La Land",
       "explanation": "Clue: a jazz pianist and an actress singing and dancing in Los Angeles.",
@@ -4198,10 +4198,10 @@
       "format": "multiple-choice",
       "prompt": "🏹🌳 — which film is this?",
       "choices": [
-        "Robin Hood",
         "Gladiator",
         "The Princess Bride",
-        "Brave"
+        "Brave",
+        "Robin Hood"
       ],
       "correctAnswer": "Robin Hood",
       "explanation": "Clue: an outlaw in green who robs the rich for the poor.",
@@ -4216,8 +4216,8 @@
       "prompt": "🏜️🪱 — which film is this?",
       "choices": [
         "Dune",
-        "Star Wars",
         "The Martian",
+        "Star Wars",
         "Mad Max: Fury Road"
       ],
       "correctAnswer": "Dune",
@@ -4232,10 +4232,10 @@
       "format": "multiple-choice",
       "prompt": "🛸💥🌎 — which film is this?",
       "choices": [
-        "Independence Day",
         "Arrival",
+        "Independence Day",
         "Close Encounters of the Third Kind",
-        "War of the Worlds"
+        "E.T. the Extra-Terrestrial"
       ],
       "correctAnswer": "Independence Day",
       "explanation": "Clue: alien spaceships attacking Earth.",
@@ -4249,10 +4249,10 @@
       "format": "multiple-choice",
       "prompt": "🐶🐱🏙️ — which film is this?",
       "choices": [
-        "The Secret Life of Pets",
-        "Zootopia",
+        "Over the Hedge",
         "Bolt",
-        "Over the Hedge"
+        "The Secret Life of Pets",
+        "Zootopia"
       ],
       "correctAnswer": "The Secret Life of Pets",
       "explanation": "Clue: pets having adventures when their owners go out.",
@@ -4266,10 +4266,10 @@
       "format": "multiple-choice",
       "prompt": "🐑🏙️ — which film is this?",
       "choices": [
-        "Shaun the Sheep Movie",
+        "Babe",
         "Chicken Run",
         "Wallace & Gromit",
-        "Babe"
+        "Shaun the Sheep Movie"
       ],
       "correctAnswer": "Shaun the Sheep Movie",
       "explanation": "Clue: a sheep who leaves the farm for the big city.",
@@ -4284,9 +4284,9 @@
       "prompt": "🐔🥧 — which film is this?",
       "choices": [
         "Chicken Run",
-        "Shaun the Sheep Movie",
+        "Chicken Little",
         "Barnyard",
-        "Chicken Little"
+        "Shaun the Sheep Movie"
       ],
       "correctAnswer": "Chicken Run",
       "explanation": "Clue: chickens trying to escape a pie factory.",
@@ -4300,9 +4300,9 @@
       "format": "multiple-choice",
       "prompt": "❄️🌰 — which film is this?",
       "choices": [
+        "Happy Feet",
         "Ice Age",
         "Frozen",
-        "Happy Feet",
         "Balto"
       ],
       "correctAnswer": "Ice Age",
@@ -4317,9 +4317,9 @@
       "format": "multiple-choice",
       "prompt": "🦊🚜 — which film is this?",
       "choices": [
-        "Fantastic Mr. Fox",
         "The Fox and the Hound",
         "Zootopia",
+        "Fantastic Mr. Fox",
         "Chicken Run"
       ],
       "correctAnswer": "Fantastic Mr. Fox",
@@ -4334,10 +4334,10 @@
       "format": "multiple-choice",
       "prompt": "🎓🏀🎶 — which film is this?",
       "choices": [
-        "High School Musical",
-        "Grease",
         "Camp Rock",
-        "Pitch Perfect"
+        "Pitch Perfect",
+        "Grease",
+        "High School Musical"
       ],
       "correctAnswer": "High School Musical",
       "explanation": "Clue: students who sing and dance at school.",
@@ -4366,12 +4366,12 @@
       "category": "Movies",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "🦕🐾 — which film is this?",
+      "prompt": "🦕🐾👦 — which film is this?",
       "choices": [
+        "Dinosaur",
         "The Good Dinosaur",
-        "The Land Before Time",
         "Ice Age",
-        "Dinosaur"
+        "The Lion King"
       ],
       "correctAnswer": "The Good Dinosaur",
       "explanation": "Clue: a young dinosaur and a boy lost in the wild.",
@@ -4385,9 +4385,9 @@
       "format": "multiple-choice",
       "prompt": "🐯🫖 — which film is this?",
       "choices": [
-        "The Tiger Who Came to Tea",
         "Paddington",
         "The Gruffalo",
+        "The Tiger Who Came to Tea",
         "Room on the Broom"
       ],
       "correctAnswer": "The Tiger Who Came to Tea",
@@ -4402,10 +4402,10 @@
       "format": "multiple-choice",
       "prompt": "🐭👹🌲 — which film is this?",
       "choices": [
-        "The Gruffalo",
-        "Room on the Broom",
+        "Zog",
         "Stick Man",
-        "Zog"
+        "Room on the Broom",
+        "The Gruffalo"
       ],
       "correctAnswer": "The Gruffalo",
       "explanation": "Clue: a clever mouse who invents a monster in the woods.",
@@ -4420,9 +4420,9 @@
       "prompt": "🐻🍊🧳 — which film is this?",
       "choices": [
         "Paddington",
+        "The Tiger Who Came to Tea",
         "Winnie the Pooh",
-        "Peter Rabbit",
-        "The Tiger Who Came to Tea"
+        "Peter Rabbit"
       ],
       "correctAnswer": "Paddington",
       "explanation": "Clue: a bear from Peru with marmalade sandwiches.",
@@ -4436,10 +4436,10 @@
       "format": "multiple-choice",
       "prompt": "🐰🥕 — which film is this?",
       "choices": [
-        "Peter Rabbit",
         "Watership Down",
-        "Zootopia",
-        "Paddington"
+        "Peter Rabbit",
+        "Paddington",
+        "Zootopia"
       ],
       "correctAnswer": "Peter Rabbit",
       "explanation": "Clue: a naughty rabbit in a blue jacket.",
@@ -4453,10 +4453,10 @@
       "format": "multiple-choice",
       "prompt": "⚔️👸🏴‍☠️ — which film is this?",
       "choices": [
-        "The Princess Bride",
+        "Stardust",
         "Shrek",
-        "Robin Hood",
-        "Stardust"
+        "The Princess Bride",
+        "Robin Hood"
       ],
       "correctAnswer": "The Princess Bride",
       "explanation": "Clue: sword fights, a giant and true love.",
@@ -4470,10 +4470,10 @@
       "format": "multiple-choice",
       "prompt": "🐆💎🔍 — which film is this?",
       "choices": [
-        "The Pink Panther",
         "Sherlock Holmes",
+        "Knives Out",
         "Clue",
-        "Knives Out"
+        "The Pink Panther"
       ],
       "correctAnswer": "The Pink Panther",
       "explanation": "Clue: a bumbling detective and a stolen diamond.",
@@ -4488,9 +4488,9 @@
       "prompt": "👻🔫🗽 — which film is this?",
       "choices": [
         "Ghostbusters",
+        "Hocus Pocus",
         "Casper",
-        "Beetlejuice",
-        "Hocus Pocus"
+        "Beetlejuice"
       ],
       "correctAnswer": "Ghostbusters",
       "explanation": "Clue: scientists who catch ghosts in New York.",
@@ -4504,10 +4504,10 @@
       "format": "multiple-choice",
       "prompt": "🚗🏁💨 — which film is this?",
       "choices": [
+        "Mission: Impossible",
         "The Fast and the Furious",
-        "Cars",
-        "Need for Speed",
-        "Baby Driver"
+        "The Matrix",
+        "Pirates of the Caribbean"
       ],
       "correctAnswer": "The Fast and the Furious",
       "explanation": "Clue: street racing with very fast cars.",
@@ -4519,15 +4519,15 @@
       "category": "Movies",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "🌍🧑‍🚀💫 — which film is this?",
+      "prompt": "🛰️💥🧑‍🚀 — which film is this?",
       "choices": [
-        "Gravity",
-        "The Martian",
         "Apollo 13",
+        "The Martian",
+        "Gravity",
         "Interstellar"
       ],
       "correctAnswer": "Gravity",
-      "explanation": "Clue: an astronaut alone in space trying to get home.",
+      "explanation": "Clue: space debris hits a spacecraft and an astronaut must find a way home.",
       "familyFriendly": true
     },
     {
@@ -4538,10 +4538,10 @@
       "format": "multiple-choice",
       "prompt": "🎩🎪🎶 — which film is this?",
       "choices": [
-        "The Greatest Showman",
         "La La Land",
         "Moulin Rouge!",
-        "Chicago"
+        "Chicago",
+        "The Greatest Showman"
       ],
       "correctAnswer": "The Greatest Showman",
       "explanation": "Clue: a circus showman who sings and dances.",
@@ -4556,8 +4556,8 @@
       "prompt": "🐎⚔️🌾 — which film is this?",
       "choices": [
         "War Horse",
-        "Black Beauty",
         "Seabiscuit",
+        "Black Beauty",
         "Hidalgo"
       ],
       "correctAnswer": "War Horse",
@@ -4572,10 +4572,10 @@
       "format": "multiple-choice",
       "prompt": "🐉👦📖 — which film is this?",
       "choices": [
-        "The NeverEnding Story",
-        "The Princess Bride",
         "Labyrinth",
-        "Willow"
+        "The NeverEnding Story",
+        "Willow",
+        "The Princess Bride"
       ],
       "correctAnswer": "The NeverEnding Story",
       "explanation": "Clue: a boy reading a book about a land that is disappearing.",
@@ -4589,10 +4589,10 @@
       "format": "multiple-choice",
       "prompt": "🕹️👾🍬 — which film is this?",
       "choices": [
-        "Wreck-It Ralph",
-        "Pixels",
+        "The Super Mario Bros. Movie",
         "Free Guy",
-        "The Super Mario Bros. Movie"
+        "Wreck-It Ralph",
+        "Pixels"
       ],
       "correctAnswer": "Wreck-It Ralph",
       "explanation": "Clue: a video game villain who wants to be a hero.",
@@ -4606,10 +4606,10 @@
       "format": "multiple-choice",
       "prompt": "🦊🐶 — which film is this?",
       "choices": [
-        "The Fox and the Hound",
-        "Bambi",
         "Brother Bear",
-        "Lady and the Tramp"
+        "Lady and the Tramp",
+        "Bambi",
+        "The Fox and the Hound"
       ],
       "correctAnswer": "The Fox and the Hound",
       "explanation": "Clue: an unlikely friendship between a fox and a hound.",
@@ -4640,10 +4640,10 @@
       "format": "multiple-choice",
       "prompt": "✨🏡🕯️ — which film is this?",
       "choices": [
+        "Luca",
         "Encanto",
         "Coco",
-        "Moana",
-        "Luca"
+        "Moana"
       ],
       "correctAnswer": "Encanto",
       "explanation": "Clue: a magical family house in Colombia.",
@@ -4657,9 +4657,9 @@
       "format": "multiple-choice",
       "prompt": "💀🎸🕯️ — which film is this?",
       "choices": [
-        "Coco",
         "Encanto",
-        "The Book of Life",
+        "Onward",
+        "Coco",
         "Luca"
       ],
       "correctAnswer": "Coco",
@@ -4674,10 +4674,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the French Revolution begin with the storming of the Bastille?",
       "choices": [
-        "1784",
+        "1792",
         "1787",
-        "1789",
-        "1792"
+        "1784",
+        "1789"
       ],
       "correctAnswer": "1789",
       "explanation": "This happened in 1789.",
@@ -4691,10 +4691,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did Christopher Columbus first reach the Americas?",
       "choices": [
-        "1487",
-        "1490",
         "1492",
-        "1495"
+        "1490",
+        "1495",
+        "1487"
       ],
       "correctAnswer": "1492",
       "explanation": "This happened in 1492.",
@@ -4708,10 +4708,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Gunpowder Plot try to blow up the Houses of Parliament?",
       "choices": [
-        "1600",
-        "1603",
+        "1608",
         "1605",
-        "1608"
+        "1603",
+        "1600"
       ],
       "correctAnswer": "1605",
       "explanation": "This happened in 1605.",
@@ -4725,10 +4725,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the Battle of Waterloo fought?",
       "choices": [
-        "1810",
         "1813",
+        "1818",
         "1815",
-        "1818"
+        "1810"
       ],
       "correctAnswer": "1815",
       "explanation": "This happened in 1815.",
@@ -4742,10 +4742,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the American Declaration of Independence signed?",
       "choices": [
-        "1771",
+        "1779",
         "1774",
-        "1776",
-        "1779"
+        "1771",
+        "1776"
       ],
       "correctAnswer": "1776",
       "explanation": "This happened in 1776.",
@@ -4759,9 +4759,9 @@
       "format": "multiple-choice",
       "prompt": "In which year did the First World War begin?",
       "choices": [
-        "1909",
-        "1912",
         "1914",
+        "1912",
+        "1909",
         "1917"
       ],
       "correctAnswer": "1914",
@@ -4777,8 +4777,8 @@
       "prompt": "In which year did the Russian Revolution take place?",
       "choices": [
         "1912",
-        "1915",
         "1917",
+        "1915",
         "1920"
       ],
       "correctAnswer": "1917",
@@ -4793,8 +4793,8 @@
       "format": "multiple-choice",
       "prompt": "In which year did women in the UK get the same voting rights as men?",
       "choices": [
-        "1923",
         "1926",
+        "1923",
         "1928",
         "1931"
       ],
@@ -4812,8 +4812,8 @@
       "choices": [
         "1942",
         "1945",
-        "1947",
-        "1950"
+        "1950",
+        "1947"
       ],
       "correctAnswer": "1947",
       "explanation": "This happened in 1947.",
@@ -4827,10 +4827,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the National Health Service founded in the UK?",
       "choices": [
-        "1943",
-        "1946",
         "1948",
-        "1951"
+        "1951",
+        "1946",
+        "1943"
       ],
       "correctAnswer": "1948",
       "explanation": "This happened in 1948.",
@@ -4844,10 +4844,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Cuban Missile Crisis happen?",
       "choices": [
-        "1957",
-        "1960",
+        "1965",
         "1962",
-        "1965"
+        "1957",
+        "1960"
       ],
       "correctAnswer": "1962",
       "explanation": "This happened in 1962.",
@@ -4862,9 +4862,9 @@
       "prompt": "In which year did the Berlin Wall get built?",
       "choices": [
         "1956",
-        "1959",
+        "1964",
         "1961",
-        "1964"
+        "1959"
       ],
       "correctAnswer": "1961",
       "explanation": "This happened in 1961.",
@@ -4878,10 +4878,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Chernobyl disaster happen?",
       "choices": [
+        "1989",
         "1981",
         "1984",
-        "1986",
-        "1989"
+        "1986"
       ],
       "correctAnswer": "1986",
       "explanation": "This happened in 1986.",
@@ -4895,10 +4895,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the World Health Organization founded?",
       "choices": [
-        "1943",
-        "1946",
         "1948",
-        "1951"
+        "1951",
+        "1946",
+        "1943"
       ],
       "correctAnswer": "1948",
       "explanation": "This happened in 1948.",
@@ -4912,10 +4912,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was Yuri Gagarin sent into space as the first human?",
       "choices": [
-        "1956",
         "1959",
         "1961",
-        "1964"
+        "1964",
+        "1956"
       ],
       "correctAnswer": "1961",
       "explanation": "This happened in 1961.",
@@ -4929,10 +4929,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Space Shuttle Challenger break apart after launch?",
       "choices": [
-        "1981",
+        "1989",
         "1984",
         "1986",
-        "1989"
+        "1981"
       ],
       "correctAnswer": "1986",
       "explanation": "This happened in 1986.",
@@ -4946,10 +4946,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the Hubble Space Telescope launched?",
       "choices": [
-        "1985",
         "1988",
-        "1990",
-        "1993"
+        "1993",
+        "1985",
+        "1990"
       ],
       "correctAnswer": "1990",
       "explanation": "This happened in 1990.",
@@ -4963,9 +4963,9 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Rosetta spacecraft land a probe on a comet?",
       "choices": [
+        "2014",
         "2009",
         "2012",
-        "2014",
         "2017"
       ],
       "correctAnswer": "2014",
@@ -4980,9 +4980,9 @@
       "format": "multiple-choice",
       "prompt": "In which year was Pluto reclassified as a dwarf planet?",
       "choices": [
-        "2001",
         "2004",
         "2006",
+        "2001",
         "2009"
       ],
       "correctAnswer": "2006",
@@ -4997,10 +4997,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first episode of Coronation Street broadcast?",
       "choices": [
-        "1955",
         "1958",
+        "1963",
         "1960",
-        "1963"
+        "1955"
       ],
       "correctAnswer": "1960",
       "explanation": "This happened in 1960.",
@@ -5014,10 +5014,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first episode of EastEnders broadcast?",
       "choices": [
-        "1980",
+        "1988",
         "1983",
-        "1985",
-        "1988"
+        "1980",
+        "1985"
       ],
       "correctAnswer": "1985",
       "explanation": "This happened in 1985.",
@@ -5031,10 +5031,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first episode of Blue Peter shown?",
       "choices": [
-        "1953",
-        "1956",
         "1958",
-        "1961"
+        "1961",
+        "1953",
+        "1956"
       ],
       "correctAnswer": "1958",
       "explanation": "This happened in 1958.",
@@ -5048,10 +5048,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the first episode of The Simpsons air?",
       "choices": [
-        "1984",
-        "1987",
+        "1992",
         "1989",
-        "1992"
+        "1987",
+        "1984"
       ],
       "correctAnswer": "1989",
       "explanation": "This happened in 1989.",
@@ -5065,10 +5065,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the first episode of Game of Thrones air?",
       "choices": [
+        "2014",
         "2006",
-        "2009",
         "2011",
-        "2014"
+        "2009"
       ],
       "correctAnswer": "2011",
       "explanation": "This happened in 2011.",
@@ -5083,9 +5083,9 @@
       "prompt": "In which year was the first episode of Star Trek shown?",
       "choices": [
         "1961",
+        "1969",
         "1964",
-        "1966",
-        "1969"
+        "1966"
       ],
       "correctAnswer": "1966",
       "explanation": "This happened in 1966.",
@@ -5099,10 +5099,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Eurovision Song Contest first take place?",
       "choices": [
-        "1951",
-        "1954",
         "1956",
-        "1959"
+        "1959",
+        "1951",
+        "1954"
       ],
       "correctAnswer": "1956",
       "explanation": "This happened in 1956.",
@@ -5117,9 +5117,9 @@
       "prompt": "In which year did The Beatles release the album Sgt. Pepper’s Lonely Hearts Club Band?",
       "choices": [
         "1962",
-        "1965",
         "1967",
-        "1970"
+        "1970",
+        "1965"
       ],
       "correctAnswer": "1967",
       "explanation": "This happened in 1967.",
@@ -5133,10 +5133,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the first Glastonbury Festival take place?",
       "choices": [
+        "1973",
         "1965",
-        "1968",
         "1970",
-        "1973"
+        "1968"
       ],
       "correctAnswer": "1970",
       "explanation": "This happened in 1970.",
@@ -5151,9 +5151,9 @@
       "prompt": "In which year did Michael Jackson release the album Thriller?",
       "choices": [
         "1977",
+        "1985",
         "1980",
-        "1982",
-        "1985"
+        "1982"
       ],
       "correctAnswer": "1982",
       "explanation": "This happened in 1982.",
@@ -5165,12 +5165,12 @@
       "category": "Music",
       "difficulty": "medium",
       "format": "multiple-choice",
-      "prompt": "In which year did Oasis release the album (What’s the Story) Morning Glory??",
+      "prompt": "In which year did Oasis release the album (What’s the Story) Morning Glory?",
       "choices": [
-        "1990",
-        "1993",
         "1995",
-        "1998"
+        "1998",
+        "1993",
+        "1990"
       ],
       "correctAnswer": "1995",
       "explanation": "This happened in 1995.",
@@ -5184,10 +5184,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the Live Aid concerts take place?",
       "choices": [
-        "1980",
-        "1983",
+        "1988",
         "1985",
-        "1988"
+        "1980",
+        "1983"
       ],
       "correctAnswer": "1985",
       "explanation": "This happened in 1985.",
@@ -5201,10 +5201,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did The Beatles first appear on The Ed Sullivan Show in the USA?",
       "choices": [
-        "1959",
+        "1967",
         "1962",
         "1964",
-        "1967"
+        "1959"
       ],
       "correctAnswer": "1964",
       "explanation": "This happened in 1964.",
@@ -5218,10 +5218,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the World Wide Web become publicly available?",
       "choices": [
-        "1986",
         "1989",
-        "1991",
-        "1994"
+        "1994",
+        "1986",
+        "1991"
       ],
       "correctAnswer": "1991",
       "explanation": "This happened in 1991.",
@@ -5235,10 +5235,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first YouTube video uploaded?",
       "choices": [
-        "2000",
-        "2003",
         "2005",
-        "2008"
+        "2008",
+        "2003",
+        "2000"
       ],
       "correctAnswer": "2005",
       "explanation": "This happened in 2005.",
@@ -5252,10 +5252,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was Facebook founded?",
       "choices": [
-        "1999",
         "2002",
         "2004",
-        "2007"
+        "2007",
+        "1999"
       ],
       "correctAnswer": "2004",
       "explanation": "This happened in 2004.",
@@ -5286,10 +5286,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was Google founded?",
       "choices": [
-        "1993",
         "1996",
-        "1998",
-        "2001"
+        "1993",
+        "2001",
+        "1998"
       ],
       "correctAnswer": "1998",
       "explanation": "This happened in 1998.",
@@ -5303,9 +5303,9 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first IBM personal computer released?",
       "choices": [
+        "1981",
         "1976",
         "1979",
-        "1981",
         "1984"
       ],
       "correctAnswer": "1981",
@@ -5320,9 +5320,9 @@
       "format": "multiple-choice",
       "prompt": "In which year did the first Harry Potter film come out?",
       "choices": [
-        "1996",
         "1999",
         "2001",
+        "1996",
         "2004"
       ],
       "correctAnswer": "2001",
@@ -5337,10 +5337,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the first Toy Story film come out?",
       "choices": [
-        "1990",
         "1993",
+        "1998",
         "1995",
-        "1998"
+        "1990"
       ],
       "correctAnswer": "1995",
       "explanation": "This happened in 1995.",
@@ -5354,10 +5354,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the first Lord of the Rings film come out?",
       "choices": [
-        "1996",
+        "2004",
         "1999",
-        "2001",
-        "2004"
+        "1996",
+        "2001"
       ],
       "correctAnswer": "2001",
       "explanation": "This happened in 2001.",
@@ -5371,10 +5371,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the first James Bond film, Dr. No, come out?",
       "choices": [
-        "1957",
-        "1960",
         "1962",
-        "1965"
+        "1960",
+        "1965",
+        "1957"
       ],
       "correctAnswer": "1962",
       "explanation": "This happened in 1962.",
@@ -5388,10 +5388,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the first Frozen film come out?",
       "choices": [
-        "2008",
-        "2011",
+        "2016",
         "2013",
-        "2016"
+        "2011",
+        "2008"
       ],
       "correctAnswer": "2013",
       "explanation": "This happened in 2013.",
@@ -5405,10 +5405,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first Jurassic Park film released?",
       "choices": [
+        "1996",
         "1988",
-        "1991",
         "1993",
-        "1996"
+        "1991"
       ],
       "correctAnswer": "1993",
       "explanation": "This happened in 1993.",
@@ -5423,9 +5423,9 @@
       "prompt": "In which year did London last host the Summer Olympics?",
       "choices": [
         "2007",
+        "2015",
         "2010",
-        "2012",
-        "2015"
+        "2012"
       ],
       "correctAnswer": "2012",
       "explanation": "This happened in 2012.",
@@ -5439,10 +5439,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first FIFA World Cup held?",
       "choices": [
-        "1925",
-        "1928",
         "1930",
-        "1933"
+        "1933",
+        "1925",
+        "1928"
       ],
       "correctAnswer": "1930",
       "explanation": "This happened in 1930.",
@@ -5456,10 +5456,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did Roger Bannister run the first sub-four-minute mile?",
       "choices": [
-        "1949",
-        "1952",
+        "1957",
         "1954",
-        "1957"
+        "1952",
+        "1949"
       ],
       "correctAnswer": "1954",
       "explanation": "This happened in 1954.",
@@ -5473,8 +5473,8 @@
       "format": "multiple-choice",
       "prompt": "In which year did Usain Bolt set the 100 metres world record in Berlin?",
       "choices": [
-        "2004",
         "2007",
+        "2004",
         "2009",
         "2012"
       ],
@@ -5492,8 +5492,8 @@
       "choices": [
         "1998",
         "2001",
-        "2003",
-        "2006"
+        "2006",
+        "2003"
       ],
       "correctAnswer": "2003",
       "explanation": "This happened in 2003.",
@@ -5507,10 +5507,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did Andy Murray win his first Wimbledon singles title?",
       "choices": [
-        "2008",
-        "2011",
         "2013",
-        "2016"
+        "2016",
+        "2011",
+        "2008"
       ],
       "correctAnswer": "2013",
       "explanation": "This happened in 2013.",
@@ -5524,10 +5524,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the London Underground open?",
       "choices": [
-        "1858",
         "1861",
         "1863",
-        "1866"
+        "1866",
+        "1858"
       ],
       "correctAnswer": "1863",
       "explanation": "This happened in 1863.",
@@ -5541,10 +5541,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did the first edition of the Radio Times go on sale?",
       "choices": [
-        "1918",
+        "1926",
         "1921",
         "1923",
-        "1926"
+        "1918"
       ],
       "correctAnswer": "1923",
       "explanation": "This happened in 1923.",
@@ -5558,10 +5558,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did decimal currency arrive in the UK?",
       "choices": [
+        "1974",
         "1966",
         "1969",
-        "1971",
-        "1974"
+        "1971"
       ],
       "correctAnswer": "1971",
       "explanation": "This happened in 1971.",
@@ -5575,10 +5575,10 @@
       "format": "multiple-choice",
       "prompt": "In which year did Scotland vote in its independence referendum?",
       "choices": [
-        "2009",
-        "2012",
         "2014",
-        "2017"
+        "2009",
+        "2017",
+        "2012"
       ],
       "correctAnswer": "2014",
       "explanation": "This happened in 2014.",
@@ -5592,10 +5592,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the Forth Bridge opened?",
       "choices": [
-        "1885",
-        "1888",
+        "1893",
         "1890",
-        "1893"
+        "1885",
+        "1888"
       ],
       "correctAnswer": "1890",
       "explanation": "This happened in 1890.",
@@ -5610,9 +5610,9 @@
       "prompt": "In which year did the Scottish Parliament reconvene for the first time?",
       "choices": [
         "1994",
-        "1997",
+        "2002",
         "1999",
-        "2002"
+        "1997"
       ],
       "correctAnswer": "1999",
       "explanation": "This happened in 1999.",
@@ -5626,10 +5626,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was the first edition of the Oxford English Dictionary finished?",
       "choices": [
+        "1931",
         "1923",
         "1926",
-        "1928",
-        "1931"
+        "1928"
       ],
       "correctAnswer": "1928",
       "explanation": "This happened in 1928.",
@@ -5643,9 +5643,9 @@
       "format": "multiple-choice",
       "prompt": "In which year was George Orwell’s Nineteen Eighty-Four published?",
       "choices": [
+        "1949",
         "1944",
         "1947",
-        "1949",
         "1952"
       ],
       "correctAnswer": "1949",
@@ -5660,9 +5660,9 @@
       "format": "multiple-choice",
       "prompt": "In which year was Charles Dickens’s A Christmas Carol published?",
       "choices": [
-        "1838",
         "1841",
         "1843",
+        "1838",
         "1846"
       ],
       "correctAnswer": "1843",
@@ -5677,10 +5677,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was Roald Dahl’s Charlie and the Chocolate Factory published?",
       "choices": [
+        "1967",
         "1959",
-        "1962",
         "1964",
-        "1967"
+        "1962"
       ],
       "correctAnswer": "1964",
       "explanation": "This happened in 1964.",
@@ -5695,9 +5695,9 @@
       "prompt": "In which year was J.R.R. Tolkien’s The Hobbit published?",
       "choices": [
         "1932",
+        "1940",
         "1935",
-        "1937",
-        "1940"
+        "1937"
       ],
       "correctAnswer": "1937",
       "explanation": "This happened in 1937.",
@@ -5711,10 +5711,10 @@
       "format": "multiple-choice",
       "prompt": "In which year was Agatha Christie’s first novel, The Mysterious Affair at Styles, published?",
       "choices": [
-        "1915",
-        "1918",
         "1920",
-        "1923"
+        "1923",
+        "1915",
+        "1918"
       ],
       "correctAnswer": "1920",
       "explanation": "This happened in 1920.",
@@ -7076,13 +7076,13 @@
       "category": "Animals",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "A human has 206 bones. Is an adult giraffe’s number of neck vertebrae higher or lower?",
+      "prompt": "A horse has 18 pairs of ribs. Is the number of pairs of ribs in an adult human higher or lower?",
       "choices": [
         "Higher",
         "Lower"
       ],
       "correctAnswer": "Lower",
-      "explanation": "Giraffes have seven neck vertebrae, the same number as a human neck.",
+      "explanation": "An adult human has 12 pairs of ribs, fewer than a horse’s 18 pairs.",
       "familyFriendly": true
     },
     {

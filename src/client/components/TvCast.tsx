@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { Button } from './ui';
 import { Icon } from './Icon';
 import { displayUrl, prettyAddress } from './QrCode';
@@ -32,6 +33,7 @@ export function TvCastCard({
   onToast?: (msg: string) => void;
 }) {
   const url = displayUrl(code, pairCode);
+  const [showManualCast, setShowManualCast] = useState(false);
 
   const copy = async () => {
     try {
@@ -64,18 +66,35 @@ export function TvCastCard({
         </span>
       </div>
       <p className="mt-1 text-xs text-white/65">
-        This opens a TV-only screen. It shows public game information and never the answers. Cast or mirror that screen from your phone
-        (Android: Cast → Cast tab. iPhone: Screen Mirroring / AirPlay). Or type the TV link into your TV browser.
+        This opens a TV-only screen. It shows public game information and never the answers. Type the TV link into your TV browser, or cast it from your phone.
       </p>
       <div className="mt-2 rounded-xl border border-white/10 bg-black/35 px-2.5 py-2 font-mono text-xs break-all text-cyan-200">{prettyAddress(url)}</div>
       <div className="mt-2 flex flex-wrap gap-2">
         <Button variant="cyan" size="sm" onClick={open}>
           Open TV-safe screen
         </Button>
+        <Button
+          variant="secondary"
+          size="sm"
+          aria-expanded={showManualCast}
+          onClick={() => setShowManualCast((open) => !open)}
+        >
+          Cast from phone
+        </Button>
         <Button variant="secondary" size="sm" onClick={() => void copy()}>
           Copy TV link
         </Button>
       </div>
+      {showManualCast && (
+        <div className="mt-2 rounded-xl border border-cyan-300/20 bg-black/25 p-2.5 text-xs text-white/75">
+          <div className="font-extrabold text-cyan-100">Cast manually from your phone</div>
+          <ol className="mt-1.5 list-decimal space-y-1 pl-4">
+            <li>On your phone, open the TV-safe screen: scan the TV display QR code, or open the TV link above.</li>
+            <li>Start your phone's casting or screen-mirroring software (for example Google Home, Smart View, AirPlay, Miracast or a Cast to TV app).</li>
+            <li>Choose your TV, then keep the TV-safe tab on screen while you play.</li>
+          </ol>
+        </div>
+      )}
       <p className="mt-2 text-[0.7rem] leading-snug text-amber-100/80">
         Do not mirror the host screen itself: the host screen shows hidden answers.
       </p>
