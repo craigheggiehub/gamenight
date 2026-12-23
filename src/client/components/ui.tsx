@@ -1,4 +1,5 @@
-import { useEffect, useMemo, type ButtonHTMLAttributes, type InputHTMLAttributes, type ReactNode } from 'react';
+import { useEffect, useMemo, type ButtonHTMLAttributes, type CSSProperties, type InputHTMLAttributes, type ReactNode } from 'react';
+import { GameIcon, Icon, TeamGlyph } from './Icon';
 
 export function cn(...parts: (string | false | null | undefined)[]): string {
   return parts.filter(Boolean).join(' ');
@@ -33,9 +34,9 @@ export function Button({
 // ---------------------------------------------------------------------------
 // Surfaces
 // ---------------------------------------------------------------------------
-export function Card({ className, children, onClick }: { className?: string; children: ReactNode; onClick?: () => void }) {
+export function Card({ className, children, onClick, style }: { className?: string; children: ReactNode; onClick?: () => void; style?: CSSProperties }) {
   return (
-    <div className={cn('glass rounded-3xl p-4 sm:p-5', className)} onClick={onClick}>
+    <div className={cn('glass rounded-3xl p-4 sm:p-5', className)} onClick={onClick} style={style}>
       {children}
     </div>
   );
@@ -48,7 +49,7 @@ export function Aurora() {
 export function SectionTitle({ children, right }: { children: ReactNode; right?: ReactNode }) {
   return (
     <div className="mb-3 flex items-center justify-between gap-3">
-      <h2 className="text-xs font-extrabold tracking-[0.22em] text-white/55 uppercase">{children}</h2>
+      <h2 className="eyebrow">{children}</h2>
       {right}
     </div>
   );
@@ -107,7 +108,7 @@ export function Modal({
             aria-label="Close"
             className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/10 text-lg font-bold text-white/80 hover:bg-white/20"
           >
-            ✕
+            <Icon name="x" className="h-5 w-5" strokeWidth={2.2} />
           </button>
         </div>
         <div className="thin-scroll overflow-y-auto px-5 py-4">{children}</div>
@@ -225,7 +226,7 @@ export function Segmented<T extends string>({
   onChange,
   className,
 }: {
-  options: { value: T; label: string }[];
+  options: { value: T; label: string; icon?: ReactNode }[];
   value: T;
   onChange: (v: T) => void;
   className?: string;
@@ -239,12 +240,13 @@ export function Segmented<T extends string>({
           aria-pressed={value === opt.value}
           onClick={() => onChange(opt.value)}
           className={cn(
-            'min-h-[2.6rem] rounded-xl border px-3.5 py-2 text-sm font-bold transition-colors',
+            'inline-flex min-h-[2.6rem] items-center justify-center gap-1.5 rounded-xl border px-3.5 py-2 text-sm font-bold transition-colors',
             value === opt.value
               ? 'border-transparent bg-gradient-to-r from-pink-500/90 to-violet-500/90 text-white shadow-lg shadow-pink-500/20'
               : 'border-white/15 bg-white/5 text-white/75 hover:bg-white/10',
           )}
         >
+          {opt.icon}
           {opt.label}
         </button>
       ))}
@@ -256,14 +258,17 @@ export function Segmented<T extends string>({
 // Small visuals
 // ---------------------------------------------------------------------------
 export function TeamDot({ color, icon, size = 'md' }: { color: string; icon?: string; size?: 'sm' | 'md' | 'lg' }) {
-  const dim = size === 'sm' ? 'h-7 w-7 text-sm' : size === 'lg' ? 'h-12 w-12 text-2xl' : 'h-9 w-9 text-lg';
+  const dim = size === 'sm' ? 'h-7 w-7 rounded-[0.6rem]' : size === 'lg' ? 'h-12 w-12 rounded-2xl' : 'h-9 w-9 rounded-xl';
   return (
     <span
       aria-hidden="true"
-      className={cn('flex shrink-0 items-center justify-center rounded-xl font-black text-[#07101f] shadow-lg', dim)}
-      style={{ background: color, boxShadow: `0 4px 18px -4px ${color}aa` }}
+      className={cn('flex shrink-0 items-center justify-center text-[#07101f] shadow-lg', dim)}
+      style={{
+        background: `linear-gradient(145deg, ${color} 0%, ${color}e6 58%, ${color}b8 100%)`,
+        boxShadow: `0 4px 18px -4px ${color}aa, inset 0 1px 0 rgba(255,255,255,0.4)`,
+      }}
     >
-      {icon || '★'}
+      <TeamGlyph icon={icon} />
     </span>
   );
 }
@@ -331,8 +336,8 @@ export function LoadingScreen({ label = 'Connecting…' }: { label?: string }) {
   return (
     <div className="flex min-h-dvh flex-col items-center justify-center gap-4 px-6 text-center">
       <Aurora />
-      <div className="anim-spin-slow text-5xl" aria-hidden="true">
-        🎡
+      <div className="flex h-20 w-20 items-center justify-center rounded-[1.6rem] border border-white/15 bg-white/8 shadow-2xl shadow-violet-700/30" aria-hidden="true">
+        <Icon name="loader" className="anim-spin-slow h-10 w-10 text-amber-200" strokeWidth={2.2} />
       </div>
       <div className="text-lg font-bold text-white/80" role="status">
         {label}
@@ -341,11 +346,11 @@ export function LoadingScreen({ label = 'Connecting…' }: { label?: string }) {
   );
 }
 
-export function EmptyState({ icon, title, text, children }: { icon: string; title: string; text?: string; children?: ReactNode }) {
+export function EmptyState({ icon, title, text, children }: { icon?: string; title: string; text?: string; children?: ReactNode }) {
   return (
     <div className="flex flex-col items-center gap-2 rounded-3xl border border-dashed border-white/15 px-6 py-10 text-center">
-      <div className="text-4xl" aria-hidden="true">
-        {icon}
+      <div className="mb-1 flex h-16 w-16 items-center justify-center rounded-2xl border border-white/12 bg-gradient-to-br from-white/12 to-white/4 text-amber-200 shadow-lg shadow-black/30" aria-hidden="true">
+        <GameIcon icon={icon} className="h-8 w-8" />
       </div>
       <div className="text-lg font-extrabold">{title}</div>
       {text && <p className="max-w-sm text-sm text-white/60">{text}</p>}

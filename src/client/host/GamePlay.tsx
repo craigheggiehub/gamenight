@@ -16,6 +16,7 @@ import type { AckResult } from '../lib/socket';
 import { formatClock, useCountdown } from '../lib/useCountdown';
 import { useTimerSounds } from '../lib/useTimerSounds';
 import { Button, Card, Modal, TeamDot, cn } from '../components/ui';
+import { GameIcon, Icon, TeamGlyph } from '../components/Icon';
 import type { ActFn } from './Lobby';
 
 type ActiveGame = NonNullable<ControllerState['game']>;
@@ -28,7 +29,6 @@ export interface GamePlayProps {
   act: ActFn;
   gact: (action: GameAction) => Promise<AckResult>;
   onToast: (msg: string) => void;
-  onOpenScores: () => void;
 }
 
 // ---------------------------------------------------------------------------
@@ -56,7 +56,7 @@ function HostTimer({ timer, offset, run }: { timer: TimerState; offset: number; 
     <div className="glass sticky top-2 z-20 mb-3 rounded-2xl px-3 py-2">
       <div className="flex items-center gap-3">
         <div className={cn('min-w-[4.4rem] text-center font-mono text-3xl font-black tabular-nums', urgent ? 'text-rose-300' : paused ? 'text-amber-200' : 'text-white')}>
-          {paused ? '⏸' : formatClock(cd.seconds)}
+          {paused ? <Icon name="pause" className="mx-auto h-7 w-7 text-amber-200" /> : formatClock(cd.seconds)}
         </div>
         <div className="min-w-0 flex-1">
           <div className="truncate text-xs font-bold text-white/60">
@@ -70,7 +70,7 @@ function HostTimer({ timer, offset, run }: { timer: TimerState; offset: number; 
         {(running || paused) && (
           <div className="flex shrink-0 gap-1.5">
             <Button size="sm" variant="secondary" aria-label={running ? 'Pause timer' : 'Resume timer'} onClick={() => run(running ? { type: 'pause_timer' } : { type: 'resume_timer' })}>
-              {running ? '⏸' : '▶'}
+              {running ? <Icon name="pause" className="h-4 w-4" /> : <Icon name="play" className="h-4 w-4" />}
             </Button>
             <Button size="sm" variant="secondary" onClick={() => run({ type: 'extend_timer', seconds: 15 })}>
               +15s
@@ -88,8 +88,8 @@ function IntroCard({ meta, instructions, scoring, onStart, icon }: { meta?: Game
     <Card className="anim-rise relative overflow-hidden">
       <div className="pointer-events-none absolute -top-16 -right-10 h-44 w-44 rounded-full bg-pink-500/25 blur-3xl" aria-hidden="true" />
       <div className="flex items-center gap-3">
-        <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-white/10 text-3xl" aria-hidden="true">
-          {icon ?? meta?.icon ?? '🎮'}
+        <div className="flex h-14 w-14 items-center justify-center rounded-2xl border border-white/15 bg-gradient-to-br from-pink-500/30 via-violet-600/25 to-cyan-500/20 text-amber-100 shadow-lg shadow-violet-900/30" aria-hidden="true">
+          <GameIcon icon={icon ?? meta?.icon} className="h-8 w-8" />
         </div>
         <div>
           <div className="text-xs font-extrabold tracking-[0.2em] text-white/55 uppercase">Get ready</div>
@@ -108,7 +108,7 @@ function IntroCard({ meta, instructions, scoring, onStart, icon }: { meta?: Game
         </p>
       )}
       <Button size="xl" className="mt-4" onClick={onStart}>
-        ▶ Start {meta?.name ?? 'Game'}
+        <Icon name="play" className="h-5 w-5" /> Start {meta?.name ?? 'Game'}
       </Button>
     </Card>
   );
@@ -117,7 +117,7 @@ function IntroCard({ meta, instructions, scoring, onStart, icon }: { meta?: Game
 function NextButton({ isLast, label, onClick, disabled }: { isLast: boolean; label?: string; onClick: () => void; disabled?: boolean }) {
   return (
     <Button size="xl" variant="cyan" className="mt-3" onClick={onClick} disabled={disabled}>
-      {isLast ? '🏁 Finish Game' : `${label ?? 'Next'} →`}
+      {isLast ? <><Icon name="flag" className="h-5 w-5" /> Finish Game</> : <>{label ?? 'Next'} <Icon name="arrowRight" className="h-5 w-5" /></>}
     </Button>
   );
 }
@@ -226,7 +226,7 @@ function QuizControls({ state, game, view, run }: { state: ControllerState; game
           })}
           {!revealed && (
             <Button variant="secondary" size="lg" className="w-full" disabled={cluesShown >= allClues.length} onClick={() => run({ type: 'next_clue' })}>
-              🔎 Next Clue ({cluesShown}/{allClues.length}) — fewer clues score more
+              <Icon name="eye" className="h-4 w-4" /> Next Clue ({cluesShown}/{allClues.length}) — fewer clues score more
             </Button>
           )}
         </div>
@@ -262,9 +262,9 @@ function QuizControls({ state, game, view, run }: { state: ControllerState; game
                   <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white/10 text-sm font-black text-white/70">{String.fromCharCode(65 + i)}</span>
                   <span className="min-w-0 flex-1">{choice}</span>
                   {revealed ? (
-                    isCorrect ? <span className="shrink-0 text-sm font-black text-emerald-300">✓ Correct</span> : isTeamAnswer ? <span className="shrink-0 text-sm font-black text-rose-300">✗ Team's answer</span> : null
+                    isCorrect ? <span className="inline-flex shrink-0 items-center gap-1 text-sm font-black text-emerald-300"><Icon name="check" className="h-4 w-4" strokeWidth={2.6} /> Correct</span> : isTeamAnswer ? <span className="inline-flex shrink-0 items-center gap-1 text-sm font-black text-rose-300"><Icon name="x" className="h-4 w-4" strokeWidth={2.6} /> Team's answer</span> : null
                   ) : isCorrect ? (
-                    <span className="shrink-0 rounded-full bg-cyan-400/20 px-2 py-0.5 text-[0.65rem] font-black text-cyan-100">✓ ANSWER</span>
+                    <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-cyan-400/20 px-2 py-0.5 text-[0.65rem] font-black text-cyan-100"><Icon name="check" className="h-3 w-3" strokeWidth={2.8} /> ANSWER</span>
                   ) : null}
                 </button>
               );
@@ -296,13 +296,13 @@ function QuizControls({ state, game, view, run }: { state: ControllerState; game
                       aria-label={`${t.name} guess`}
                     />
                     <Button size="sm" variant="secondary" onClick={() => submitClosest(t.id)} disabled={busy || value.trim() === '' || (g !== undefined && g.value === Number(value))}>
-                      {g ? '✓ Saved' : 'Set'}
+                      {g ? <><Icon name="check" className="h-3.5 w-3.5" strokeWidth={2.6} /> Saved</> : 'Set'}
                     </Button>
                   </div>
                 );
               })}
               <Button size="xl" onClick={() => (hasUnsaved ? lockAndReveal() : run({ type: 'lock_guesses' }))} disabled={busy || ((view.submittedTeamIds ?? []).length === 0 && !hasUnsaved)}>
-                🔒 Save Guesses & Reveal Answer
+                <Icon name="lock" className="h-4 w-4" /> Save Guesses & Reveal Answer
               </Button>
               <Button variant="ghost" size="lg" className="w-full" onClick={() => run({ type: 'reveal', skip: true })} disabled={busy}>
                 Skip scoring & reveal answer
@@ -334,7 +334,7 @@ function QuizControls({ state, game, view, run }: { state: ControllerState; game
                 })}
               {!view.scored && !view.skipped && (view.closestTeamIds ?? []).length > 0 && (
                 <Button size="xl" variant="success" onClick={() => run({ type: 'award_closest' })}>
-                  🏆 Award points to the closest {view.closestTeamIds && view.closestTeamIds.length > 1 ? 'teams' : 'team'}
+                  <Icon name="trophy" className="h-5 w-5" /> Award points to the closest {view.closestTeamIds && view.closestTeamIds.length > 1 ? 'teams' : 'team'}
                 </Button>
               )}
               {view.scored && <p className="text-center text-sm font-bold text-emerald-300">Points awarded.</p>}
@@ -346,7 +346,7 @@ function QuizControls({ state, game, view, run }: { state: ControllerState; game
 
       {!revealed && formatKind !== 'closest' && (
         <Button variant="secondary" size="lg" className="w-full" onClick={() => run({ type: 'reveal' })}>
-          👁 Reveal Answer (no team answered)
+          <Icon name="eye" className="h-4 w-4" /> Reveal Answer (no team answered)
         </Button>
       )}
 
@@ -365,19 +365,19 @@ function QuizControls({ state, game, view, run }: { state: ControllerState; game
           )}
           {view.verdict === 'correct' && (
             <div className="rounded-2xl border border-emerald-400/50 bg-emerald-500/15 px-4 py-3 text-center text-lg font-black text-emerald-200">
-              ✓ Correct! +{view.awarded ?? 0} points
+              <Icon name="check" className="h-5 w-5" strokeWidth={2.6} /> Correct! +{view.awarded ?? 0} points
             </div>
           )}
-          {view.verdict === 'wrong' && <div className="rounded-2xl border border-rose-400/40 bg-rose-500/10 px-4 py-3 text-center text-lg font-black text-rose-200">✗ Wrong — no points</div>}
+          {view.verdict === 'wrong' && <div className="inline-flex w-full items-center justify-center gap-1.5 rounded-2xl border border-rose-400/40 bg-rose-500/10 px-4 py-3 text-center text-lg font-black text-rose-200"><Icon name="x" className="h-5 w-5" strokeWidth={2.6} /> Wrong — no points</div>}
           {!view.verdict && !view.scored && !view.skipped && (
             <div>
               <div className="mb-2 text-xs font-extrabold tracking-[0.2em] text-white/55 uppercase">Was the team right?</div>
               <div className="grid grid-cols-2 gap-2">
                 <Button size="xl" variant="success" onClick={() => run({ type: 'verdict', result: 'correct' })}>
-                  ✓ Correct
+                  <Icon name="check" className="h-5 w-5" strokeWidth={2.6} /> Correct
                 </Button>
                 <Button size="xl" variant="secondary" onClick={() => run({ type: 'verdict', result: 'wrong' })}>
-                  ✗ Wrong
+                  <Icon name="x" className="h-5 w-5" strokeWidth={2.6} /> Wrong
                 </Button>
               </div>
             </div>
@@ -423,7 +423,7 @@ function CharadeControls({ state, game, view, meta, run }: { state: ControllerSt
 
       {view.stage === 'handoff' && !promptHidden && (
         <Card className="space-y-3">
-          <h3 className="text-xl font-black">🤫 Show the secret prompt</h3>
+          <h3 className="flex items-center gap-2 text-xl font-black"><Icon name="eyeOff" className="h-5 w-5 text-amber-200" /> Show the secret prompt</h3>
           <p className="text-sm text-white/65">
             {variant === 'reverse-charades'
               ? 'Pass the phone to the acting team only. Choose the guesser first, and make sure they look away.'
@@ -465,7 +465,7 @@ function CharadeControls({ state, game, view, meta, run }: { state: ControllerSt
             </div>
           )}
           <Button size="xl" disabled={!view.canOpenPrompt} onClick={() => void run({ type: 'open_prompt' })}>
-            👀 Open Private Prompt for {team?.name ?? 'the team'}
+            <Icon name="eye" className="h-5 w-5" /> Open Private Prompt for {team?.name ?? 'the team'}
           </Button>
           {!view.canOpenPrompt && <p className="text-sm font-semibold text-amber-200">Prompt is already open on this phone.</p>}
         </Card>
@@ -476,7 +476,7 @@ function CharadeControls({ state, game, view, meta, run }: { state: ControllerSt
           <h3 className="text-xl font-black">Prompt hidden. Return the phone to the host.</h3>
           <p className="text-sm text-white/65">Only start when the phone is back in your hand and the team is ready.</p>
           <Button size="xl" variant="success" onClick={() => void run({ type: 'begin_turn' })}>
-            {isSculpture ? '▶ Start Sculpting Timer' : '▶ Start Timer & Begin Turn'}
+            <Icon name="play" className="h-5 w-5" /> {isSculpture ? 'Start Sculpting Timer' : 'Start Timer & Begin Turn'}
           </Button>
         </Card>
       )}
@@ -502,10 +502,10 @@ function CharadeControls({ state, game, view, meta, run }: { state: ControllerSt
 
       {view.stage === 'prep' && (
         <Card className="space-y-3 text-center">
-          <h3 className="text-2xl font-black">🗿 Sculpting time</h3>
+          <h3 className="flex items-center justify-center gap-2 text-2xl font-black"><Icon name="statue" className="h-6 w-6 text-amber-200" /> Sculpting time</h3>
           <p className="text-sm text-white/65">The TV shows the countdown. Start guessing when the sculpture is frozen.</p>
           <Button size="xl" variant="success" onClick={() => void run({ type: 'end_prep' })}>
-            🎭 Freeze & Start Guessing
+            <Icon name="theatre" className="h-5 w-5" /> Freeze & Start Guessing
           </Button>
         </Card>
       )}
@@ -517,7 +517,7 @@ function CharadeControls({ state, game, view, meta, run }: { state: ControllerSt
           <div className="grid gap-2">
             {otherTeams.map((t) => (
               <Button key={t.id} size="xl" variant="success" onClick={() => void run({ type: 'finish_guess', guesserTeamId: t.id })}>
-                {t.icon} {t.name} guessed it
+                <TeamGlyph icon={t.icon} className="h-5 w-5" /> {t.name} guessed it
               </Button>
             ))}
             <Button size="xl" variant="secondary" onClick={() => void run({ type: 'finish_guess', guesserTeamId: null })}>
@@ -532,7 +532,7 @@ function CharadeControls({ state, game, view, meta, run }: { state: ControllerSt
           <div className="text-xs font-extrabold tracking-[0.2em] text-white/55 uppercase">The prompt was</div>
           <div className="text-2xl font-black">{view.revealedPrompt}</div>
           <div className={cn('rounded-2xl border px-4 py-3 text-center text-lg font-black', view.correct ? 'border-emerald-400/50 bg-emerald-500/15 text-emerald-200' : 'border-white/15 bg-white/5 text-white/65')}>
-            {view.correct ? `✓ +${view.points ?? 0} points for ${team?.name ?? 'the team'}` : 'No points this turn'}
+            {view.correct ? <span className="inline-flex items-center gap-1.5"><Icon name="check" className="h-5 w-5" strokeWidth={2.6} /> +{view.points ?? 0} points for {team?.name ?? 'the team'}</span> : 'No points this turn'}
             {view.correct && isSculpture && view.guessedByTeamId && (
               <div className="mt-1 text-sm font-bold text-white/70">
                 +1 also goes to {state.session.teams.find((t) => t.id === view.guessedByTeamId)?.name ?? 'the guessing team'}
@@ -567,12 +567,12 @@ function TelephoneControls({ state, game, view, meta, run }: { state: Controller
     <div className="space-y-3">
       {view.stage === 'handoff' && (
         <Card className="space-y-3">
-          <h3 className="text-xl font-black">📞 Pass the phone to {first?.name ?? 'the first player'}</h3>
+          <h3 className="flex items-center gap-2 text-xl font-black"><Icon name="phoneHandset" className="h-5 w-5 text-amber-200" /> Pass the phone to {first?.name ?? 'the first player'}</h3>
           <p className="text-sm text-white/65">
             Only {first?.name ?? 'they'} should see the secret prompt. They will act it out for {view.players[1]?.name ?? 'the next player'} without words. The TV keeps the chain hidden.
           </p>
           <Button size="xl" disabled={view.promptOpen} onClick={() => void run({ type: 'open_prompt' })}>
-            👀 Show Secret Prompt to {first?.name ?? 'Player 1'}
+            <Icon name="eye" className="h-5 w-5" /> Show Secret Prompt to {first?.name ?? 'Player 1'}
           </Button>
         </Card>
       )}
@@ -599,14 +599,14 @@ function TelephoneControls({ state, game, view, meta, run }: { state: Controller
             ))}
           </div>
           <Button size="xl" variant="cyan" onClick={() => void run({ type: 'next_actor' })}>
-            {view.actorIndex + 1 >= (view.totalActors ?? 0) ? 'Last actor done → Final Guess' : `Next: ${view.receiverName} acts →`}
+            {view.actorIndex + 1 >= (view.totalActors ?? 0) ? <>Last actor done <Icon name="arrowRight" className="h-4 w-4" /> Final Guess</> : <>Next: {view.receiverName} acts <Icon name="arrowRight" className="h-4 w-4" /></>}
           </Button>
         </Card>
       )}
 
       {view.stage === 'final-guess' && (
         <Card className="space-y-3">
-          <h3 className="text-2xl font-black text-center">🎤 {last?.name ?? 'Final player'}, what was the original prompt?</h3>
+          <h3 className="flex items-center justify-center gap-2 text-center text-2xl font-black"><Icon name="mic" className="h-6 w-6 text-amber-200" /> {last?.name ?? 'Final player'}, what was the original prompt?</h3>
           <p className="text-center text-sm text-white/60">They guess out loud. Type what they said (optional), then reveal.</p>
           <input className="input" placeholder="What did they guess? (optional)" value={guess} onChange={(e) => setGuess(e.target.value)} maxLength={80} aria-label="Final guess" />
           <Button
@@ -618,7 +618,7 @@ function TelephoneControls({ state, game, view, meta, run }: { state: Controller
               setBusy(false);
             }}
           >
-            🥁 Reveal the Original Prompt
+            <Icon name="sparkles" className="h-5 w-5" /> Reveal the Original Prompt
           </Button>
         </Card>
       )}
@@ -635,17 +635,17 @@ function TelephoneControls({ state, game, view, meta, run }: { state: Controller
           </div>
           {view.scored ? (
             <div className={cn('rounded-2xl border px-4 py-3 text-center text-lg font-black', view.correct ? 'border-emerald-400/50 bg-emerald-500/15 text-emerald-200' : 'border-white/15 bg-white/5 text-white/65')}>
-              {view.correct ? `✓ Correct! +${view.points ?? 0} points` : '✗ Not quite — no points'}
+              {view.correct ? <span className="inline-flex items-center gap-1.5"><Icon name="check" className="h-5 w-5" strokeWidth={2.6} /> Correct! +{view.points ?? 0} points</span> : <span className="inline-flex items-center gap-1.5"><Icon name="x" className="h-5 w-5" strokeWidth={2.6} /> Not quite — no points</span>}
             </div>
           ) : (
             <div>
               <div className="mb-2 text-xs font-extrabold tracking-[0.2em] text-white/55 uppercase">Was the final guess right?</div>
               <div className="grid grid-cols-2 gap-2">
                 <Button size="xl" variant="success" onClick={() => void run({ type: 'verdict', correct: true })}>
-                  ✓ Correct (+5)
+                  <Icon name="check" className="h-5 w-5" strokeWidth={2.6} /> Correct (+5)
                 </Button>
                 <Button size="xl" variant="secondary" onClick={() => void run({ type: 'verdict', correct: false })}>
-                  ✗ Wrong
+                  <Icon name="x" className="h-5 w-5" strokeWidth={2.6} /> Wrong
                 </Button>
               </div>
             </div>
@@ -707,7 +707,7 @@ function BlanketyControls({ state, game, view, meta, run }: { state: ControllerS
       </div>
       <p className="text-sm text-white/60">{modeText}</p>
       <details className="rounded-2xl border border-white/10 bg-white/4 px-3 py-2 text-sm text-white/70">
-        <summary className="cursor-pointer font-extrabold text-white/85">❓ How points work this round</summary>
+        <summary className="flex cursor-pointer items-center gap-1.5 font-extrabold text-white/85"><Icon name="info" className="h-4 w-4 text-cyan-200" /> How points work this round</summary>
         {view.mode === 'majority' ? (
           <ul className="mt-2 list-disc space-y-1 pl-5">
             <li>Each team gets 1 point for every OTHER team that writes the same answer.</li>
@@ -746,9 +746,9 @@ function BlanketyControls({ state, game, view, meta, run }: { state: ControllerS
                     <TeamDot color={team.color} icon={team.icon} size="sm" />
                     <span className="min-w-0 flex-1 truncate font-extrabold">{team.name}</span>
                     {locked ? (
-                      <span className="shrink-0 rounded-full bg-emerald-400/20 px-2.5 py-1 text-xs font-black text-emerald-200">🔒 Locked</span>
+                      <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-emerald-400/20 px-2.5 py-1 text-xs font-black text-emerald-200"><Icon name="lock" className="h-3.5 w-3.5" /> Locked</span>
                     ) : expected ? (
-                      <span className="shrink-0 rounded-full bg-cyan-400/20 px-2.5 py-1 text-xs font-black text-cyan-100">✍️ Answering now</span>
+                      <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-cyan-400/20 px-2.5 py-1 text-xs font-black text-cyan-100"><Icon name="pencil" className="h-3.5 w-3.5" /> Answering now</span>
                     ) : (
                       <span className="shrink-0 text-xs font-bold text-white/40">Waiting</span>
                     )}
@@ -789,7 +789,7 @@ function BlanketyControls({ state, game, view, meta, run }: { state: ControllerS
             })}
           </div>
           <Button size="xl" variant="cyan" disabled={busy || !view.canReveal} onClick={() => void run({ type: 'reveal_answers' })}>
-            🎬 Reveal Answers Now
+            <Icon name="play" className="h-5 w-5" /> Reveal Answers Now
           </Button>
           <p className="text-center text-xs text-white/45">
             {view.mode === 'panel'
@@ -892,12 +892,12 @@ function FiveSecondControls({ state, game, view, meta, run }: { state: Controlle
         <Card className="space-y-3 text-center">
           <div className="text-xs font-extrabold tracking-[0.2em] text-white/55 uppercase">Category</div>
           <div className="text-2xl font-black">{view.prompt}</div>
-          <div className="anim-pulse-soft text-lg font-black text-amber-200">⏱ 5 seconds running…</div>
+          <div className="anim-pulse-soft inline-flex items-center justify-center gap-1.5 text-lg font-black text-amber-200"><Icon name="timer" className="h-5 w-5" /> 5 seconds running…</div>
           <Button size="big" variant="success" disabled={busy} onClick={() => judge(true)}>
-            ✓ Three answers! +2
+            <Icon name="check" className="h-5 w-5" strokeWidth={2.6} /> Three answers! +2
           </Button>
           <Button size="lg" variant="secondary" className="w-full" disabled={busy} onClick={() => judge(false)}>
-            ✗ Didn't make it
+            <Icon name="x" className="h-5 w-5" strokeWidth={2.6} /> Didn't make it
           </Button>
         </Card>
       )}
@@ -907,17 +907,17 @@ function FiveSecondControls({ state, game, view, meta, run }: { state: Controlle
           <div className="text-xl font-black">{view.prompt}</div>
           {judged ? (
             <div className={cn('rounded-2xl border px-4 py-3 text-lg font-black', view.success ? 'border-emerald-400/50 bg-emerald-500/15 text-emerald-200' : 'border-white/15 bg-white/5 text-white/65')}>
-              {view.success ? `✓ Three answers! +${view.points ?? 2} points` : "✗ Time's up — no points"}
+              {view.success ? <span className="inline-flex items-center gap-1.5"><Icon name="check" className="h-5 w-5" strokeWidth={2.6} /> Three answers! +{view.points ?? 2} points</span> : <span className="inline-flex items-center gap-1.5"><Icon name="x" className="h-5 w-5" strokeWidth={2.6} /> Time's up — no points</span>}
             </div>
           ) : (
             <div>
               <div className="mb-2 text-xs font-extrabold tracking-[0.2em] text-white/55 uppercase">Did they name three answers in time?</div>
               <div className="grid grid-cols-2 gap-2">
                 <Button size="xl" variant="success" disabled={busy} onClick={() => judge(true)}>
-                  ✓ Yes (+2)
+                  <Icon name="check" className="h-5 w-5" strokeWidth={2.6} /> Yes (+2)
                 </Button>
                 <Button size="xl" variant="secondary" disabled={busy} onClick={() => judge(false)}>
-                  ✗ No
+                  <Icon name="x" className="h-5 w-5" strokeWidth={2.6} /> No
                 </Button>
               </div>
             </div>
@@ -971,7 +971,7 @@ function CategoriesControls({ state, game, view, meta, run }: { state: Controlle
         <Card className="space-y-3 text-center">
           <div className="text-sm font-extrabold tracking-wide text-cyan-200 uppercase">{view.category}</div>
           <div className={cn('rounded-2xl border px-4 py-3 text-lg font-black', (view.points ?? 0) > 0 ? 'border-emerald-400/50 bg-emerald-500/15 text-emerald-200' : 'border-white/15 bg-white/5 text-white/65')}>
-            {(view.count ?? 0) > 0 ? `✓ ${view.count} answers · +${view.points ?? 0} points` : 'No valid answers — no points'}
+            {(view.count ?? 0) > 0 ? <span className="inline-flex items-center gap-1.5"><Icon name="check" className="h-5 w-5" strokeWidth={2.6} /> {view.count} answers · +{view.points ?? 0} points</span> : 'No valid answers — no points'}
           </div>
           <NextButton isLast={isLast} label="Next Team" onClick={() => void run({ type: 'next' })} />
         </Card>
@@ -1029,7 +1029,7 @@ function FinalShowdownControls({ state, game, view, meta, run }: { state: Contro
       {view.stage === 'wagering' && (
         <>
           <Card className="space-y-1">
-            <h3 className="text-xl font-black">💰 Wager round</h3>
+            <h3 className="flex items-center gap-2 text-xl font-black"><Icon name="crown" className="h-5 w-5 text-amber-200" /> Wager round</h3>
             <p className="text-sm text-white/65">Each team risks points before seeing the question. A right answer wins the wager; a wrong answer loses it. Maximum wager is their current total, or 10 if they have less.</p>
           </Card>
           {teams.map((t) => {
@@ -1070,13 +1070,13 @@ function FinalShowdownControls({ state, game, view, meta, run }: { state: Contro
                       </button>
                     ))}
                   </div>
-                  {locked && <span className="shrink-0 text-xs font-black text-emerald-300">✓ Set</span>}
+                  {locked && <span className="inline-flex shrink-0 items-center gap-1 text-xs font-black text-emerald-300"><Icon name="check" className="h-3.5 w-3.5" strokeWidth={2.6} /> Set</span>}
                 </div>
               </div>
             );
           })}
           <Button size="xl" disabled={busy} onClick={lockWagers}>
-            🔒 Lock Wagers & Show the Question
+            <Icon name="lock" className="h-4 w-4" /> Lock Wagers & Show the Question
           </Button>
           <p className="text-center text-xs text-white/45">The question is only loaded after all wagers are locked.</p>
         </>
@@ -1093,13 +1093,13 @@ function FinalShowdownControls({ state, game, view, meta, run }: { state: Contro
                 <div key={c} className={cn('flex items-center gap-3 rounded-2xl border-2 px-4 py-2.5 text-lg font-bold', isAnswer ? 'border-cyan-300/70 bg-cyan-400/10' : 'border-white/12 bg-white/5')}>
                   <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white/10 text-sm font-black text-white/70">{String.fromCharCode(65 + i)}</span>
                   <span className="min-w-0 flex-1">{c}</span>
-                  {isAnswer && <span className="shrink-0 rounded-full bg-cyan-400/20 px-2 py-0.5 text-[0.65rem] font-black text-cyan-100">✓ ANSWER</span>}
+                  {isAnswer && <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-cyan-400/20 px-2 py-0.5 text-[0.65rem] font-black text-cyan-100"><Icon name="check" className="h-3 w-3" strokeWidth={2.8} /> ANSWER</span>}
                 </div>
               );
             })}
           </div>
           <Button size="xl" variant="cyan" onClick={() => void run({ type: 'reveal' })}>
-            🥁 Reveal Answer
+            <Icon name="sparkles" className="h-5 w-5" /> Reveal Answer
           </Button>
         </Card>
       )}
@@ -1125,16 +1125,16 @@ function FinalShowdownControls({ state, game, view, meta, run }: { state: Contro
                     <span className="shrink-0 text-xs font-bold text-white/55">Wager {wager}</span>
                   </div>
                   {settled ? (
-                    <div className={cn('mt-2 text-center text-lg font-black', judgment ? 'text-emerald-300' : 'text-rose-300')}>
-                      {judgment ? `✓ Correct · +${wager}` : `✗ Wrong · −${wager}`}
+                    <div className={cn('mt-2 flex items-center justify-center gap-1.5 text-center text-lg font-black', judgment ? 'text-emerald-300' : 'text-rose-300')}>
+                      {judgment ? <><Icon name="check" className="h-5 w-5" strokeWidth={2.6} /> Correct · +{wager}</> : <><Icon name="x" className="h-5 w-5" strokeWidth={2.6} /> Wrong · −{wager}</>}
                     </div>
                   ) : (
                     <div className="mt-2 grid grid-cols-2 gap-2">
                       <Button variant="success" disabled={busy} onClick={() => run({ type: 'judge_team', teamId: t.id, correct: true })}>
-                        ✓ Correct (+{wager})
+                        <Icon name="check" className="h-5 w-5" strokeWidth={2.6} /> Correct (+{wager})
                       </Button>
                       <Button variant="secondary" disabled={busy} onClick={() => run({ type: 'judge_team', teamId: t.id, correct: false })}>
-                        ✗ Wrong (−{wager})
+                        <Icon name="x" className="h-5 w-5" strokeWidth={2.6} /> Wrong (−{wager})
                       </Button>
                     </div>
                   )}
@@ -1185,8 +1185,8 @@ function GameCompletePanel({
     <div className="space-y-3">
       <Card className="relative overflow-hidden text-center">
         <div className="pointer-events-none absolute -top-20 left-1/2 h-52 w-52 -translate-x-1/2 rounded-full bg-amber-400/25 blur-3xl" aria-hidden="true" />
-        <div className="text-5xl" aria-hidden="true">
-          🏁
+        <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-[1.7rem] border border-amber-300/35 bg-gradient-to-br from-amber-400/25 via-pink-500/15 to-violet-600/20 text-amber-200 shadow-xl shadow-amber-500/15" aria-hidden="true">
+          <Icon name="flag" className="h-10 w-10" strokeWidth={1.8} />
         </div>
         <div className="mt-1 text-xs font-extrabold tracking-[0.24em] text-white/55 uppercase">Game complete</div>
         <h2 className="mt-1 text-3xl font-black">{game.name}</h2>
@@ -1227,7 +1227,7 @@ function GameCompletePanel({
           </div>
           <div className="text-lg font-extrabold">Next up: {nextStage.gameId.replace(/-/g, ' ')}</div>
           <Button size="xl" onClick={() => call({ type: 'plan_advance' })} disabled={busy}>
-            ▶ Start Next Game
+            <Icon name="play" className="h-5 w-5" /> Start Next Game
           </Button>
           <Button variant="ghost" size="lg" className="w-full" onClick={() => call({ type: 'cancel_plan' })} disabled={busy}>
             Cancel the rest of the playlist
@@ -1237,10 +1237,10 @@ function GameCompletePanel({
 
       {plan && !nextStage && (
         <Card className="space-y-2 text-center">
-          <div className="text-lg font-extrabold">🎉 Playlist complete!</div>
+          <div className="flex items-center justify-center gap-2 text-lg font-extrabold"><Icon name="sparkles" className="h-5 w-5 text-amber-200" /> Playlist complete!</div>
           <p className="text-sm text-white/60">Time to crown tonight's champion on the TV.</p>
           <Button size="xl" variant="success" onClick={() => call({ type: 'end_session' })} disabled={busy}>
-            🏆 Announce Champions & End the Night
+            <Icon name="trophy" className="h-5 w-5" /> Announce Champions & End the Night
           </Button>
         </Card>
       )}
@@ -1248,14 +1248,14 @@ function GameCompletePanel({
       {!plan && (
         <div className="space-y-2">
           <Button size="xl" onClick={() => call({ type: 'start_game', gameId: game.gameId })} disabled={busy}>
-            🔁 Play Again
+            <Icon name="refresh" className="h-5 w-5" /> Play Again
           </Button>
           <div className="grid grid-cols-2 gap-2">
             <Button variant="secondary" size="lg" onClick={() => call({ type: 'abort_game' })} disabled={busy}>
-              🎮 Another Game
+              <Icon name="gamepad" className="h-4 w-4" /> Another Game
             </Button>
             <Button variant="success" size="lg" onClick={() => call({ type: 'end_session' })} disabled={busy}>
-              🏆 End the Night
+              <Icon name="trophy" className="h-4 w-4" /> End the Night
             </Button>
           </div>
         </div>
@@ -1267,7 +1267,7 @@ function GameCompletePanel({
 // ---------------------------------------------------------------------------
 // Gameplay shell
 // ---------------------------------------------------------------------------
-export function GamePlay({ state, offset, meta, act, gact, onToast, onOpenScores }: GamePlayProps) {
+export function GamePlay({ state, offset, meta, act, gact, onToast }: GamePlayProps) {
   const game = state.game;
   const [confirmLeave, setConfirmLeave] = useState(false);
 
@@ -1286,22 +1286,20 @@ export function GamePlay({ state, offset, meta, act, gact, onToast, onOpenScores
 
   return (
     <div>
-      <div className="mb-3 flex items-center gap-2">
+      <div className="glass mb-3 flex items-center gap-2 rounded-2xl px-2.5 py-2">
         <Button variant="secondary" size="sm" onClick={() => (completed ? void act({ type: 'abort_game' }) : setConfirmLeave(true))}>
           ← {completed ? 'Lobby' : 'Leave'}
         </Button>
         <div className="min-w-0 flex-1 text-center">
           <div className="truncate text-sm font-extrabold">
-            {game.icon} {game.name}
+            <GameIcon icon={game.icon} className="h-4 w-4 text-amber-200" /> {game.name}
           </div>
           <div className="truncate text-[0.68rem] font-bold text-white/50">
             {plan ? `${plan.title} · stage ${Math.min(plan.currentStage + 1, plan.stages.length)}/${plan.stages.length}` : `Round ${Math.max(1, game.round)} of ${game.totalRounds}`}
             {!plan && showRound && game.totalRounds > 1 ? '' : ''}
           </div>
         </div>
-        <Button variant="secondary" size="sm" onClick={onOpenScores}>
-          ⚡ Points
-        </Button>
+        <span className="w-[4.8rem] shrink-0" aria-hidden="true" />
       </div>
 
       {!completed && <HostTimer timer={game.timer} offset={offset} run={run} />}

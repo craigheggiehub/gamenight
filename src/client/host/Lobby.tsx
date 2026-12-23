@@ -23,9 +23,11 @@ import {
 import type { AckResult } from '../lib/socket';
 import { Button, Card, EmptyState, Field, Modal, SectionTitle, Segmented, Stepper, TeamDot, Toggle, cn } from '../components/ui';
 import { QrCode, displayUrl, joinUrl, prettyAddress } from '../components/QrCode';
+import { Icon, TeamGlyph, type IconName } from '../components/Icon';
 import { TvCastCard } from '../components/TvCast';
 import { ShareLinks } from '../components/ShareLinks';
 import { ScoreSheet } from './ScoreSheet';
+import { PointsLeaderboard } from '../components/Leaderboard';
 import { GameLibrary } from './Library';
 
 export type LobbyTab = 'scoreboard' | 'teams' | 'games' | 'night';
@@ -116,9 +118,13 @@ function ScoreboardTab({
   onToast: (msg: string) => void;
 }) {
   const { session } = state;
-  const [sheet, setSheet] = useState<{ open: boolean; teamId: string | null }>({ open: false, teamId: null });
+  const [sheet, setSheet] = useState<{
+    open: boolean;
+    teamId: string | null;
+    playerId: string | null;
+    tab?: 'leaderboard' | 'award';
+  }>({ open: false, teamId: null, playerId: null });
   const [showHistory, setShowHistory] = useState(false);
-  const ranked = rankTeams(session.teams, session.settings.scoringMode);
   const dv = displayUrl(session.code, session.pairCode);
   const ju = joinUrl(session.code);
   const lastUndoable = session.scoreEvents.filter((e) => !e.undone && e.kind !== 'undo' && e.kind !== 'championship').slice(-1)[0] ?? null;
@@ -134,12 +140,12 @@ function ScoreboardTab({
 
   return (
     <div className="space-y-4">
-      <Card className="relative overflow-hidden">
+      <Card className="stage-card relative overflow-hidden">
         <div className="pointer-events-none absolute -top-16 -right-12 h-44 w-44 rounded-full bg-pink-500/25 blur-3xl" aria-hidden="true" />
         <div className="flex items-start justify-between gap-3">
           <div>
-            <div className="text-xs font-extrabold tracking-[0.22em] text-white/55 uppercase">Session code</div>
-            <div className="mt-1 font-mono text-4xl font-black tracking-[0.18em] text-white">{session.code}</div>
+            <div className="eyebrow"><Icon name="sparkles" className="h-3.5 w-3.5" /> Stage pass</div>
+            <div className="mt-1 font-mono text-4xl font-black tracking-[0.18em] text-white [text-shadow:0_0_28px_rgba(253,224,71,0.35)]">{session.code}</div>
             <div className="mt-1 text-sm text-white/65">
               Pair code <span className="font-mono text-lg font-extrabold tracking-widest text-pink-300">{session.pairCode}</span>
             </div>
@@ -161,8 +167,8 @@ function ScoreboardTab({
         </div>
 
         <div className="mt-4 grid gap-2 sm:grid-cols-2">
-          <div className="rounded-2xl border border-pink-300/25 bg-black/25 p-3">
-            <div className="mb-2 text-xs font-extrabold tracking-[0.18em] text-pink-200 uppercase">📱 Players join here</div>
+          <div className="panel-dark rounded-2xl border-pink-300/25 p-3">
+            <div className="mb-2 flex items-center gap-1.5 text-xs font-extrabold tracking-[0.18em] text-pink-200 uppercase"><Icon name="phone" className="h-3.5 w-3.5" /> Players join here</div>
             <div className="flex items-center gap-3">
               <QrCode text={ju} size={96} alt="QR code for players to join this session" className="shrink-0" />
               <div className="min-w-0 flex-1">
@@ -172,8 +178,8 @@ function ScoreboardTab({
               </div>
             </div>
           </div>
-          <div className="rounded-2xl border border-cyan-300/25 bg-black/25 p-3">
-            <div className="mb-2 text-xs font-extrabold tracking-[0.18em] text-cyan-200 uppercase">📺 TV display</div>
+          <div className="panel-dark rounded-2xl border-cyan-300/25 p-3">
+            <div className="mb-2 flex items-center gap-1.5 text-xs font-extrabold tracking-[0.18em] text-cyan-200 uppercase"><Icon name="tv" className="h-3.5 w-3.5" /> TV display</div>
             <div className="flex items-center gap-3">
               <QrCode text={dv} size={96} alt="QR code for the TV display link" className="shrink-0" />
               <div className="min-w-0 flex-1">
@@ -194,24 +200,20 @@ function ScoreboardTab({
         </p>
       </Card>
 
-      <Button size="lg" variant="secondary" className="w-full" onClick={() => setSheet({ open: true, teamId: null })}>
-        ⚡ Award points to a team
-      </Button>
-
       <div>
         <SectionTitle
           right={
             lastUndoable ? (
-              <Button variant="ghost" size="sm" onClick={() => act({ type: 'undo_score' })}>
-                ↶ Undo last
+              <Button variant="ghost" size="sm" className="shrink-0 whitespace-nowrap" onClick={() => act({ type: 'undo_score' })}>
+                <Icon name="undo" className="h-4 w-4" /> Undo last
               </Button>
             ) : undefined
           }
         >
-          {session.settings.scoringMode === 'championship' ? 'Scoreboard · championship' : 'Scoreboard · native points'}
+          Leaderboard
         </SectionTitle>
 
-        {ranked.length === 0 ? (
+        {session.teams.length === 0 ? (
           <EmptyState icon="👥" title="No teams yet" text="Add two or more teams: tap the Teams tab below. Four teams make a classic quiz night.">
             <div className="mt-3 flex flex-wrap justify-center gap-2">
               {DEFAULT_TEAM_NAMES.slice(0, 4).map((name, i) => (
@@ -222,60 +224,29 @@ function ScoreboardTab({
             </div>
           </EmptyState>
         ) : (
-          <div className="space-y-2">
-            {ranked.map((team, i) => {
-              const rivals = ranked.filter((t) => t.id !== team.id);
-              const gap =
-                session.settings.scoringMode === 'championship'
-                  ? rivals.length > 0 && team.championshipScore === rivals[0].championshipScore
-                    ? 'tied at the top'
-                    : i === 0
-                      ? 'leads the night'
-                      : `${Math.max(0, ranked[0].championshipScore - team.championshipScore)} pts behind`
-                  : i === 0
-                    ? 'leads the night'
-                    : `${Math.max(0, ranked[0].totalScore - team.totalScore)} pts behind`;
-              return (
-                <button
-                  key={team.id}
-                  type="button"
-                  onClick={() => setSheet({ open: true, teamId: team.id })}
-                  className="glass flex w-full items-center gap-3 rounded-2xl p-3 text-left transition-transform active:scale-[0.985]"
-                >
-                  <span className="w-7 text-center text-lg font-black text-white/50">{i + 1}</span>
-                  <TeamDot color={team.color} icon={team.icon} />
-                  <span className="min-w-0 flex-1">
-                    <span className="block truncate text-base font-extrabold">{team.name}</span>
-                    <span className="block truncate text-xs text-white/50">{gap}</span>
-                    <span className="block truncate text-[0.68rem] text-white/40">
-                      {team.playerIds.length > 0
-                        ? team.playerIds
-                            .map((pid) => session.players.find((p) => p.id === pid)?.name)
-                            .filter(Boolean)
-                            .join(', ')
-                        : 'No players listed'}
-                    </span>
-                  </span>
-                  <span className="shrink-0 text-right">
-                    <span className="block text-2xl font-black tabular-nums">{session.settings.scoringMode === 'championship' ? team.championshipScore : team.totalScore}</span>
-                    <span className="block text-[0.62rem] font-bold tracking-wide text-white/45 uppercase">
-                      {session.settings.scoringMode === 'championship' ? `${team.totalScore} native` : 'points'}
-                    </span>
-                  </span>
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/10 text-lg font-black text-emerald-300" aria-hidden="true">
-                    +
-                  </span>
-                </button>
-              );
-            })}
-            <p className="pt-1 text-center text-xs text-white/40">Tap a team to award or remove points.</p>
-          </div>
+          <Card className="p-3">
+            <PointsLeaderboard
+              teams={session.teams}
+              players={session.players}
+              scoringMode={session.settings.scoringMode}
+              onPickTeam={(teamId) => setSheet({ open: true, teamId, playerId: null, tab: 'award' })}
+              onPickPlayer={(playerId) => setSheet({ open: true, teamId: null, playerId, tab: 'award' })}
+              highlightTeamId={sheet.teamId}
+              highlightPlayerId={sheet.playerId}
+            />
+          </Card>
         )}
       </div>
 
       {session.teams.length > 0 && (
+        <Button size="lg" variant="secondary" className="w-full" onClick={() => setSheet({ open: true, teamId: null, playerId: null, tab: 'award' })}>
+          <Icon name="lightning" className="h-4 w-4" /> Award points to a team or player
+        </Button>
+      )}
+
+      {session.teams.length > 0 && (
         <Button size="xl" onClick={onOpenGames}>
-          🎮 Choose a game
+          <Icon name="gamepad" className="h-4 w-4" /> Choose a game
         </Button>
       )}
 
@@ -291,11 +262,12 @@ function ScoreboardTab({
                 .reverse()
                 .slice(0, 60)
                 .map((ev) => {
+                  const p = ev.playerId ? session.players.find((x) => x.id === ev.playerId) : undefined;
                   const t = session.teams.find((x) => x.id === ev.teamId);
                   return (
                     <li key={ev.id} className={cn('flex items-center justify-between gap-2 rounded-xl bg-white/5 px-3 py-2', ev.undone && 'opacity-45 line-through')}>
                       <span className="min-w-0">
-                        <span className="font-bold">{t?.name ?? 'Unknown team'}</span>
+                        <span className="font-bold">{p ? `${p.name} (player bonus)` : t?.name ?? 'Unknown team'}</span>
                         <span className="text-white/55"> · {ev.gameName ?? ev.reason}</span>
                         {ev.gameName && ev.reason && ev.reason !== ev.gameName && <span className="text-white/40"> ({ev.reason})</span>}
                       </span>
@@ -316,9 +288,11 @@ function ScoreboardTab({
         teams={session.teams}
         scoringMode={session.settings.scoringMode}
         initialTeamId={sheet.teamId}
+        initialPlayerId={sheet.playerId}
+        initialTab={sheet.tab}
         recentEvents={session.scoreEvents}
         players={session.players}
-        onClose={() => setSheet({ open: false, teamId: null })}
+        onClose={() => setSheet({ open: false, teamId: null, playerId: null })}
         act={act}
       />
     </div>
@@ -450,11 +424,11 @@ function TeamsTab({ state, act }: { state: ControllerState; act: ActFn }) {
                 >
                   {team.name}
                 </button>
-                <button type="button" aria-label={`Move ${team.name} up`} disabled={index === 0} onClick={() => act({ type: 'move_team', teamId: team.id, direction: 'up' })} className="h-10 w-10 rounded-xl bg-white/10 font-black disabled:opacity-25">
-                  ↑
+                <button type="button" aria-label={`Move ${team.name} up`} disabled={index === 0} onClick={() => act({ type: 'move_team', teamId: team.id, direction: 'up' })} className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/10 font-black disabled:opacity-25">
+                  <Icon name="arrowUp" className="h-4 w-4" />
                 </button>
-                <button type="button" aria-label={`Move ${team.name} down`} disabled={index === teams.length - 1} onClick={() => act({ type: 'move_team', teamId: team.id, direction: 'down' })} className="h-10 w-10 rounded-xl bg-white/10 font-black disabled:opacity-25">
-                  ↓
+                <button type="button" aria-label={`Move ${team.name} down`} disabled={index === teams.length - 1} onClick={() => act({ type: 'move_team', teamId: team.id, direction: 'down' })} className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/10 font-black disabled:opacity-25">
+                  <Icon name="arrowDown" className="h-4 w-4" />
                 </button>
                 <button
                   type="button"
@@ -473,7 +447,7 @@ function TeamsTab({ state, act }: { state: ControllerState; act: ActFn }) {
                     confirmDelete === team.id ? 'bg-red-500 text-white' : 'bg-red-500/15 text-red-200',
                   )}
                 >
-                  {confirmDelete === team.id ? 'Sure?' : '✕'}
+                  {confirmDelete === team.id ? 'Sure?' : <Icon name="x" className="mx-auto h-4 w-4" strokeWidth={2.4} />}
                 </button>
               </>
             )}
@@ -503,11 +477,11 @@ function TeamsTab({ state, act }: { state: ControllerState; act: ActFn }) {
                   aria-pressed={team.icon === ic}
                   onClick={() => act({ type: 'update_team', teamId: team.id, icon: ic })}
                   className={cn(
-                    'flex h-9 w-9 items-center justify-center rounded-xl text-lg font-black',
-                    team.icon === ic ? 'bg-white text-[#0B1026]' : 'bg-white/8 text-white/70',
+                    'flex h-9 w-9 items-center justify-center rounded-xl font-black',
+                    team.icon === ic ? 'bg-white text-[#0B1026] shadow-md' : 'bg-white/8 text-white/70 hover:bg-white/14',
                   )}
                 >
-                  {ic}
+                  <TeamGlyph icon={ic} />
                 </button>
               ))}
             </div>
@@ -531,7 +505,7 @@ function TeamsTab({ state, act }: { state: ControllerState; act: ActFn }) {
                       {p.name}
                     </button>
                     {p.kind === 'child' ? (
-                      <span className="rounded-full bg-amber-400/20 px-1.5 py-0.5 text-[0.62rem] font-black text-amber-100">🧒 {p.ageGroup}</span>
+                      <span className="inline-flex items-center gap-0.5 rounded-full bg-amber-400/20 px-1.5 py-0.5 text-[0.62rem] font-black text-amber-100"><Icon name="child" className="h-3 w-3" /> {p.ageGroup}</span>
                     ) : (
                       <span className="text-[0.6rem] font-bold tracking-wide text-white/35 uppercase">Adult</span>
                     )}
@@ -598,7 +572,7 @@ function TeamsTab({ state, act }: { state: ControllerState; act: ActFn }) {
                   {p.name}
                 </button>
                 {p.kind === 'child' ? (
-                  <span className="shrink-0 rounded-full bg-amber-400/20 px-1.5 py-0.5 text-[0.62rem] font-black text-amber-100">🧒 {p.ageGroup}</span>
+                  <span className="inline-flex shrink-0 items-center gap-0.5 rounded-full bg-amber-400/20 px-1.5 py-0.5 text-[0.62rem] font-black text-amber-100"><Icon name="child" className="h-3 w-3" /> {p.ageGroup}</span>
                 ) : (
                   <span className="shrink-0 text-[0.6rem] font-bold tracking-wide text-white/35 uppercase">Adult</span>
                 )}
@@ -617,8 +591,8 @@ function TeamsTab({ state, act }: { state: ControllerState; act: ActFn }) {
                     </option>
                   ))}
                 </select>
-                <button type="button" aria-label={`Delete ${p.name}`} onClick={() => act({ type: 'remove_player', playerId: p.id })} className="h-9 w-9 rounded-lg bg-red-500/15 font-black text-red-200">
-                  ✕
+                <button type="button" aria-label={`Delete ${p.name}`} onClick={() => act({ type: 'remove_player', playerId: p.id })} className="flex h-9 w-9 items-center justify-center rounded-lg bg-red-500/15 font-black text-red-200">
+                  <Icon name="x" className="h-4 w-4" strokeWidth={2.4} />
                 </button>
               </div>
             ))}
@@ -630,7 +604,7 @@ function TeamsTab({ state, act }: { state: ControllerState; act: ActFn }) {
 
       {childBand && (
         <p className="rounded-2xl border border-amber-300/30 bg-amber-400/10 px-3 py-2 text-xs font-semibold text-amber-100">
-          🧒 Child-tailored content is on: games will use questions and prompts for {CHILD_AGE_GROUP_INFO[childBand].label} (the youngest child in the session).
+          <span className="inline-flex items-start gap-1.5"><Icon name="child" className="mt-0.5 h-4 w-4 shrink-0" /> <span>Child-tailored content is on: games will use questions and prompts for {CHILD_AGE_GROUP_INFO[childBand].label} (the youngest child in the session).</span></span>
         </p>
       )}
 
@@ -651,8 +625,8 @@ function TeamsTab({ state, act }: { state: ControllerState; act: ActFn }) {
               <div className="mb-1.5 text-xs font-bold tracking-wide text-white/60 uppercase">Player type</div>
               <Segmented
                 options={[
-                  { value: 'adult', label: '🧑 Adult' },
-                  { value: 'child', label: '🧒 Child' },
+                  { value: 'adult', label: 'Adult', icon: <Icon name="user" className="h-4 w-4" /> },
+                  { value: 'child', label: 'Child', icon: <Icon name="child" className="h-4 w-4" /> },
                 ]}
                 value={editingPlayer.kind}
                 onChange={(v) => setEditingPlayer({ ...editingPlayer, kind: v as PlayerKind, ageGroup: v === 'child' && !isChildAgeGroup(editingPlayer.ageGroup) ? '8-10' : editingPlayer.ageGroup })}
@@ -757,7 +731,7 @@ function NightTab({
     <div className="space-y-4">
       <Card className="relative overflow-hidden">
         <div className="pointer-events-none absolute -top-14 -left-10 h-40 w-40 rounded-full bg-violet-500/30 blur-3xl" aria-hidden="true" />
-        <SectionTitle>✨ Smart Game Night</SectionTitle>
+        <SectionTitle><span className="inline-flex items-center gap-1.5"><Icon name="sparkles" className="h-4 w-4 text-amber-200" /> Smart Game Night</span></SectionTitle>
         <p className="text-sm text-white/70">Let Game Night plan the whole evening: a balanced mix of games, introductions, transitions and a Final Showdown, with your teams and scores carried through.</p>
         <div className="mt-3">
           <div className="mb-1.5 text-xs font-extrabold tracking-wide text-white/55 uppercase">How long is your night?</div>
@@ -776,7 +750,7 @@ function NightTab({
           <Toggle label="Surprise order" description="Shuffle the middle games. Quiz Night still opens and Final Showdown still closes." checked={random} onChange={setRandom} />
         </div>
         <Button size="xl" className="mt-2" onClick={buildNight} disabled={building || session.teams.length === 0}>
-          {building ? 'Building your night…' : `🎲 Surprise Me: ${minutes} Minutes`}
+          {building ? 'Building your night…' : <><Icon name="sparkles" className="h-4 w-4" /> Surprise Me: {minutes} Minutes</>}
         </Button>
         {session.teams.length === 0 && <p className="mt-2 text-sm font-semibold text-amber-200">Add at least one team first.</p>}
       </Card>
@@ -890,7 +864,7 @@ function NightTab({
               </div>
             ) : (
               <Button variant="secondary" className="mt-2" onClick={() => act({ type: 'create_recovery' })}>
-                🔑 Create recovery code
+                <Icon name="key" className="h-4 w-4" /> Create recovery code
               </Button>
             )}
           </div>
@@ -979,14 +953,14 @@ export function Lobby({
       )}
       {tab === 'night' && <NightTab state={state} act={act} onToast={onToast} />}
 
-      <nav className="glass-strong sticky bottom-3 z-30 mt-5 grid grid-cols-4 gap-1 rounded-2xl p-1.5" aria-label="Host sections">
+      <nav className="glass-strong sticky bottom-3 z-30 mt-5 grid grid-cols-4 gap-1 rounded-[1.4rem] p-1.5" aria-label="Host sections">
         {(
           [
-            { id: 'scoreboard', label: 'Scores', icon: '🏆' },
-            { id: 'teams', label: 'Teams', icon: '👥' },
-            { id: 'games', label: 'Games', icon: '🎮' },
-            { id: 'night', label: 'Night', icon: '✨' },
-          ] as { id: LobbyTab; label: string; icon: string }[]
+            { id: 'scoreboard', label: 'Scores', icon: 'trophy' },
+            { id: 'teams', label: 'Teams', icon: 'users' },
+            { id: 'games', label: 'Games', icon: 'gamepad' },
+            { id: 'night', label: 'Night', icon: 'sparkles' },
+          ] as { id: LobbyTab; label: string; icon: IconName }[]
         ).map((t) => (
           <button
             key={t.id}
@@ -995,12 +969,10 @@ export function Lobby({
             aria-current={tab === t.id ? 'page' : undefined}
             className={cn(
               'flex min-h-[3.2rem] flex-col items-center justify-center gap-0.5 rounded-xl text-xs font-extrabold transition-colors',
-              tab === t.id ? 'bg-gradient-to-r from-pink-500 to-violet-500 text-white shadow-lg shadow-pink-500/25' : 'text-white/60 hover:bg-white/8',
+              tab === t.id ? 'bg-gradient-to-br from-pink-500 via-violet-500 to-cyan-500 text-white shadow-lg shadow-pink-500/30 ring-1 ring-white/25 ring-inset' : 'text-white/60 hover:bg-white/8',
             )}
           >
-            <span className="text-lg leading-none" aria-hidden="true">
-              {t.icon}
-            </span>
+            <Icon name={t.icon} className="h-5 w-5" aria-hidden="true" />
             {t.label}
           </button>
         ))}

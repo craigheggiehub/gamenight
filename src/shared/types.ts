@@ -67,14 +67,17 @@ export interface Player {
   /** Adults are the default. Child players get questions and prompts tailored to their age group. */
   kind: PlayerKind;
   ageGroup?: ChildAgeGroup | null;
+  /** Personal bonus points awarded by the host (e.g. best answer or star player). */
+  points: number;
 }
 
-export type ScoreEventKind = 'award' | 'deduct' | 'correction' | 'undo' | 'championship';
+export type ScoreEventKind = 'award' | 'deduct' | 'correction' | 'undo' | 'championship' | 'player_award' | 'player_deduct';
 
 export interface ScoreEvent {
   id: string;
   seq: number;
   teamId: string;
+  playerId?: string;
   delta: number;
   kind: ScoreEventKind;
   reason: string;
@@ -413,6 +416,19 @@ export interface PublicTeam {
   playerNames: string[];
 }
 
+/** Public, TV-safe leaderboard row for one player. */
+export interface PublicPlayer {
+  id: string;
+  name: string;
+  teamId: string | null;
+  teamName: string | null;
+  teamColor: string | null;
+  teamIcon: string | null;
+  kind: PlayerKind;
+  points: number;
+  position: number;
+}
+
 export interface PublicGameEnvelope {
   gameId: string;
   name: string;
@@ -436,6 +452,7 @@ export interface PublicState {
   format: GameplayFormat;
   scoringMode: ScoringMode;
   teams: PublicTeam[];
+  players: PublicPlayer[];
   game: PublicGameEnvelope | null;
   gameHistory: { gameId: string; gameName: string; icon: string; winnerTeamIds: string[] }[];
   champion: { teamIds: string[]; decidedBy: ScoringMode } | null;
@@ -495,6 +512,8 @@ export interface PlayerState {
   playerName: string;
   team: { id: string; name: string; color: string; icon: string } | null;
   teams: PublicTeam[];
+  players: PublicPlayer[];
+  points: number;
   game: { name: string; phase: string; round: number; totalRounds: number; activeTeamName?: string } | null;
   status: SessionStatus;
   scoringMode: ScoringMode;
@@ -521,6 +540,7 @@ export type Action =
   | { type: 'update_player'; playerId: string; name?: string; teamId?: string | null; kind?: PlayerKind; ageGroup?: ChildAgeGroup | null }
   | { type: 'remove_player'; playerId: string }
   | { type: 'award_score'; teamId: string; delta: number; reason?: string }
+  | { type: 'award_player_score'; playerId: string; delta: number; reason?: string }
   | { type: 'undo_score' }
   | { type: 'reset_scores' }
   | { type: 'reset_content' }

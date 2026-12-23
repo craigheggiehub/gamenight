@@ -3,6 +3,7 @@ import type { GameLibraryEntry } from '../../shared/protocol';
 import { CHILD_AGE_GROUPS, CHILD_AGE_GROUP_INFO, type Player, type SessionSettings, type Team } from '../../shared/types';
 import { timerWithPrefs, usePrefs } from '../lib/prefs';
 import { Badge, Button, Card, Modal, Segmented, Stepper, Toggle, cn } from '../components/ui';
+import { GameIcon, Icon } from '../components/Icon';
 
 const PHYSICAL_LABEL: Record<string, string> = { none: 'No movement', low: 'Gentle', medium: 'Active', high: 'Very active' };
 const DIFFICULTY_LABEL: Record<string, string> = { easy: 'Easy', medium: 'Medium', hard: 'Hard' };
@@ -130,19 +131,19 @@ export function GameConfigSheet({
     <Modal
       open
       onClose={onClose}
-      title={`${game.icon} ${game.name}`}
+      title={game.name}
       subtitle={game.tagline}
       footer={
         <div className="space-y-2">
           {warnings.length > 0 && (
             <ul className="space-y-1 text-sm font-semibold text-amber-200" role="alert">
               {warnings.map((w) => (
-                <li key={w}>⚠ {w}</li>
+                <li key={w} className="flex items-start gap-1.5"><Icon name="warning" className="mt-0.5 h-4 w-4 shrink-0" /> {w}</li>
               ))}
             </ul>
           )}
           <Button size="xl" onClick={start} disabled={starting || warnings.length > 0}>
-            {starting ? 'Starting…' : '▶ Start Game'}
+            {starting ? 'Starting…' : <><Icon name="play" className="h-4 w-4" /> Start Game</>}
           </Button>
         </div>
       }
@@ -154,12 +155,12 @@ export function GameConfigSheet({
           <Badge>{DIFFICULTY_LABEL[game.difficulty]}</Badge>
           <Badge>{PHYSICAL_LABEL[game.physicalLevel]}</Badge>
           {game.minPlayers > 1 && <Badge>{game.minPlayers}+ players</Badge>}
-          {game.supportsTV && <Badge className="border-cyan-300/30 bg-cyan-400/10 text-cyan-100">📺 TV ready</Badge>}
+          {game.supportsTV && <Badge className="border-cyan-300/30 bg-cyan-400/10 text-cyan-100"><Icon name="tv" className="h-3.5 w-3.5" /> TV ready</Badge>}
         </div>
         <p className="text-sm text-white/75">{game.description}</p>
         {childGroup && (
           <div className="rounded-2xl border border-amber-300/30 bg-amber-400/10 px-3 py-2 text-sm font-semibold text-amber-100">
-            🧒 Child mode: this game will use questions and prompts for ages {CHILD_AGE_GROUP_INFO[childGroup].short}.
+            <span className="inline-flex items-start gap-1.5"><Icon name="child" className="mt-0.5 h-4 w-4 shrink-0" /> <span>Child mode: this game will use questions and prompts for ages {CHILD_AGE_GROUP_INFO[childGroup].short}.</span></span>
           </div>
         )}
 
@@ -255,7 +256,7 @@ export function GameConfigSheet({
                         on ? 'border-transparent bg-gradient-to-r from-pink-500/90 to-violet-500/90' : 'border-white/15 bg-white/5 text-white/70',
                       )}
                     >
-                      {on ? '✓ ' : ''}
+                      {on ? <Icon name="check" className="mr-1 h-3.5 w-3.5" strokeWidth={2.6} /> : ''}
                       {f.label}
                     </button>
                   );
@@ -401,7 +402,7 @@ function CategoryPicker({
       <div className="mb-2 flex items-center justify-between">
         <span className="font-bold">Categories</span>
         <button type="button" onClick={onClear} className={cn('text-xs font-bold', selected.length === 0 ? 'text-cyan-300' : 'text-white/50 underline')}>
-          {selected.length === 0 ? 'All categories ✓' : 'Back to all'}
+          {selected.length === 0 ? 'All categories' : 'Back to all'}
         </button>
       </div>
       <div className="flex flex-wrap gap-1.5">
@@ -473,19 +474,24 @@ export function GameLibrary(props: LibraryProps) {
         {shown.map((game, i) => {
           const blocked = (settings.physical === 'low' && game.physicalLevel === 'medium') || game.contentCount === 0;
           return (
-            <Card key={game.id} className={cn('anim-rise relative flex flex-col gap-2 overflow-hidden', i < 6 ? `delay-${Math.min(i, 4)}` : '')}>
+            <Card
+              key={game.id}
+              className={cn('anim-rise feature-tile relative flex flex-col gap-2 overflow-hidden', i < 6 ? `delay-${Math.min(i, 4)}` : '')}
+              style={{ borderColor: `${game.accent}38` }}
+            >
               <div
                 className="pointer-events-none absolute -top-10 -right-10 h-32 w-32 rounded-full opacity-25 blur-2xl"
                 style={{ background: game.accent }}
                 aria-hidden="true"
               />
+              <div className="pointer-events-none absolute inset-x-5 top-0 h-px" style={{ background: `linear-gradient(90deg, transparent, ${game.accent}, transparent)` }} aria-hidden="true" />
               <div className="flex items-start gap-3">
                 <div
-                  className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl text-2xl shadow-lg"
-                  style={{ background: `${game.accent}2e`, boxShadow: `0 6px 22px -8px ${game.accent}` }}
+                  className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-white/15 text-xl text-white shadow-lg"
+                  style={{ background: `linear-gradient(145deg, ${game.accent}55, ${game.accent}22)`, boxShadow: `0 6px 22px -8px ${game.accent}` }}
                   aria-hidden="true"
                 >
-                  {game.icon}
+                  <GameIcon icon={game.icon} className="h-6 w-6" />
                 </div>
                 <div className="min-w-0 flex-1">
                   <h3 className="truncate text-lg leading-tight font-extrabold">{game.name}</h3>
@@ -497,11 +503,11 @@ export function GameLibrary(props: LibraryProps) {
               <p className="line-clamp-2 text-sm text-white/70">{game.tagline}</p>
               <div className="flex flex-wrap items-center gap-1.5 text-[0.68rem]">
                 <Badge>{game.contentCount} {game.contentLabel}</Badge>
-                {game.supportsTV && <Badge className="border-cyan-300/30 bg-cyan-400/10 text-cyan-100">📺 TV</Badge>}
-                {game.physicalLevel !== 'none' && <Badge>🏃 {PHYSICAL_LABEL[game.physicalLevel]}</Badge>}
+                {game.supportsTV && <Badge className="border-cyan-300/30 bg-cyan-400/10 text-cyan-100"><Icon name="tv" className="h-3.5 w-3.5" /> TV</Badge>}
+                {game.physicalLevel !== 'none' && <Badge><Icon name="users" className="h-3.5 w-3.5" /> {PHYSICAL_LABEL[game.physicalLevel]}</Badge>}
               </div>
               <Button className="mt-1 w-full" variant={blocked ? 'secondary' : 'primary'} disabled={blocked} onClick={() => setSelected(game)}>
-                {game.contentCount === 0 ? 'No content yet' : blocked ? 'Blocked by preferences' : 'Set up & play'}
+                {game.contentCount === 0 ? 'No content yet' : blocked ? 'Blocked by preferences' : <><Icon name="play" className="h-4 w-4" /> Set up & play</>}
               </Button>
             </Card>
           );

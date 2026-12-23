@@ -23,6 +23,7 @@ import { Lobby, rankTeams, type ActFn, type LobbyTab } from '../host/Lobby';
 import { ScoreSheet } from '../host/ScoreSheet';
 import { GamePlay } from '../host/GamePlay';
 import { PlayerModeOverlay } from '../host/PlayerModeOverlay';
+import { Icon } from '../components/Icon';
 
 interface Toast {
   id: number;
@@ -53,7 +54,7 @@ function RecoverForm({ onRecovered }: { onRecovered: (creds: ControllerCreds) =>
   return (
     <Card className="space-y-3">
       <div>
-        <h2 className="text-lg font-extrabold">🔑 Recover host control</h2>
+        <h2 className="flex items-center gap-2 text-lg font-extrabold"><Icon name="key" className="h-5 w-5 text-amber-200" /> Recover host control</h2>
         <p className="mt-1 text-sm text-white/60">Enter the 8-character recovery code from the old host phone (Night tab → Create recovery code). The session code alone cannot take over as host.</p>
       </div>
       <form
@@ -93,8 +94,8 @@ function EndedScreen({ state, tvConnected, act, onNewNight }: { state: Controlle
       <Confetti count={60} />
       <Card className="relative overflow-hidden text-center">
         <div className="pointer-events-none absolute -top-24 left-1/2 h-64 w-64 -translate-x-1/2 rounded-full bg-amber-400/30 blur-3xl" aria-hidden="true" />
-        <div className="anim-pop text-6xl" aria-hidden="true">
-          🏆
+        <div className="anim-pop mx-auto flex h-24 w-24 items-center justify-center rounded-[2rem] border border-amber-300/40 bg-gradient-to-br from-amber-400/30 via-pink-500/15 to-violet-600/20 text-amber-200 shadow-2xl shadow-amber-500/20" aria-hidden="true">
+          <Icon name="trophy" className="h-12 w-12" strokeWidth={1.7} />
         </div>
         <div className="mt-2 text-xs font-extrabold tracking-[0.28em] text-amber-200 uppercase">Tonight's Game Night Champions</div>
         <div className="mt-2 space-y-1">
@@ -124,7 +125,7 @@ function EndedScreen({ state, tvConnected, act, onNewNight }: { state: Controlle
               <span className="min-w-0 flex-1 truncate font-extrabold">{t.name}</span>
               <span className="text-right font-black tabular-nums">
                 {session.settings.scoringMode === 'championship' ? t.championshipScore : t.totalScore}
-                <span className="ml-1 text-xs font-bold text-white/50">{session.settings.scoringMode === 'championship' ? `🏆 · ${t.totalScore} native` : 'pts'}</span>
+                <span className="ml-1 inline-flex items-center gap-1 text-xs font-bold text-white/50">{session.settings.scoringMode === 'championship' ? <><Icon name="trophy" className="h-3 w-3" /> · {t.totalScore} native</> : 'pts'}</span>
               </span>
             </div>
           ))}
@@ -136,10 +137,10 @@ function EndedScreen({ state, tvConnected, act, onNewNight }: { state: Controlle
 
       <div className="mt-4 grid gap-2">
         <Button size="xl" onClick={() => void act({ type: 'reopen_session' })}>
-          ↩ Reopen the night
+          <Icon name="undo" className="h-4 w-4" /> Reopen the night
         </Button>
         <Button size="lg" variant="secondary" onClick={onNewNight}>
-          ✨ Start a fresh night
+          <Icon name="sparkles" className="h-4 w-4 text-amber-200" /> Start a fresh night
         </Button>
         <Link to="/" className="btn btn-ghost btn-lg">
           Home
@@ -162,7 +163,12 @@ export function HostPage() {
   const [toasts, setToasts] = useState<Toast[]>([]);
   const [games, setGames] = useState<GameLibraryEntry[]>([]);
   const [categories, setCategories] = useState<Record<string, string[]>>({});
-  const [scoreSheet, setScoreSheet] = useState<{ open: boolean; teamId: string | null }>({ open: false, teamId: null });
+  const [scoreSheet, setScoreSheet] = useState<{
+    open: boolean;
+    teamId: string | null;
+    playerId: string | null;
+    tab?: 'leaderboard' | 'award';
+  }>({ open: false, teamId: null, playerId: null });
   const [tvOpen, setTvOpen] = useState(false);
   const [overlay, setOverlay] = useState<PrivateReveal | null>(null);
   const quickDoneRef = useRef(false);
@@ -312,7 +318,7 @@ export function HostPage() {
         />
         <div className="mt-auto grid grid-cols-2 gap-2">
           <Link to="/display" className="btn btn-secondary btn-lg">
-            📺 TV Display
+            <Icon name="tv" className="h-4 w-4" /> TV Display
           </Link>
           <Link to="/" className="btn btn-ghost btn-lg">
             Home
@@ -384,9 +390,9 @@ export function HostPage() {
     <main className="relative mx-auto flex min-h-dvh w-full max-w-xl flex-col px-4 pt-3 pb-6">
       <Aurora />
 
-      <header className="mb-3 flex items-center gap-2">
-        <Link to="/" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/8 text-lg" aria-label="Game Night home">
-          🎙️
+      <header className="glass-strong sticky top-2 z-30 mb-3 flex items-center gap-2 rounded-2xl px-2.5 py-2">
+        <Link to="/" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-gradient-to-br from-pink-500/80 via-violet-600/80 to-cyan-500/80 text-white shadow-lg shadow-violet-700/25" aria-label="Game Night home">
+          <Icon name="mic" className="h-5 w-5" strokeWidth={2} />
         </Link>
         <div className="min-w-0 flex-1">
           <div className="truncate text-sm font-extrabold">{state.session.name}</div>
@@ -407,12 +413,12 @@ export function HostPage() {
           type="button"
           aria-label="TV, casting and player join"
           onClick={() => setTvOpen(true)}
-          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/8 text-lg hover:bg-white/14"
+          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/8 text-white/80 hover:bg-white/14"
         >
-          📺
+          <Icon name="tv" className="h-5 w-5" />
         </button>
-        <Button variant="cyan" size="sm" onClick={() => setScoreSheet({ open: true, teamId: null })}>
-          ⚡ Points
+        <Button variant="cyan" size="sm" aria-label="Points and leaderboards" onClick={() => setScoreSheet({ open: true, teamId: null, playerId: null, tab: 'leaderboard' })}>
+          <Icon name="trophy" className="h-4 w-4" /> Points
         </Button>
       </header>
 
@@ -432,7 +438,6 @@ export function HostPage() {
           act={act}
           gact={gact}
           onToast={toast}
-          onOpenScores={() => setScoreSheet({ open: true, teamId: state.game?.activeTeamId ?? null })}
         />
       ) : (
         <Lobby
@@ -453,9 +458,11 @@ export function HostPage() {
         teams={state.session.teams}
         scoringMode={state.session.settings.scoringMode}
         initialTeamId={scoreSheet.teamId}
+        initialPlayerId={scoreSheet.playerId}
+        initialTab={scoreSheet.tab}
         recentEvents={state.session.scoreEvents}
         players={state.session.players}
-        onClose={() => setScoreSheet({ open: false, teamId: null })}
+        onClose={() => setScoreSheet({ open: false, teamId: null, playerId: null })}
         act={act}
       />
 
@@ -470,17 +477,17 @@ export function HostPage() {
             <div className="mt-3 flex items-start justify-center gap-4">
               <figure className="m-0 flex flex-col items-center gap-1">
                 <QrCode text={displayUrl(state.session.code, state.session.pairCode)} size={112} alt="QR code for the TV display link" />
-                <figcaption className="text-[0.68rem] font-extrabold text-cyan-200 uppercase">📺 TV display</figcaption>
+                <figcaption className="inline-flex items-center gap-1 text-[0.68rem] font-extrabold text-cyan-200 uppercase"><Icon name="tv" className="h-3 w-3" /> TV display</figcaption>
               </figure>
               <figure className="m-0 flex flex-col items-center gap-1">
                 <QrCode text={joinUrl(state.session.code)} size={112} alt="QR code for players to join" />
-                <figcaption className="text-[0.68rem] font-extrabold text-pink-200 uppercase">📱 Players join</figcaption>
+                <figcaption className="inline-flex items-center gap-1 text-[0.68rem] font-extrabold text-pink-200 uppercase"><Icon name="phone" className="h-3 w-3" /> Players join</figcaption>
               </figure>
             </div>
           </div>
           <TvCastCard code={state.session.code} pairCode={state.session.pairCode} tvConnected={tvConnected} onToast={toast} />
           <div className="rounded-2xl border border-white/10 bg-black/25 p-3">
-            <div className="text-xs font-extrabold tracking-[0.18em] text-pink-200 uppercase">📱 Players join on their phone</div>
+            <div className="flex items-center gap-1.5 text-xs font-extrabold tracking-[0.18em] text-pink-200 uppercase"><Icon name="phone" className="h-3.5 w-3.5" /> Players join on their phone</div>
             <div className="mt-1 font-mono text-xs break-all text-cyan-200">{prettyAddress(joinUrl(state.session.code))}</div>
             <p className="mt-1 text-xs text-white/60">
               Players scan the QR on the TV screen, or open this short link and pick a team. Session code <b className="font-mono text-white">{state.session.code}</b>. Send it

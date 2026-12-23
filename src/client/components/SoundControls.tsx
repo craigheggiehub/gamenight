@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Modal, Toggle } from './ui';
+import { Icon } from './Icon';
 import { usePrefs } from '../lib/prefs';
 import { sound } from '../lib/sound';
 
@@ -50,7 +51,7 @@ export function SoundControls({ onToast }: { onToast?: (msg: string) => void }) 
               onToast?.('Played a test sound.');
             }}
           >
-            🔔 Test effect
+            <Icon name="bell" className="h-4 w-4" /> Test effect
           </button>
           <button
             type="button"
@@ -64,7 +65,7 @@ export function SoundControls({ onToast }: { onToast?: (msg: string) => void }) 
               onToast?.('Playing the intro music.');
             }}
           >
-            🎵 Test intro music
+            <Icon name="music" className="h-4 w-4" /> Test intro music
           </button>
           <button
             type="button"
@@ -74,7 +75,7 @@ export function SoundControls({ onToast }: { onToast?: (msg: string) => void }) 
               onToast?.('Music stopped.');
             }}
           >
-            ⏹ Stop music
+            <Icon name="stop" className="h-3.5 w-3.5" /> Stop music
           </button>
         </div>
         <p className="mt-2 text-xs text-white/45">
@@ -101,7 +102,7 @@ export function SoundButton({
   const { prefs } = usePrefs();
   const [open, setOpen] = useState(false);
   const allOff = !prefs.sound && !prefs.music;
-  const icon = allOff || prefs.volume === 0 ? '🔇' : prefs.music ? '🔊' : '🔈';
+  const icon = allOff || prefs.volume === 0 ? 'mute' : prefs.music ? 'volume' : 'volumeLow';
   const label = allOff ? 'Turn sound on' : prefs.music ? 'Manage sound and music' : 'Manage sound (music off)';
   return (
     <>
@@ -117,7 +118,7 @@ export function SoundButton({
             : 'flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/8 text-lg hover:bg-white/14')
         }
       >
-        {icon}
+        <Icon name={icon} className={small ? 'h-4 w-4' : 'h-5 w-5'} />
       </button>
       <Modal
         open={open}

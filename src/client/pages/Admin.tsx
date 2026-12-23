@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Aurora, Button, Card, cn } from '../components/ui';
+import { Icon } from '../components/Icon';
 
 // Minimal content-administration console. It talks to the ADMIN_KEY-protected
 // endpoints; when the server has no ADMIN_KEY configured everything is disabled.
@@ -244,8 +245,8 @@ export function AdminPage() {
               {result.accepted && result.accepted.length > 0 && (
                 <ul className="thin-scroll max-h-40 space-y-1 overflow-y-auto text-sm text-emerald-100/90">
                   {result.accepted.map((a) => (
-                    <li key={a.id} className="truncate rounded-lg bg-emerald-500/10 px-2.5 py-1.5">
-                      ✓ {a.id}: {a.prompt}
+                    <li key={a.id} className="flex items-center gap-1.5 truncate rounded-lg bg-emerald-500/10 px-2.5 py-1.5">
+                      <Icon name="check" className="h-3.5 w-3.5 shrink-0 text-emerald-300" strokeWidth={2.6} /> {a.id}: {a.prompt}
                     </li>
                   ))}
                 </ul>
@@ -253,8 +254,8 @@ export function AdminPage() {
               {result.rejected && result.rejected.length > 0 && (
                 <ul className="thin-scroll max-h-48 space-y-1 overflow-y-auto text-sm text-rose-100/90">
                   {result.rejected.map((r, i) => (
-                    <li key={`${r.id ?? r.index ?? 'x'}-${r.field}-${i}`} className="rounded-lg bg-rose-500/10 px-2.5 py-1.5">
-                      ✗ {r.id ?? `Item ${(r.index ?? 0) + 1}`} — <span className="font-mono">{r.field}</span>: {r.message}
+                    <li key={`${r.id ?? r.index ?? 'x'}-${r.field}-${i}`} className="flex items-start gap-1.5 rounded-lg bg-rose-500/10 px-2.5 py-1.5">
+                      <Icon name="x" className="mt-0.5 h-3.5 w-3.5 shrink-0 text-rose-300" strokeWidth={2.6} /> {r.id ?? `Item ${(r.index ?? 0) + 1}`} — <span className="font-mono">{r.field}</span>: {r.message}
                     </li>
                   ))}
                 </ul>

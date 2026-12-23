@@ -20,6 +20,7 @@ import {
   type PlayerState,
   type PrivateTarget,
   type PublicGameView,
+  type PublicPlayer,
   type PublicState,
   type PublicTeam,
   type ScoreEvent,
@@ -98,6 +99,7 @@ export class SessionEngine {
       if (p.kind !== 'adult' && p.kind !== 'child') p.kind = 'adult';
       if (p.kind === 'adult') p.ageGroup = null;
       else if (!isChildAgeGroup(p.ageGroup)) p.ageGroup = '8-10';
+      if (typeof p.points !== 'number' || !Number.isFinite(p.points)) p.points = 0;
     }
     this.sessions.set(session.id, session);
     this.armTimer(session);
@@ -245,8 +247,16 @@ export class SessionEngine {
       team.totalScore = 0;
       team.championshipScore = 0;
     }
+    for (const player of session.players) player.points = 0;
     const byId = new Map(session.teams.map((t) => [t.id, t]));
+    const playersById = new Map(session.players.map((p) => [p.id, p]));
     for (const e of session.scoreEvents) {
+      // Personal player points only touch the player leaderboard, never the team totals.
+      if (e.playerId) {
+        const player = playersById.get(e.playerId);
+        if (player) player.points += e.delta;
+        continue;
+      }
       const team = byId.get(e.teamId);
       if (!team) continue;
       if (e.kind === 'championship') team.championshipScore += e.delta;
@@ -283,6 +293,7 @@ export class SessionEngine {
     session: InternalSession,
     e: {
       teamId: string;
+      playerId?: string;
       delta: number;
       kind: ScoreEventKind;
       reason: string;
@@ -297,6 +308,7 @@ export class SessionEngine {
       id: newId('sc'),
       seq: session.nextScoreSeq++,
       teamId: e.teamId,
+      playerId: e.playerId,
       delta: e.delta,
       kind: e.kind,
       reason: e.reason.slice(0, 100),
@@ -360,7 +372,7 @@ export class SessionEngine {
       else if (isChildAgeGroup(ageGroupInput)) ageGroup = ageGroupInput;
       else throw new GameError('Choose a child age group: 5–7, 8–10 or 11–13.');
     }
-    const player: Player = { id: newId('pl'), name, teamId, kind, ageGroup };
+    const player: Player = { id: newId('pl'), name, teamId, kind, ageGroup, points: 0 };
     session.players.push(player);
     if (teamId) session.teams.find((t) => t.id === teamId)!.playerIds.push(player.id);
     return player;
@@ -743,14 +755,36 @@ export class SessionEngine {
         });
         return;
       }
+      case 'award_player_score': {
+        const player = session.players.find((p) => p.id === action.playerId);
+        if (!player) throw new GameError('Player not found.');
+        const delta = Number(action.delta);
+        if (!Number.isInteger(delta) || delta === 0 || Math.abs(delta) > 1000) {
+          throw new GameError('Enter whole points between -1000 and 1000.');
+        }
+        const inGame = session.game && !session.game.completedAt ? session.game : null;
+        this.addScoreEvent(session, {
+          teamId: player.teamId ?? '',
+          playerId: player.id,
+          delta,
+          kind: delta > 0 ? 'player_award' : 'player_deduct',
+          reason: cleanText(action.reason, 80) || (delta > 0 ? 'Player bonus' : 'Player deduction'),
+          now,
+          gameId: inGame?.gameId,
+          gameInstanceId: inGame?.id,
+          gameName: inGame ? GAME_MAP[inGame.gameId]?.name : undefined,
+        });
+        return;
+      }
       case 'undo_score': {
         const last = [...session.scoreEvents]
           .reverse()
-          .find((e) => !e.undone && (e.kind === 'award' || e.kind === 'deduct' || e.kind === 'correction'));
+          .find((e) => !e.undone && (e.kind === 'award' || e.kind === 'deduct' || e.kind === 'correction' || e.kind === 'player_award' || e.kind === 'player_deduct'));
         if (!last) throw new GameError('There is no score change to undo.');
         last.undone = true;
         this.addScoreEvent(session, {
           teamId: last.teamId,
+          playerId: last.playerId,
           delta: -last.delta,
           kind: 'undo',
           reason: `Undo: ${last.reason}`,
@@ -773,6 +807,7 @@ export class SessionEngine {
           t.totalScore = 0;
           t.championshipScore = 0;
         }
+        for (const p of session.players) p.points = 0;
         if (session.plan) session.plan = { ...session.plan, currentStage: 0 };
         return;
       }
@@ -1009,6 +1044,25 @@ export class SessionEngine {
     }));
   }
 
+  /** Player leaderboard ranked by personal bonus points (ties share a place). */
+  publicPlayers(session: InternalSession): PublicPlayer[] {
+    const ranked = [...session.players].sort((a, b) => (b.points ?? 0) - (a.points ?? 0) || a.name.localeCompare(b.name) || a.id.localeCompare(b.id));
+    return ranked.map((player) => {
+      const team = session.teams.find((t) => t.id === player.teamId) ?? null;
+      return {
+        id: player.id,
+        name: player.name,
+        teamId: team?.id ?? null,
+        teamName: team?.name ?? null,
+        teamColor: team?.color ?? null,
+        teamIcon: team?.icon ?? null,
+        kind: player.kind,
+        points: player.points ?? 0,
+        position: ranked.findIndex((p) => (p.points ?? 0) === (player.points ?? 0)) + 1,
+      };
+    });
+  }
+
   buildPublicState(session: InternalSession, now: number = this.now()): PublicState {
     const game = session.game;
     const mod = game ? GAME_MODULES[game.gameId] : undefined;
@@ -1040,6 +1094,7 @@ export class SessionEngine {
       format: session.format,
       scoringMode: session.settings.scoringMode,
       teams: this.publicTeams(session),
+      players: this.publicPlayers(session),
       game: gameEnvelope,
       gameHistory: session.gameHistory.map((h) => ({ gameId: h.gameId, gameName: h.gameName, icon: h.icon, winnerTeamIds: h.result.winnerTeamIds })),
       champion: session.champion,
@@ -1122,6 +1177,8 @@ export class SessionEngine {
       playerName: player.name,
       team: team ? { id: team.id, name: team.name, color: team.color, icon: team.icon } : null,
       teams: this.publicTeams(session),
+      players: this.publicPlayers(session),
+      points: player.points ?? 0,
       game:
         session.game && mod
           ? {

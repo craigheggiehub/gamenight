@@ -17,6 +17,8 @@ import { useTimerSounds } from '../lib/useTimerSounds';
 import { Confetti, TeamDot, cn } from '../components/ui';
 import { QrCode, joinUrl, prettyAddress } from '../components/QrCode';
 import { HeliosBrand, HeliosSun } from '../components/Helios';
+import { GameIcon, Icon } from '../components/Icon';
+import { PlayerAvatar, PublicPlayerRows, RankBadge } from '../components/Leaderboard';
 
 // ---------------------------------------------------------------------------
 // Shared TV pieces
@@ -110,7 +112,8 @@ function TeamChip({ team, label, className }: { team: PublicTeam; label?: string
 
 function ScoreTicker({ state }: { state: PublicState }) {
   const teams = [...state.teams].sort((a, b) => a.position - b.position);
-  if (teams.length === 0) return null;
+  const topPlayer = (state.players ?? []).find((p) => p.points > 0);
+  if (teams.length === 0 && !topPlayer) return null;
   const championship = state.scoringMode === 'championship';
   return (
     <div className="mt-[2vh] flex flex-wrap items-center justify-center gap-2.5 sm:gap-3" aria-label="Scoreboard">
@@ -119,16 +122,25 @@ function ScoreTicker({ state }: { state: PublicState }) {
           key={t.id}
           className={cn(
             'flex items-center gap-2.5 rounded-2xl border px-3 py-1.5 sm:px-4 sm:py-2',
-            t.active ? 'border-white/60 bg-white/12 shadow-lg' : 'border-white/10 bg-white/4',
+            t.active ? 'border-white/60 bg-white/12 shadow-lg' : t.position === 1 ? 'border-amber-300/40 bg-amber-400/8' : 'border-white/10 bg-white/4',
           )}
         >
-          <span className="text-sm font-black text-white/40">{t.position}</span>
+          {t.position === 1 ? <RankBadge position={1} size="sm" inactive={(championship ? t.championshipScore : t.totalScore) === 0} /> : <span className="w-6 text-center text-sm font-black text-white/40">{t.position}</span>}
           <TeamDot color={t.color} icon={t.icon} size="sm" />
           <span className="max-w-[10rem] truncate text-base font-extrabold sm:text-xl">{t.name}</span>
           <AnimatedScore value={championship ? t.championshipScore : t.totalScore} className={cn('text-xl font-black sm:text-2xl', t.active ? 'text-amber-200' : 'text-white')} />
           {championship && <span className="text-xs font-bold text-white/40 sm:text-sm">{t.totalScore}</span>}
         </div>
       ))}
+      {topPlayer && (
+        <div className="flex items-center gap-2 rounded-2xl border border-amber-300/40 bg-amber-400/12 px-3 py-1.5 sm:px-4 sm:py-2" aria-label="Top player">
+          <Icon name="crown" className="h-4 w-4 text-amber-300" />
+          <PlayerAvatar name={topPlayer.name} color={topPlayer.teamColor} icon={topPlayer.teamIcon} size="sm" />
+          <span className="max-w-[9rem] truncate text-sm font-extrabold text-amber-100 sm:text-lg">{topPlayer.name}</span>
+          <span className="text-base font-black text-amber-200 tabular-nums sm:text-xl">{topPlayer.points}</span>
+          <span className="hidden text-[0.6rem] font-bold tracking-wide text-amber-100/60 uppercase sm:inline">pts</span>
+        </div>
+      )}
     </div>
   );
 }
@@ -139,8 +151,8 @@ function TvIntro({ game, view }: { game: PublicGameEnvelope; view: PublicQuizAny
   const scoring: string | undefined = anyView.intro?.scoring;
   return (
     <div className="flex flex-1 flex-col items-center justify-center gap-[3vh] py-[3vh] text-center">
-      <div className="anim-float flex h-[16vh] w-[16vh] items-center justify-center rounded-[2rem] bg-gradient-to-br from-pink-500/30 via-violet-600/30 to-cyan-500/30 text-[8vh] shadow-2xl shadow-violet-800/40" aria-hidden="true">
-        {game.icon}
+      <div className="anim-float flex h-[16vh] w-[16vh] items-center justify-center rounded-[2rem] border border-white/20 bg-gradient-to-br from-pink-500/30 via-violet-600/30 to-cyan-500/30 text-amber-100 shadow-2xl shadow-violet-800/40" aria-hidden="true">
+        <GameIcon icon={game.icon} className="h-[8.5vh] w-[8.5vh]" />
       </div>
       <div>
         <div className="text-sm font-extrabold tracking-[0.35em] text-cyan-200 uppercase sm:text-lg">Next up</div>
@@ -156,7 +168,7 @@ function TvIntro({ game, view }: { game: PublicGameEnvelope; view: PublicQuizAny
           ))}
         </ol>
       )}
-      {scoring && <p className="max-w-3xl text-base font-bold text-amber-200 sm:text-xl">🏅 {scoring}</p>}
+      {scoring && <p className="flex max-w-3xl items-center gap-2 text-base font-bold text-amber-200 sm:text-xl"><Icon name="trophy" className="h-5 w-5 shrink-0" /> {scoring}</p>}
       <p className="anim-pulse-soft text-sm font-extrabold tracking-[0.3em] text-white/55 uppercase sm:text-base">Get ready — the host starts the game</p>
     </div>
   );
@@ -198,7 +210,9 @@ export function WelcomeTv({ state, joinCode }: { state: PublicState; joinCode?: 
         <div className="glass flex items-center gap-4 rounded-3xl border-cyan-300/35 px-5 py-3 text-left">
           <QrCode text={url} size={120} alt="QR code to join this Game Night on your phone" className="shrink-0" />
           <div className="min-w-0">
-            <div className="text-[0.7rem] font-extrabold tracking-[0.24em] text-cyan-200 uppercase sm:text-sm">📱 Players: join on your phone</div>
+            <div className="flex items-center gap-2 text-[0.7rem] font-extrabold tracking-[0.24em] text-cyan-200 uppercase sm:text-sm">
+              <Icon name="phone" className="h-4 w-4" /> Players: join on your phone
+            </div>
             <div className="mt-1 font-mono text-xl font-black break-all text-white sm:text-3xl">{prettyAddress(url)}</div>
             <div className="mt-1 text-xs text-white/65 sm:text-base">
               Scan the code, or type the link. Session code: <span className="font-mono font-black text-pink-200">{joinCode}</span>
@@ -208,7 +222,16 @@ export function WelcomeTv({ state, joinCode }: { state: PublicState; joinCode?: 
       )}
 
       {teams.length > 0 ? (
-        <div className="grid w-full max-w-6xl grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+        <div
+          className={cn(
+            'grid w-full gap-3 sm:gap-4',
+            teams.length === 1
+              ? 'mx-auto max-w-sm grid-cols-1'
+              : teams.length === 2
+                ? 'mx-auto max-w-3xl grid-cols-1 sm:grid-cols-2'
+                : 'max-w-6xl grid-cols-2 lg:grid-cols-4',
+          )}
+        >
           {teams.map((t, i) => (
             <div
               key={t.id}
@@ -216,9 +239,12 @@ export function WelcomeTv({ state, joinCode }: { state: PublicState; joinCode?: 
               style={{ borderColor: `${t.color}55` }}
             >
               <div className="pointer-events-none absolute -top-10 -right-10 h-28 w-28 rounded-full opacity-30 blur-2xl" style={{ background: t.color }} aria-hidden="true" />
-              <div className="flex items-center gap-3">
+              <div className="absolute top-3 right-3">
+                <RankBadge position={t.position} size="sm" inactive={(championship ? t.championshipScore : t.totalScore) === 0} />
+              </div>
+              <div className="flex items-center gap-3 pr-6">
                 <TeamDot color={t.color} icon={t.icon} size="lg" />
-                <div className="min-w-0">
+                <div className="min-w-0 flex-1">
                   <div className="truncate text-xl font-black sm:text-2xl">{t.name}</div>
                   <div className="truncate text-xs text-white/55 sm:text-sm">{t.playerNames.length > 0 ? t.playerNames.join(', ') : 'Team'}</div>
                 </div>
@@ -234,20 +260,37 @@ export function WelcomeTv({ state, joinCode }: { state: PublicState; joinCode?: 
         <div className="glass anim-pulse-soft rounded-3xl px-8 py-6 text-xl font-bold text-white/70 sm:text-2xl">The host is setting up the teams…</div>
       )}
 
+      {(state.players ?? []).some((p) => p.points > 0) && (
+        <div className="w-full max-w-5xl rounded-3xl border border-amber-300/25 bg-black/25 p-3 text-left sm:p-4">
+          <div className="mb-2 flex items-center justify-between gap-3">
+            <span className="flex items-center gap-2 text-xs font-extrabold tracking-[0.22em] text-amber-200 uppercase sm:text-sm">
+              <Icon name="crown" className="h-4 w-4" /> Top players
+            </span>
+            <span className="text-[0.65rem] font-bold tracking-wide text-white/40 uppercase sm:text-xs">Personal bonus points</span>
+          </div>
+          <PublicPlayerRows
+            players={state.players.filter((p) => p.points > 0)}
+            limit={6}
+            className="grid gap-2 sm:grid-cols-2"
+            rowClassName="py-1.5"
+          />
+        </div>
+      )}
+
       {state.gameHistory.length > 0 && (
         <div className="flex flex-wrap items-center justify-center gap-2">
           <span className="text-xs font-extrabold tracking-[0.25em] text-white/40 uppercase">Played tonight</span>
           {state.gameHistory.map((h, i) => (
             <TvChip key={`${h.gameId}-${i}`}>
-              {h.icon} {h.gameName}
+              <GameIcon icon={h.icon} className="h-4 w-4" /> {h.gameName}
             </TvChip>
           ))}
         </div>
       )}
 
       <div className="mt-[1vh] flex flex-wrap items-center justify-center gap-3">
-        <TvChip className="border-pink-300/40 bg-pink-500/15 text-pink-100">📱 Host phone has the controls</TvChip>
-        <TvChip className="border-cyan-300/40 bg-cyan-400/10 text-cyan-100">🎮 Pick a game to begin</TvChip>
+        <TvChip className="border-pink-300/40 bg-pink-500/15 text-pink-100"><Icon name="phone" className="h-4 w-4" /> Host phone has the controls</TvChip>
+        <TvChip className="border-cyan-300/40 bg-cyan-400/10 text-cyan-100"><Icon name="gamepad" className="h-4 w-4" /> Pick a game to begin</TvChip>
       </div>
     </div>
   );
@@ -265,8 +308,8 @@ export function ChampionTv({ state }: { state: PublicState }) {
     <>
       <Confetti count={90} />
       <div className="flex flex-1 flex-col items-center justify-center gap-[2.5vh] py-[2vh] text-center">
-        <div className="anim-float text-[9vh]" aria-hidden="true">
-          🏆
+        <div className="anim-float flex h-[16vh] w-[16vh] items-center justify-center rounded-[2.2rem] border border-amber-300/40 bg-gradient-to-br from-amber-400/30 via-pink-500/15 to-violet-600/20 text-amber-200 shadow-2xl shadow-amber-500/20" aria-hidden="true">
+          <Icon name="trophy" className="h-[9vh] w-[9vh]" strokeWidth={1.7} />
         </div>
         <div>
           <div className="text-sm font-extrabold tracking-[0.45em] text-amber-200 uppercase sm:text-xl">Tonight's Game Night</div>
@@ -301,6 +344,17 @@ export function ChampionTv({ state }: { state: PublicState }) {
             ))}
           </div>
         )}
+        {(state.players ?? []).some((p) => p.points > 0) && (
+          <div className="w-full max-w-4xl text-left">
+            <div className="mb-2 text-center text-xs font-extrabold tracking-[0.3em] text-amber-200 uppercase sm:text-sm">Player leaderboard</div>
+            <PublicPlayerRows
+              players={state.players.filter((p) => p.points > 0)}
+              limit={4}
+              className="grid gap-2 sm:grid-cols-2"
+              rowClassName="py-1.5"
+            />
+          </div>
+        )}
         <p className="flex items-center justify-center gap-2 text-sm font-bold tracking-[0.28em] text-white/45 uppercase sm:text-base">
           <HeliosSun size={18} /> Thanks for playing · A Helios production
         </p>
@@ -322,7 +376,7 @@ export function PodiumTv({ state, game }: { state: PublicState; game: PublicGame
       <Confetti count={70} />
       <div className="flex flex-1 flex-col items-center justify-center gap-[2vh] py-[2vh] text-center">
         <div>
-          <div className="text-sm font-extrabold tracking-[0.4em] text-cyan-200 uppercase sm:text-lg">{game.icon} {game.name} · complete</div>
+          <div className="flex items-center justify-center gap-2 text-sm font-extrabold tracking-[0.4em] text-cyan-200 uppercase sm:text-lg"><GameIcon icon={game.icon} className="h-5 w-5" /> {game.name} · complete</div>
           <h1 className="tv-title mt-2 text-5xl sm:text-6xl xl:text-7xl">
             {winners.length > 1 ? 'JOINT WINNERS!' : winners.length === 1 ? 'ROUND WINNER!' : 'GAME OVER!'}
           </h1>
@@ -403,7 +457,7 @@ export function QuizTv({ state, game, view, offset }: { state: PublicState; game
                     {String.fromCharCode(65 + i)}
                   </span>
                   <span className="min-w-0 flex-1">{choice}</span>
-                  {isCorrect && <span className="shrink-0 text-2xl sm:text-3xl">✓</span>}
+                  {isCorrect && <Icon name="check" className="h-6 w-6 shrink-0 sm:h-8 sm:w-8" strokeWidth={2.6} />}
                 </div>
               );
             })}
@@ -431,7 +485,7 @@ export function QuizTv({ state, game, view, offset }: { state: PublicState; game
               {state.teams
                 .filter((t) => (view.submittedTeamIds ?? []).includes(t.id))
                 .map((t) => (
-                  <TeamChip key={t.id} team={t} label="locked in ✓" className="anim-pop" />
+                  <TeamChip key={t.id} team={t} label="locked in" className="anim-pop" />
                 ))}
             </div>
           </div>
@@ -454,7 +508,7 @@ export function QuizTv({ state, game, view, offset }: { state: PublicState; game
                     <TeamDot color={team.color} icon={team.icon} size="sm" />
                     <span className="max-w-[10rem] truncate">{team.name}</span>
                     <span className="tabular-nums">{g.value}</span>
-                    {closest && <span className="text-sm font-black text-emerald-300">CLOSEST 🏆</span>}
+                    {closest && <span className="inline-flex items-center gap-1 text-sm font-black text-emerald-300"><Icon name="trophy" className="h-4 w-4" /> CLOSEST</span>}
                   </div>
                 );
               })}
@@ -471,8 +525,8 @@ export function QuizTv({ state, game, view, offset }: { state: PublicState; game
             </div>
             {view.explanation && <p className="mx-auto max-w-3xl text-base text-white/70 sm:text-xl">{view.explanation}</p>}
             {view.skipped && !view.verdict && <p className="text-base font-bold text-white/50 sm:text-lg">Nobody answered — no points this round.</p>}
-            {view.verdict === 'correct' && <p className="text-xl font-black text-emerald-300 sm:text-2xl">✓ {activeTeam?.name ?? 'Team'} scores{view.awarded ? ` +${view.awarded}` : ''}!</p>}
-            {view.verdict === 'wrong' && <p className="text-xl font-black text-rose-300 sm:text-2xl">✗ Not this time, {activeTeam?.name ?? 'team'}.</p>}
+            {view.verdict === 'correct' && <p className="inline-flex items-center gap-2 text-xl font-black text-emerald-300 sm:text-2xl"><Icon name="check" className="h-7 w-7" strokeWidth={2.6} /> {activeTeam?.name ?? 'Team'} scores{view.awarded ? ` +${view.awarded}` : ''}!</p>}
+            {view.verdict === 'wrong' && <p className="inline-flex items-center gap-2 text-xl font-black text-rose-300 sm:text-2xl"><Icon name="x" className="h-7 w-7" strokeWidth={2.6} /> Not this time, {activeTeam?.name ?? 'team'}.</p>}
           </div>
         )}
       </div>
@@ -502,8 +556,8 @@ export function CharadeTv({ state, game, view, offset }: { state: PublicState; g
       <div className="flex flex-1 flex-col items-center justify-center gap-[2.5vh] py-[2vh] text-center">
         {view.stage === 'handoff' && (
           <>
-            <div className="anim-float text-[10vh]" aria-hidden="true">
-              🤫
+            <div className="anim-float flex h-[17vh] w-[17vh] items-center justify-center rounded-[2.2rem] border border-pink-300/30 bg-gradient-to-br from-pink-500/25 via-violet-600/20 to-cyan-500/15 text-amber-100 shadow-2xl shadow-violet-800/30" aria-hidden="true">
+              <Icon name="eyeOff" className="h-[9vh] w-[9vh]" strokeWidth={1.6} />
             </div>
             <h1 className="tv-title text-5xl sm:text-6xl xl:text-7xl">{team?.name ?? 'Team'}, get ready…</h1>
             <p className="text-xl font-bold text-white/65 sm:text-2xl">
@@ -530,7 +584,7 @@ export function CharadeTv({ state, game, view, offset }: { state: PublicState; g
 
         {view.stage === 'prep' && (
           <>
-            <h1 className="tv-title text-5xl sm:text-6xl xl:text-7xl">🗿 SCULPTING TIME!</h1>
+            <h1 className="tv-title flex items-center justify-center gap-3 text-5xl sm:text-6xl xl:text-7xl"><Icon name="statue" className="h-[0.85em] w-[0.85em]" /> SCULPTING TIME!</h1>
             <TvTimer timer={game.timer} offset={offset} />
             <p className="text-xl font-bold text-white/65 sm:text-2xl">Hold that pose. Freeze when time runs out.</p>
           </>
@@ -552,7 +606,7 @@ export function CharadeTv({ state, game, view, offset }: { state: PublicState; g
             </div>
             {view.correct ? (
               <div className="anim-pop text-2xl font-black text-emerald-300 sm:text-3xl">
-                ✓ {team?.name ?? 'Team'} scores +{view.points ?? 0}!
+                <Icon name="check" className="inline-block h-6 w-6 align-[-0.12em] sm:h-7 sm:w-7" strokeWidth={2.6} /> {team?.name ?? 'Team'} scores +{view.points ?? 0}!
                 {variant === 'human-sculptures' && view.guessedByTeamId && (
                   <div className="mt-1 text-lg font-bold text-white/75 sm:text-xl">+1 also goes to {state.teams.find((t) => t.id === view.guessedByTeamId)?.name ?? 'the guessing team'}</div>
                 )}
@@ -576,15 +630,15 @@ export function TelephoneTv({ game, view, offset }: { state: PublicState; game: 
   return (
     <div className="flex min-h-0 flex-1 flex-col">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <TvChip className="border-pink-300/40 bg-pink-500/15 text-pink-100">📞 Telephone Charades</TvChip>
+        <TvChip className="border-pink-300/40 bg-pink-500/15 text-pink-100"><Icon name="phoneHandset" className="h-4 w-4" /> Telephone Charades</TvChip>
         {(view.stage === 'acting' || view.stage === 'final-guess') && <TvTimer timer={game.timer} offset={offset} />}
       </div>
 
       <div className="flex flex-1 flex-col items-center justify-center gap-[2.5vh] py-[2vh] text-center">
         {view.stage === 'handoff' && (
           <>
-            <div className="anim-float text-[9vh]" aria-hidden="true">
-              📞
+            <div className="anim-float flex h-[17vh] w-[17vh] items-center justify-center rounded-[2.2rem] border border-pink-300/30 bg-gradient-to-br from-pink-500/25 via-violet-600/20 to-cyan-500/15 text-amber-100 shadow-2xl shadow-violet-800/30" aria-hidden="true">
+              <Icon name="phoneHandset" className="h-[9vh] w-[9vh]" strokeWidth={1.6} />
             </div>
             <h1 className="tv-title text-5xl sm:text-6xl xl:text-7xl">Pass the phone to {chain[0] ?? 'the first player'}</h1>
             <p className="text-xl font-bold text-white/65 sm:text-2xl">Only they can see the secret prompt. Everyone else: look away!</p>
@@ -605,8 +659,8 @@ export function TelephoneTv({ game, view, offset }: { state: PublicState; game: 
 
         {view.stage === 'final-guess' && (
           <>
-            <div className="anim-float text-[9vh]" aria-hidden="true">
-              🎤
+            <div className="anim-float flex h-[17vh] w-[17vh] items-center justify-center rounded-[2.2rem] border border-amber-300/30 bg-gradient-to-br from-amber-400/20 via-pink-500/20 to-violet-600/20 text-amber-100 shadow-2xl shadow-violet-800/30" aria-hidden="true">
+              <Icon name="mic" className="h-[9vh] w-[9vh]" strokeWidth={1.7} />
             </div>
             <h1 className="tv-title text-5xl sm:text-6xl xl:text-7xl">{view.finalPlayerName}, what was the original prompt?</h1>
             <p className="text-xl font-bold text-white/65 sm:text-2xl">Say it out loud. The host will reveal the truth.</p>
@@ -621,7 +675,7 @@ export function TelephoneTv({ game, view, offset }: { state: PublicState; game: 
               <span className="font-bold text-white/50">{view.finalPlayerName} guessed: </span>
               <span className="font-extrabold">“{view.finalGuess || 'no guess'}”</span>
             </div>
-            {view.correct === true && <div className="anim-pop text-2xl font-black text-emerald-300 sm:text-3xl">✓ Correct! +{view.points ?? 0} points</div>}
+            {view.correct === true && <div className="anim-pop inline-flex items-center gap-2 text-2xl font-black text-emerald-300 sm:text-3xl"><Icon name="check" className="h-8 w-8" strokeWidth={2.6} /> Correct! +{view.points ?? 0} points</div>}
             {view.correct === false && <div className="text-2xl font-bold text-white/55 sm:text-3xl">Not quite — no points</div>}
           </>
         )}
@@ -663,7 +717,7 @@ export function BlanketyTv({ state, game, view, offset }: { state: PublicState; 
   return (
     <div className="flex min-h-0 flex-1 flex-col">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <TvChip className="border-pink-300/40 bg-pink-500/15 text-pink-100">📝 Blankety Blank</TvChip>
+        <TvChip className="border-pink-300/40 bg-pink-500/15 text-pink-100"><Icon name="pencil" className="h-4 w-4" /> Blankety Blank</TvChip>
         {view.mode === 'panel' && (
           <TvChip className="border-violet-300/40 bg-violet-500/20 text-violet-100">
             Panel: {state.teams.find((t) => t.id === view.panelTeamId)?.name ?? '—'} · Challenger: {state.teams.find((t) => t.id === view.challengerTeamId)?.name ?? '—'}
@@ -693,7 +747,7 @@ export function BlanketyTv({ state, game, view, offset }: { state: PublicState; 
                   <div key={t.id} className={cn('flex items-center gap-2.5 rounded-2xl border-2 px-4 py-2.5 text-lg font-extrabold sm:text-xl', locked ? 'border-emerald-300/60 bg-emerald-500/15' : 'border-white/10 bg-white/4 opacity-70')}>
                     <TeamDot color={t.color} icon={t.icon} size="sm" />
                     <span className="max-w-[11rem] truncate">{t.name}</span>
-                    <span className={cn('text-xs font-black tracking-wide uppercase', locked ? 'text-emerald-300' : 'text-white/40')}>{locked ? '🔒 Locked' : 'Thinking…'}</span>
+                    <span className={cn('inline-flex items-center gap-1 text-xs font-black tracking-wide uppercase', locked ? 'text-emerald-300' : 'text-white/40')}>{locked ? <><Icon name="lock" className="h-3.5 w-3.5" /> Locked</> : 'Thinking…'}</span>
                   </div>
                 );
               })}
@@ -764,14 +818,14 @@ export function FiveSecondTv({ state, game, view, offset }: { state: PublicState
   return (
     <div className="flex min-h-0 flex-1 flex-col">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <TvChip className="border-amber-300/40 bg-amber-400/15 text-amber-100">⚡ 5 Second Challenge</TvChip>
+        <TvChip className="border-amber-300/40 bg-amber-400/15 text-amber-100"><Icon name="lightning" className="h-4 w-4" /> 5 Second Challenge</TvChip>
         {team && <TeamChip team={team} label="is up" />}
       </div>
       <div className="flex flex-1 flex-col items-center justify-center gap-[3vh] py-[2vh] text-center">
         {view.stage === 'ready' && (
           <>
-            <div className="anim-float text-[10vh]" aria-hidden="true">
-              ⚡
+            <div className="anim-float flex h-[17vh] w-[17vh] items-center justify-center rounded-[2.2rem] border border-amber-300/35 bg-gradient-to-br from-amber-400/25 via-orange-500/15 to-pink-500/15 text-amber-200 shadow-2xl shadow-amber-500/20" aria-hidden="true">
+              <Icon name="lightning" className="h-[8.5vh] w-[8.5vh]" strokeWidth={1.7} />
             </div>
             <h1 className="tv-title text-5xl sm:text-6xl xl:text-7xl">{view.message}</h1>
             <p className="text-xl font-bold text-white/65 sm:text-2xl">Name three answers in five seconds. No repeats, no passing!</p>
@@ -788,7 +842,7 @@ export function FiveSecondTv({ state, game, view, offset }: { state: PublicState
           <>
             <h1 className="tv-title max-w-5xl text-3xl sm:text-4xl xl:text-5xl">{view.prompt}</h1>
             {view.success === true ? (
-              <div className="anim-pop text-3xl font-black text-emerald-300 sm:text-4xl xl:text-5xl">✓ Three answers! +{view.points ?? 2} points</div>
+              <div className="anim-pop inline-flex items-center gap-2 text-3xl font-black text-emerald-300 sm:text-4xl xl:text-5xl"><Icon name="check" className="h-9 w-9" strokeWidth={2.6} /> Three answers! +{view.points ?? 2} points</div>
             ) : (
               <div className="text-2xl font-bold text-white/55 sm:text-3xl">Time's up! Five seconds goes fast.</div>
             )}
@@ -808,14 +862,14 @@ export function CategoriesTv({ state, game, view, offset }: { state: PublicState
   return (
     <div className="flex min-h-0 flex-1 flex-col">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <TvChip className="border-cyan-300/40 bg-cyan-400/15 text-cyan-100">📚 Categories</TvChip>
+        <TvChip className="border-cyan-300/40 bg-cyan-400/15 text-cyan-100"><Icon name="grid" className="h-4 w-4" /> Categories</TvChip>
         {team && <TeamChip team={team} label="is up" />}
       </div>
       <div className="flex flex-1 flex-col items-center justify-center gap-[3vh] py-[2vh] text-center">
         {view.stage === 'ready' && (
           <>
-            <div className="anim-float text-[10vh]" aria-hidden="true">
-              📚
+            <div className="anim-float flex h-[17vh] w-[17vh] items-center justify-center rounded-[2.2rem] border border-cyan-300/30 bg-gradient-to-br from-cyan-400/25 via-blue-500/15 to-violet-600/20 text-cyan-100 shadow-2xl shadow-cyan-700/20" aria-hidden="true">
+              <Icon name="grid" className="h-[8.5vh] w-[8.5vh]" strokeWidth={1.7} />
             </div>
             <h1 className="tv-title text-5xl sm:text-6xl xl:text-7xl">{view.message}</h1>
             <p className="text-xl font-bold text-white/65 sm:text-2xl">One point for every correct answer before time runs out.</p>
@@ -856,7 +910,7 @@ export function FinalShowdownTv({ state, game, view, offset }: { state: PublicSt
   return (
     <div className="flex min-h-0 flex-1 flex-col">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <TvChip className="border-amber-300/50 bg-amber-400/20 text-amber-100">🏆 THE FINAL SHOWDOWN</TvChip>
+        <TvChip className="border-amber-300/50 bg-amber-400/20 text-amber-100"><Icon name="trophy" className="h-4 w-4" /> THE FINAL SHOWDOWN</TvChip>
         {view.category && <TvChip>{view.category}</TvChip>}
         {(view.stage === 'question' || view.stage === 'wagering') && <TvTimer timer={game.timer} offset={offset} size="md" />}
       </div>
@@ -864,8 +918,8 @@ export function FinalShowdownTv({ state, game, view, offset }: { state: PublicSt
       <div className="flex flex-1 flex-col items-center justify-center gap-[2.5vh] py-[2vh]">
         {view.stage === 'wagering' && (
           <>
-            <div className="anim-float text-[10vh]" aria-hidden="true">
-              💰
+            <div className="anim-float flex h-[17vh] w-[17vh] items-center justify-center rounded-[2.2rem] border border-amber-300/35 bg-gradient-to-br from-amber-400/25 via-yellow-500/15 to-pink-500/15 text-amber-200 shadow-2xl shadow-amber-500/20" aria-hidden="true">
+              <Icon name="crown" className="h-[8.5vh] w-[8.5vh]" strokeWidth={1.7} />
             </div>
             <h1 className="tv-title text-center text-5xl sm:text-6xl xl:text-7xl">WAGER ROUND</h1>
             <p className="max-w-3xl text-center text-xl font-bold text-white/65 sm:text-2xl">Every team is risking points before seeing the question. The question stays secret until all wagers are locked in.</p>
@@ -876,7 +930,7 @@ export function FinalShowdownTv({ state, game, view, offset }: { state: PublicSt
                   <div key={t.id} className={cn('flex items-center gap-2.5 rounded-2xl border-2 px-4 py-2.5 text-lg font-extrabold sm:text-xl', isLocked ? 'border-emerald-300/60 bg-emerald-500/15' : 'border-white/10 bg-white/4 opacity-70')}>
                     <TeamDot color={t.color} icon={t.icon} size="sm" />
                     <span className="max-w-[11rem] truncate">{t.name}</span>
-                    <span className={cn('text-xs font-black uppercase', isLocked ? 'text-emerald-300' : 'text-white/40')}>{isLocked ? '🔒 Set' : 'Choosing…'}</span>
+                    <span className={cn('inline-flex items-center gap-1 text-xs font-black uppercase', isLocked ? 'text-emerald-300' : 'text-white/40')}>{isLocked ? <><Icon name="lock" className="h-3.5 w-3.5" /> Set</> : 'Choosing…'}</span>
                   </div>
                 );
               })}
@@ -969,7 +1023,7 @@ export function GameTv({ state, game, offset }: { state: PublicState; game: Publ
     <div className="flex min-h-0 flex-1 flex-col">
       <div className="flex items-center justify-between gap-3 text-white/60">
         <div className="flex min-w-0 items-center gap-2 text-base font-extrabold tracking-wide sm:text-xl">
-          <span aria-hidden="true">{game.icon}</span>
+          <GameIcon icon={game.icon} className="h-6 w-6 text-amber-200" />
           <span className="truncate">{game.name}</span>
           <span className="text-white/25">·</span>
           <span className="text-white/50">

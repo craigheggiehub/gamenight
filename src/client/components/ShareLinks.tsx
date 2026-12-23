@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { joinUrl } from './QrCode';
 import { cn } from './ui';
+import { Icon } from './Icon';
 
 /** Invite text for new players: short join link plus the session code. */
 export function joinInviteText(code: string): string {
@@ -40,7 +41,7 @@ export function ShareLinks({ code, className }: { code: string; className?: stri
     <div className={cn('flex flex-wrap gap-2', className)}>
       {canSystemShare && (
         <button type="button" className="btn btn-primary btn-sm" onClick={() => void share()}>
-          📲 Share…
+          <Icon name="share" className="h-4 w-4" /> Share…
         </button>
       )}
       <a
@@ -54,10 +55,10 @@ export function ShareLinks({ code, className }: { code: string; className?: stri
         WhatsApp
       </a>
       <a href={email} className="btn btn-secondary btn-sm" aria-label="Share the join link by email">
-        ✉️ Email
+        <Icon name="mail" className="h-4 w-4" /> Email
       </a>
       <button type="button" className="btn btn-secondary btn-sm" onClick={() => void copy()}>
-        {copied ? '✓ Copied' : '🔗 Copy invite'}
+        {copied ? <><Icon name="check" className="h-4 w-4 text-emerald-300" /> Copied</> : <><Icon name="link" className="h-4 w-4" /> Copy invite</>}
       </button>
     </div>
   );

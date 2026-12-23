@@ -16,6 +16,7 @@ import { QrCode, displayUrl, joinUrl, prettyAddress } from '../components/QrCode
 import { TvCastCard } from '../components/TvCast';
 import { ShareLinks } from '../components/ShareLinks';
 import { GameLibrary } from '../host/Library';
+import { FormatIcon, Icon } from '../components/Icon';
 
 const STEPS = ['Format', 'Teams', 'Players', 'Connect TV', 'Select Game'];
 const FORMATS: GameplayFormat[] = ['teams', 'individual', 'coop', 'quick', 'mixed'];
@@ -72,8 +73,8 @@ export function SetupPage() {
       <main className="relative mx-auto flex min-h-dvh w-full max-w-lg flex-col justify-center gap-4 px-5">
         <Aurora />
         <Card className="text-center">
-          <div className="text-4xl" aria-hidden="true">
-            ⚠️
+          <div className="mx-auto mb-2 flex h-14 w-14 items-center justify-center rounded-2xl border border-amber-300/30 bg-amber-400/10 text-amber-200" aria-hidden="true">
+            <Icon name="warning" className="h-7 w-7" />
           </div>
           <h1 className="mt-2 text-xl font-extrabold">We lost the new session</h1>
           <p className="mt-1 text-sm text-white/65">{sockError}</p>
@@ -91,18 +92,23 @@ export function SetupPage() {
   return (
     <main className="relative mx-auto flex min-h-dvh w-full max-w-xl flex-col px-5 pt-5 pb-10">
       <Aurora />
-      <header className="mb-4 flex items-center justify-between">
+      <header className="glass mb-3 flex items-center justify-between gap-2 rounded-2xl p-2">
         <Link to="/" className="btn btn-ghost btn-sm">
-          ← Home
+          <Icon name="arrowLeft" className="h-4 w-4" /> Home
         </Link>
-        <span className="text-xs font-extrabold tracking-[0.24em] text-white/50 uppercase">
+        <span className="eyebrow text-right text-[0.6rem] tracking-[0.18em]">
           Step {step + 1} of {STEPS.length} · {STEPS[step]}
         </span>
-        <span className="w-12" />
       </header>
-      <div className="mb-5 flex gap-1.5" aria-hidden="true">
+      <div className="mb-5 flex gap-1.5 rounded-full border border-white/10 bg-black/25 p-1.5" aria-hidden="true">
         {STEPS.map((s, i) => (
-          <span key={s} className={cn('h-1.5 flex-1 rounded-full', i <= step ? 'bg-gradient-to-r from-pink-500 to-cyan-400' : 'bg-white/10')} />
+          <span
+            key={s}
+            className={cn(
+              'h-1.5 flex-1 rounded-full transition-colors',
+              i < step ? 'bg-amber-300/70' : i === step ? 'bg-gradient-to-r from-amber-300 via-pink-400 to-cyan-400 shadow-[0_0_12px_rgba(251,191,36,0.5)]' : 'bg-white/10',
+            )}
+          />
         ))}
       </div>
 
@@ -116,10 +122,11 @@ export function SetupPage() {
       {step === 0 && (
         <div className="anim-rise space-y-4">
           <div>
-            <h1 className="text-3xl font-black">What kind of night is it?</h1>
-            <p className="mt-1 text-white/60">You can switch format, games and teams at any time. Nothing is locked in.</p>
+            <span className="eyebrow"><Icon name="sparkles" className="h-3.5 w-3.5" /> Set the stage</span>
+            <h1 className="heading-xl mt-2">What kind of night is it?</h1>
+            <p className="mt-2 text-sm leading-relaxed text-white/60">You can switch format, games and teams at any time. Nothing is locked in.</p>
           </div>
-          <div className="grid gap-2">
+          <div className="grid gap-2.5">
             {FORMATS.map((f) => (
               <button
                 key={f}
@@ -128,30 +135,32 @@ export function SetupPage() {
                 aria-pressed={format === f}
                 className={cn(
                   'flex items-center gap-3 rounded-2xl border-2 p-3.5 text-left transition-all',
-                  format === f ? 'border-pink-400/70 bg-pink-500/10' : 'border-white/10 bg-white/4 hover:bg-white/8',
+                  format === f
+                    ? 'border-amber-300/60 bg-gradient-to-r from-amber-400/12 via-pink-500/10 to-violet-500/10 shadow-lg shadow-amber-500/10'
+                    : 'border-white/10 bg-white/4 hover:border-white/20 hover:bg-white/8',
                 )}
               >
-                <span className="text-3xl" aria-hidden="true">
-                  {FORMAT_INFO[f].icon}
+                <span className={cn('flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border shadow-inner', format === f ? 'border-amber-200/40 bg-gradient-to-br from-amber-300/30 via-pink-500/25 to-violet-500/20 text-amber-50' : 'border-white/12 bg-white/6 text-amber-100')} aria-hidden="true">
+                  <FormatIcon icon={FORMAT_INFO[f].icon} className="h-6 w-6" />
                 </span>
                 <span className="min-w-0 flex-1">
                   <span className="block font-extrabold">{FORMAT_INFO[f].label}</span>
-                  <span className="block text-sm text-white/55">{FORMAT_INFO[f].description}</span>
+                  <span className="block text-sm leading-snug text-white/55">{FORMAT_INFO[f].description}</span>
                 </span>
-                <span className={cn('flex h-6 w-6 items-center justify-center rounded-full border-2 text-xs font-black', format === f ? 'border-pink-400 bg-pink-500 text-white' : 'border-white/25')}>
-                  {format === f ? '✓' : ''}
+                <span className={cn('flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 text-xs font-black', format === f ? 'border-amber-200 bg-gradient-to-br from-amber-200 to-amber-400 text-amber-950' : 'border-white/25')}>
+                  {format === f ? <Icon name="check" className="h-3.5 w-3.5" strokeWidth={2.8} /> : ''}
                 </span>
               </button>
             ))}
           </div>
           <label className="block">
-            <span className="mb-1 block text-xs font-bold tracking-wide text-white/60 uppercase">Session name (optional)</span>
+            <span className="mb-1.5 block text-[0.68rem] font-extrabold tracking-[0.16em] text-white/55 uppercase">Session name (optional)</span>
             <input className="input" placeholder="e.g. Saturday Night at ours" value={name} onChange={(e) => setName(e.target.value)} maxLength={40} />
           </label>
           <Button size="xl" onClick={begin} disabled={busy}>
-            {busy ? 'Creating your session…' : 'Create Session →'}
+            {busy ? 'Creating your session…' : <><Icon name="play" className="h-5 w-5" /> Create Session <Icon name="arrowRight" className="h-5 w-5" /></>}
           </Button>
-          <p className="text-center text-xs text-white/45">No account, no email, no download. Your session lives on the Game Night server and this phone holds a private host key.</p>
+          <p className="text-center text-xs leading-relaxed text-white/45">No account, no email, no download. Your session lives on the Game Night server and this phone holds a private host key.</p>
         </div>
       )}
 
@@ -161,8 +170,9 @@ export function SetupPage() {
       {step === 1 && state && (
         <div className="anim-rise space-y-4">
           <div>
-            <h1 className="text-3xl font-black">Create your teams</h1>
-            <p className="mt-1 text-white/60">Add as many as you like. Four is a classic quiz night. You can rename, recolour and reorder them later.</p>
+            <span className="eyebrow"><Icon name="users" className="h-3.5 w-3.5" /> Build the line-up</span>
+            <h1 className="heading-xl mt-2">Create your teams</h1>
+            <p className="mt-2 text-sm leading-relaxed text-white/60">Add as many as you like. Four is a classic quiz night. You can rename, recolour and reorder them later.</p>
           </div>
           <form
             className="flex gap-2"
@@ -192,7 +202,7 @@ export function SetupPage() {
                   }
                 }}
               >
-                ✨ Add 4 sample teams
+                <Icon name="sparkles" className="h-4 w-4 text-amber-200" /> Add 4 sample teams
               </Button>
             </Card>
           )}
@@ -202,15 +212,15 @@ export function SetupPage() {
               <div key={t.id} className="glass anim-pop flex items-center gap-3 rounded-2xl p-3">
                 <TeamDot color={t.color} icon={t.icon} size="lg" />
                 <span className="min-w-0 flex-1 truncate text-lg font-extrabold">{t.name}</span>
-                <button type="button" aria-label={`Remove ${t.name}`} onClick={() => void act({ type: 'delete_team', teamId: t.id })} className="h-10 w-10 rounded-xl bg-red-500/15 font-black text-red-200">
-                  ✕
+                <button type="button" aria-label={`Remove ${t.name}`} onClick={() => void act({ type: 'delete_team', teamId: t.id })} className="flex h-10 w-10 items-center justify-center rounded-xl bg-red-500/15 font-black text-red-200">
+                  <Icon name="x" className="h-4 w-4" strokeWidth={2.4} />
                 </button>
               </div>
             ))}
           </div>
 
           <Button size="xl" onClick={() => setStep(2)}>
-            {teams.length === 0 ? 'Next: Players (add teams later) →' : 'Next: Players →'}
+            {teams.length === 0 ? <>Next: Players (add teams later) <Icon name="arrowRight" className="h-5 w-5" /></> : <>Next: Players <Icon name="arrowRight" className="h-5 w-5" /></>}
           </Button>
         </div>
       )}
@@ -218,8 +228,9 @@ export function SetupPage() {
       {step === 2 && state && (
         <div className="anim-rise space-y-4">
           <div>
-            <h1 className="text-3xl font-black">Add players</h1>
-            <p className="mt-1 text-white/60">Players are optional for team-only games. They are needed for Telephone Charades, the guessing-player picker and joined player phones.</p>
+            <span className="eyebrow"><Icon name="user" className="h-3.5 w-3.5" /> Meet the players</span>
+            <h1 className="heading-xl mt-2">Add players</h1>
+            <p className="mt-2 text-sm leading-relaxed text-white/60">Players are optional for team-only games. They are needed for Telephone Charades, the guessing-player picker and joined player phones.</p>
           </div>
           {teams.length === 0 && (
             <Card className="text-sm text-white/65">
@@ -275,10 +286,10 @@ export function SetupPage() {
 
           <div className="grid grid-cols-2 gap-2">
             <Button variant="secondary" size="lg" onClick={() => setStep(1)}>
-              ← Teams
+              <Icon name="arrowLeft" className="h-4 w-4" /> Teams
             </Button>
             <Button size="lg" onClick={() => setStep(3)}>
-              {totalPlayers === 0 ? 'Skip for now →' : 'Next: Connect TV →'}
+              {totalPlayers === 0 ? <>Skip for now <Icon name="arrowRight" className="h-4 w-4" /></> : <>Next: Connect TV <Icon name="arrowRight" className="h-4 w-4" /></>}
             </Button>
           </div>
         </div>
@@ -287,10 +298,11 @@ export function SetupPage() {
       {step === 3 && state && (
         <div className="anim-rise space-y-4">
           <div>
-            <h1 className="text-3xl font-black">Connect your TV</h1>
-            <p className="mt-1 text-white/60">Open Game Night in the browser on your smart TV, streaming stick, console or laptop, then enter these codes. Totally optional — Game Night works on the phone alone.</p>
+            <span className="eyebrow"><Icon name="tv" className="h-3.5 w-3.5" /> The big screen</span>
+            <h1 className="heading-xl mt-2">Connect your TV</h1>
+            <p className="mt-2 text-sm leading-relaxed text-white/60">Open Game Night in the browser on your smart TV, streaming stick, console or laptop, then enter these codes. Totally optional — Game Night works on the phone alone.</p>
           </div>
-          <Card className="relative overflow-hidden text-center">
+          <Card className="stage-card relative overflow-hidden text-center">
             <div className="pointer-events-none absolute -top-20 -right-10 h-48 w-48 rounded-full bg-cyan-400/25 blur-3xl" aria-hidden="true" />
             <div className="text-xs font-extrabold tracking-[0.24em] text-white/55 uppercase">Session code</div>
             <div className="mt-1 font-mono text-6xl font-black tracking-[0.16em]">{state.session.code}</div>
@@ -320,7 +332,9 @@ export function SetupPage() {
             <div className="flex flex-col items-center gap-3 text-center sm:flex-row sm:text-left">
               <QrCode text={joinUrl(state.session.code)} size={104} alt="QR code for players to join this session" className="shrink-0" />
               <div className="min-w-0">
-                <div className="text-xs font-extrabold tracking-[0.2em] text-pink-200 uppercase">📱 Players join on their phone</div>
+                <div className="flex items-center gap-1.5 text-xs font-extrabold tracking-[0.2em] text-pink-200 uppercase">
+                  <Icon name="phone" className="h-3.5 w-3.5" /> Players join on their phone
+                </div>
                 <div className="mt-1 text-sm font-bold text-white/80">The TV shows this QR code, or players type the short link:</div>
                 <div className="mt-1 rounded-xl border border-white/10 bg-black/40 p-2 font-mono text-xs break-all text-cyan-200">{prettyAddress(joinUrl(state.session.code))}</div>
                 <div className="mt-1 text-xs text-white/55">Session code <b className="font-mono text-white">{state.session.code}</b></div>
@@ -329,7 +343,7 @@ export function SetupPage() {
             </div>
           </Card>
           <Button size="xl" variant={state.presence.displays > 0 ? 'success' : 'primary'} onClick={() => setStep(4)}>
-            {state.presence.displays > 0 ? 'TV connected — Continue →' : 'Continue without a TV →'}
+            {state.presence.displays > 0 ? <>TV connected — Continue <Icon name="arrowRight" className="h-5 w-5" /></> : <>Continue without a TV <Icon name="arrowRight" className="h-5 w-5" /></>}
           </Button>
         </div>
       )}
@@ -337,15 +351,16 @@ export function SetupPage() {
       {step === 4 && state && (
         <div className="anim-rise space-y-3">
           <div>
-            <h1 className="text-3xl font-black">Pick your first game</h1>
-            <p className="mt-1 text-white/60">Everything is ready. Choose a game below, or open the host panel to fine-tune teams, scores and settings first.</p>
+            <span className="eyebrow"><Icon name="gamepad" className="h-3.5 w-3.5" /> Showtime</span>
+            <h1 className="heading-xl mt-2">Pick your first game</h1>
+            <p className="mt-2 text-sm leading-relaxed text-white/60">Everything is ready. Choose a game below, or open the host panel to fine-tune teams, scores and settings first.</p>
           </div>
           <Button
             size="xl"
             variant="secondary"
             onClick={() => navigate('/host')}
           >
-            Go to Host Panel (lobby, teams, settings) →
+            Go to Host Panel (lobby, teams, settings) <Icon name="arrowRight" className="h-5 w-5" />
           </Button>
           <GameLibrary
             games={games}

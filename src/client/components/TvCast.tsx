@@ -1,4 +1,5 @@
 import { Button } from './ui';
+import { Icon } from './Icon';
 import { displayUrl, prettyAddress } from './QrCode';
 
 /**
@@ -49,7 +50,9 @@ export function TvCastCard({
   return (
     <div className="rounded-2xl border border-cyan-300/30 bg-cyan-400/8 p-3">
       <div className="flex items-center justify-between gap-2">
-        <div className="text-sm font-extrabold">📺 Cast or mirror to your TV — no spoilers</div>
+        <div className="flex items-center gap-2 text-sm font-extrabold">
+          <Icon name="tv" className="h-4 w-4 text-cyan-200" /> Cast or mirror to your TV — no spoilers
+        </div>
         <span
           className={
             tvConnected

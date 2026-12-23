@@ -6,6 +6,7 @@ import { loadCreds, saveCreds } from '../lib/storage';
 import { Aurora, Button, Card, Modal, Toggle } from '../components/ui';
 import { SoundButton, SoundControls } from '../components/SoundControls';
 import { HeliosBrand, MarqueeBulbs } from '../components/Helios';
+import { Icon, type IconName } from '../components/Icon';
 
 const CREATOR_URL = 'https://heggie.netlify.app';
 
@@ -35,11 +36,11 @@ function SettingsModal({ open, onClose }: { open: boolean; onClose: () => void }
   );
 }
 
-const FEATURES = [
-  { icon: '🎮', title: '14 party games', text: 'Quiz, charades, Blankety Blank, 5 Second Challenge, Final Showdown and more.' },
-  { icon: '📱', title: 'Phone = secret screen', text: 'Hidden answers and secret prompts stay on the host phone.' },
-  { icon: '📺', title: 'TV = public screen', text: 'The TV only gets public information, so nobody sees answers early.' },
-  { icon: '✨', title: 'Works without a TV', text: 'Play host-only, read questions aloud, or cast the TV-safe screen.' },
+const FEATURES: { icon: IconName; title: string; text: string }[] = [
+  { icon: 'gamepad', title: '14 party games', text: 'Quiz, charades, Blankety Blank, 5 Second Challenge, Final Showdown and more.' },
+  { icon: 'phone', title: 'Phone = secret screen', text: 'Hidden answers and secret prompts stay on the host phone.' },
+  { icon: 'tv', title: 'TV = public screen', text: 'The TV only gets public information, so nobody sees answers early.' },
+  { icon: 'sparkles', title: 'Works without a TV', text: 'Play host-only, read questions aloud, or cast the TV-safe screen.' },
 ];
 
 const STEPS = [
@@ -88,25 +89,28 @@ export function HomePage() {
   return (
     <main className="relative mx-auto flex min-h-dvh w-full max-w-2xl flex-col px-5 pt-5 pb-8">
       <Aurora />
-      <nav className="flex items-center justify-between gap-2" aria-label="Main">
-        <span className="flex items-center gap-2 text-sm font-black tracking-tight">
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-pink-500 via-violet-600 to-cyan-500 text-lg shadow-lg shadow-violet-700/30" aria-hidden="true">
-            🎙️
+      <nav className="glass flex items-center justify-between gap-2 rounded-2xl px-3 py-2" aria-label="Main">
+        <span className="flex min-w-0 items-center gap-2 text-xs font-black tracking-[0.06em] whitespace-nowrap sm:text-sm">
+          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-pink-500 via-violet-600 to-cyan-500 text-white shadow-lg shadow-violet-700/30 ring-1 ring-white/30 ring-inset" aria-hidden="true">
+            <Icon name="mic" className="h-[1.25rem] w-[1.25rem]" strokeWidth={2.1} />
           </span>
-          GAME NIGHT
+          <span className="leading-none">
+            GAME NIGHT
+            <span className="mt-1 block text-[0.5rem] font-extrabold tracking-[0.16em] text-amber-200/70 uppercase">A Helios show</span>
+          </span>
         </span>
         <div className="flex items-center gap-1.5">
           <Link to="/info" className="btn btn-ghost btn-sm">
-            ℹ️ Info
+            <Icon name="info" className="h-4 w-4" /> Info
           </Link>
           <SoundButton />
           <button
             type="button"
             aria-label="Settings"
             onClick={() => setSettingsOpen(true)}
-            className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/6 text-lg hover:bg-white/12"
+            className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/6 text-white/80 hover:bg-white/12"
           >
-            ⚙️
+            <Icon name="settings" className="h-5 w-5" />
           </button>
         </div>
       </nav>
@@ -117,7 +121,9 @@ export function HomePage() {
         <MarqueeBulbs count={22} className="absolute inset-x-5 bottom-2.5" />
         <div className="relative z-10 flex flex-col items-center">
           <HeliosBrand />
-          <span className="chip mt-4">🎉 The living-room gameshow</span>
+          <span className="chip mt-4 border-amber-300/30 bg-amber-300/10 text-amber-100">
+            <Icon name="sparkles" className="h-3.5 w-3.5" /> The living-room gameshow
+          </span>
           <h1 className="neon-title tv-title mt-4 text-6xl sm:text-8xl">GAME NIGHT</h1>
           <p className="mt-4 text-xl font-extrabold text-white/90 sm:text-2xl">One Phone. One Screen. Endless Fun.</p>
           <p className="mx-auto mt-2 max-w-md text-sm text-white/60">
@@ -127,36 +133,43 @@ export function HomePage() {
       </section>
 
       <section className="mt-8 space-y-3" aria-label="Get started">
+        <div className="flex items-center gap-3 pb-1">
+          <div className="gold-rule flex-1" />
+          <span className="eyebrow">
+            <Icon name="sparkles" className="h-3.5 w-3.5" /> Your night starts here
+          </span>
+          <div className="gold-rule flex-1" />
+        </div>
         {creds && (
           <Link to="/host" className="btn btn-cyan btn-xl">
-            ▶ Continue your night
+            <Icon name="play" className="h-5 w-5" /> Continue your night
           </Link>
         )}
         <Link to="/setup" className="btn btn-primary btn-xl">
-          Start a Game Night →
+          Start a Game Night <Icon name="arrowRight" className="h-5 w-5" />
         </Link>
         <div className="grid grid-cols-2 gap-3">
-          <Link to="/join" className="glass tile-link">
-            <span className="text-2xl" aria-hidden="true">
-              🙋
+          <Link to="/join" className="glass tile-link feature-tile">
+            <span className="mb-2 flex h-11 w-11 items-center justify-center rounded-2xl border border-pink-200/25 bg-gradient-to-br from-pink-500/30 to-violet-500/15 text-pink-100 shadow-lg shadow-pink-500/10" aria-hidden="true">
+              <Icon name="user" className="h-6 w-6" />
             </span>
             <span className="text-base font-extrabold">Join a game</span>
             <span className="text-xs leading-snug text-white/55">For players on their own phone</span>
           </Link>
-          <Link to="/display" className="glass tile-link">
-            <span className="text-2xl" aria-hidden="true">
-              📺
+          <Link to="/display" className="glass tile-link feature-tile">
+            <span className="mb-2 flex h-11 w-11 items-center justify-center rounded-2xl border border-cyan-200/25 bg-gradient-to-br from-cyan-400/30 to-blue-500/15 text-cyan-100 shadow-lg shadow-cyan-500/10" aria-hidden="true">
+              <Icon name="tv" className="h-6 w-6" />
             </span>
             <span className="text-base font-extrabold">TV display</span>
             <span className="text-xs leading-snug text-white/55">Open on a TV, laptop or console</span>
           </Link>
         </div>
         <div className="grid grid-cols-2 gap-3">
-          <Button variant="secondary" size="lg" onClick={quickPlay} disabled={busy === 'quick'}>
-            {busy === 'quick' ? 'Starting…' : '⚡ Quick Play'}
+          <Button variant="secondary" onClick={quickPlay} disabled={busy === 'quick'}>
+            {busy === 'quick' ? 'Starting…' : <><Icon name="lightning" className="h-4 w-4 text-amber-300" /> Quick Play</>}
           </Button>
-          <Link to="/info" className="btn btn-secondary btn-lg">
-            ✨ How it works
+          <Link to="/info" className="btn btn-secondary">
+            <Icon name="sparkles" className="h-4 w-4 text-amber-200" /> How it works
           </Link>
         </div>
       </section>
@@ -167,41 +180,54 @@ export function HomePage() {
         </div>
       )}
 
-      <section className="mt-9" aria-label="Features">
+      <section className="mt-10" aria-label="Features">
+        <div className="mb-4 flex items-center gap-3">
+          <div className="gold-rule flex-1" />
+          <h2 className="eyebrow">The show</h2>
+          <div className="gold-rule flex-1" />
+        </div>
         <div className="grid grid-cols-2 gap-3">
-          {FEATURES.map((f) => (
-            <div key={f.title} className="glass rounded-2xl p-4">
-              <div className="text-2xl" aria-hidden="true">
-                {f.icon}
+          {FEATURES.map((f, i) => (
+            <div key={f.title} className="glass feature-tile rounded-3xl p-4">
+              <div className="mb-3 flex items-center justify-between">
+                <div className="flex h-11 w-11 items-center justify-center rounded-2xl border border-amber-200/20 bg-gradient-to-br from-amber-300/25 via-pink-500/20 to-violet-500/15 text-amber-100 shadow-lg shadow-black/25" aria-hidden="true">
+                  <Icon name={f.icon} className="h-6 w-6" />
+                </div>
+                <span className="font-mono text-[0.65rem] font-black text-white/25">0{i + 1}</span>
               </div>
-              <div className="mt-2 text-sm font-extrabold">{f.title}</div>
-              <p className="mt-1 text-xs leading-snug text-white/55">{f.text}</p>
+              <div className="text-[0.95rem] leading-tight font-extrabold">{f.title}</div>
+              <p className="mt-1.5 text-xs leading-relaxed text-white/55">{f.text}</p>
             </div>
           ))}
         </div>
       </section>
 
-      <section className="mt-8" aria-label="How Game Night works">
-        <h2 className="mb-3 text-center text-xs font-extrabold tracking-[0.24em] text-white/45 uppercase">Three easy steps</h2>
-        <div className="grid gap-2 sm:grid-cols-3">
+      <section className="mt-10" aria-label="How Game Night works">
+        <div className="mb-4 flex items-center gap-3">
+          <div className="gold-rule flex-1" />
+          <h2 className="eyebrow">Three easy steps</h2>
+          <div className="gold-rule flex-1" />
+        </div>
+        <div className="grid gap-2.5 sm:grid-cols-3">
           {STEPS.map((s) => (
-            <div key={s.title} className="glass rounded-2xl p-4">
-              <div className="flex h-7 w-7 items-center justify-center rounded-full bg-gradient-to-br from-pink-500 to-violet-500 text-sm font-black" aria-hidden="true">
+            <div key={s.title} className="glass feature-tile rounded-3xl p-4">
+              <div className="flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-br from-amber-200 via-yellow-400 to-amber-600 text-sm font-black text-amber-950 shadow-lg shadow-amber-500/20 ring-1 ring-white/40 ring-inset" aria-hidden="true">
                 {s.icon}
               </div>
-              <div className="mt-2 font-extrabold">{s.title}</div>
-              <p className="mt-1 text-xs leading-snug text-white/55">{s.text}</p>
+              <div className="mt-3 font-extrabold">{s.title}</div>
+              <p className="mt-1 text-xs leading-relaxed text-white/55">{s.text}</p>
             </div>
           ))}
         </div>
-        <p className="mt-3 rounded-2xl border border-amber-400/25 bg-amber-400/10 p-3 text-center text-xs text-amber-100/90">
-          One honest tip: passing one phone cannot stop someone standing next to you from seeing the screen. Use the ready and hide steps, and tell the room to look away.
+        <p className="panel-dark mt-3 flex items-start gap-2.5 rounded-2xl p-3.5 text-left text-xs leading-relaxed text-amber-100/85">
+          <Icon name="warning" className="mt-0.5 h-4 w-4 shrink-0 text-amber-300" />
+          <span><b className="font-extrabold text-amber-100">One honest tip:</b> passing one phone cannot stop someone standing next to you from seeing the screen. Use the ready and hide steps, and tell the room to look away.</span>
         </p>
       </section>
 
       <section className="mt-8 text-center">
         <button type="button" onClick={() => setRecoverOpen((v) => !v)} className="btn btn-ghost btn-sm" aria-expanded={recoverOpen}>
-          🔑 Recover host on another phone
+          <Icon name="key" className="h-4 w-4" /> Recover host on another phone
         </button>
         {recoverOpen && (
           <Card className="anim-rise mt-3 text-left">
@@ -224,6 +250,7 @@ export function HomePage() {
       </section>
 
       <footer className="mt-auto pt-10 text-center text-xs text-white/40">
+        <div className="gold-rule mb-6" />
         <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
           <Link to="/info" className="underline hover:text-white/70">
             Info
@@ -232,7 +259,7 @@ export function HomePage() {
             Content admin
           </Link>
           <a href={CREATOR_URL} target="_blank" rel="noopener noreferrer" className="underline hover:text-white/70">
-            Creator: Craig Heggie · heggie.netlify.app ↗
+            Creator: Craig Heggie · heggie.netlify.app <Icon name="arrowUpRight" className="h-3 w-3" />
           </a>
         </div>
         <p className="mt-2 font-bold tracking-wide text-amber-200/70">

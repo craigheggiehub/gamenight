@@ -7,6 +7,7 @@ import { Aurora, Button } from '../components/ui';
 import { SoundButton } from '../components/SoundControls';
 import { HeliosBrand, TvClipOverlay, TvStageLights, type TvClip, type TvClipKind } from '../components/Helios';
 import { ChampionTv, GameTv, WelcomeTv } from '../display/DisplayViews';
+import { Icon } from '../components/Icon';
 
 const CLIP_DURATION_MS: Record<TvClipKind, number> = { open: 6000, winner: 5000, loser: 4600 };
 
@@ -19,8 +20,8 @@ function motionOff(): boolean {
 function Brand() {
   return (
     <div className="text-center">
-      <div className="anim-float mx-auto mb-4 flex h-20 w-20 items-center justify-center rounded-[1.7rem] bg-gradient-to-br from-pink-500 via-violet-600 to-cyan-500 text-4xl shadow-2xl shadow-violet-700/40" aria-hidden="true">
-        🎙️
+      <div className="anim-float mx-auto mb-4 flex h-20 w-20 items-center justify-center rounded-[1.7rem] bg-gradient-to-br from-pink-500 via-violet-600 to-cyan-500 text-white shadow-2xl shadow-violet-700/40 ring-1 ring-white/25 ring-inset" aria-hidden="true">
+        <Icon name="mic" className="h-10 w-10" strokeWidth={2} />
       </div>
       <div className="text-xs font-extrabold tracking-[0.42em] text-white/55 uppercase">Live from your living room</div>
       <h1 className="neon-title tv-title mt-2 text-5xl sm:text-7xl">GAME NIGHT</h1>
@@ -57,7 +58,7 @@ function TvSoundPrompt() {
       }}
       className="anim-pulse-soft absolute top-2 left-2 z-30 flex items-center gap-2 rounded-full border border-amber-300/50 bg-amber-400/20 px-4 py-2 text-sm font-extrabold text-amber-100 backdrop-blur hover:bg-amber-400/30 sm:text-base"
     >
-      🔊 Tap for intro music &amp; timer sounds
+      <Icon name="volume" className="h-4 w-4" /> Tap for intro music &amp; timer sounds
     </button>
   );
 }
@@ -117,7 +118,7 @@ function PairingScreen({ onConnect, initialCode }: { onConnect: (code: string, p
           </p>
         )}
         <Button size="xl" className="mt-4" onClick={submit}>
-          📺 Connect Display
+          <Icon name="tv" className="h-5 w-5" /> Connect Display
         </Button>
         <p className="mt-3 text-center text-xs text-white/45">
           This screen only ever receives public game information. Secret answers and private prompts stay on the host phone.
@@ -367,8 +368,8 @@ export function DisplayPage() {
         <Aurora />
         <Brand />
         <div className="glass w-full rounded-[2rem] border-amber-300/30 p-6">
-          <div className="text-4xl" aria-hidden="true">
-            📺
+          <div className="mx-auto mb-2 flex h-16 w-16 items-center justify-center rounded-2xl border border-amber-300/30 bg-amber-400/10 text-amber-200" aria-hidden="true">
+            <Icon name="tv" className="h-8 w-8" />
           </div>
           <h2 className="mt-2 text-2xl font-black">Could not connect this display</h2>
           <p className="mt-1 text-white/70">{error ?? 'The session code or pair code is not correct.'}</p>
@@ -388,8 +389,8 @@ export function DisplayPage() {
     return (
       <main className="relative flex min-h-dvh w-full flex-col items-center justify-center gap-5 px-5">
         <Aurora />
-        <div className="anim-spin-slow text-6xl" aria-hidden="true">
-          🎡
+        <div className="flex h-24 w-24 items-center justify-center rounded-[2rem] border border-white/15 bg-white/8 shadow-2xl shadow-violet-700/30" aria-hidden="true">
+          <Icon name="loader" className="anim-spin-slow h-12 w-12 text-amber-200" strokeWidth={2.2} />
         </div>
         <div className="text-center">
           <h1 className="text-3xl font-black">Connecting to Game Night…</h1>
@@ -441,7 +442,7 @@ export function DisplayPage() {
           }}
           className="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-base opacity-40 transition-opacity hover:opacity-100 focus-visible:opacity-100"
         >
-          ⛶
+          <Icon name="fullscreen" className="h-4 w-4" />
         </button>
       </div>
     </main>
