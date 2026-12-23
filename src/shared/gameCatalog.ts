@@ -1,4 +1,4 @@
-import type { GameMeta } from './types';
+import type { GameMeta, PlayMode } from './types';
 
 // The public game library. Every entry here must have a matching server game
 // module (a test checks this), so no card is ever decorative.
@@ -433,6 +433,62 @@ export const GAME_CATALOG: GameMeta[] = [
 ];
 
 export const GAME_MAP: Record<string, GameMeta> = Object.fromEntries(GAME_CATALOG.map((g) => [g.id, g]));
+
+const HOST_REVEAL_GAMES = new Set(['quiz-night', 'christmas-quiz', 'odd-one-out', 'emoji-decoder', 'guess-the-year', 'fact-or-fiction', 'higher-or-lower']);
+const HOST_JUDGE_GAMES = new Set(['five-second-challenge', 'categories']);
+
+export interface AnswerRevealInfo {
+  /** Short label for game cards and setup. */
+  label: string;
+  /** True when the answer or prompt appears without the host tapping reveal. */
+  automatic: boolean;
+  /** Full explanation shown in the game setup sheet. */
+  detail: string;
+}
+
+/** Explains when answers show on the TV for a game in the selected play mode. */
+export function answerRevealFor(gameId: string, playMode: PlayMode): AnswerRevealInfo {
+  if (HOST_REVEAL_GAMES.has(gameId)) {
+    if (playMode === 'all-playing') {
+      return {
+        label: 'Answers show automatically',
+        automatic: true,
+        detail: 'The answer appears on the TV when the timer ends or a team answers. The host can also tap Reveal Answer early.',
+      };
+    }
+    return {
+      label: 'Host must reveal',
+      automatic: false,
+      detail: 'The answer stays hidden on the TV after the timer ends. The host taps Reveal Answer to show it.',
+    };
+  }
+  if (gameId === 'blankety-blank') {
+    return {
+      label: 'Answers show automatically',
+      automatic: true,
+      detail: 'The answers appear on the TV when every team locks in, or when the timer ends. The host can tap Reveal Answers early.',
+    };
+  }
+  if (gameId === 'final-showdown') {
+    return {
+      label: 'Answer shows at time-up',
+      automatic: true,
+      detail: 'The answer stays hidden during the question. It shows on the TV when the timer ends, or when the host taps Reveal Answer early.',
+    };
+  }
+  if (HOST_JUDGE_GAMES.has(gameId)) {
+    return {
+      label: 'Host judges, no reveal',
+      automatic: false,
+      detail: 'Teams call out their answers. The host marks them right or counts them. There is no hidden answer for the TV to reveal.',
+    };
+  }
+  return {
+    label: 'Prompt shows at turn end',
+    automatic: true,
+    detail: 'The secret prompt stays hidden during play. It appears on the TV in the result when the turn ends or time runs out.',
+  };
+}
 
 // The stage order used by Smart Game Night playlists.
 export const SMART_NIGHT_ORDER = [

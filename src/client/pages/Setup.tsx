@@ -296,6 +296,9 @@ export function SetupPage() {
                       {playMode === m ? <Icon name="check" className="h-3 w-3" strokeWidth={2.8} /> : ''}
                     </span>
                   </span>
+                  <span className="mt-1 block text-xs leading-snug font-semibold text-white/55">
+                    {m === 'controller' ? 'Answers stay hidden until the host reveals them.' : 'Quiz answers show when time ends or a team answers.'}
+                  </span>
                 </button>
               ))}
             </div>

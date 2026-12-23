@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { GAME_CATALOG } from '../src/shared/gameCatalog';
+import { GAME_CATALOG, answerRevealFor } from '../src/shared/gameCatalog';
 import { act, ctrl, gact, makeEngine, pub, setupSession, type Fixture } from './helpers';
 import type { SessionEngine } from '../src/server/engine/session';
 
@@ -10,6 +10,23 @@ function total(engine: SessionEngine, sessionId: string, teamId: string): number
 function champ(engine: SessionEngine, sessionId: string, teamId: string): number {
   return ctrl(engine, sessionId).session.teams.find((t) => t.id === teamId)!.championshipScore;
 }
+
+describe('Game setup answer clarity', () => {
+  it('explains whether answers show automatically or need a host reveal for every game', () => {
+    for (const game of GAME_CATALOG) {
+      for (const mode of ['controller', 'all-playing'] as const) {
+        const info = answerRevealFor(game.id, mode);
+        expect(info.label.length).toBeGreaterThan(3);
+        expect(info.detail.length).toBeGreaterThan(20);
+      }
+    }
+    expect(answerRevealFor('quiz-night', 'controller')).toMatchObject({ label: 'Host must reveal', automatic: false });
+    expect(answerRevealFor('quiz-night', 'all-playing')).toMatchObject({ label: 'Answers show automatically', automatic: true });
+    expect(answerRevealFor('final-showdown', 'controller')).toMatchObject({ label: 'Answer shows at time-up', automatic: true });
+    expect(answerRevealFor('blankety-blank', 'controller')).toMatchObject({ label: 'Answers show automatically', automatic: true });
+    expect(answerRevealFor('five-second-challenge', 'controller')).toMatchObject({ label: 'Host judges, no reveal', automatic: false });
+  });
+});
 
 describe('Quiz Night', () => {
   it('plays a complete game with four teams, fair rotation, hidden answers and championship points', () => {

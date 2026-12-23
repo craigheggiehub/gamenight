@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import type { GameLibraryEntry } from '../../shared/protocol';
 import { CHILD_AGE_GROUPS, CHILD_AGE_GROUP_INFO, PLAY_MODE_INFO, type Player, type SessionSettings, type Team } from '../../shared/types';
+import { answerRevealFor } from '../../shared/gameCatalog';
 import { timerWithPrefs, usePrefs } from '../lib/prefs';
 import { Badge, Button, Card, Modal, Segmented, Stepper, Toggle, cn } from '../components/ui';
 import { GameIcon, Icon } from '../components/Icon';
@@ -104,6 +105,7 @@ export function GameConfigSheet({
   const childPlayers = players.filter((p) => p.kind === 'child' && !!p.ageGroup);
   const childGroup = CHILD_AGE_GROUPS.find((g) => childPlayers.some((p) => p.ageGroup === g));
   const verifiedCount = game.verifiedSurveyCount ?? 0;
+  const reveal = answerRevealFor(game.id, settings.playMode);
 
   const warnings: string[] = [];
   if (teams.length === 0) warnings.push('Add at least one team first.');
@@ -169,14 +171,16 @@ export function GameConfigSheet({
           {game.supportsTV && <Badge className="border-cyan-300/30 bg-cyan-400/10 text-cyan-100"><Icon name="tv" className="h-3.5 w-3.5" /> TV ready</Badge>}
         </div>
         <p className="text-sm text-white/75">{game.description}</p>
+        <div className={cn('rounded-2xl border px-3 py-2.5 text-sm', reveal.automatic ? 'border-emerald-300/30 bg-emerald-400/10' : 'border-cyan-300/30 bg-cyan-400/10')}>
+          <div className="flex items-center gap-2 font-extrabold text-white">
+            <Icon name={reveal.automatic ? 'eye' : 'lock'} className="h-4 w-4 shrink-0" />
+            Answers: {reveal.label}
+          </div>
+          <p className="mt-1 text-xs leading-relaxed text-white/70">{reveal.detail}</p>
+        </div>
         <div className="rounded-2xl border border-white/10 bg-black/25 px-3 py-2.5 text-sm">
           <div className="font-extrabold text-white/85">Play mode: {PLAY_MODE_INFO[settings.playMode].label}</div>
-          <p className="mt-0.5 text-xs leading-relaxed text-white/55">
-            {settings.playMode === 'all-playing'
-              ? 'Questions show on the TV and joined player phones. Answers stay hidden until the timer ends or you reveal, then you assign points to a team or player.'
-              : 'One quizmaster phone runs the game. Answers stay hidden on the TV until you reveal, then tap the team or player who got it right.'}
-            {' '}Change this in Night settings.
-          </p>
+          <p className="mt-0.5 text-xs leading-relaxed text-white/55">{PLAY_MODE_INFO[settings.playMode].description} Change this in Night settings.</p>
         </div>
         {childGroup && (
           <div className="rounded-2xl border border-amber-300/30 bg-amber-400/10 px-3 py-2 text-sm font-semibold text-amber-100">
@@ -493,6 +497,7 @@ export function GameLibrary(props: LibraryProps) {
       <div className="grid gap-3 sm:grid-cols-2">
         {shown.map((game, i) => {
           const blocked = (settings.physical === 'low' && game.physicalLevel === 'medium') || game.contentCount === 0;
+          const reveal = answerRevealFor(game.id, settings.playMode);
           return (
             <Card
               key={game.id}
@@ -524,6 +529,9 @@ export function GameLibrary(props: LibraryProps) {
               <div className="flex flex-wrap items-center gap-1.5 text-[0.68rem]">
                 <Badge>{game.contentCount} {game.contentLabel}</Badge>
                 {game.supportsTV && <Badge className="border-cyan-300/30 bg-cyan-400/10 text-cyan-100"><Icon name="tv" className="h-3.5 w-3.5" /> TV</Badge>}
+                <Badge className={reveal.automatic ? 'border-emerald-300/30 bg-emerald-400/10 text-emerald-100' : 'border-cyan-300/30 bg-cyan-400/10 text-cyan-100'}>
+                  <Icon name={reveal.automatic ? 'eye' : 'lock'} className="h-3.5 w-3.5" /> {reveal.label}
+                </Badge>
                 {game.physicalLevel !== 'none' && <Badge><Icon name="users" className="h-3.5 w-3.5" /> {PHYSICAL_LABEL[game.physicalLevel]}</Badge>}
               </div>
               <Button className="mt-1 w-full" variant={blocked ? 'secondary' : 'primary'} disabled={blocked} onClick={() => setSelected(game)}>

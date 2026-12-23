@@ -847,7 +847,7 @@ export const PLAY_MODE_INFO: Record<PlayMode, { label: string; short: string; de
   'all-playing': {
     label: 'TV + scoreboard',
     short: 'TV + scoreboard',
-    description: 'Questions and prompts show on the TV or shared screen when available. Joined phones show scores and private prompts. The host phone still scores answers and runs the game.',
+    description: 'Questions and prompts show on the TV or shared screen when available. Quiz answers show automatically when the timer ends or a team answers. Joined phones show scores and private prompts; the host phone still runs the game and assigns points.',
   },
 };
 
