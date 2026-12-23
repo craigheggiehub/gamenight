@@ -4710,7 +4710,7 @@
       "category": "Geography",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "The Eiffel Tower is about 330 metres tall. Is Mount Everest (about 8,849 m) higher or lower?",
+      "prompt": "The Eiffel Tower is about 330 metres tall. Is Mount Everest higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4725,7 +4725,7 @@
       "category": "Geography",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "Ben Nevis is 1,345 metres tall. Is Snowdon (1,085 m) higher or lower?",
+      "prompt": "Ben Nevis is 1,345 metres tall. Is Snowdon higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4740,7 +4740,7 @@
       "category": "Geography",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The River Thames is about 346 km long. Is the River Severn (about 354 km) higher or lower?",
+      "prompt": "The River Thames is about 346 km long. Is the River Severn higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4755,7 +4755,7 @@
       "category": "Space",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The Moon is about 384,400 km from Earth. Is the Sun (about 150 million km) further away: is its distance higher or lower?",
+      "prompt": "The Moon is about 384,400 km from Earth. Is the Sun further away: is its distance higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4770,7 +4770,7 @@
       "category": "Animals",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "A cheetah can run at about 110 km/h. Is a house cat’s top speed (about 48 km/h) higher or lower?",
+      "prompt": "A cheetah can run at about 110 km/h. Is a house cat’s top speed higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4785,7 +4785,7 @@
       "category": "Animals",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "A blue whale can grow to about 30 metres long. Is an African elephant (about 7 m long) higher or lower?",
+      "prompt": "A blue whale can grow to about 30 metres long. Is an African elephant higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4800,7 +4800,7 @@
       "category": "Animals",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "A giraffe is about 5.5 metres tall. Is an ostrich (about 2.5 m) higher or lower?",
+      "prompt": "A giraffe is about 5.5 metres tall. Is an ostrich higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4815,7 +4815,7 @@
       "category": "Geography",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "Lake Superior covers about 82,100 km². Is the Caspian Sea (about 371,000 km²) higher or lower?",
+      "prompt": "Lake Superior covers about 82,100 km². Is the Caspian Sea higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4845,7 +4845,7 @@
       "category": "Geography",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The Shard in London is 310 metres tall. Is the CN Tower in Toronto (553 m) higher or lower?",
+      "prompt": "The Shard in London is 310 metres tall. Is the CN Tower in Toronto higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4860,7 +4860,7 @@
       "category": "Sports",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "A marathon is 42.195 km. Is a half marathon (21.1 km) higher or lower?",
+      "prompt": "A marathon is 42.195 km. Is a half marathon higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4875,7 +4875,7 @@
       "category": "Sports",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "A standard football pitch is about 105 metres long. Is a rugby pitch (about 100 m) higher or lower?",
+      "prompt": "A standard football pitch is about 105 metres long. Is a rugby pitch higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4890,7 +4890,7 @@
       "category": "Technology",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "The first iPhone had a 3.5-inch screen. Is an iPad’s screen (about 10 inches) higher or lower?",
+      "prompt": "The first iPhone had a 3.5-inch screen. Is an iPad’s screen higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4905,7 +4905,7 @@
       "category": "Technology",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "A single-layer DVD holds about 4.7 GB. Is a Blu-ray disc (25 GB) higher or lower?",
+      "prompt": "A single-layer DVD holds about 4.7 GB. Is a Blu-ray disc higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4920,7 +4920,7 @@
       "category": "Movies",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The film Titanic runs 194 minutes. Is The Lion King (1994, 88 minutes) higher or lower?",
+      "prompt": "The film Titanic runs 194 minutes. Is The Lion King higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -4935,7 +4935,7 @@
       "category": "Music",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "A standard piano has 88 keys. Is a standard guitar’s number of strings (6) higher or lower?",
+      "prompt": "A standard piano has 88 keys. Is a standard guitar’s number of strings higher or lower?",
       "choices": [
         "Higher",
         "Lower"

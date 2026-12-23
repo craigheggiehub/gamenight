@@ -47,6 +47,9 @@ export function validateContentItem(item: unknown, index?: number): ValidationIs
       if (typeof it.correctAnswer !== 'string' || !it.correctAnswer.trim()) add('correctAnswer', 'who-am-i needs a correctAnswer');
     }
     if (it.format === 'closest-answer' && typeof it.numericAnswer !== 'number') add('numericAnswer', 'closest-answer needs a numericAnswer');
+    if (it.format === 'higher-or-lower' && typeof it.prompt === 'string' && /\([^)]*\d[^)]*\)/.test(it.prompt)) {
+      add('prompt', 'higher-or-lower prompt must not give the comparison value in brackets — it gives the answer away');
+    }
   }
   if (it.format === undefined && it.correctAnswer !== undefined && it.choices && !it.choices.includes(it.correctAnswer)) {
     add('correctAnswer', 'correctAnswer must be one of the choices');

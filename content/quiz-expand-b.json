@@ -518,7 +518,7 @@
       "category": "United Kingdom",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "The London Eye is 135 metres tall. Is the Eiffel Tower (about 330 m) higher or lower?",
+      "prompt": "The London Eye is 135 metres tall. Is the Eiffel Tower higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -533,7 +533,7 @@
       "category": "United Kingdom",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "Ben Nevis is 1,345 metres tall. Is Mount Everest (8,849 m) higher or lower?",
+      "prompt": "Ben Nevis is 1,345 metres tall. Is Mount Everest higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -548,7 +548,7 @@
       "category": "Geography",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "The River Thames is about 346 km long. Is the River Nile (about 6,650 km) higher or lower?",
+      "prompt": "The River Thames is about 346 km long. Is the River Nile higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -563,7 +563,7 @@
       "category": "Geography",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "The roof of the Empire State Building is 381 metres high. Is the Burj Khalifa (about 828 m) higher or lower?",
+      "prompt": "The roof of the Empire State Building is 381 metres high. Is the Burj Khalifa higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -578,7 +578,7 @@
       "category": "History",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The Colosseum in Rome is about 48 metres tall. Is the Leaning Tower of Pisa (about 56 m) higher or lower?",
+      "prompt": "The Colosseum in Rome is about 48 metres tall. Is the Leaning Tower of Pisa higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -593,7 +593,7 @@
       "category": "Geography",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The Statue of Liberty is 46 metres tall from the ground to the torch. Is the statue of Christ the Redeemer in Rio (30 m) higher or lower?",
+      "prompt": "The Statue of Liberty is 46 metres tall from the ground to the torch. Is the statue of Christ the Redeemer in Rio higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -608,7 +608,7 @@
       "category": "Sports",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "A football is about 22 cm across. Is a basketball (about 24 cm) higher or lower?",
+      "prompt": "A football is about 22 cm across. Is a basketball higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -623,7 +623,7 @@
       "category": "Sports",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "A cricket pitch is about 20 metres long. Is a tennis court (23.77 m) higher or lower?",
+      "prompt": "A cricket pitch is about 20 metres long. Is a tennis court higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -638,7 +638,7 @@
       "category": "Sports",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "A tennis court is 23.77 metres long. Is a badminton court (about 13.4 m) higher or lower?",
+      "prompt": "A tennis court is 23.77 metres long. Is a badminton court higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -653,7 +653,7 @@
       "category": "Sports",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "A football goal is 2.44 metres high. Is a rugby union crossbar (3 m) higher or lower?",
+      "prompt": "A football goal is 2.44 metres high. Is a rugby union crossbar higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -668,7 +668,7 @@
       "category": "Sports",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "A marathon is 42.195 km. Is an Olympic 10,000 metre race (10 km) higher or lower?",
+      "prompt": "A marathon is 42.195 km. Is an Olympic 10,000 metre race higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -683,7 +683,7 @@
       "category": "Sports",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "A table tennis ball is about 4 cm across. Is a golf ball (about 4.3 cm) higher or lower?",
+      "prompt": "A table tennis ball is about 4 cm across. Is a golf ball higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -698,7 +698,7 @@
       "category": "Space",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The Moon is about 3,475 km across. Is the planet Mercury (about 4,880 km) higher or lower?",
+      "prompt": "The Moon is about 3,475 km across. Is the planet Mercury higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -713,7 +713,7 @@
       "category": "Geography",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The Atlantic Ocean covers about 85 million km². Is the Indian Ocean (about 70 million km²) higher or lower?",
+      "prompt": "The Atlantic Ocean covers about 85 million km². Is the Indian Ocean higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -728,7 +728,7 @@
       "category": "Geography",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "Mount Kilimanjaro is 5,895 metres tall. Is Mount Elbrus (5,642 m) higher or lower?",
+      "prompt": "Mount Kilimanjaro is 5,895 metres tall. Is Mount Elbrus higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -743,7 +743,7 @@
       "category": "United Kingdom",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The River Severn is about 354 km long. Is the River Danube (about 2,850 km) higher or lower?",
+      "prompt": "The River Severn is about 354 km long. Is the River Danube higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -758,7 +758,7 @@
       "category": "Animals",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "An adult human has 32 teeth. Is an adult cat’s number of teeth (30) higher or lower?",
+      "prompt": "An adult human has 32 teeth. Is an adult cat’s number of teeth higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -773,7 +773,7 @@
       "category": "Animals",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "A giant panda weighs about 100 kg. Is a polar bear (about 450 kg) higher or lower?",
+      "prompt": "A giant panda weighs about 100 kg. Is a polar bear higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -788,7 +788,7 @@
       "category": "Everyday",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The Burj Khalifa has 163 floors. Is the Empire State Building’s number of floors (102) higher or lower?",
+      "prompt": "The Burj Khalifa has 163 floors. Is the Empire State Building’s number of floors higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -803,7 +803,7 @@
       "category": "History",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "The Titanic was 269 metres long. Is the Queen Mary 2 (about 345 m) higher or lower?",
+      "prompt": "The Titanic was 269 metres long. Is the Queen Mary 2 higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -818,7 +818,7 @@
       "category": "Music",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "A concert pedal harp has 47 strings. Is a standard guitar’s number of strings (6) higher or lower?",
+      "prompt": "A concert pedal harp has 47 strings. Is a standard guitar’s number of strings higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -833,7 +833,7 @@
       "category": "Sports",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "The Olympic flag has five rings. Is the Audi car logo’s number of rings (4) higher or lower?",
+      "prompt": "The Olympic flag has five rings. Is the Audi car logo’s number of rings higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -848,7 +848,7 @@
       "category": "Sports",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The first modern Olympic Games were held in 1896. Is the year of the first Winter Olympics (1924) higher or lower?",
+      "prompt": "The first modern Olympic Games were held in 1896. Is the year of the first Winter Olympics higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -863,7 +863,7 @@
       "category": "Geography",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "The USA has 50 states. Is the number of countries in the United Kingdom (4) higher or lower?",
+      "prompt": "The USA has 50 states. Is the number of countries in the United Kingdom higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -878,7 +878,7 @@
       "category": "Games",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "A chessboard has 64 squares. Is a standard Scrabble board’s number of squares (225) higher or lower?",
+      "prompt": "A chessboard has 64 squares. Is a standard Scrabble board’s number of squares higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -893,7 +893,7 @@
       "category": "Sports",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "In darts, the highest score with one dart is 60. Is the maximum score with three darts (180) higher or lower?",
+      "prompt": "In darts, the highest score with one dart is 60. Is the maximum score with three darts higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -908,7 +908,7 @@
       "category": "Science",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "An adult human has 206 bones. Is a newborn baby’s number of bones (about 300) higher or lower?",
+      "prompt": "An adult human has 206 bones. Is a newborn baby’s number of bones higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -923,7 +923,7 @@
       "category": "United Kingdom",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "A London double-decker bus is about 4.4 metres tall. Is a giraffe (about 5.5 m) higher or lower?",
+      "prompt": "A London double-decker bus is about 4.4 metres tall. Is a giraffe higher or lower?",
       "choices": [
         "Higher",
         "Lower"

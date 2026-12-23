@@ -1882,7 +1882,7 @@
       "category": "Science",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "Big Ben, the Great Bell, weighs about 13.7 tonnes. Is the weight of an adult African bush elephant (about 6 tonnes) higher or lower?",
+      "prompt": "Big Ben, the Great Bell, weighs about 13.7 tonnes. Is the weight of an adult African bush elephant higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -1896,7 +1896,7 @@
       "category": "Science",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "Absolute zero is 0 kelvin. Is the boiling point of water at sea level (373 K) higher or lower than its freezing point in kelvin (273 K)?",
+      "prompt": "Absolute zero is 0 kelvin. Is the boiling point of water at sea level higher or lower than its freezing point in kelvin?",
       "choices": [
         "Higher",
         "Lower"
@@ -1924,7 +1924,7 @@
       "category": "Science",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "Light travels at about 300,000 km per second. Is the speed of sound in air (about 0.34 km per second) higher or lower?",
+      "prompt": "Light travels at about 300,000 km per second. Is the speed of sound in air higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -1938,7 +1938,7 @@
       "category": "Geography",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "An Olympic swimming pool is 50 metres long. Is the height of the Eiffel Tower (330 m) higher or lower in metres?",
+      "prompt": "An Olympic swimming pool is 50 metres long. Is the height of the Eiffel Tower higher or lower in metres?",
       "choices": [
         "Higher",
         "Lower"
@@ -7061,7 +7061,7 @@
       "category": "Science",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "Water boils at 100°C at sea level. Is the melting point of iron (about 1,538°C) higher or lower?",
+      "prompt": "Water boils at 100°C at sea level. Is the melting point of iron higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7121,7 +7121,7 @@
       "category": "Animals",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "A cheetah can run at about 110 km/h. Is a racehorse’s top speed (about 70 km/h) higher or lower?",
+      "prompt": "A cheetah can run at about 110 km/h. Is a racehorse’s top speed higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7136,7 +7136,7 @@
       "category": "Animals",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "A giant tortoise can live to about 150 years. Is a bowhead whale’s lifespan (over 200 years) higher or lower?",
+      "prompt": "A giant tortoise can live to about 150 years. Is a bowhead whale’s lifespan higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7151,7 +7151,7 @@
       "category": "Science",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "Sound travels at about 343 metres per second in air. Is its speed in steel (about 5,000 m/s) higher or lower?",
+      "prompt": "Sound travels at about 343 metres per second in air. Is its speed in steel higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7166,7 +7166,7 @@
       "category": "Science",
       "difficulty": "hard",
       "format": "higher-or-lower",
-      "prompt": "A bolt of lightning can reach about 30,000 kelvin. Is the surface of the Sun (about 5,500°C) higher or lower?",
+      "prompt": "A bolt of lightning can reach about 30,000 kelvin. Is the surface of the Sun higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7181,7 +7181,7 @@
       "category": "Science",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "The human body is about 60% water. Is the water content of a jellyfish (about 95%) higher or lower?",
+      "prompt": "The human body is about 60% water. Is the water content of a jellyfish higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7196,7 +7196,7 @@
       "category": "Animals",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "A hummingbird’s heart can beat over 1,200 times a minute. Is a human resting heart rate (about 70 beats) higher or lower?",
+      "prompt": "A hummingbird’s heart can beat over 1,200 times a minute. Is a human resting heart rate higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7211,7 +7211,7 @@
       "category": "Space",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The Earth is about 4.54 billion years old. Is the age of the Universe (about 13.8 billion years) higher or lower?",
+      "prompt": "The Earth is about 4.54 billion years old. Is the age of the Universe higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7226,7 +7226,7 @@
       "category": "Space",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The Moon is about 384,400 km from Earth. Is the height of the International Space Station (about 400 km) higher or lower?",
+      "prompt": "The Moon is about 384,400 km from Earth. Is the height of the International Space Station higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7241,7 +7241,7 @@
       "category": "Space",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "A day on Mars lasts about 24.6 hours. Is a day on Jupiter (about 9.9 hours) higher or lower?",
+      "prompt": "A day on Mars lasts about 24.6 hours. Is a day on Jupiter higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7256,7 +7256,7 @@
       "category": "Space",
       "difficulty": "hard",
       "format": "higher-or-lower",
-      "prompt": "Mercury has a diameter of about 4,880 km. Is Saturn’s moon Titan (about 5,150 km) higher or lower?",
+      "prompt": "Mercury has a diameter of about 4,880 km. Is Saturn’s moon Titan higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7286,7 +7286,7 @@
       "category": "Space",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "Mars has two moons. Is Jupiter’s number of confirmed moons (about 95) higher or lower?",
+      "prompt": "Mars has two moons. Is Jupiter’s number of confirmed moons higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7316,7 +7316,7 @@
       "category": "Geography",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "Mount Kilimanjaro is 5,895 metres tall. Is Mount Denali in Alaska (6,190 m) higher or lower?",
+      "prompt": "Mount Kilimanjaro is 5,895 metres tall. Is Mount Denali in Alaska higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7331,7 +7331,7 @@
       "category": "Geography",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The Caspian Sea covers about 371,000 km². Is Lake Superior’s area (about 82,100 km²) higher or lower?",
+      "prompt": "The Caspian Sea covers about 371,000 km². Is Lake Superior’s area higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7361,7 +7361,7 @@
       "category": "Geography",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The Grand Canyon is about 446 km long. Is the River Thames’s length (346 km) higher or lower?",
+      "prompt": "The Grand Canyon is about 446 km long. Is the River Thames’s length higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7376,7 +7376,7 @@
       "category": "Geography",
       "difficulty": "hard",
       "format": "higher-or-lower",
-      "prompt": "Tokyo has about 14 million people in the city itself. Is Greater London’s population (about 9 million) higher or lower?",
+      "prompt": "Tokyo has about 14 million people in the city itself. Is Greater London’s population higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7406,7 +7406,7 @@
       "category": "Geography",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The River Severn is about 354 km long. Is the River Thames’s length (about 346 km) higher or lower?",
+      "prompt": "The River Severn is about 354 km long. Is the River Thames’s length higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7421,7 +7421,7 @@
       "category": "Geography",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The Danube is about 2,850 km long. Is the River Rhine (about 1,230 km) higher or lower?",
+      "prompt": "The Danube is about 2,850 km long. Is the River Rhine higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7436,7 +7436,7 @@
       "category": "Geography",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "Angel Falls in Venezuela is 979 metres high. Is The Shard in London (310 m) higher or lower?",
+      "prompt": "Angel Falls in Venezuela is 979 metres high. Is The Shard in London higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7451,7 +7451,7 @@
       "category": "Nature",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The tallest living tree, Hyperion, is about 115 metres tall. Is the London Eye (135 m) higher or lower?",
+      "prompt": "The tallest living tree, Hyperion, is about 115 metres tall. Is the London Eye higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7466,7 +7466,7 @@
       "category": "Nature",
       "difficulty": "hard",
       "format": "higher-or-lower",
-      "prompt": "Mauna Kea is about 4,207 metres above sea level. Is its total height from the sea floor (about 10,200 m) higher or lower?",
+      "prompt": "Mauna Kea is about 4,207 metres above sea level. Is its total height from the sea floor higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7481,7 +7481,7 @@
       "category": "Geography",
       "difficulty": "hard",
       "format": "higher-or-lower",
-      "prompt": "The Pacific Ocean covers about 165 million km². Is the total land area of Earth (about 149 million km²) higher or lower?",
+      "prompt": "The Pacific Ocean covers about 165 million km². Is the total land area of Earth higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7496,7 +7496,7 @@
       "category": "United Kingdom",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "Snowdon is 1,085 metres tall. Is Scafell Pike’s height (978 m) higher or lower?",
+      "prompt": "Snowdon is 1,085 metres tall. Is Scafell Pike’s height higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7511,7 +7511,7 @@
       "category": "United Kingdom",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The Humber Bridge’s main span is 1,410 metres. Is the Forth Road Bridge’s main span (about 1,006 m) higher or lower?",
+      "prompt": "The Humber Bridge’s main span is 1,410 metres. Is the Forth Road Bridge’s main span higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7526,7 +7526,7 @@
       "category": "United Kingdom",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "The London Eye is 135 metres tall. Is the Elizabeth Tower (96 m) higher or lower?",
+      "prompt": "The London Eye is 135 metres tall. Is the Elizabeth Tower higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7541,7 +7541,7 @@
       "category": "United Kingdom",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The River Thames is about 346 km long. Is the River Trent’s length (about 298 km) higher or lower?",
+      "prompt": "The River Thames is about 346 km long. Is the River Trent’s length higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7556,7 +7556,7 @@
       "category": "Scotland",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "Ben Nevis is 1,345 metres tall. Is Ben Macdui (1,309 m) higher or lower?",
+      "prompt": "Ben Nevis is 1,345 metres tall. Is Ben Macdui higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7571,7 +7571,7 @@
       "category": "Scotland",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "Loch Ness is about 37 km long. Is Loch Lomond’s length (about 39 km) higher or lower?",
+      "prompt": "Loch Ness is about 37 km long. Is Loch Lomond’s length higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7586,7 +7586,7 @@
       "category": "Scotland",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "Loch Ness has a maximum depth of about 230 metres. Is Loch Morar’s maximum depth (about 310 m) higher or lower?",
+      "prompt": "Loch Ness has a maximum depth of about 230 metres. Is Loch Morar’s maximum depth higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7601,7 +7601,7 @@
       "category": "Sports",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "A football pitch can be up to 105 metres long. Is a cricket pitch’s length (about 20 metres) higher or lower?",
+      "prompt": "A football pitch can be up to 105 metres long. Is a cricket pitch’s length higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7616,7 +7616,7 @@
       "category": "Sports",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "A tennis court is 23.77 metres long. Is a badminton court’s length (about 13.4 m) higher or lower?",
+      "prompt": "A tennis court is 23.77 metres long. Is a badminton court’s length higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7631,7 +7631,7 @@
       "category": "Sports",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The men’s 100 metres world record is 9.58 seconds. Is the women’s 100 metres world record (10.49 s) higher or lower?",
+      "prompt": "The men’s 100 metres world record is 9.58 seconds. Is the women’s 100 metres world record higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7646,7 +7646,7 @@
       "category": "Sports",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "A men’s volleyball net is 2.43 metres high. Is a tennis net at the centre (0.914 m) higher or lower?",
+      "prompt": "A men’s volleyball net is 2.43 metres high. Is a tennis net at the centre higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7661,7 +7661,7 @@
       "category": "Sports",
       "difficulty": "hard",
       "format": "higher-or-lower",
-      "prompt": "An Olympic marathon is 42.195 km. Is the run leg of an Olympic triathlon (10 km) higher or lower?",
+      "prompt": "An Olympic marathon is 42.195 km. Is the run leg of an Olympic triathlon higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7676,7 +7676,7 @@
       "category": "Sports",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "A golf course usually has 18 holes. Is the number of pockets on a snooker table (6) higher or lower?",
+      "prompt": "A golf course usually has 18 holes. Is the number of pockets on a snooker table higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7691,7 +7691,7 @@
       "category": "Sports",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "A tennis ball is about 6.7 cm across. Is a golf ball’s diameter (about 4.3 cm) higher or lower?",
+      "prompt": "A tennis ball is about 6.7 cm across. Is a golf ball’s diameter higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7706,7 +7706,7 @@
       "category": "Technology",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "A standard USB-A plug has 4 pins. Is an HDMI connector’s number of pins (19) higher or lower?",
+      "prompt": "A standard USB-A plug has 4 pins. Is an HDMI connector’s number of pins higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7721,7 +7721,7 @@
       "category": "Technology",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The first iPhone had a 3.5-inch screen. Is an iPhone 15’s screen (6.1 inch) higher or lower?",
+      "prompt": "The first iPhone had a 3.5-inch screen. Is an iPhone 15’s screen higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7736,7 +7736,7 @@
       "category": "Technology",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "A CD holds about 700 MB. Is a single-layer DVD’s capacity (4.7 GB) higher or lower?",
+      "prompt": "A CD holds about 700 MB. Is a single-layer DVD’s capacity higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7751,7 +7751,7 @@
       "category": "Technology",
       "difficulty": "hard",
       "format": "higher-or-lower",
-      "prompt": "ENIAC, a 1945 computer, weighed about 27 tonnes. Is the weight of the first iPhone (135 g) higher or lower?",
+      "prompt": "ENIAC, a 1945 computer, weighed about 27 tonnes. Is the weight of the first iPhone higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7766,7 +7766,7 @@
       "category": "Technology",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "A floppy disk held 1.44 MB. Is a Blu-ray disc’s capacity (25 GB) higher or lower?",
+      "prompt": "A floppy disk held 1.44 MB. Is a Blu-ray disc’s capacity higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7781,7 +7781,7 @@
       "category": "Technology",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "A standard AA battery is about 1.5 volts. Is a car battery (about 12 volts) higher or lower?",
+      "prompt": "A standard AA battery is about 1.5 volts. Is a car battery higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7796,7 +7796,7 @@
       "category": "Movies",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The film Titanic runs 194 minutes. Is Avatar (162 minutes) higher or lower?",
+      "prompt": "The film Titanic runs 194 minutes. Is Avatar higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7811,7 +7811,7 @@
       "category": "Movies",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The original Star Wars film came out in 1977. Is the release year of The Empire Strikes Back (1980) higher or lower?",
+      "prompt": "The original Star Wars film came out in 1977. Is the release year of The Empire Strikes Back higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7826,7 +7826,7 @@
       "category": "Movies",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The animated Lion King (1994) runs 88 minutes. Is Frozen (102 minutes) higher or lower?",
+      "prompt": "The animated Lion King runs 88 minutes. Is Frozen higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7841,7 +7841,7 @@
       "category": "Movies",
       "difficulty": "hard",
       "format": "higher-or-lower",
-      "prompt": "The first Harry Potter film runs 152 minutes. Is the first Lord of the Rings film (178 minutes) higher or lower?",
+      "prompt": "The first Harry Potter film runs 152 minutes. Is the first Lord of the Rings film higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7856,7 +7856,7 @@
       "category": "Music",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "A standard guitar has six strings. Is a standard violin’s number of strings (4) higher or lower?",
+      "prompt": "A standard guitar has six strings. Is a standard violin’s number of strings higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7871,7 +7871,7 @@
       "category": "Music",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "A standard piano has 88 keys. Is a typical electronic keyboard’s number of keys (61) higher or lower?",
+      "prompt": "A standard piano has 88 keys. Is a typical electronic keyboard’s number of keys higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7886,7 +7886,7 @@
       "category": "Animals",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "A blue whale’s heart can weigh about 180 kg. Is an adult human heart (about 300 g) higher or lower?",
+      "prompt": "A blue whale’s heart can weigh about 180 kg. Is an adult human heart higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7901,7 +7901,7 @@
       "category": "History",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "The Great Pyramid of Giza was about 146 metres tall when it was built. Is the Statue of Liberty (93 m) higher or lower?",
+      "prompt": "The Great Pyramid of Giza was about 146 metres tall when it was built. Is the Statue of Liberty higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7916,7 +7916,7 @@
       "category": "History",
       "difficulty": "medium",
       "format": "higher-or-lower",
-      "prompt": "The Titanic was 269 metres long. Is the QE2 ocean liner (293 m) higher or lower?",
+      "prompt": "The Titanic was 269 metres long. Is the QE2 ocean liner higher or lower?",
       "choices": [
         "Higher",
         "Lower"
@@ -7931,7 +7931,7 @@
       "category": "United Kingdom",
       "difficulty": "easy",
       "format": "higher-or-lower",
-      "prompt": "The Statue of Liberty is 93 metres tall including its base. Is Nelson’s Column (about 52 m) higher or lower?",
+      "prompt": "The Statue of Liberty is 93 metres tall including its base. Is Nelson’s Column higher or lower?",
       "choices": [
         "Higher",
         "Lower"
