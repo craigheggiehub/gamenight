@@ -1,4 +1,5 @@
 import { useEffect, useMemo, type ButtonHTMLAttributes, type CSSProperties, type InputHTMLAttributes, type ReactNode } from 'react';
+import { createPortal } from 'react-dom';
 import { GameIcon, Icon, TeamGlyph } from './Icon';
 
 export function cn(...parts: (string | false | null | undefined)[]): string {
@@ -83,7 +84,9 @@ export function Modal({
   }, [open, onClose]);
 
   if (!open) return null;
-  return (
+  // Render at the document root so transformed/animated parents cannot trap the
+  // fixed overlay below the visible phone screen.
+  return createPortal(
     <div
       className="fixed inset-0 z-50 flex items-end justify-center bg-black/70 p-0 backdrop-blur-sm sm:items-center sm:p-6"
       role="presentation"
@@ -97,7 +100,7 @@ export function Modal({
         aria-label={title}
         className="glass-strong anim-slide-up flex max-h-[92dvh] w-full max-w-lg flex-col overflow-hidden rounded-t-[2rem] sm:rounded-[2rem]"
       >
-        <div className="flex items-start justify-between gap-3 border-b border-white/10 px-5 pt-4 pb-3">
+        <div className="flex shrink-0 items-start justify-between gap-3 border-b border-white/10 px-5 pt-4 pb-3">
           <div>
             <h3 className="text-lg font-extrabold">{title}</h3>
             {subtitle && <p className="mt-0.5 text-sm text-white/60">{subtitle}</p>}
@@ -111,10 +114,11 @@ export function Modal({
             <Icon name="x" className="h-5 w-5" strokeWidth={2.2} />
           </button>
         </div>
-        <div className="thin-scroll overflow-y-auto px-5 py-4">{children}</div>
-        {footer && <div className="border-t border-white/10 px-5 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">{footer}</div>}
+        <div className="thin-scroll min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 py-4">{children}</div>
+        {footer && <div className="shrink-0 border-t border-white/10 px-5 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">{footer}</div>}
       </div>
-    </div>
+    </div>,
+    document.body,
   );
 }
 
