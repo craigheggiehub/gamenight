@@ -54,6 +54,12 @@ function buildRegistry(): Record<string, GameModule> {
       formatSpecs: [{ id: 'multiple-choice', label: 'Emoji Decoder', kind: 'choice' }],
     }),
     createChoiceQuizModule({
+      id: 'character-quiz',
+      meta: meta('character-quiz'),
+      contentTypes: ['character-quiz'],
+      formatSpecs: [{ id: 'multiple-choice', label: 'Picture Choice', kind: 'choice' }],
+    }),
+    createChoiceQuizModule({
       id: 'guess-the-year',
       meta: meta('guess-the-year'),
       contentTypes: ['guess-the-year'],

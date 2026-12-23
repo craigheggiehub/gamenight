@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#312e81"/><stop offset="1" stop-color="#6366f1"/></linearGradient>
+  <radialGradient id="glow" cx="50%" cy="44%" r="58%"><stop offset="0" stop-color="#fde047" stop-opacity=".62"/><stop offset="1" stop-color="#fde047" stop-opacity="0"/></radialGradient>
+  <linearGradient id="suit" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fef08a"/><stop offset="1" stop-color="#fde047"/></linearGradient>
+</defs>
+<rect width="512" height="512" rx="48" fill="url(#bg)"/>
+<circle cx="256" cy="232" r="238" fill="url(#glow)"/>
+<polygon points="58,59 60.91,66 68.46,66.6 62.71,71.53 64.47,78.9 58,74.95 51.53,78.9 53.29,71.53 47.54,66.6 55.09,66" fill="#fef08a" stroke="none" stroke-width="4" stroke-linejoin="round"/><circle cx="448" cy="88" r="4" fill="#fef08a" opacity=".55"/><polygon points="86,411.2 88.33,416.8 94.37,417.28 89.77,421.22 91.17,427.12 86,423.96 80.83,427.12 82.23,421.22 77.63,417.28 83.67,416.8" fill="#fef08a" stroke="none" stroke-width="4" stroke-linejoin="round"/><circle cx="430" cy="390" r="6" fill="#fef08a" opacity=".55"/><polygon points="408,41.4 409.75,45.6 414.28,45.96 410.82,48.92 411.88,53.34 408,50.97 404.12,53.34 405.18,48.92 401.72,45.96 406.25,45.6" fill="#fef08a" stroke="none" stroke-width="4" stroke-linejoin="round"/><circle cx="70" cy="218" r="3" fill="#fef08a" opacity=".55"/><polygon points="448,233.2 450.33,238.8 456.37,239.28 451.77,243.22 453.17,249.12 448,245.96 442.83,249.12 444.23,243.22 439.63,239.28 445.67,238.8" fill="#fef08a" stroke="none" stroke-width="4" stroke-linejoin="round"/><circle cx="132" cy="58" r="3" fill="#fef08a" opacity=".55"/><polygon points="390,431.4 391.75,435.6 396.28,435.96 392.82,438.92 393.88,443.34 390,440.97 386.12,443.34 387.18,438.92 383.72,435.96 388.25,435.6" fill="#fef08a" stroke="none" stroke-width="4" stroke-linejoin="round"/>
+
+  <defs><clipPath id="cap"><ellipse cx="256" cy="196" rx="166" ry="128"/></clipPath></defs>
+  <path d="M118 512 C128 438 178 404 256 404 C334 404 384 438 394 512 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="7"/>
+  <path d="M188 408 C204 390 228 384 246 386 L238 512 H180 C180 468 180 434 188 408 Z" fill="#f8fafc" stroke="#64748b" stroke-width="6"/>
+  <path d="M324 408 C308 390 284 384 266 386 L274 512 H332 C332 468 332 434 324 408 Z" fill="#f8fafc" stroke="#64748b" stroke-width="6"/>
+  <path d="M204 428 C216 410 240 408 256 424 C272 408 296 410 308 428 L296 512 H216 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="6"/>
+  <path d="M212 438 H300" stroke="#facc15" stroke-width="8"/>
+  <ellipse cx="204" cy="334" rx="20" ry="26" fill="#e8ad7c"/>
+  <ellipse cx="308" cy="334" rx="20" ry="26" fill="#e8ad7c"/>
+  <ellipse cx="256" cy="330" rx="104" ry="92" fill="#f2c294" stroke="#7c2d12" stroke-width="6"/>
+  <ellipse cx="256" cy="196" rx="166" ry="128" fill="#f8fafc" stroke="#7c2d12" stroke-width="8"/>
+  <g clip-path="url(#cap)">
+    <circle cx="168" cy="144" r="52" fill="#ef4444"/>
+    <circle cx="354" cy="132" r="44" fill="#ef4444"/>
+    <circle cx="286" cy="228" r="50" fill="#ef4444"/>
+    <circle cx="112" cy="238" r="38" fill="#ef4444"/>
+    <circle cx="420" cy="224" r="42" fill="#ef4444"/>
+  </g>
+  <ellipse cx="256" cy="196" rx="166" ry="128" fill="none" stroke="#7c2d12" stroke-width="8"/>
+  <ellipse cx="256" cy="320" rx="104" ry="92" fill="#f2c294"/>
+  <path d="M176 294 C190 312 200 338 202 358" fill="none" stroke="#7c2d12" stroke-width="5" opacity=".25"/>
+  <ellipse cx="202" cy="326" rx="20" ry="32" fill="#fff"/>
+  <ellipse cx="310" cy="326" rx="20" ry="32" fill="#fff"/>
+  <ellipse cx="206" cy="330" rx="11" ry="19" fill="#111827"/>
+  <ellipse cx="306" cy="330" rx="11" ry="19" fill="#111827"/>
+  <circle cx="201" cy="322" r="5" fill="#fff"/><circle cx="301" cy="322" r="5" fill="#fff"/>
+  <ellipse cx="162" cy="362" rx="20" ry="12" fill="#fb7185" opacity=".38"/>
+  <ellipse cx="350" cy="362" rx="20" ry="12" fill="#fb7185" opacity=".38"/>
+  <path d="M228 374 Q256 398 284 374" fill="none" stroke="#7c2d12" stroke-width="7" stroke-linecap="round"/>
+  
+<rect x="12" y="12" width="488" height="488" rx="40" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="4"/>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14532d"/><stop offset="1" stop-color="#22c55e"/></linearGradient>
+  <radialGradient id="glow" cx="50%" cy="44%" r="58%"><stop offset="0" stop-color="#86efac" stop-opacity=".62"/><stop offset="1" stop-color="#86efac" stop-opacity="0"/></radialGradient>
+  <linearGradient id="suit" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde68a"/><stop offset="1" stop-color="#86efac"/></linearGradient>
+</defs>
+<rect width="512" height="512" rx="48" fill="url(#bg)"/>
+<circle cx="256" cy="232" r="238" fill="url(#glow)"/>
+<g opacity=".65"><circle cx="68" cy="84" r="18" fill="#fde68a" stroke="#b45309" stroke-width="4"/><circle cx="68" cy="84" r="9.9" fill="none" stroke="#b45309" stroke-width="3"/></g><g opacity=".65"><circle cx="444" cy="104" r="16" fill="#fde68a" stroke="#b45309" stroke-width="4"/><circle cx="444" cy="104" r="8.8" fill="none" stroke="#b45309" stroke-width="3"/></g><g opacity=".65"><circle cx="82" cy="380" r="15" fill="#fde68a" stroke="#b45309" stroke-width="4"/><circle cx="82" cy="380" r="8.25" fill="none" stroke="#b45309" stroke-width="3"/></g><g opacity=".65"><circle cx="434" cy="356" r="20" fill="#fde68a" stroke="#b45309" stroke-width="4"/><circle cx="434" cy="356" r="11" fill="none" stroke="#b45309" stroke-width="3"/></g><g opacity=".65"><circle cx="402" cy="56" r="12" fill="#fde68a" stroke="#b45309" stroke-width="4"/><circle cx="402" cy="56" r="6.6000000000000005" fill="none" stroke="#b45309" stroke-width="3"/></g>
+
+  <path d="M108 512 C116 418 184 384 256 384 C328 384 388 418 396 512 Z" fill="#16a34a" stroke="#14532d" stroke-width="7"/>
+  <path d="M180 398 C192 382 214 376 232 378 L220 512 H170 C170 468 172 428 180 398 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="6"/>
+  <path d="M332 398 C320 382 298 376 280 378 L292 512 H342 C342 468 340 428 332 398 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="6"/>
+  <rect x="208" y="408" width="96" height="104" rx="28" fill="#2563eb" stroke="#1e3a8a" stroke-width="6"/>
+  <circle cx="200" cy="414" r="15" fill="#facc15" stroke="#a16207" stroke-width="5"/>
+  <circle cx="312" cy="414" r="15" fill="#facc15" stroke="#a16207" stroke-width="5"/>
+  <ellipse cx="168" cy="272" rx="18" ry="25" fill="#e8ad7c"/>
+  <ellipse cx="344" cy="272" rx="18" ry="25" fill="#e8ad7c"/>
+  <ellipse cx="256" cy="258" rx="86" ry="106" fill="#f2c294" stroke="#7c2d12" stroke-width="6"/>
+  <path d="M168 224 C156 140 208 112 256 112 C304 112 356 140 344 224 Z" fill="#16a34a" stroke="#14532d" stroke-width="7"/>
+  <path d="M156 220 C212 204 302 204 372 228 C382 236 378 254 358 258 C298 244 224 240 160 246 C146 244 146 228 156 220 Z" fill="#22c55e" stroke="#14532d" stroke-width="7"/>
+  <circle cx="256" cy="168" r="32" fill="#ffffff" stroke="#14532d" stroke-width="5"/>
+  <text x="256" y="188" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="56" fill="#16a34a">L</text>
+  <path d="M170 236 C168 260 174 284 190 300 C190 274 192 252 198 238 Z" fill="#5b3a29"/>
+  <path d="M342 236 C344 260 338 284 322 300 C322 274 320 252 314 238 Z" fill="#5b3a29"/>
+  <g><ellipse cx="224" cy="252" rx="11" ry="12.98" fill="#fff"/><circle cx="226" cy="254" r="6.82" fill="#2563eb"/><circle cx="221.25" cy="248.15" r="2.42" fill="#fff"/><ellipse cx="288" cy="252" rx="11" ry="12.98" fill="#fff"/><circle cx="290" cy="254" r="6.82" fill="#2563eb"/><circle cx="285.25" cy="248.15" r="2.42" fill="#fff"/></g>
+  <ellipse cx="256" cy="286" rx="38" ry="24" fill="#e8ad7c" stroke="#7c2d12" stroke-width="4"/>
+  <path d="M192 308 C208 292 242 290 256 302 C270 290 304 292 320 308 C308 326 276 326 256 314 C236 326 204 326 192 308 Z" fill="#292524"/>
+  <path d="M232 336 Q256 360 280 336" fill="none" stroke="#7f1d1d" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="200" cy="294" rx="14" ry="9" fill="#fb7185" opacity=".3"/>
+  <ellipse cx="312" cy="294" rx="14" ry="9" fill="#fb7185" opacity=".3"/>
+  
+<rect x="12" y="12" width="488" height="488" rx="40" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="4"/>
+</svg>

@@ -53,7 +53,7 @@ Want the content admin API? Start with an admin key: `ADMIN_KEY=choose-a-long-ke
 
 ## What is included
 
-### Games (16 registered modules, all playable)
+### Games (17 registered modules, all playable)
 
 | Game | Category | Content | How points work |
 | --- | --- | --- | --- |
@@ -68,13 +68,14 @@ Want the content admin API? Start with an admin key: `ADMIN_KEY=choose-a-long-ke
 | **5 Second Challenge** | Quickfire | 356 prompts | Short reading pause (2 s adults, 3 s with kids), then +2 for three answers in 5 seconds |
 | **Rapid Categories** | Quickfire | 438 categories | +1 per valid answer in the time limit |
 | **Odd One Out** | Quiz | 236 questions | 10 per correct answer |
+| **Character Quiz** | Quiz | 30 picture questions: original super heroes, film characters, pocket creatures and video game characters (including Mario, Luigi, Peach, Bowser, Yoshi and Toad) | 10 per correct answer; only the team that was asked can score |
 | **Emoji Decoder** | Quiz | 217 puzzles | 10 per correct answer |
 | **Guess the Year** | Quiz | 180 questions | 10 per correct answer |
 | **Fact or Fiction** | Quiz | 281 statements | 10 per correct answer |
 | **Higher or Lower** | Quiz | 196 questions | 10 per correct answer |
 | **Final Showdown** | Quiz | Derived at runtime from the hardest Quiz Night multiple-choice questions | Wager round: teams risk points before the question is shown; correct wins the wager, wrong loses it |
 
-Content totals: **4,363 items** across 18 JSON packs in `content/` (validated by `npm run validate:content`), plus the derived Final Showdown pool. This includes **72 Christmas Quiz questions** and **243 child items** (81 for each age group 5–7, 8–10 and 11–13) in three child packs. British English, answers with explanations, no invented popularity percentages.
+Content totals: **4,393 items** across 19 JSON packs in `content/` (validated by `npm run validate:content`), plus the derived Final Showdown pool. This includes **72 Christmas Quiz questions** and **243 child items** (81 for each age group 5–7, 8–10 and 11–13) in three child packs. British English, answers with explanations, no invented popularity percentages.
 
 ### Platform features
 
@@ -160,7 +161,7 @@ Not verified yet — see [docs/KNOWN_LIMITATIONS.md](docs/KNOWN_LIMITATIONS.md):
 
 - Only one browser smoke test is committed (the mobile setup-to-start flow). Games other than Quiz Night and Reverse Charades were verified through the automated engine, WebSocket and acceptance tests, not by clicking every screen in a browser.
 - Real TV hardware, Google Cast receivers and AirPlay were not tested. There is no Cast receiver app; the TV browser (or casting/mirroring the **TV-safe screen** tab opened from the host panel) is the supported display. Mirroring the host screen itself is **not** secure because it shows host secrets.
-- Content volume is 4,363 items (4,120 general + 243 child items, up from 517 and 1,842); there are no picture or audio rounds yet.
+- Content volume is 4,393 items (4,150 general + 243 child items): Character Quiz adds 30 picture questions with original SVG character art in `public/characters/`. There are no audio rounds yet.
 - Blankety Blank's *Verified* mode has no bundled survey data (nothing is faked); it needs an imported, sourced survey pack.
 - Mobile Safari / Android Chrome on physical phones were not tested in this environment; layout was checked at a 390×844 viewport.
 

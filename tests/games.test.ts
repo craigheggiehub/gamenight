@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import { describe, expect, it, vi } from 'vitest';
 import { GAME_CATALOG, answerRevealFor } from '../src/shared/gameCatalog';
 import { act, ctrl, gact, makeEngine, pub, setupSession, type Fixture } from './helpers';
@@ -903,7 +905,75 @@ describe('Christmas Quiz', () => {
   });
 });
 
+describe('Character Quiz', () => {
+  it('plays picture questions with four choices, one correct answer and public image media', () => {
+    const { engine } = makeEngine();
+    const fx = setupSession(engine, { teams: ['Alpha', 'Beta'], playersPerTeam: 0 });
+    act(engine, fx.sessionId, { type: 'start_game', gameId: 'character-quiz', config: { rounds: 2, timerSeconds: 30 } });
+    gact(engine, fx.sessionId, { type: 'start' });
+
+    const first = ctrl(engine, fx.sessionId);
+    const view = first.game!.view as any;
+    expect(view.format).toBe('multiple-choice');
+    expect(view.formatLabel).toBe('Picture Choice');
+    expect(view.choices).toHaveLength(4);
+    expect(view.choices).toContain(view.secret.correctAnswer);
+    expect(view.media).toMatchObject({ type: 'image' });
+    expect(view.media.url).toMatch(/^\/characters\/char-\d+\.svg$/);
+    expect(fs.existsSync(path.resolve(process.cwd(), 'public', view.media.url.replace(/^\//, '')))).toBe(true);
+    expect(view.media.alt.toLowerCase()).not.toContain(view.secret.correctAnswer.toLowerCase());
+
+    // The TV gets the picture and choices, but never the answer before the reveal.
+    const shown = pub(engine, fx.sessionId).game!.view as any;
+    expect(shown.media).toEqual(view.media);
+    expect(shown.choices).toEqual(view.choices);
+    expect(shown.correctAnswer).toBeUndefined();
+    expect(shown.secret).toBeUndefined();
+    expect(shown.explanation).toBeUndefined();
+
+    const firstTeam = first.game!.activeTeamId!;
+    gact(engine, fx.sessionId, { type: 'answer', choice: view.secret.correctAnswer });
+    expect(total(engine, fx.sessionId, firstTeam)).toBe(10);
+    const revealed = pub(engine, fx.sessionId).game!.view as any;
+    expect(revealed.revealed).toBe(true);
+    expect(revealed.correctAnswer).toBe(view.secret.correctAnswer);
+    expect(revealed.media).toEqual(view.media);
+    gact(engine, fx.sessionId, { type: 'next' });
+
+    const second = ctrl(engine, fx.sessionId);
+    const secondView = second.game!.view as any;
+    const secondTeam = second.game!.activeTeamId!;
+    const wrong = secondView.choices.find((choice: string) => choice !== secondView.secret.correctAnswer);
+    gact(engine, fx.sessionId, { type: 'answer', choice: wrong });
+    expect(total(engine, fx.sessionId, secondTeam)).toBe(0);
+    expect((ctrl(engine, fx.sessionId).game!.view as any).verdict).toBe('wrong');
+    gact(engine, fx.sessionId, { type: 'next' });
+
+    const done = ctrl(engine, fx.sessionId);
+    expect(done.game!.phase).toBe('game_complete');
+    expect(done.session.gameHistory[0].gameId).toBe('character-quiz');
+  });
+});
+
 describe('catalog and content', () => {
+  it('has a full Character Quiz picture pack with local original images', () => {
+    const { engine } = makeEngine();
+    const items = engine.content.byType('character-quiz');
+    expect(items.length).toBeGreaterThanOrEqual(24);
+    expect(items.filter((i) => i.category === 'Video Game Characters').length).toBeGreaterThanOrEqual(12);
+    for (const item of items) {
+      expect(item.format).toBe('multiple-choice');
+      expect(item.choices).toHaveLength(4);
+      expect(new Set(item.choices).size).toBe(4);
+      expect(item.choices).toContain(item.correctAnswer);
+      expect(item.media?.type).toBe('image');
+      expect(item.media!.url).toMatch(/^\/characters\/char-\d+\.svg$/);
+      expect(fs.existsSync(path.resolve(process.cwd(), 'public', item.media!.url.replace(/^\//, '')))).toBe(true);
+      expect(item.media!.alt?.toLowerCase() ?? '').not.toContain(item.correctAnswer!.toLowerCase());
+    }
+    expect([...new Set(items.map((i) => i.category))].sort()).toEqual(['Film Characters', 'Pocket Creatures', 'Super Heroes', 'Video Game Characters']);
+  });
+
   it('every advertised game has a module and playable content', () => {
     for (const meta of GAME_CATALOG) {
       expect(meta.howToPlay.length).toBeGreaterThanOrEqual(3);

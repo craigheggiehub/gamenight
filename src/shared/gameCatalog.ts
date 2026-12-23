@@ -327,6 +327,33 @@ export const GAME_CATALOG: GameMeta[] = [
     familyFriendly: true,
   },
   {
+    id: 'character-quiz',
+    name: 'Character Quiz',
+    tagline: 'Look at the picture. Name the character.',
+    description:
+      'A picture quiz with four names to choose from. Each round shows one original character from the super heroes, film characters or pocket creatures sets. Only one name is correct.',
+    category: 'Quiz',
+    minPlayers: 2,
+    supportsTeams: true,
+    supportsIndividual: true,
+    supportsTV: true,
+    durationMinutes: [8, 12],
+    difficulty: 'easy',
+    physicalLevel: 'none',
+    icon: '🦸',
+    accent: '#3B82F6',
+    howToPlay: [
+      'The TV shows a character picture and four names. Teams take turns in rotation.',
+      'The active team looks at the picture and picks one name before the timer runs out.',
+      'The host taps the answer the team gave, or reveals the correct character.',
+      'The correct name and a short fact appear on the TV at the reveal. Joined phones can also tap a choice.',
+    ],
+    scoring: '10 points for a correct answer. Only the team that was asked can score.',
+    contentTypes: ['character-quiz'],
+    contentLabel: 'picture questions',
+    familyFriendly: true,
+  },
+  {
     id: 'guess-the-year',
     name: 'Guess the Year',
     tagline: 'When did it happen?',
@@ -434,7 +461,7 @@ export const GAME_CATALOG: GameMeta[] = [
 
 export const GAME_MAP: Record<string, GameMeta> = Object.fromEntries(GAME_CATALOG.map((g) => [g.id, g]));
 
-const HOST_REVEAL_GAMES = new Set(['quiz-night', 'christmas-quiz', 'odd-one-out', 'emoji-decoder', 'guess-the-year', 'fact-or-fiction', 'higher-or-lower']);
+const HOST_REVEAL_GAMES = new Set(['quiz-night', 'christmas-quiz', 'character-quiz', 'odd-one-out', 'emoji-decoder', 'guess-the-year', 'fact-or-fiction', 'higher-or-lower']);
 const HOST_JUDGE_GAMES = new Set(['five-second-challenge', 'categories']);
 
 export interface AnswerRevealInfo {
@@ -506,6 +533,7 @@ export const SMART_NIGHT_ORDER = [
   'guess-the-year',
   'odd-one-out',
   'emoji-decoder',
+  'character-quiz',
   'fact-or-fiction',
 ];
 

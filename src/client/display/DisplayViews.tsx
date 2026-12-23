@@ -438,6 +438,15 @@ export function QuizTv({ state, game, view, offset }: { state: PublicState; game
 
       <div className="flex flex-1 flex-col justify-center gap-[2.5vh] py-[2vh]">
         {view.prompt && <h1 className={cn('tv-title text-center', longPrompt ? 'text-3xl sm:text-4xl xl:text-5xl' : 'text-4xl sm:text-5xl xl:text-6xl')}>{view.prompt}</h1>}
+        {view.media?.type === 'image' && view.media.url && (
+          <div className="anim-pop mx-auto flex w-full justify-center">
+            <img
+              src={view.media.url}
+              alt={view.media.alt || 'Picture clue'}
+              className="max-h-[30vh] w-auto max-w-full rounded-[1.75rem] border-2 border-white/20 bg-white/5 object-contain shadow-[0_18px_60px_-24px_rgba(56,189,248,0.9)]"
+            />
+          </div>
+        )}
 
         {/* CHOICE */}
         {formatKind === 'choice' && view.choices && (

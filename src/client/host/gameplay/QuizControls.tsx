@@ -97,6 +97,11 @@ export function QuizControls({ state, game, view, meta, run }: { state: Controll
       </div>
 
       {view.prompt && <h2 className="text-2xl leading-snug font-extrabold">{view.prompt}</h2>}
+      {view.media?.type === 'image' && view.media.url && (
+        <div className="flex justify-center overflow-hidden rounded-2xl border border-white/15 bg-black/25 p-2">
+          <img src={view.media.url} alt={view.media.alt || 'Picture clue'} className="max-h-64 w-auto max-w-full rounded-xl object-contain" />
+        </div>
+      )}
       {view.note && !revealed && <p className="text-sm text-white/55">{view.note}</p>}
 
       {/* WHO AM I clues */}

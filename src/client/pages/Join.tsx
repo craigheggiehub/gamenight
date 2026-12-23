@@ -162,6 +162,9 @@ function PlayerQuizCard({ game, offset, teams, myTeamId, sendGame }: { game: Pla
       </div>
       {game.activeTeamName && !view.revealed && <p className="text-xs font-bold text-white/50">{game.activeTeamName} is up</p>}
       {view.prompt && <h2 className="text-xl leading-snug font-extrabold">{view.prompt}</h2>}
+      {view.media?.type === 'image' && view.media.url && (
+        <img src={view.media.url} alt={view.media.alt || 'Picture clue'} className="mx-auto max-h-56 w-auto max-w-full rounded-2xl border border-white/15 bg-white/5 object-contain" />
+      )}
       {formatKind === 'clues' && (view.clues ?? []).length > 0 && (
         <ol className="space-y-1.5">
           {(view.clues ?? []).map((clue, i) => (

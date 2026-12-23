@@ -77,8 +77,29 @@ export function validateContentItem(item: unknown, index?: number): ValidationIs
     if (!Array.isArray(it.survey.answers) || it.survey.answers.length === 0) add('survey.answers', 'survey needs answers');
     if (typeof it.survey.source !== 'string' || !it.survey.source.trim()) add('survey.source', 'survey needs a source for provenance');
   }
+  if (it.media !== undefined) {
+    if (!it.media || typeof it.media !== 'object') {
+      add('media', 'media must be an object with a type and url');
+    } else {
+      if (it.media.type !== 'image' && it.media.type !== 'audio') add('media.type', 'media.type must be image or audio');
+      if (typeof it.media.url !== 'string' || !/^(\/|https?:\/\/)/.test(it.media.url.trim())) {
+        add('media.url', 'media.url must start with / or http(s)://');
+      }
+      if (it.media.alt !== undefined && typeof it.media.alt !== 'string') add('media.alt', 'media.alt must be text');
+    }
+  }
+  if (it.gameType === 'character-quiz') {
+    if (it.format !== 'multiple-choice') add('format', 'character-quiz must use multiple-choice');
+    if (!Array.isArray(it.choices) || it.choices.length !== 4) add('choices', 'character-quiz needs exactly four choices');
+    if (!it.media || it.media.type !== 'image' || typeof it.media.url !== 'string' || !it.media.url.trim()) {
+      add('media', 'character-quiz needs an image in media');
+    }
+    if (typeof it.correctAnswer === 'string' && typeof it.media?.alt === 'string' && it.media.alt.toLowerCase().includes(it.correctAnswer.toLowerCase())) {
+      add('media.alt', 'media.alt must not give away the correct answer');
+    }
+  }
   if (typeof it.explanation !== 'string' || !it.explanation.trim()) {
-    if (it.gameType === 'quiz-night' || it.gameType === 'christmas-quiz' || it.gameType === 'fact-or-fiction' || it.gameType === 'guess-the-year' || it.gameType === 'odd-one-out') {
+    if (it.gameType === 'quiz-night' || it.gameType === 'christmas-quiz' || it.gameType === 'character-quiz' || it.gameType === 'fact-or-fiction' || it.gameType === 'guess-the-year' || it.gameType === 'odd-one-out') {
       add('explanation', 'factual quiz content needs an explanation');
     }
   }

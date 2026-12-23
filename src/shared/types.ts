@@ -359,6 +359,8 @@ export interface ChoiceQuizView {
   category?: string;
   difficulty?: Difficulty;
   prompt?: string;
+  /** Public picture or sound clue for the current question. */
+  media?: { type: 'image' | 'audio'; url: string; alt?: string } | null;
   choices?: string[];
   clues?: string[]; // only clues revealed so far
   totalClues?: number;

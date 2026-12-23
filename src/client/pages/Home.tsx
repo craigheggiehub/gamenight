@@ -38,7 +38,7 @@ function SettingsModal({ open, onClose }: { open: boolean; onClose: () => void }
 }
 
 const FEATURES: { icon: IconName; title: string; text: string }[] = [
-  { icon: 'gamepad', title: '16 party games', text: 'Quiz, Christmas Quiz, charades, Blankety Blank, 5 Second Challenge, Final Showdown and more.' },
+  { icon: 'gamepad', title: '17 party games', text: 'Quiz, Character Quiz, Christmas Quiz, charades, Blankety Blank, Final Showdown and more.' },
   { icon: 'phone', title: 'Phone = secret screen', text: 'Hidden answers and secret prompts stay on the host phone.' },
   { icon: 'tv', title: 'TV = public screen', text: 'The TV only gets public information, so nobody sees answers early.' },
   { icon: 'sparkles', title: 'Works without a TV', text: 'Play host-only, read questions aloud, or cast the TV-safe screen.' },

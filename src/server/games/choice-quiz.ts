@@ -527,6 +527,7 @@ export function createChoiceQuizModule(opts: {
       category: item.category,
       difficulty: item.difficulty,
       prompt: item.prompt,
+      media: item.media ?? null,
       choices: item.choices ?? undefined,
       clues: spec.kind === 'clues' ? cluesShown : undefined,
       totalClues: spec.kind === 'clues' ? allClues.length : undefined,
