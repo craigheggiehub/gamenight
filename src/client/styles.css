@@ -654,6 +654,24 @@ html[data-reduced-motion="true"] *::after {
   transform-origin: 50% 50%;
 }
 
+/* On phones and narrow screens the TV layout can be taller than the viewport.
+   Let it scroll instead of squeezing content into the score ticker. */
+@media (max-width: 699px) {
+  .tv-screen {
+    height: auto;
+    min-height: 100dvh;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+  .tv-screen-inner {
+    height: auto;
+    min-height: 100dvh;
+  }
+  .tv-screen-inner > :last-child {
+    flex-shrink: 0;
+  }
+}
+
 /* Large screen (TV) helpers */
 .tv-title {
   font-weight: 900;

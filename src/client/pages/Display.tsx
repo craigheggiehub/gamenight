@@ -405,11 +405,11 @@ export function DisplayPage() {
 
   const reconnecting = status === 'reconnecting';
   return (
-    <main className="relative h-dvh w-full overflow-hidden">
+    <main className="tv-screen relative h-dvh w-full overflow-hidden">
       <Aurora />
       <TvStageLights />
       <TvSoundPrompt />
-      <div className="relative z-10 flex h-full w-full flex-col px-[3.5vw] pt-[3vh] pb-[3.2vh]">
+      <div className="tv-screen-inner relative z-10 flex h-full w-full flex-col px-[3.5vw] pt-[3vh] pb-[3.2vh]">
         {reconnecting && (
           <div className="anim-rise absolute top-4 left-1/2 z-30 -translate-x-1/2 rounded-full border border-amber-300/40 bg-amber-400/20 px-5 py-2 text-sm font-extrabold text-amber-100 backdrop-blur" role="status">
             Reconnecting… the show will go on
