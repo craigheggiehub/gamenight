@@ -15,6 +15,8 @@ export interface PlayerCreds {
   playerId: string;
   playerToken: string;
   name: string;
+  /** Session code is stored so a new join link can replace an older saved player. */
+  code?: string;
 }
 
 export const CONTROLLER_KEY = 'gn.controller';

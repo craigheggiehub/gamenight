@@ -44,6 +44,7 @@ The library contains 14 registered, playable games. The following ideas from the
 ## Platform / architecture
 
 - **SQLite, not PostgreSQL.** The engine is storage-agnostic and `Store` is small, but there is no PostgreSQL implementation yet. Single Node process per database; no horizontal scaling or shared WebSocket fan-out.
+- **Render free hosting loses data on restart.** The live demo (`https://homefun-game-night.onrender.com`) uses Render's free plan with no persistent disk. A restart or redeploy wipes sessions, scores and recovery keys; an idle service also sleeps and takes about a minute to wake. Use a paid persistent disk or a managed database for a game night that must survive restarts.
 - **Full-snapshot broadcasts** on every action instead of deltas: simple and self-healing, slightly more bandwidth on very large sessions (not measured as a problem).
 - **No accounts, profiles, chat or spectator features.** Session codes are the only lookup; abandoned sessions remain in the database until manually removed.
 - **No rate limiting** beyond WebSocket payload limits and action validation; suitable for a home/party deployment behind a proxy, not for hostile internet exposure without additional hardening.

@@ -598,6 +598,68 @@ html[data-reduced-motion="true"] *::after {
 .anim-spin-slow {
   animation: spin-slow 16s linear infinite;
 }
+/* Faint showbiz one-liners drifting across the Home screen like shadow text. */
+.one-liner-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+.one-liner {
+  position: absolute;
+  left: 0;
+  top: 0;
+  white-space: nowrap;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  line-height: 1;
+  color: rgba(248, 250, 252, 0.07);
+  text-shadow: 0 3px 18px rgba(0, 0, 0, 0.55);
+  opacity: 0;
+  animation: one-liner-fly linear infinite;
+  will-change: transform, opacity;
+}
+.one-liner--amber {
+  color: rgba(253, 230, 138, 0.075);
+}
+.one-liner--pink {
+  color: rgba(249, 168, 212, 0.065);
+}
+.one-liner--cyan {
+  color: rgba(103, 232, 249, 0.06);
+}
+.one-liner--violet {
+  color: rgba(196, 181, 253, 0.07);
+}
+@keyframes one-liner-fly {
+  0% {
+    transform: translate3d(-115vw, -50%, 0) rotate(var(--tilt, -2deg));
+    opacity: 0;
+  }
+  5% {
+    opacity: 1;
+  }
+  65% {
+    transform: translate3d(115vw, -50%, 0) rotate(var(--tilt, -2deg));
+    opacity: 1;
+  }
+  70%,
+  100% {
+    transform: translate3d(115vw, -50%, 0) rotate(var(--tilt, -2deg));
+    opacity: 0;
+  }
+}
+html[data-contrast="high"] .one-liner-layer,
+html[data-reduced-motion="true"] .one-liner-layer {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .one-liner-layer {
+    display: none;
+  }
+}
 .anim-pulse-soft {
   animation: marquee-pulse 1.8s ease-in-out infinite;
 }

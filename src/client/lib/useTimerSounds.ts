@@ -14,17 +14,19 @@ import { sound } from './sound';
 export function useTimerSounds(timer: TimerState | undefined | null, cd: Countdown): void {
   const lastTickRef = useRef<number | null>(null);
   const warnedRef = useRef(false);
-  const expiredRef = useRef(false);
+  const chimedRef = useRef<string | null>(null);
   const keyRef = useRef<string>('none');
   const statusRef = useRef<string | undefined>(timer?.status);
   const key = timer ? `${timer.status}:${timer.endsAt ?? ''}:${timer.remainingMs ?? ''}:${timer.durationMs}` : 'none';
+  // A countdown keeps its deadline when the server changes status from running to expired.
+  // Track that deadline so the time-up sound plays once, not twice.
+  const deadlineKey = timer?.endsAt ? `endsAt:${timer.endsAt}` : key;
 
   useEffect(() => {
     if (keyRef.current !== key) {
       keyRef.current = key;
       lastTickRef.current = null;
       warnedRef.current = false;
-      expiredRef.current = false;
     }
     const prevStatus = statusRef.current;
     const status = timer?.status;
@@ -33,8 +35,8 @@ export function useTimerSounds(timer: TimerState | undefined | null, cd: Countdo
 
     if (status === 'expired' || (status === 'running' && cd.expired)) {
       const wasRunning = prevStatus === 'running' || status === 'running';
-      if (wasRunning && !expiredRef.current) {
-        expiredRef.current = true;
+      if (wasRunning && chimedRef.current !== deadlineKey) {
+        chimedRef.current = deadlineKey;
         sound.play('timeup');
       }
       return;
@@ -52,5 +54,5 @@ export function useTimerSounds(timer: TimerState | undefined | null, cd: Countdo
       lastTickRef.current = cd.seconds;
       sound.play(cd.seconds <= 3 ? 'tickUrgent' : 'tick');
     }
-  }, [key, timer, timer?.status, cd.seconds, cd.expired]);
+  }, [key, deadlineKey, timer, timer?.status, cd.seconds, cd.expired]);
 }

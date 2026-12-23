@@ -209,6 +209,23 @@ export class SessionEngine {
     return { session: draft, player };
   }
 
+  /** Removes a player from a session (used when the player taps Leave). */
+  leavePlayer(sessionId: string, playerId: string): void {
+    const current = this.get(sessionId);
+    if (!current) throw new GameError('Session not found.', 'not_found');
+    if (!current.players.some((p) => p.id === playerId)) return;
+    const now = this.now();
+    const draft = structuredClone(current);
+    draft.players = draft.players.filter((p) => p.id !== playerId);
+    for (const t of draft.teams) t.playerIds = t.playerIds.filter((id) => id !== playerId);
+    if (draft.privateReveal?.target.kind === 'player' && draft.privateReveal.target.id === playerId) {
+      draft.privateReveal = null;
+    }
+    draft.revision = current.revision;
+    this.finalizeDraft(draft);
+    this.commit(draft, now, 'PLAYER_LEFT', 'player', { playerId });
+  }
+
   // ------------------------------------------------------------------
   // Action processing (server-authoritative)
   // ------------------------------------------------------------------

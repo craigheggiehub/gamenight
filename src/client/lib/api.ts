@@ -63,6 +63,10 @@ export function joinSession(code: string, name: string, teamId: string, kind: 'a
   return request('/api/sessions/join', { method: 'POST', body: JSON.stringify({ code, name, teamId, kind, ageGroup: kind === 'child' ? ageGroup : null }) });
 }
 
+export function leaveSession(sessionId: string, playerId: string, playerToken: string): Promise<{ ok: boolean }> {
+  return request('/api/sessions/leave', { method: 'POST', body: JSON.stringify({ sessionId, playerId, playerToken }) });
+}
+
 export function fetchGames(): Promise<GameLibraryResponse> {
   return request('/api/games');
 }

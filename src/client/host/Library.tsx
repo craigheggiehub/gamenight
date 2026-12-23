@@ -93,11 +93,13 @@ export function GameConfigSheet({
 
   const childPlayers = players.filter((p) => p.kind === 'child' && !!p.ageGroup);
   const childGroup = CHILD_AGE_GROUPS.find((g) => childPlayers.some((p) => p.ageGroup === g));
+  const verifiedCount = game.verifiedSurveyCount ?? 0;
 
   const warnings: string[] = [];
   if (teams.length === 0) warnings.push('Add at least one team first.');
   if (game.id === 'human-sculptures' && teams.length < 2) warnings.push('Human Sculptures needs at least two teams: one to sculpt and one to guess.');
   if (game.id === 'blankety-blank' && teams.length < 2) warnings.push('Blankety Blank needs at least two teams.');
+  if (game.id === 'blankety-blank' && config.mode === 'verified' && verifiedCount === 0) warnings.push('Verified mode needs an imported survey pack. Choose Match the Majority or Match the Panel.');
   if (game.id === 'telephone-charades' && chainIds.length < 3) warnings.push('Telephone Charades needs at least three players in the chain. Add players in the Teams tab.');
   if (game.contentCount === 0) warnings.push('No playable content is available for this game.');
   if (game.physicalLevel === 'medium' && settings.physical === 'low') warnings.push('Your physical preference is set to Gentle. Change it in Night settings to allow active games.');
@@ -125,7 +127,6 @@ export function GameConfigSheet({
   const pickOneCategories = categories[game.id] ?? [];
   const quizCategories = categories['quiz-night'] ?? [];
   const notInChain = players.filter((p) => !chainIds.includes(p.id));
-  const verifiedCount = game.verifiedSurveyCount ?? 0;
 
   return (
     <Modal
@@ -308,7 +309,7 @@ export function GameConfigSheet({
                 options={[
                   { value: 'majority', label: 'Match the Majority' },
                   { value: 'panel', label: 'Match the Panel' },
-                  { value: 'verified', label: `Verified (${verifiedCount})` },
+                  ...(verifiedCount > 0 ? [{ value: 'verified' as const, label: `Verified (${verifiedCount})` }] : []),
                 ]}
                 value={config.mode}
                 onChange={(v) => set({ mode: v })}

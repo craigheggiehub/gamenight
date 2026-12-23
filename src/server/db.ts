@@ -222,6 +222,10 @@ export class Store {
     this.db.prepare('UPDATE devices SET last_seen_at = ? WHERE id = ?').run(now, id);
   }
 
+  deleteDevice(id: string): void {
+    this.db.prepare('DELETE FROM devices WHERE id = ?').run(id);
+  }
+
   // --- Content administration ---
   loadAdminContent(): { items: ContentItem[]; overrides: ContentOverride[] } {
     const items = (this.db.prepare('SELECT data_json FROM content_admin_items').all() as { data_json: string }[]).map(

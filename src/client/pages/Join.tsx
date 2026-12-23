@@ -3,7 +3,7 @@ import { Link, useParams, useSearchParams } from 'react-router-dom';
 import type { PublicSessionInfo } from '../../shared/protocol';
 import { CHILD_AGE_GROUPS, CHILD_AGE_GROUP_INFO, PLAY_MODE_INFO, type ChildAgeGroup, type PlayerKind, type PlayerState } from '../../shared/types';
 import { formatClock, useCountdown } from '../lib/useCountdown';
-import { fetchPublicSession, joinSession } from '../lib/api';
+import { fetchPublicSession, joinSession, leaveSession } from '../lib/api';
 import { usePlayerSocket } from '../lib/socket';
 import { clearPlayerCreds, loadPlayerCreds, savePlayerCreds, type PlayerCreds } from '../lib/storage';
 import { Aurora, Button, Card, LoadingScreen, TeamDot, cn } from '../components/ui';
@@ -96,8 +96,43 @@ function PlayerAllPlayingCard({ game, offset, teams }: { game: NonNullable<Playe
   );
 }
 
+function PlayerControllerCard({ game, offset }: { game: NonNullable<PlayerState['game']>; offset: number }) {
+  const cd = useCountdown(game.timer, offset);
+  const timer = game.timer;
+  const showTimer = !!timer && timer.status !== 'idle';
+  const urgent = !!timer && timer.status === 'running' && cd.seconds <= 5;
+  return (
+    <Card>
+      <div className="flex items-start justify-between gap-2">
+        <div className="min-w-0">
+          <div className="text-xs font-extrabold tracking-[0.22em] text-white/50 uppercase">Now playing</div>
+          <div className="mt-1 truncate text-xl font-extrabold">{game.name}</div>
+        </div>
+        <div className="flex shrink-0 flex-col items-end gap-1">
+          <span className="rounded-full bg-violet-400/15 px-2.5 py-1 text-[0.65rem] font-extrabold text-violet-100 uppercase">{PLAY_MODE_INFO.controller.short}</span>
+          {showTimer && (
+            <span
+              className={cn(
+                'rounded-full px-2.5 py-1 font-mono text-sm font-black tabular-nums',
+                urgent ? 'bg-rose-500/25 text-rose-100' : timer!.status === 'expired' || cd.expired ? 'bg-white/10 text-white/70' : 'bg-white/10 text-white',
+              )}
+            >
+              {timer!.status === 'paused' ? 'Paused' : timer!.status === 'expired' || cd.expired ? "Time's up" : formatClock(cd.seconds)}
+            </span>
+          )}
+        </div>
+      </div>
+      <div className="mt-1 text-sm text-white/60">
+        {game.phase === 'game_complete' ? 'Game finished — waiting for the host.' : `Round ${Math.max(1, game.round)} of ${game.totalRounds}`}
+        {game.activeTeamName ? ` · ${game.activeTeamName} is up` : ''}
+      </div>
+      <p className="mt-2 text-xs text-white/45">The quizmaster phone runs this game. Watch the TV for the question and answer.</p>
+    </Card>
+  );
+}
+
 function PlayerHome({ creds, onLeave }: { creds: PlayerCreds; onLeave: () => void }) {
-  const { state, reveal, status, error } = usePlayerSocket(creds);
+  const { state, reveal, status, error, offset } = usePlayerSocket(creds);
   const [showSecret, setShowSecret] = useState(false);
   const [board, setBoard] = useState<'teams' | 'players'>('teams');
 
@@ -197,20 +232,9 @@ function PlayerHome({ creds, onLeave }: { creds: PlayerCreds; onLeave: () => voi
         </Card>
       ) : state.game ? (
         state.playMode === 'all-playing' ? (
-          <PlayerAllPlayingCard game={state.game} offset={Date.now() - state.serverNow} teams={teams} />
+          <PlayerAllPlayingCard game={state.game} offset={offset} teams={teams} />
         ) : (
-          <Card>
-            <div className="flex items-center justify-between gap-2">
-              <div className="text-xs font-extrabold tracking-[0.22em] text-white/50 uppercase">Now playing</div>
-              <span className="rounded-full bg-violet-400/15 px-2.5 py-1 text-[0.65rem] font-extrabold text-violet-100 uppercase">{PLAY_MODE_INFO.controller.short}</span>
-            </div>
-            <div className="mt-1 text-xl font-extrabold">{state.game.name}</div>
-            <div className="mt-1 text-sm text-white/60">
-              {state.game.phase === 'game_complete' ? 'Game finished — waiting for the host.' : `Round ${Math.max(1, state.game.round)} of ${state.game.totalRounds}`}
-              {state.game.activeTeamName ? ` · ${state.game.activeTeamName} is up` : ''}
-            </div>
-            <p className="mt-2 text-xs text-white/45">The quizmaster phone runs this game. Watch the TV for the question and answer.</p>
-          </Card>
+          <PlayerControllerCard game={state.game} offset={offset} />
         )
       ) : (
         <Card className="text-sm text-white/65">The host is setting things up. Keep this page open — your private prompts will appear here when it is your turn.</Card>
@@ -341,7 +365,14 @@ export function JoinPage() {
   const [searchParams] = useSearchParams();
   const params = useParams<{ code?: string }>();
   const routeCode = (params.code ?? searchParams.get('code') ?? '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 6);
-  const [creds, setCreds] = useState<PlayerCreds | null>(() => loadPlayerCreds());
+  const [initial] = useState<{ creds: PlayerCreds | null; stale: PlayerCreds | null }>(() => {
+    const saved = loadPlayerCreds();
+    if (!saved) return { creds: null, stale: null };
+    // A join link for another session replaces the saved player details.
+    if (routeCode && saved.code !== routeCode) return { creds: null, stale: saved };
+    return { creds: saved, stale: null };
+  });
+  const [creds, setCreds] = useState<PlayerCreds | null>(initial.creds);
   const [code, setCode] = useState(routeCode);
   const [info, setInfo] = useState<PublicSessionInfo | null>(null);
   const [name, setName] = useState('');
@@ -377,8 +408,13 @@ export function JoinPage() {
   };
 
   useEffect(() => {
+    if (initial.stale) {
+      // Leave the old session when the player opens a link for a new session.
+      void leaveSession(initial.stale.sessionId, initial.stale.playerId, initial.stale.playerToken).catch(() => {});
+      clearPlayerCreds();
+    }
     // Auto-look-up when arriving from a join link with a code.
-    if (routeCode && !creds) void find();
+    if (routeCode && !initial.creds) void find();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -395,8 +431,9 @@ export function JoinPage() {
     setError(null);
     setJoining(true);
     try {
-      const res = await joinSession(code.trim().toUpperCase(), name.trim(), teamId, kind, kind === 'child' ? ageGroup : null);
-      const next: PlayerCreds = { sessionId: res.sessionId, playerId: res.playerId, playerToken: res.playerToken, name: res.playerName };
+      const cleanCode = code.trim().toUpperCase();
+      const res = await joinSession(cleanCode, name.trim(), teamId, kind, kind === 'child' ? ageGroup : null);
+      const next: PlayerCreds = { sessionId: res.sessionId, playerId: res.playerId, playerToken: res.playerToken, name: res.playerName, code: cleanCode };
       savePlayerCreds(next);
       setCreds(next);
     } catch (err) {
@@ -406,14 +443,25 @@ export function JoinPage() {
     }
   };
 
+  const leave = async () => {
+    if (!creds) return;
+    try {
+      await leaveSession(creds.sessionId, creds.playerId, creds.playerToken);
+    } catch {
+      // Leave locally even if the server cannot be reached.
+    }
+    clearPlayerCreds();
+    setCreds(null);
+    setInfo(null);
+    setError(null);
+  };
+
   if (creds) {
     return (
       <PlayerHome
         creds={creds}
         onLeave={() => {
-          clearPlayerCreds();
-          setCreds(null);
-          setInfo(null);
+          void leave();
         }}
       />
     );

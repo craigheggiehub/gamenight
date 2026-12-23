@@ -1,0 +1,7 @@
+# WebSocket and API game sessions need the Node server.
+# Send the static Netlify link to the deployed full app on Render.
+[[redirects]]
+  from = "/*"
+  to = "https://homefun-game-night.onrender.com/:splat"
+  status = 302
+  force = true

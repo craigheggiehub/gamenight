@@ -1380,7 +1380,6 @@ export function GamePlay({ state, offset, meta, act, gact, onToast }: GamePlayPr
   const view = game.view;
   const completed = game.phase === 'game_complete' && !!game.result;
   const plan = state.session.plan;
-  const showRound = ['quiz-night', 'reverse-charades', 'sound-effects-charades', 'human-sculptures', 'telephone-charades', 'blankety-blank', 'five-second-challenge', 'categories', 'odd-one-out', 'emoji-decoder', 'guess-the-year', 'fact-or-fiction', 'higher-or-lower', 'final-showdown'].includes(game.gameId);
 
   return (
     <div>
@@ -1394,7 +1393,6 @@ export function GamePlay({ state, offset, meta, act, gact, onToast }: GamePlayPr
           </div>
           <div className="truncate text-[0.68rem] font-bold text-white/50">
             {plan ? `${plan.title} · stage ${Math.min(plan.currentStage + 1, plan.stages.length)}/${plan.stages.length}` : `Round ${Math.max(1, game.round)} of ${game.totalRounds}`}
-            {!plan && showRound && game.totalRounds > 1 ? '' : ''}
           </div>
         </div>
         <span className="w-[4.8rem] shrink-0" aria-hidden="true" />

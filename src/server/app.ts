@@ -165,6 +165,25 @@ export function createApp(opts: AppOptions = {}): GameNightApp {
     }
   });
 
+  app.post('/api/sessions/leave', (req, res) => {
+    const sessionId = typeof req.body?.sessionId === 'string' ? req.body.sessionId : '';
+    const playerId = typeof req.body?.playerId === 'string' ? req.body.playerId : '';
+    const playerToken = typeof req.body?.playerToken === 'string' ? req.body.playerToken : '';
+    const session = sessionId ? engine.get(sessionId) : null;
+    const device = playerToken ? store.findDeviceByToken(sha256(playerToken)) : null;
+    if (!session || !device || device.role !== 'player' || device.sessionId !== sessionId || device.playerId !== playerId) {
+      res.status(403).json({ error: 'That player device is no longer valid for this session.' });
+      return;
+    }
+    try {
+      engine.leavePlayer(sessionId, playerId);
+      store.deleteDevice(device.id);
+      res.json({ ok: true });
+    } catch (err) {
+      res.status(400).json({ error: err instanceof Error ? err.message : 'Could not leave the session.' });
+    }
+  });
+
   // ---------------------------------------------------------------------
   // Content administration (protected by ADMIN_KEY; never exposed to players)
   // ---------------------------------------------------------------------

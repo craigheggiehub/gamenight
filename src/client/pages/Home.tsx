@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, type CSSProperties } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { createSession, recoverSession } from '../lib/api';
 import { usePrefs } from '../lib/prefs';
@@ -49,6 +49,69 @@ const STEPS = [
   { icon: '3', title: 'Players join', text: 'Players scan the QR on the TV or open the short link and pick a team.' },
 ];
 
+const ONE_LINERS = [
+  'Keep out of the black and in the red!',
+  'Nothing in this game for two in a bed!',
+  "Let's have a look at what you could have won!",
+  "You can't beat a bit of Bully!",
+  'Higher! Higher! Lower! Lower!',
+  'You get nothing for a pair!',
+  'OK, dollies, do your dealing!',
+  'What do points make? PRIZES!',
+  "Don't touch the pack, we'll be right back!",
+  'Nice to see you, to see you NICE!',
+  "Didn't he do well!",
+  'Good game, good game!',
+  'Cuddly toy! Cuddly toy!',
+  'Three, two, one!',
+  'Say what you see!',
+  "It's good, but it's not right!",
+  'Our survey says...',
+  "If it's there, I'll give you the money myself!",
+  'Can I have a P please, Bob?',
+  'Come on down!',
+  'You are the weakest link. Goodbye!',
+  "I've started, so I'll finish.",
+  'Is that your final answer?',
+  'Deal or no deal?',
+  'Will you start the fans, please!',
+  "I'll have a consonant, please, Carol.",
+  'Open the box or take the money!',
+];
+
+const ONE_LINER_TINTS = ['amber', 'pink', 'cyan', 'violet'];
+const ONE_LINER_SIZES = [
+  'clamp(0.95rem, 2.1vw, 1.45rem)',
+  'clamp(0.8rem, 1.7vw, 1.15rem)',
+  'clamp(1.15rem, 2.8vw, 2rem)',
+  'clamp(1.35rem, 3.4vw, 2.45rem)',
+];
+
+function FlyingOneLiners() {
+  return (
+    <div className="one-liner-layer" aria-hidden="true">
+      {ONE_LINERS.map((line, i) => {
+        const duration = 36 + (i % 5) * 6;
+        const delay = -((i * 13.7) % duration);
+        const top = 7 + ((i * 31) % 86);
+        const tilt = (i % 2 === 0 ? -1 : 1) * (1.5 + (i % 4));
+        const style: CSSProperties & { '--tilt': string } = {
+          top: `${top}%`,
+          fontSize: ONE_LINER_SIZES[i % ONE_LINER_SIZES.length],
+          animationDuration: `${duration}s`,
+          animationDelay: `${delay.toFixed(2)}s`,
+          '--tilt': `${tilt}deg`,
+        };
+        return (
+          <span key={line} className={`one-liner one-liner--${ONE_LINER_TINTS[i % ONE_LINER_TINTS.length]}`} style={style}>
+            {line}
+          </span>
+        );
+      })}
+    </div>
+  );
+}
+
 export function HomePage() {
   const navigate = useNavigate();
   const creds = loadCreds();
@@ -89,6 +152,7 @@ export function HomePage() {
   return (
     <main className="relative mx-auto flex min-h-dvh w-full max-w-2xl flex-col px-5 pt-5 pb-8">
       <Aurora />
+      <FlyingOneLiners />
       <nav className="glass flex items-center justify-between gap-2 rounded-2xl px-3 py-2" aria-label="Main">
         <span className="flex min-w-0 items-center gap-2 text-xs font-black tracking-[0.06em] whitespace-nowrap sm:text-sm">
           <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-pink-500 via-violet-600 to-cyan-500 text-white shadow-lg shadow-violet-700/30 ring-1 ring-white/30 ring-inset" aria-hidden="true">
