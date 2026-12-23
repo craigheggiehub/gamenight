@@ -200,7 +200,9 @@ Each pack is `{ "pack": string, "version": string, "items": ContentItem[] }` (a 
 | `clues` | who-am-i | ≥ 2 clues, revealed one at a time |
 | `numericAnswer`, `unit` | closest-answer | number + unit shown on the reveal |
 | `explanation` | required for factual pools | shown after the reveal, never before |
-| `timeLimit`, `tags`, `ageRating`, `familyFriendly`, `variation`, `source`, `version`, `licence`, `media` | optional | `familyFriendly` defaults from the item/pool; `variation` is shown in Sound Effects rounds |
+| `timeLimit`, `tags`, `ageRating`, `familyFriendly`, `ageGroups`, `variation`, `source`, `version`, `licence`, `media` | optional | `familyFriendly` defaults from the item/pool; `ageGroups` (`["5-7"]`, `["8-10"]`, `["11-13"]`) marks child-tailored items; `variation` is shown in Sound Effects rounds |
 | `survey` | Blankety verified | `{ answers: [{text, accepted?, percent?, points?}], source, year?, sampleSize? }`; `source` is mandatory and shown on TV with the answers |
 
-Validation rules live in `src/server/content.ts` and run both in `npm run validate:content` and in the admin import endpoints.
+Validation rules live in `src/server/content.ts` and run both in `npm run validate:content` and in the admin import endpoints. Duplicate prompts are checked per audience: general (adult) content and each child age group are separate pools.
+
+Players (`Player` in session state) have `kind: "adult" | "child"` (default `"adult"`) and `ageGroup: "5-7" | "8-10" | "11-13" | null` for child players. The game picker uses the youngest child age group in the session to prefer matching `ageGroups` items.

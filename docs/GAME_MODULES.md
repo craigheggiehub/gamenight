@@ -142,7 +142,7 @@ Content lives in `content/*.json` as `{ "pack", "version", "items": [...] }`. Th
 npm run validate:content      # per-pack and per-game counts; non-zero exit on any invalid item
 ```
 
-Current packs (3,976 items total, checked by `npm run validate:content`):
+Current packs (4,219 items total: 3,976 general + 243 child items, checked by `npm run validate:content`):
 
 | Pack | Items | Breakdown |
 | --- | --- | --- |
@@ -159,8 +159,13 @@ Current packs (3,976 items total, checked by `npm run validate:content`):
 | `puzzles.json` | 499 | Original Odd One Out 109, Emoji Decoder 100, Guess the Year 82, Fact or Fiction 124, Higher or Lower 84 |
 | `puzzles-expand-a.json` | 220 | +115 Odd One Out, +105 Emoji Decoder |
 | `puzzles-expand-b.json` | 328 | +86 Guess the Year, +142 Fact or Fiction, +100 Higher or Lower |
+| `child-5-7.json` | 81 | Child pack for ages 5–7 (all 13 content pools, tagged `ageGroups: ["5-7"]`) |
+| `child-8-10.json` | 81 | Child pack for ages 8–10 (all 13 content pools, tagged `ageGroups: ["8-10"]`) |
+| `child-11-13.json` | 81 | Child pack for ages 11–13 (all 13 content pools, tagged `ageGroups: ["11-13"]`) |
 
-Final Showdown items are derived at runtime from hard Quiz Night multiple-choice questions; they are not duplicated in the packs.
+Final Showdown items are derived at runtime from hard Quiz Night multiple-choice questions (including the hard child questions); they are not duplicated in the packs.
+
+Child packs use `ageGroups` on every item. The session uses the youngest child player's age group for all games: the picker prefers items tagged for that band and falls back to general family-friendly items only when the requested game, format or category has no matching child items. In an adult-only session, items with `ageGroups` are never used.
 
 Guidelines used for the bundled packs:
 

@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import type { PublicSessionInfo } from '../../shared/protocol';
+import { CHILD_AGE_GROUPS, CHILD_AGE_GROUP_INFO, type ChildAgeGroup, type PlayerKind } from '../../shared/types';
 import { fetchPublicSession, joinSession } from '../lib/api';
 import { usePlayerSocket } from '../lib/socket';
 import { clearPlayerCreds, loadPlayerCreds, savePlayerCreds, type PlayerCreds } from '../lib/storage';
@@ -183,6 +184,8 @@ export function JoinPage() {
   const [info, setInfo] = useState<PublicSessionInfo | null>(null);
   const [name, setName] = useState('');
   const [teamId, setTeamId] = useState('');
+  const [kind, setKind] = useState<PlayerKind>('adult');
+  const [ageGroup, setAgeGroup] = useState<ChildAgeGroup>('8-10');
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [joining, setJoining] = useState(false);
@@ -230,7 +233,7 @@ export function JoinPage() {
     setError(null);
     setJoining(true);
     try {
-      const res = await joinSession(code.trim().toUpperCase(), name.trim(), teamId);
+      const res = await joinSession(code.trim().toUpperCase(), name.trim(), teamId, kind, kind === 'child' ? ageGroup : null);
       const next: PlayerCreds = { sessionId: res.sessionId, playerId: res.playerId, playerToken: res.playerToken, name: res.playerName };
       savePlayerCreds(next);
       setCreds(next);
@@ -297,6 +300,51 @@ export function JoinPage() {
               <span className="mb-1 block text-xs font-bold tracking-wide text-white/60 uppercase">Your name</span>
               <input className="input" placeholder="e.g. Sarah" value={name} onChange={(e) => setName(e.target.value)} maxLength={24} autoComplete="given-name" />
             </label>
+            <div>
+              <div className="mb-1.5 text-xs font-bold tracking-wide text-white/60 uppercase">Player type</div>
+              <div className="grid grid-cols-2 gap-2" role="group" aria-label="Player type">
+                {([
+                  { value: 'adult', label: '🧑 Adult' },
+                  { value: 'child', label: '🧒 Child' },
+                ] as { value: PlayerKind; label: string }[]).map((opt) => (
+                  <button
+                    key={opt.value}
+                    type="button"
+                    aria-pressed={kind === opt.value}
+                    onClick={() => setKind(opt.value)}
+                    className={cn(
+                      'min-h-11 rounded-xl border-2 px-3 py-2 text-sm font-extrabold',
+                      kind === opt.value ? 'border-amber-300/70 bg-amber-400/15 text-amber-100' : 'border-white/10 bg-white/4 text-white/70',
+                    )}
+                  >
+                    {opt.label}
+                  </button>
+                ))}
+              </div>
+              {kind === 'child' && (
+                <div className="anim-rise mt-2 rounded-2xl border border-amber-300/25 bg-amber-400/8 p-3">
+                  <div className="mb-1.5 text-xs font-bold tracking-wide text-amber-100/80 uppercase">Age group</div>
+                  <div className="grid grid-cols-3 gap-2" role="group" aria-label="Child age group">
+                    {CHILD_AGE_GROUPS.map((g) => (
+                      <button
+                        key={g}
+                        type="button"
+                        aria-pressed={ageGroup === g}
+                        onClick={() => setAgeGroup(g)}
+                        className={cn(
+                          'rounded-xl border-2 px-2 py-2 text-center',
+                          ageGroup === g ? 'border-amber-300 bg-amber-400/20 text-white' : 'border-white/10 bg-black/20 text-white/70',
+                        )}
+                      >
+                        <span className="block text-sm font-black">{CHILD_AGE_GROUP_INFO[g].label}</span>
+                        <span className="block text-[0.65rem] font-bold text-white/50">{CHILD_AGE_GROUP_INFO[g].hint}</span>
+                      </button>
+                    ))}
+                  </div>
+                  <p className="mt-2 text-xs text-amber-100/70">Questions and prompts will be chosen for this age group.</p>
+                </div>
+              )}
+            </div>
             {(info.teams?.length ?? 0) > 0 ? (
               <div>
                 <div className="mb-1.5 text-xs font-bold tracking-wide text-white/60 uppercase">Pick your team</div>

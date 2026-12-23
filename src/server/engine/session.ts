@@ -5,7 +5,11 @@ import {
   TEAM_COLORS,
   TEAM_ICONS,
   championshipPointsFor,
+  isChildAgeGroup,
   type Action,
+  type ChildAgeGroup,
+  type ContentItem,
+  type PlayerKind,
   type ControllerState,
   type ControllerGameView,
   type GameAction,
@@ -29,7 +33,7 @@ import type { ContentStore } from '../content';
 import type { Store } from '../db';
 import { cleanText, newId, newToken, pairCode as makePairCode, recoveryCode as makeRecoveryCode, safeEqual, sessionCode as makeSessionCode, sha256 } from '../security';
 import { GAME_MODULES } from '../games';
-import { planTurns, roundPointsFor } from '../games/helpers';
+import { childAgeBand, planTurns, roundPointsFor } from '../games/helpers';
 import { GameError, type GameInstance, type GameRuntime, type InternalSession, type ViewRuntime } from './types';
 
 const MAX_TEAMS = 16;
@@ -89,6 +93,12 @@ export class SessionEngine {
   // ------------------------------------------------------------------
 
   private cache(session: InternalSession): InternalSession {
+    // Older saved sessions have players without a type: adults are the default.
+    for (const p of session.players) {
+      if (p.kind !== 'adult' && p.kind !== 'child') p.kind = 'adult';
+      if (p.kind === 'adult') p.ageGroup = null;
+      else if (!isChildAgeGroup(p.ageGroup)) p.ageGroup = '8-10';
+    }
     this.sessions.set(session.id, session);
     this.armTimer(session);
     return session;
@@ -180,13 +190,13 @@ export class SessionEngine {
     return null;
   }
 
-  joinPlayer(codeInput: string, nameInput: string, teamId: string): { session: InternalSession; player: Player } {
+  joinPlayer(codeInput: string, nameInput: string, teamId: string, kindInput?: unknown, ageGroupInput?: unknown): { session: InternalSession; player: Player } {
     const session = this.getByCode(codeInput);
     if (!session) throw new GameError('No session found with that code.', 'not_found');
     if (session.status === 'ended') throw new GameError('This session has ended.', 'session_ended');
     const now = this.now();
     const draft = structuredClone(session);
-    const player = this.addPlayer(draft, nameInput, teamId);
+    const player = this.addPlayer(draft, nameInput, teamId, kindInput, ageGroupInput);
     this.finalizeDraft(draft);
     this.commit(draft, now, 'PLAYER_JOINED', 'player', { playerId: player.id });
     return { session: draft, player };
@@ -327,7 +337,7 @@ export class SessionEngine {
     return team;
   }
 
-  private addPlayer(session: InternalSession, nameInput: string, teamIdInput?: string | null): Player {
+  private addPlayer(session: InternalSession, nameInput: string, teamIdInput?: string | null, kindInput?: unknown, ageGroupInput?: unknown): Player {
     if (session.players.length >= MAX_PLAYERS) throw new GameError(`A session can have up to ${MAX_PLAYERS} players.`);
     const name = cleanText(nameInput, 24);
     if (!name) throw new GameError('Enter a player name.');
@@ -340,7 +350,17 @@ export class SessionEngine {
       if (!team) throw new GameError('That team does not exist.');
       teamId = team.id;
     }
-    const player: Player = { id: newId('pl'), name, teamId };
+    if (kindInput !== undefined && kindInput !== 'adult' && kindInput !== 'child') {
+      throw new GameError('Player type must be adult or child.');
+    }
+    const kind: PlayerKind = kindInput === 'child' ? 'child' : 'adult';
+    let ageGroup: ChildAgeGroup | null = null;
+    if (kind === 'child') {
+      if (ageGroupInput === undefined || ageGroupInput === null || ageGroupInput === '') ageGroup = '8-10';
+      else if (isChildAgeGroup(ageGroupInput)) ageGroup = ageGroupInput;
+      else throw new GameError('Choose a child age group: 5–7, 8–10 or 11–13.');
+    }
+    const player: Player = { id: newId('pl'), name, teamId, kind, ageGroup };
     session.players.push(player);
     if (teamId) session.teams.find((t) => t.id === teamId)!.playerIds.push(player.id);
     return player;
@@ -458,6 +478,23 @@ export class SessionEngine {
     const instance = session.game as GameInstance;
     if (!instance) throw new GameError('No game is running.');
     let privateCounter = 0;
+    // Pick unused content. When a child player is in the session, items written for the
+    // youngest child's age group are preferred; general family-friendly items are the fallback.
+    const pickFromPool = (pool: ContentItem[]): { item: ContentItem; exhausted: boolean } | null => {
+      if (pool.length === 0) return null;
+      const band = childAgeBand(session);
+      let preferred = pool;
+      if (band) {
+        const tailored = pool.filter((i) => Array.isArray(i.ageGroups) && i.ageGroups.includes(band));
+        if (tailored.length > 0) preferred = tailored;
+      }
+      const used = new Set(session.usedContentIds);
+      const unused = preferred.filter((i) => !used.has(i.id));
+      const candidates = unused.length > 0 ? unused : preferred;
+      const item = candidates[Math.floor(engine.rng() * candidates.length)];
+      session.usedContentIds.push(item.id);
+      return { item, exhausted: unused.length === 0 };
+    };
     const runtime: GameRuntime = {
       session,
       instance,
@@ -468,20 +505,12 @@ export class SessionEngine {
         return instance.config;
       },
       pickItem(gameType, predicate) {
-        const picked = engine.content.pick(gameType, { excludeIds: session.usedContentIds, predicate, rng: engine.rng });
-        if (!picked) return null;
-        session.usedContentIds.push(picked.item.id);
-        return picked;
+        const pool = engine.content.byType(gameType).filter((i) => (predicate ? predicate(i) : true));
+        return pickFromPool(pool);
       },
       pickItemAny(gameTypes, predicate) {
-        const pools = gameTypes.flatMap((t) => engine.content.byType(t)).filter((i) => (predicate ? predicate(i) : true));
-        if (pools.length === 0) return null;
-        const used = new Set(session.usedContentIds);
-        const unused = pools.filter((i) => !used.has(i.id));
-        const candidates = unused.length > 0 ? unused : pools;
-        const item = candidates[Math.floor(engine.rng() * candidates.length)];
-        session.usedContentIds.push(item.id);
-        return { item, exhausted: unused.length === 0 };
+        const pool = gameTypes.flatMap((t) => engine.content.byType(t)).filter((i) => (predicate ? predicate(i) : true));
+        return pickFromPool(pool);
       },
       award(teamId, delta, reason) {
         if (!session.teams.some((t) => t.id === teamId)) return;
@@ -646,7 +675,7 @@ export class SessionEngine {
         return;
       }
       case 'add_player': {
-        this.addPlayer(session, action.name, action.teamId ?? null);
+        this.addPlayer(session, action.name, action.teamId ?? null, action.kind, action.ageGroup);
         return;
       }
       case 'update_player': {
@@ -667,6 +696,19 @@ export class SessionEngine {
             for (const t of session.teams) t.playerIds = t.playerIds.filter((id) => id !== player.id);
             if (nextTeamId) session.teams.find((t) => t.id === nextTeamId)!.playerIds.push(player.id);
             player.teamId = nextTeamId;
+          }
+        }
+        if (action.kind !== undefined || action.ageGroup !== undefined) {
+          const nextKind = action.kind ?? (action.ageGroup !== undefined ? 'child' : player.kind ?? 'adult');
+          if (nextKind !== 'adult' && nextKind !== 'child') throw new GameError('Player type must be adult or child.');
+          if (nextKind === 'adult') {
+            player.kind = 'adult';
+            player.ageGroup = null;
+          } else {
+            const nextAge = action.ageGroup !== undefined && action.ageGroup !== null ? action.ageGroup : isChildAgeGroup(player.ageGroup) ? player.ageGroup : '8-10';
+            if (!isChildAgeGroup(nextAge)) throw new GameError('Choose a child age group: 5–7, 8–10 or 11–13.');
+            player.kind = 'child';
+            player.ageGroup = nextAge;
           }
         }
         return;

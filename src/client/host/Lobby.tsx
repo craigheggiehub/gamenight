@@ -1,17 +1,22 @@
 import { useEffect, useState } from 'react';
 import type { GameLibraryEntry } from '../../shared/protocol';
 import {
+  CHILD_AGE_GROUPS,
+  CHILD_AGE_GROUP_INFO,
   DEFAULT_TEAM_NAMES,
   FORMAT_INFO,
   SCORING_MODE_INFO,
   TEAM_COLORS,
   TEAM_ICONS,
+  isChildAgeGroup,
   type Action,
+  type ChildAgeGroup,
   type ControllerState,
   type DifficultyPref,
   type GameplayFormat,
   type PhysicalPref,
   type Player,
+  type PlayerKind,
   type ScoringMode,
   type Team,
 } from '../../shared/types';
@@ -330,8 +335,41 @@ function TeamsTab({ state, act }: { state: ControllerState; act: ActFn }) {
   const [unassignedDraft, setUnassignedDraft] = useState('');
   const [confirmDelete, setConfirmDelete] = useState<string | null>(null);
   const [renaming, setRenaming] = useState<{ id: string; name: string } | null>(null);
+  const [editingPlayer, setEditingPlayer] = useState<{
+    playerId: string;
+    name: string;
+    kind: PlayerKind;
+    ageGroup: ChildAgeGroup;
+    teamId: string;
+  } | null>(null);
 
   const teams = [...session.teams].sort((a, b) => a.order - b.order);
+  const childBand = CHILD_AGE_GROUPS.find((g) => session.players.some((p) => p.kind === 'child' && p.ageGroup === g)) ?? null;
+
+  const openPlayerEditor = (p: Player) => {
+    setEditingPlayer({
+      playerId: p.id,
+      name: p.name,
+      kind: p.kind === 'child' ? 'child' : 'adult',
+      ageGroup: isChildAgeGroup(p.ageGroup) ? p.ageGroup : '8-10',
+      teamId: p.teamId ?? '',
+    });
+  };
+
+  const savePlayer = async () => {
+    if (!editingPlayer) return;
+    const clean = editingPlayer.name.trim();
+    if (!clean) return;
+    const res = await act({
+      type: 'update_player',
+      playerId: editingPlayer.playerId,
+      name: clean,
+      teamId: editingPlayer.teamId || null,
+      kind: editingPlayer.kind,
+      ageGroup: editingPlayer.kind === 'child' ? editingPlayer.ageGroup : null,
+    });
+    if (res.ok) setEditingPlayer(null);
+  };
   const nextColor = TEAM_COLORS[teams.length % TEAM_COLORS.length];
   const nextIcon = TEAM_ICONS[teams.length % TEAM_ICONS.length];
 
@@ -483,7 +521,20 @@ function TeamsTab({ state, act }: { state: ControllerState; act: ActFn }) {
                 if (!p) return null;
                 return (
                   <span key={pid} className="flex items-center gap-1 rounded-full border border-white/15 bg-white/8 py-1 pr-1 pl-3 text-sm font-bold">
-                    {p.name}
+                    <button
+                      type="button"
+                      onClick={() => openPlayerEditor(p)}
+                      aria-label={`Edit ${p.name} (${p.kind === 'child' ? `child, ages ${p.ageGroup}` : 'adult'})`}
+                      title="Tap to edit player"
+                      className="max-w-[9rem] truncate text-left hover:text-amber-200"
+                    >
+                      {p.name}
+                    </button>
+                    {p.kind === 'child' ? (
+                      <span className="rounded-full bg-amber-400/20 px-1.5 py-0.5 text-[0.62rem] font-black text-amber-100">🧒 {p.ageGroup}</span>
+                    ) : (
+                      <span className="text-[0.6rem] font-bold tracking-wide text-white/35 uppercase">Adult</span>
+                    )}
                     <button
                       type="button"
                       aria-label={`Remove ${p.name} from ${team.name}`}
@@ -537,7 +588,20 @@ function TeamsTab({ state, act }: { state: ControllerState; act: ActFn }) {
           <div className="mt-3 space-y-1.5">
             {unassigned.map((p: Player) => (
               <div key={p.id} className="flex items-center gap-2 rounded-xl border border-white/10 bg-black/25 px-3 py-2">
-                <span className="min-w-0 flex-1 truncate font-bold">{p.name}</span>
+                <button
+                  type="button"
+                  onClick={() => openPlayerEditor(p)}
+                  aria-label={`Edit ${p.name} (${p.kind === 'child' ? `child, ages ${p.ageGroup}` : 'adult'})`}
+                  title="Tap to edit player"
+                  className="min-w-0 flex-1 truncate text-left font-bold hover:text-amber-200"
+                >
+                  {p.name}
+                </button>
+                {p.kind === 'child' ? (
+                  <span className="shrink-0 rounded-full bg-amber-400/20 px-1.5 py-0.5 text-[0.62rem] font-black text-amber-100">🧒 {p.ageGroup}</span>
+                ) : (
+                  <span className="shrink-0 text-[0.6rem] font-bold tracking-wide text-white/35 uppercase">Adult</span>
+                )}
                 <select
                   className="input w-36 py-1.5 text-sm"
                   value=""
@@ -561,7 +625,89 @@ function TeamsTab({ state, act }: { state: ControllerState; act: ActFn }) {
           </div>
         )}
         <p className="mt-2 text-xs text-white/45">Player names are optional: games that only need teams work without them. Telephone Charades needs at least three players.</p>
+        <p className="mt-2 text-xs text-white/45">New players are Adults by default. Tap a player to change them to a Child and choose an age group (5–7, 8–10 or 11–13).</p>
       </Card>
+
+      {childBand && (
+        <p className="rounded-2xl border border-amber-300/30 bg-amber-400/10 px-3 py-2 text-xs font-semibold text-amber-100">
+          🧒 Child-tailored content is on: games will use questions and prompts for {CHILD_AGE_GROUP_INFO[childBand].label} (the youngest child in the session).
+        </p>
+      )}
+
+      <Modal open={!!editingPlayer} onClose={() => setEditingPlayer(null)} title="Edit player" subtitle="Adults are the default. Change to Child to tailor questions and prompts for their age group.">
+        {editingPlayer && (
+          <div className="space-y-4">
+            <label className="block">
+              <span className="mb-1 block text-xs font-bold tracking-wide text-white/60 uppercase">Name</span>
+              <input
+                className="input"
+                value={editingPlayer.name}
+                onChange={(e) => setEditingPlayer({ ...editingPlayer, name: e.target.value })}
+                maxLength={24}
+                aria-label="Player name"
+              />
+            </label>
+            <div>
+              <div className="mb-1.5 text-xs font-bold tracking-wide text-white/60 uppercase">Player type</div>
+              <Segmented
+                options={[
+                  { value: 'adult', label: '🧑 Adult' },
+                  { value: 'child', label: '🧒 Child' },
+                ]}
+                value={editingPlayer.kind}
+                onChange={(v) => setEditingPlayer({ ...editingPlayer, kind: v as PlayerKind, ageGroup: v === 'child' && !isChildAgeGroup(editingPlayer.ageGroup) ? '8-10' : editingPlayer.ageGroup })}
+              />
+            </div>
+            {editingPlayer.kind === 'child' && (
+              <div className="anim-rise rounded-2xl border border-amber-300/25 bg-amber-400/8 p-3">
+                <div className="mb-1.5 text-xs font-bold tracking-wide text-amber-100/80 uppercase">Age group</div>
+                <div className="grid grid-cols-3 gap-2" role="group" aria-label="Child age group">
+                  {CHILD_AGE_GROUPS.map((g) => (
+                    <button
+                      key={g}
+                      type="button"
+                      aria-pressed={editingPlayer.ageGroup === g}
+                      onClick={() => setEditingPlayer({ ...editingPlayer, ageGroup: g })}
+                      className={cn(
+                        'rounded-xl border-2 px-2 py-2 text-center',
+                        editingPlayer.ageGroup === g ? 'border-amber-300 bg-amber-400/20 text-white' : 'border-white/10 bg-black/20 text-white/70',
+                      )}
+                    >
+                      <span className="block text-sm font-black">{CHILD_AGE_GROUP_INFO[g].label}</span>
+                      <span className="block text-[0.65rem] font-bold text-white/50">{CHILD_AGE_GROUP_INFO[g].hint}</span>
+                    </button>
+                  ))}
+                </div>
+                <p className="mt-2 text-xs text-amber-100/70">Questions and prompts will match ages {CHILD_AGE_GROUP_INFO[editingPlayer.ageGroup].short}.</p>
+              </div>
+            )}
+            <label className="block">
+              <span className="mb-1 block text-xs font-bold tracking-wide text-white/60 uppercase">Team</span>
+              <select
+                className="input"
+                value={editingPlayer.teamId}
+                onChange={(e) => setEditingPlayer({ ...editingPlayer, teamId: e.target.value })}
+                aria-label="Player team"
+              >
+                <option value="">No team (unassigned)</option>
+                {teams.map((t) => (
+                  <option key={t.id} value={t.id}>
+                    {t.name}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <div className="flex gap-2">
+              <Button className="flex-1" onClick={() => void savePlayer()} disabled={!editingPlayer.name.trim()}>
+                Save player
+              </Button>
+              <Button variant="ghost" onClick={() => setEditingPlayer(null)}>
+                Cancel
+              </Button>
+            </div>
+          </div>
+        )}
+      </Modal>
     </div>
   );
 }

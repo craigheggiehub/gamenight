@@ -146,7 +146,7 @@ export function createApp(opts: AppOptions = {}): GameNightApp {
       const body = req.body ?? {};
       const name = cleanText(body.name, 24);
       const teamId = typeof body.teamId === 'string' ? body.teamId : '';
-      const { session, player } = engine.joinPlayer(String(body.code ?? ''), name, teamId);
+      const { session, player } = engine.joinPlayer(String(body.code ?? ''), name, teamId, body.kind, body.ageGroup);
       const token = newToken();
       store.addDevice({
         id: newId('dev'),

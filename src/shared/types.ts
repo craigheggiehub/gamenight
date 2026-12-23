@@ -44,10 +44,29 @@ export interface Team {
   championshipScore: number;
 }
 
+export type PlayerKind = 'adult' | 'child';
+export type ChildAgeGroup = '5-7' | '8-10' | '11-13';
+
+/** Child age bands, youngest first. */
+export const CHILD_AGE_GROUPS: ChildAgeGroup[] = ['5-7', '8-10', '11-13'];
+
+export const CHILD_AGE_GROUP_INFO: Record<ChildAgeGroup, { label: string; short: string; hint: string }> = {
+  '5-7': { label: 'Ages 5–7', short: '5–7', hint: 'Little kids' },
+  '8-10': { label: 'Ages 8–10', short: '8–10', hint: 'Kids' },
+  '11-13': { label: 'Ages 11–13', short: '11–13', hint: 'Tweens' },
+};
+
+export function isChildAgeGroup(value: unknown): value is ChildAgeGroup {
+  return value === '5-7' || value === '8-10' || value === '11-13';
+}
+
 export interface Player {
   id: string;
   name: string;
   teamId: string | null;
+  /** Adults are the default. Child players get questions and prompts tailored to their age group. */
+  kind: PlayerKind;
+  ageGroup?: ChildAgeGroup | null;
 }
 
 export type ScoreEventKind = 'award' | 'deduct' | 'correction' | 'undo' | 'championship';
@@ -498,8 +517,8 @@ export type Action =
   | { type: 'update_team'; teamId: string; name?: string; color?: string; icon?: string }
   | { type: 'delete_team'; teamId: string }
   | { type: 'move_team'; teamId: string; direction: 'up' | 'down' }
-  | { type: 'add_player'; name: string; teamId?: string | null }
-  | { type: 'update_player'; playerId: string; name?: string; teamId?: string | null }
+  | { type: 'add_player'; name: string; teamId?: string | null; kind?: PlayerKind; ageGroup?: ChildAgeGroup | null }
+  | { type: 'update_player'; playerId: string; name?: string; teamId?: string | null; kind?: PlayerKind; ageGroup?: ChildAgeGroup | null }
   | { type: 'remove_player'; playerId: string }
   | { type: 'award_score'; teamId: string; delta: number; reason?: string }
   | { type: 'undo_score' }
@@ -534,6 +553,8 @@ export interface ContentItem {
   tags?: string[];
   ageRating?: 'family' | 'teen';
   familyFriendly?: boolean;
+  /** Child age bands this item is written for. Items without this field are general (adult) content. */
+  ageGroups?: ChildAgeGroup[];
   variation?: string;
   survey?: {
     answers: { text: string; accepted?: string[]; percent?: number; points?: number }[];

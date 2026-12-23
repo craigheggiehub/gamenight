@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import type { ContentItem, Difficulty } from '../shared/types';
+import { CHILD_AGE_GROUPS, type ContentItem, type Difficulty } from '../shared/types';
 
 export interface ContentPack {
   pack: string;
@@ -51,6 +51,15 @@ export function validateContentItem(item: unknown, index?: number): ValidationIs
   if (it.format === undefined && it.correctAnswer !== undefined && it.choices && !it.choices.includes(it.correctAnswer)) {
     add('correctAnswer', 'correctAnswer must be one of the choices');
   }
+  if (it.ageGroups !== undefined) {
+    if (!Array.isArray(it.ageGroups) || it.ageGroups.length === 0) {
+      add('ageGroups', 'ageGroups must be a non-empty array of child age bands');
+    } else if (it.ageGroups.some((g) => !CHILD_AGE_GROUPS.includes(g))) {
+      add('ageGroups', 'ageGroups values must be 5-7, 8-10 or 11-13');
+    } else if (new Set(it.ageGroups).size !== it.ageGroups.length) {
+      add('ageGroups', 'ageGroups must be unique');
+    }
+  }
   if (it.survey) {
     if (!Array.isArray(it.survey.answers) || it.survey.answers.length === 0) add('survey.answers', 'survey needs answers');
     if (typeof it.survey.source !== 'string' || !it.survey.source.trim()) add('survey.source', 'survey needs a source for provenance');
@@ -69,15 +78,19 @@ export function validateContentItems(items: unknown[]): { accepted: ContentItem[
   const seenIds = new Set<string>();
   const seenPrompts = new Set<string>();
   const key = (it: ContentItem) => `${it.gameType}::${it.prompt.trim().toLowerCase()}${it.format === 'who-am-i' ? '::' + (it.correctAnswer ?? '').toLowerCase() : ''}`;
+  // Prompts are unique within each audience: adult/general content and each child age group.
+  // The same simple prompt can appear for different age groups, because those pools are used separately.
+  const audiences = (it: ContentItem) => (Array.isArray(it.ageGroups) && it.ageGroups.length > 0 ? [...it.ageGroups].sort() : ['adult']);
   items.forEach((raw, index) => {
     const issues = validateContentItem(raw, index);
     if (issues.length === 0) {
       const it = raw as ContentItem;
       if (seenIds.has(it.id)) issues.push({ index, id: it.id, field: 'id', message: 'Duplicate id' });
-      if (seenPrompts.has(key(it))) issues.push({ index, id: it.id, field: 'prompt', message: 'Duplicate prompt' });
+      const promptKeys = audiences(it).map((aud) => `${aud}::${key(it)}`);
+      if (promptKeys.some((k) => seenPrompts.has(k))) issues.push({ index, id: it.id, field: 'prompt', message: 'Duplicate prompt' });
       if (issues.length === 0) {
         seenIds.add(it.id);
-        seenPrompts.add(key(it));
+        for (const k of promptKeys) seenPrompts.add(k);
         accepted.push(it);
         return;
       }

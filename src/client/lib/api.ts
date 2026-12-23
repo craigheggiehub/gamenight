@@ -55,8 +55,8 @@ export async function fetchPublicSession(code: string): Promise<PublicSessionInf
   }
 }
 
-export function joinSession(code: string, name: string, teamId: string): Promise<JoinResponse> {
-  return request('/api/sessions/join', { method: 'POST', body: JSON.stringify({ code, name, teamId }) });
+export function joinSession(code: string, name: string, teamId: string, kind: 'adult' | 'child' = 'adult', ageGroup?: string | null): Promise<JoinResponse> {
+  return request('/api/sessions/join', { method: 'POST', body: JSON.stringify({ code, name, teamId, kind, ageGroup: kind === 'child' ? ageGroup : null }) });
 }
 
 export function fetchGames(): Promise<GameLibraryResponse> {

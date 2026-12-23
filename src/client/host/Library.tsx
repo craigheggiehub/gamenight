@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import type { GameLibraryEntry } from '../../shared/protocol';
-import type { Player, SessionSettings, Team } from '../../shared/types';
+import { CHILD_AGE_GROUPS, CHILD_AGE_GROUP_INFO, type Player, type SessionSettings, type Team } from '../../shared/types';
 import { timerWithPrefs, usePrefs } from '../lib/prefs';
 import { Badge, Button, Card, Modal, Segmented, Stepper, Toggle, cn } from '../components/ui';
 
@@ -90,6 +90,9 @@ export function GameConfigSheet({
   // Only Telephone Charades has a player chain; every other game has no playerIds.
   const chainIds: string[] = Array.isArray(config.playerIds) ? (config.playerIds as string[]) : [];
 
+  const childPlayers = players.filter((p) => p.kind === 'child' && !!p.ageGroup);
+  const childGroup = CHILD_AGE_GROUPS.find((g) => childPlayers.some((p) => p.ageGroup === g));
+
   const warnings: string[] = [];
   if (teams.length === 0) warnings.push('Add at least one team first.');
   if (game.id === 'human-sculptures' && teams.length < 2) warnings.push('Human Sculptures needs at least two teams: one to sculpt and one to guess.');
@@ -154,6 +157,11 @@ export function GameConfigSheet({
           {game.supportsTV && <Badge className="border-cyan-300/30 bg-cyan-400/10 text-cyan-100">📺 TV ready</Badge>}
         </div>
         <p className="text-sm text-white/75">{game.description}</p>
+        {childGroup && (
+          <div className="rounded-2xl border border-amber-300/30 bg-amber-400/10 px-3 py-2 text-sm font-semibold text-amber-100">
+            🧒 Child mode: this game will use questions and prompts for ages {CHILD_AGE_GROUP_INFO[childGroup].short}.
+          </div>
+        )}
 
         <div className="rounded-2xl border border-white/10 bg-black/25 p-4">
           <h4 className="mb-2 text-xs font-extrabold tracking-[0.2em] text-white/55 uppercase">How to play</h4>
