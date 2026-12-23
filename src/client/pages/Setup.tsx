@@ -26,6 +26,7 @@ import { ShareLinks } from '../components/ShareLinks';
 import { GameLibrary } from '../host/Library';
 import { FormatIcon, Icon } from '../components/Icon';
 import { TeamColourPicker, TeamIconPicker } from '../components/TeamCustomization';
+import { SiteNav } from '../components/SiteNav';
 
 const STEPS = ['Format', 'Teams', 'Players', 'Connect TV', 'Select Game'];
 const FORMATS: GameplayFormat[] = ['teams', 'individual', 'coop', 'quick', 'mixed'];
@@ -195,6 +196,7 @@ export function SetupPage() {
           Step {step + 1} of {STEPS.length} · {STEPS[step]}
         </span>
       </header>
+      <SiteNav className="mb-3" />
       <div className="mb-5 flex gap-1.5 rounded-full border border-white/10 bg-black/25 p-1.5" aria-hidden="true">
         {STEPS.map((s, i) => (
           <span
@@ -297,7 +299,7 @@ export function SetupPage() {
                     </span>
                   </span>
                   <span className="mt-1 block text-xs leading-snug font-semibold text-white/55">
-                    {m === 'controller' ? 'Answers stay hidden until the host reveals them.' : 'Quiz answers show when time ends or a team answers.'}
+                    {m === 'controller' ? 'Players pick answers on their phone. Answers stay hidden until the host reveals them.' : 'Players pick answers on their phone. Quiz answers show when time ends.'}
                   </span>
                 </button>
               ))}

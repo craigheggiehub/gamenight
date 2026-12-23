@@ -14,6 +14,9 @@ export function QuizControls({ state, game, view, meta, run }: { state: Controll
   const playMode = state.session.settings.playMode;
   const allPlaying = playMode === 'all-playing';
   const isLast = game.round >= game.totalRounds;
+  const activeTeam = teams.find((t) => t.id === game.activeTeamId) ?? null;
+  const awardTeams = activeTeam ? [activeTeam] : teams;
+  const awardPlayers = activeTeam ? players.filter((p) => p.teamId === activeTeam.id) : players;
 
   useEffect(() => {
     // Reset drafts when a new question appears.
@@ -125,7 +128,12 @@ export function QuizControls({ state, game, view, meta, run }: { state: Controll
       {/* CHOICE formats — host reference list while the answer is still hidden. */}
       {formatKind === 'choice' && view.choices && !revealed && (
         <>
-          {!revealed && <p className="text-sm font-semibold text-white/55">{allPlaying ? 'Read the question aloud. The answer stays hidden everywhere until the timer ends or you reveal it.' : 'Ask the question. The answer stays hidden on the TV until you pick who got it right.'}</p>}
+          {!revealed && <p className="text-sm font-semibold text-white/55">{allPlaying ? 'Read the question aloud. Joined players can tap an answer on their phone. The answer stays hidden everywhere until the timer ends or you reveal it.' : 'Ask the question. Joined players can tap an answer on their phone. The answer stays hidden on the TV until you pick who got it right.'}</p>}
+          {!revealed && (view.answeredPlayerCount ?? 0) > 0 && (
+            <p className="rounded-xl border border-cyan-300/25 bg-cyan-400/10 px-3 py-2 text-xs font-bold text-cyan-100">
+              {view.answeredPlayerCount} player answer{view.answeredPlayerCount === 1 ? '' : 's'} in from joined phones.
+            </p>
+          )}
           <div className="grid gap-2">
             {view.choices.map((choice, i) => {
               // All Playing hides the answer on every screen, including the host phone, until reveal.
@@ -252,6 +260,23 @@ export function QuizControls({ state, game, view, meta, run }: { state: Controll
               {explanation}
             </div>
           )}
+          {formatKind === 'choice' && (view.playerAnswers ?? []).length > 0 && (
+            <div className="rounded-2xl border border-white/10 bg-black/25 p-3">
+              <div className="text-[0.65rem] font-extrabold tracking-[0.18em] text-white/55 uppercase">Phone answers</div>
+              <ul className="mt-1.5 space-y-1">
+                {(view.playerAnswers ?? []).map((pa) => {
+                  const team = teams.find((t) => t.id === pa.teamId);
+                  return (
+                    <li key={pa.playerId} className="flex items-center gap-2 text-sm">
+                      <Icon name={pa.correct ? 'check' : 'x'} className={cn('h-4 w-4 shrink-0', pa.correct ? 'text-emerald-300' : 'text-rose-300')} strokeWidth={2.6} />
+                      <span className="min-w-0 flex-1 truncate font-bold text-white/90">{pa.playerName}{team ? <span className="font-semibold text-white/45"> · {team.name}</span> : null}</span>
+                      <span className="shrink-0 text-xs font-bold text-white/60">{pa.answer}</span>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          )}
         </div>
       )}
 
@@ -261,25 +286,25 @@ export function QuizControls({ state, game, view, meta, run }: { state: Controll
           {!view.scored && !view.skipped ? (
             <>
               <div>
-                <h3 className="text-xl font-black">Who got it right?</h3>
+                <h3 className="text-xl font-black">{activeTeam ? `Did ${activeTeam.name} get it right?` : 'Who got it right?'}</h3>
                 <p className="mt-1 text-sm text-white/60">
-                  {!revealed
-                    ? 'Tap a team or one player. The answer appears on every screen and their points are added.'
+                  {activeTeam
+                    ? `Points go only to ${activeTeam.name}, the team that was asked.${!revealed ? ' The answer appears on every screen and their points are added.' : ''} Not right? Choose “No one got it right”.`
                     : 'Tap a team or one player to give them the points. Not right? Choose “No one got it right”.'}
                 </p>
               </div>
-              <div className="grid grid-cols-2 gap-2">
-                {teams.map((t) => (
+              <div className={cn('grid gap-2', awardTeams.length > 1 ? 'grid-cols-2' : 'grid-cols-1')}>
+                {awardTeams.map((t) => (
                   <Button key={t.id} size="xl" variant="success" onClick={() => void run({ type: 'award_team', teamId: t.id })}>
                     <TeamGlyph icon={t.icon} className="h-5 w-5" /> {t.name} +{pointsAvailable}
                   </Button>
                 ))}
               </div>
-              {players.length > 0 && (
+              {awardPlayers.length > 0 && (
                 <details className="rounded-2xl border border-white/10 bg-black/25 p-3">
-                  <summary className="cursor-pointer text-sm font-extrabold text-white/75">Award one player instead</summary>
+                  <summary className="cursor-pointer text-sm font-extrabold text-white/75">{activeTeam ? `Award a ${activeTeam.name} player instead` : 'Award one player instead'}</summary>
                   <div className="mt-2 grid grid-cols-2 gap-2">
-                    {players.map((p) => (
+                    {awardPlayers.map((p) => (
                       <Button key={p.id} size="lg" variant="secondary" onClick={() => void run({ type: 'award_player', playerId: p.id })}>
                         <span className="truncate">{p.name}</span>
                       </Button>

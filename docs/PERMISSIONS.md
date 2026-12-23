@@ -50,6 +50,7 @@ Each module builds its public view from an allowlist:
 ### Player device state (`role: 'player'`)
 
 - Own name, team (id/name/colour/icon), the public scoreboard, game name/phase/round/active team name, session status, champion. No host controls, no settings, no private session fields, no secrets.
+- For choice questions, the player also gets the TV-safe question view (prompt and choices only), their own pick (`myAnswer`) and whether their phone may answer now (`canAnswer`). For quiz-family games, `canAnswer` is true only for players on the active team while answers are open; Final Showdown is open to all players. The correct answer and explanation stay hidden until the same reveal shown on the TV. In TV + scoreboard mode other games send their public view as before.
 - A player device additionally receives a `private` message **only** when `session.privateReveal.target` matches that player (`kind: 'player'`, same player id) or that player's team (`kind: 'team'`). `private_clear` removes it when the reveal closes. Reveals targeting the host or other teams are not sent to them.
 
 ## 3. Who can do what
@@ -61,6 +62,7 @@ Each module builds its public view from an allowlist:
 | Award/deduct/correct/undo/reset scores | ✅ | ❌ | ❌ |
 | Start/leave games, Smart Night plan | ✅ | ❌ | ❌ |
 | Game actions (answer, reveal, verdict, correct, next…) | ✅ | ❌ | ❌ |
+| Pick a choice answer on a joined phone (`player_action`) | ❌ | ❌ | ✅ (only for themselves; choice questions only, while answers are open, and quiz-family only on the active team) |
 | Pause/resume/extend timers | ✅ | ❌ | ❌ |
 | View hidden prompts/answers | ✅ (host view + private overlay) | ❌ | only when targeted by a reveal, after tapping reveal |
 | Create recovery code / end / reopen session / reset content | ✅ | ❌ | ❌ |
@@ -70,6 +72,8 @@ Each module builds its public view from an allowlist:
 Enforcement points:
 
 - `RealtimeHub`: only `controller` sockets may send `action`; display and player messages are refused and logged as protocol errors. Each controller socket is bound to the `controllerKeyHash` it authenticated with; after recovery the old socket is rejected/closed.
+- `RealtimeHub`: player sockets may send `player_action` only. That path calls `SessionEngine.applyPlayerAction` with the authenticated player id; it refuses expired/revealed turns, invalid choices, non-choice questions, quiz-family answers from a team that was not asked, and players who left. It cannot award points, reveal answers or change the session.
+- `choice-quiz`: `award_team` accepts only the active team and `award_player` accepts only a player on the active team. The host UI shows only those buttons; the Points panel remains the host-only way to correct or move scores.
 - `SessionEngine.applyAction`: `actorRole !== 'controller'` throws `forbidden` before anything else; unknown/out-of-phase actions throw `GameError`.
 - REST: `/api/sessions/recover` requires the recovery code; `/api/sessions/join` only creates a player for a non-ended session by code; `/api/sessions/code/:code` returns name/format/teams(+player counts) and 404 otherwise; admin routes require `ADMIN_KEY`.
 
@@ -101,6 +105,7 @@ Some games show a secret on the controller phone itself (Reverse/Sound Effects C
 - Public state and all public game views in every phase contain no `secret`, unrevealed answer/explanation, hidden charade prompt, pre-reveal Blankety answers, or pre-lock Final Showdown question.
 - The TCP-level message log of a TV client during a full charades handoff (including a TV reconnect mid-reveal) never contains the prompt; the prompt appears only after the result stage.
 - A player device receives a `private` message only when targeted, receives no private message for other targets, and has its `next_actor`/`award_score`-style actions refused; player state snapshots never contain a secret prompt.
+- A joined player can send a choice answer from their phone; only that player's view shows their pick, and the host sees the player answer list only after the reveal.
 - Wrong controller keys, wrong pair codes and stale display tokens are rejected.
 - Recovery rotates the controller key: the old socket receives `auth_error controller_moved`, produces no successful actions, the old key fails to authenticate, and the new controller works.
 - Duplicate action IDs and simultaneous actions never double-award.

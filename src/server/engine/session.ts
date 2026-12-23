@@ -15,6 +15,7 @@ import {
   type GameplayFormat,
   type GameResult,
   type Player,
+  type PlayerAction,
   type PlayerKind,
   type PlayerState,
   type PlayMode,
@@ -263,6 +264,40 @@ export class SessionEngine {
     this.finalizeDraft(draft);
     const type = action.type === 'game' ? `GAME_${action.action?.type ?? 'action'}` : action.type;
     this.commit(draft, now, type, actorRole, {});
+    return { ok: true };
+  }
+
+  /** Applies a player-phone action, scoped to the authenticated player. Host actions still require the controller. */
+  applyPlayerAction(sessionId: string, playerId: string, action: PlayerAction, actionId?: string): ActionResult {
+    const current = this.get(sessionId);
+    if (!current) throw new GameError('Session not found.', 'not_found');
+    const player = current.players.find((p) => p.id === playerId);
+    if (!player) throw new GameError('That player is not in this session.', 'forbidden');
+    if (!action || typeof action !== 'object' || typeof (action as any).type !== 'string') throw new GameError('Invalid player action.');
+    if (actionId && current.recentActionIds.includes(actionId)) return { ok: true, duplicate: true };
+    const now = this.now();
+    if (this.expireTimerIfDue(current, now)) {
+      this.finalizeDraft(current);
+      this.commit(current, now, 'TIMER_EXPIRED', 'system', {});
+    }
+    const session = this.get(sessionId)!;
+    if (actionId && session.recentActionIds.includes(actionId)) return { ok: true, duplicate: true };
+    const draft = structuredClone(session);
+    const inst = draft.game;
+    if (!inst || inst.completedAt) throw new GameError('No game is running.');
+    const mod = GAME_MODULES[inst.gameId];
+    if (!mod?.playerAction) throw new GameError('This game does not take answers on player phones.', 'forbidden');
+    const draftPlayer = draft.players.find((p) => p.id === playerId);
+    if (!draftPlayer) throw new GameError('That player is not in this session.', 'forbidden');
+    const rt = this.makeRuntime(draft, now);
+    mod.playerAction(rt, draftPlayer, action);
+    if (actionId) {
+      draft.recentActionIds.push(actionId);
+      if (draft.recentActionIds.length > 400) draft.recentActionIds.splice(0, draft.recentActionIds.length - 400);
+    }
+    draft.revision = session.revision;
+    this.finalizeDraft(draft);
+    this.commit(draft, now, `PLAYER_${action.type}`, 'player', { playerId });
     return { ok: true };
   }
 

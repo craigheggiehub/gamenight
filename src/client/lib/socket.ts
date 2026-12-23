@@ -4,6 +4,7 @@ import type {
   Action,
   ControllerState,
   GameAction,
+  PlayerAction,
   PlayerState,
   PrivateReveal,
   PublicState,
@@ -348,6 +349,13 @@ export function useDisplaySocket(auth: DisplayAuth | null) {
 // ---------------------------------------------------------------------------
 // Player device socket (optional joined phone)
 // ---------------------------------------------------------------------------
+interface PendingPlayerAction {
+  payload: { type: 'player_action'; actionId: string; action: PlayerAction };
+  resolve: (result: AckResult) => void;
+  resendTimer: number;
+  timeoutTimer: number;
+}
+
 export function usePlayerSocket(creds: PlayerCreds | null) {
   const [state, setState] = useState<PlayerState | null>(null);
   const [reveal, setReveal] = useState<PrivateReveal | null>(null);
@@ -355,10 +363,21 @@ export function usePlayerSocket(creds: PlayerCreds | null) {
   const [error, setError] = useState<string | null>(null);
   const [offset, setOffset] = useState(0);
   const wsRef = useRef<WebSocket | null>(null);
+  const pendingRef = useRef(new Map<string, PendingPlayerAction>());
+  const authedRef = useRef(false);
 
   const sessionId = creds?.sessionId ?? null;
   const playerId = creds?.playerId ?? null;
   const playerToken = creds?.playerToken ?? null;
+
+  const rejectPending = useCallback((message: string) => {
+    for (const pending of pendingRef.current.values()) {
+      window.clearTimeout(pending.resendTimer);
+      window.clearTimeout(pending.timeoutTimer);
+      pending.resolve({ ok: false, error: message });
+    }
+    pendingRef.current.clear();
+  }, []);
 
   useEffect(() => {
     if (!sessionId || !playerId || !playerToken) {
@@ -366,6 +385,7 @@ export function usePlayerSocket(creds: PlayerCreds | null) {
       setStatus('idle');
       return;
     }
+    authedRef.current = false;
     setState(null);
     setReveal(null);
     setError(null);
@@ -375,17 +395,24 @@ export function usePlayerSocket(creds: PlayerCreds | null) {
       onOpen: (ws) => {
         safeSend(ws, { type: 'auth', role: 'player', sessionId, playerId, playerToken });
       },
+      onDisconnect: () => {
+        authedRef.current = false;
+      },
       onReconnecting: () => setStatus('reconnecting'),
       onMessage: (msg, ws, control) => {
         if (msg.type === 'auth_ok') {
           control.resetBackoff();
+          authedRef.current = true;
           setStatus('connected');
           setError(null);
+          for (const pending of pendingRef.current.values()) safeSend(ws, pending.payload);
         } else if (msg.type === 'auth_error') {
+          authedRef.current = false;
           setStatus('error');
           setError(msg.message || 'You are no longer part of this session.');
           setState(null);
           setReveal(null);
+          rejectPending(msg.message || 'You are no longer part of this session.');
           control.fatalClose(ws);
         } else if (msg.type === 'state') {
           if (msg.state.role === 'player') {
@@ -396,12 +423,48 @@ export function usePlayerSocket(creds: PlayerCreds | null) {
           setReveal(msg.reveal);
         } else if (msg.type === 'private_clear') {
           setReveal((current) => (current && current.id === msg.revealId ? null : current));
+        } else if (msg.type === 'ack') {
+          const pending = pendingRef.current.get(msg.actionId);
+          if (pending) {
+            window.clearTimeout(pending.resendTimer);
+            window.clearTimeout(pending.timeoutTimer);
+            pendingRef.current.delete(msg.actionId);
+            pending.resolve({ ok: msg.ok, error: msg.error, code: msg.code });
+          }
         }
       },
     });
 
-    return stop;
-  }, [sessionId, playerId, playerToken]);
+    return () => {
+      authedRef.current = false;
+      stop();
+      rejectPending('The connection was closed.');
+    };
+  }, [sessionId, playerId, playerToken, rejectPending]);
 
-  return { state, reveal, status, error, offset };
+  const sendGame = useCallback((action: PlayerAction): Promise<AckResult> => {
+    return new Promise<AckResult>((resolve) => {
+      const actionId = crypto.randomUUID();
+      const payload = { type: 'player_action' as const, actionId, action };
+      const pending: PendingPlayerAction = {
+        payload,
+        resolve,
+        resendTimer: window.setTimeout(() => {
+          const current = pendingRef.current.get(actionId);
+          if (current && authedRef.current) safeSend(wsRef.current, current.payload);
+        }, 5000),
+        timeoutTimer: window.setTimeout(() => {
+          const current = pendingRef.current.get(actionId);
+          if (!current) return;
+          window.clearTimeout(current.resendTimer);
+          pendingRef.current.delete(actionId);
+          current.resolve({ ok: false, error: 'The server did not answer in time. Please try again.' });
+        }, 20000),
+      };
+      pendingRef.current.set(actionId, pending);
+      if (authedRef.current) safeSend(wsRef.current, payload);
+    });
+  }, []);
+
+  return { state, reveal, status, error, offset, sendGame };
 }

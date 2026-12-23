@@ -453,13 +453,13 @@ export function answerRevealFor(gameId: string, playMode: PlayMode): AnswerRevea
       return {
         label: 'Answers show automatically',
         automatic: true,
-        detail: 'The answer appears on the TV when the timer ends or a team answers. The host can also tap Reveal Answer early.',
+        detail: 'Players can tap a choice on their joined phone. The answer appears on the TV when the timer ends. The host can also tap Reveal Answer early.',
       };
     }
     return {
       label: 'Host must reveal',
       automatic: false,
-      detail: 'The answer stays hidden on the TV after the timer ends. The host taps Reveal Answer to show it.',
+      detail: 'Players can tap a choice on their joined phone. The answer stays hidden on the TV after the timer ends. The host taps Reveal Answer to show it.',
     };
   }
   if (gameId === 'blankety-blank') {
@@ -473,7 +473,7 @@ export function answerRevealFor(gameId: string, playMode: PlayMode): AnswerRevea
     return {
       label: 'Answer shows at time-up',
       automatic: true,
-      detail: 'The answer stays hidden during the question. It shows on the TV when the timer ends, or when the host taps Reveal Answer early.',
+      detail: 'Players can tap a choice on their joined phone. The answer stays hidden during the question. It shows on the TV when the timer ends, or when the host taps Reveal Answer early.',
     };
   }
   if (HOST_JUDGE_GAMES.has(gameId)) {

@@ -337,6 +337,14 @@ export type GameViewKind =
   | 'categories'
   | 'final-showdown';
 
+export interface PlayerAnswerSummary {
+  playerId: string;
+  playerName: string;
+  teamId: string | null;
+  answer: string;
+  correct: boolean;
+}
+
 export interface ChoiceQuizView {
   kind: 'choice-quiz';
   title: string;
@@ -377,6 +385,14 @@ export interface ChoiceQuizView {
   pointsSchedule?: number[];
   autoScore?: boolean;
   note?: string;
+  /** Number of joined players who sent an answer from their phone. */
+  answeredPlayerCount?: number;
+  /** The player's own choice, sent only to that player's phone. */
+  myAnswer?: string | null;
+  /** True while the player's phone may send an answer for this question. */
+  canAnswer?: boolean;
+  /** Host-only answer list, shown after the answer is revealed. */
+  playerAnswers?: PlayerAnswerSummary[];
 }
 
 export interface ChoiceQuizControllerView extends ChoiceQuizView {
@@ -544,6 +560,10 @@ export interface FinalShowdownView {
   message?: string;
   instructions?: string[];
   poolExhausted?: boolean;
+  answeredPlayerCount?: number;
+  myAnswer?: string | null;
+  canAnswer?: boolean;
+  playerAnswers?: PlayerAnswerSummary[];
 }
 
 export interface FinalShowdownControllerView extends FinalShowdownView {
@@ -710,6 +730,9 @@ export interface GameAction {
   [key: string]: unknown;
 }
 
+/** Actions a joined player can send from their own phone (never host actions). */
+export type PlayerAction = { type: 'submit_choice'; choice: string };
+
 export type Action =
   | { type: 'rename_session'; name: string }
   | { type: 'set_format'; format: GameplayFormat }
@@ -842,12 +865,12 @@ export const PLAY_MODE_INFO: Record<PlayMode, { label: string; short: string; de
   controller: {
     label: 'Controller',
     short: 'Controller',
-    description: 'One quizmaster phone runs the game. Answers stay hidden on the TV and player phones until you reveal them. Tap the team or player who got it right to award points.',
+    description: 'One quizmaster phone runs the game. Joined players can pick an answer on their phone for choice questions. Answers stay hidden on the TV and player phones until you reveal them. Only the team that was asked can get the points. Tap that team (or one of its players) when they got it right. Use the Points panel to correct scores.',
   },
   'all-playing': {
     label: 'TV + scoreboard',
     short: 'TV + scoreboard',
-    description: 'Questions and prompts show on the TV or shared screen when available. Quiz answers show automatically when the timer ends or a team answers. Joined phones show scores and private prompts; the host phone still runs the game and assigns points.',
+    description: 'Questions and prompts show on the TV or shared screen when available. Joined players pick answers on their phones for choice questions. Quiz answers show automatically when the timer ends. The host phone runs the game and assigns points.',
   },
 };
 

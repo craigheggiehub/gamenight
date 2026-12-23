@@ -108,6 +108,11 @@ export function FinalShowdownControls({ state, game, view, meta, run }: { state:
         <Card className="space-y-3">
           {view.category && <span className="inline-block rounded-full bg-white/8 px-3 py-1 text-xs font-bold text-white/70">{view.category}</span>}
           <h2 className="text-2xl leading-snug font-extrabold">{view.prompt}</h2>
+          {(view.answeredPlayerCount ?? 0) > 0 && (
+            <p className="rounded-xl border border-cyan-300/25 bg-cyan-400/10 px-3 py-2 text-xs font-bold text-cyan-100">
+              {view.answeredPlayerCount} player answer{view.answeredPlayerCount === 1 ? '' : 's'} in from joined phones.
+            </p>
+          )}
           <div className="grid gap-2">
             {(view.choices ?? []).map((c, i) => (
               <div key={c} className="flex items-center gap-3 rounded-2xl border-2 border-white/12 bg-white/5 px-4 py-2.5 text-lg font-bold">
@@ -116,6 +121,7 @@ export function FinalShowdownControls({ state, game, view, meta, run }: { state:
               </div>
             ))}
           </div>
+          <p className="text-center text-xs font-semibold text-white/50">Joined players can pick an answer on their phone until the timer ends or you reveal.</p>
           <Button size="xl" variant="cyan" onClick={() => void run({ type: 'reveal' })}>
             <Icon name="sparkles" className="h-5 w-5" /> Reveal Answer
           </Button>
@@ -129,6 +135,23 @@ export function FinalShowdownControls({ state, game, view, meta, run }: { state:
             <div className="mt-1 text-2xl font-black">{view.correctAnswer ?? view.secret.correctAnswer}</div>
           </div>
           {(view.explanation ?? view.secret.explanation) && <p className="rounded-2xl border border-white/10 bg-black/25 p-3 text-sm text-white/75">{view.explanation ?? view.secret.explanation}</p>}
+          {(view.playerAnswers ?? []).length > 0 && (
+            <div className="rounded-2xl border border-white/10 bg-black/25 p-3">
+              <div className="text-[0.65rem] font-extrabold tracking-[0.18em] text-white/55 uppercase">Phone answers</div>
+              <ul className="mt-1.5 space-y-1">
+                {(view.playerAnswers ?? []).map((pa) => {
+                  const team = teams.find((t) => t.id === pa.teamId);
+                  return (
+                    <li key={pa.playerId} className="flex items-center gap-2 text-sm">
+                      <Icon name={pa.correct ? 'check' : 'x'} className={cn('h-4 w-4 shrink-0', pa.correct ? 'text-emerald-300' : 'text-rose-300')} strokeWidth={2.6} />
+                      <span className="min-w-0 flex-1 truncate font-bold text-white/90">{pa.playerName}{team ? <span className="font-semibold text-white/45"> · {team.name}</span> : null}</span>
+                      <span className="shrink-0 text-xs font-bold text-white/60">{pa.answer}</span>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          )}
 
           <div className="space-y-2">
             {teams.map((t) => {

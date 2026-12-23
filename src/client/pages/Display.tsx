@@ -8,6 +8,7 @@ import { SoundButton } from '../components/SoundControls';
 import { HeliosBrand, TvClipOverlay, TvStageLights, type TvClip, type TvClipKind } from '../components/Helios';
 import { ChampionTv, GameTv, WelcomeTv } from '../display/DisplayViews';
 import { Icon } from '../components/Icon';
+import { SiteNav } from '../components/SiteNav';
 
 const CLIP_DURATION_MS: Record<TvClipKind, number> = { open: 6000, winner: 5000, loser: 4600 };
 
@@ -124,14 +125,7 @@ function PairingScreen({ onConnect, initialCode }: { onConnect: (code: string, p
           This screen only ever receives public game information. Secret answers and private prompts stay on the host phone.
         </p>
       </div>
-      <div className="flex items-center gap-2">
-        <Link to="/" className="btn btn-ghost btn-sm">
-          ← Game Night home
-        </Link>
-        <Link to="/info" className="btn btn-ghost btn-sm">
-          <Icon name="info" className="h-4 w-4" /> Info
-        </Link>
-      </div>
+      <SiteNav className="w-full max-w-xl" />
     </main>
   );
 }
@@ -378,9 +372,7 @@ export function DisplayPage() {
             Enter codes again
           </Button>
         </div>
-        <Link to="/" className="btn btn-ghost btn-sm">
-          ← Game Night home
-        </Link>
+        <SiteNav className="w-full max-w-xl" />
       </main>
     );
   }

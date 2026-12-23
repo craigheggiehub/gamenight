@@ -6,6 +6,7 @@ import { cn } from './ui';
  * rounded caps and a soft two-tone fill so they match the Helios look.
  */
 export type IconName =
+  | 'home'
   | 'mic'
   | 'sparkles'
   | 'info'
@@ -68,6 +69,12 @@ export type IconName =
   | 'message';
 
 const ICONS: Record<IconName, ReactNode> = {
+  home: (
+    <>
+      <path d="M3.5 10.5 12 3.5l8.5 7" />
+      <path d="M5.5 9.5V20h13V9.5M9.5 20v-5.5h5V20" fill="currentColor" fillOpacity=".12" />
+    </>
+  ),
   mic: (
     <>
       <rect x="9" y="2.5" width="6" height="11" rx="3" fill="currentColor" fillOpacity=".12" />

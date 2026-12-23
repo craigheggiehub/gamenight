@@ -174,8 +174,12 @@ export function buildPlayerSessionState(session: InternalSession, content: Conte
   const mod = session.game ? GAME_MODULES[session.game.gameId] : undefined;
   const activeTeam = session.game?.activeTeamId ? session.teams.find((t) => t.id === session.game!.activeTeamId) : undefined;
   const playerGameView =
-    session.game && mod && session.settings.playMode === 'all-playing'
-      ? mod.publicView({ session, instance: session.game, content })
+    session.game && mod
+      ? mod.playerView
+        ? mod.playerView({ session, instance: session.game, content }, player)
+        : session.settings.playMode === 'all-playing'
+          ? mod.publicView({ session, instance: session.game, content })
+          : undefined
       : undefined;
   return {
     role: 'player',

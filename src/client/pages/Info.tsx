@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { Aurora, Card } from '../components/ui';
 import { HeliosBrand } from '../components/Helios';
 import { Icon, type IconName } from '../components/Icon';
+import { SiteNav } from '../components/SiteNav';
 
 export const CREATOR_URL = 'https://heggie.netlify.app';
 
@@ -21,6 +22,7 @@ export function InfoPage() {
         </Link>
         <span className="eyebrow pr-2">Info</span>
       </header>
+      <SiteNav className="mt-3" />
 
       <Card className="stage-card relative overflow-hidden text-center">
         <div className="pointer-events-none absolute -top-20 left-1/2 h-52 w-52 -translate-x-1/2 rounded-full bg-violet-500/30 blur-3xl" aria-hidden="true" />

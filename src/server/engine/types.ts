@@ -7,6 +7,7 @@ import type {
   GameplayFormat,
   NightPlan,
   Player,
+  PlayerAction,
   PrivateReveal,
   PrivateTarget,
   PublicGameView,
@@ -107,6 +108,10 @@ export interface GameModule {
   /** Host-only projection. May contain secrets. Sent only to authenticated controllers. */
   controllerView(rt: ViewRuntime): ControllerGameView;
   action(rt: GameRuntime, action: GameAction): void;
+  /** Optional player-phone input, authenticated to one joined player. */
+  playerAction?(rt: GameRuntime, player: Player, action: PlayerAction): void;
+  /** Optional player-specific view; defaults to the TV-safe public view in TV + scoreboard mode. */
+  playerView?(rt: ViewRuntime, player: Player): PublicGameView;
   onTimerExpired(rt: GameRuntime): void;
   defaultConfig(session: InternalSession): Record<string, any>;
   planConfig(session: InternalSession, rounds: number): Record<string, any>;

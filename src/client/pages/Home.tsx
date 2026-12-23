@@ -7,6 +7,7 @@ import { Aurora, Button, Card, Modal, Toggle } from '../components/ui';
 import { SoundButton, SoundControls } from '../components/SoundControls';
 import { HeliosBrand, MarqueeBulbs } from '../components/Helios';
 import { Icon, type IconName } from '../components/Icon';
+import { SiteNav } from '../components/SiteNav';
 
 const CREATOR_URL = 'https://heggie.netlify.app';
 
@@ -191,6 +192,7 @@ export function HomePage() {
           </button>
         </div>
       </nav>
+      <SiteNav className="mt-3" />
 
       {storageWarning && (
         <div role="status" className="mt-4 flex items-start gap-2 rounded-2xl border border-amber-300/35 bg-amber-400/12 px-4 py-3 text-sm text-amber-100">

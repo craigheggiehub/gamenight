@@ -24,6 +24,7 @@ import { ScoreSheet } from '../host/ScoreSheet';
 import { GamePlay } from '../host/GamePlay';
 import { PlayerModeOverlay } from '../host/PlayerModeOverlay';
 import { Icon } from '../components/Icon';
+import { SiteNav } from '../components/SiteNav';
 
 interface Toast {
   id: number;
@@ -423,6 +424,7 @@ export function HostPage() {
           <Icon name="trophy" className="h-4 w-4" /> Points
         </Button>
       </header>
+      <SiteNav className="mb-3" />
 
       {status === 'reconnecting' && (
         <div className="anim-rise mb-3 rounded-2xl border border-amber-300/35 bg-amber-400/12 px-4 py-2.5 text-sm font-bold text-amber-100" role="status">

@@ -1,55 +1,166 @@
 import { useEffect, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import type { PublicSessionInfo } from '../../shared/protocol';
-import { CHILD_AGE_GROUPS, CHILD_AGE_GROUP_INFO, PLAY_MODE_INFO, type ChildAgeGroup, type PlayerKind, type PlayerState } from '../../shared/types';
+import {
+  CHILD_AGE_GROUPS,
+  CHILD_AGE_GROUP_INFO,
+  PLAY_MODE_INFO,
+  type ChildAgeGroup,
+  type ChoiceQuizView,
+  type FinalShowdownView,
+  type PlayerAction,
+  type PlayerKind,
+  type PlayerState,
+} from '../../shared/types';
 import { formatClock, useCountdown } from '../lib/useCountdown';
 import { fetchPublicSession, joinSession, leaveSession } from '../lib/api';
-import { usePlayerSocket } from '../lib/socket';
+import { usePlayerSocket, type AckResult } from '../lib/socket';
 import { clearPlayerCreds, loadPlayerCreds, savePlayerCreds, type PlayerCreds } from '../lib/storage';
 import { Aurora, Button, Card, LoadingScreen, TeamDot, cn } from '../components/ui';
 import { Icon } from '../components/Icon';
 import { PlayerAvatar, RankBadge } from '../components/Leaderboard';
+import { SiteNav } from '../components/SiteNav';
 
 // ---------------------------------------------------------------------------
 // Joined player device view (strictly restricted: no host controls, no secrets
 // unless the server targets this player with a private reveal)
 // ---------------------------------------------------------------------------
-function PlayerAllPlayingCard({ game, offset, teams }: { game: NonNullable<PlayerState['game']>; offset: number; teams: PlayerState['teams'] }) {
+type PlayerGame = NonNullable<PlayerState['game']>;
+type SendPlayerAction = (action: PlayerAction) => Promise<AckResult>;
+
+function PlayerModeBadge({ mode }: { mode?: PlayerGame['playMode'] }) {
+  const allPlaying = mode === 'all-playing';
+  return (
+    <span className={cn('rounded-full px-2.5 py-1 text-[0.65rem] font-extrabold uppercase', allPlaying ? 'bg-emerald-400/15 text-emerald-100' : 'bg-violet-400/15 text-violet-100')}>
+      {PLAY_MODE_INFO[allPlaying ? 'all-playing' : 'controller'].short}
+    </span>
+  );
+}
+
+function PlayerChoiceGrid({
+  choices,
+  myAnswer,
+  answerText,
+  revealed,
+  canAnswer,
+  sending,
+  onChoose,
+}: {
+  choices: string[];
+  myAnswer: string | null;
+  answerText: string;
+  revealed: boolean;
+  canAnswer: boolean;
+  sending: string | null;
+  onChoose: (choice: string) => void;
+}) {
+  return (
+    <div className="grid gap-1.5">
+      {choices.map((choice, i) => {
+        const isMine = myAnswer === choice;
+        const isCorrect = revealed && choice === answerText;
+        const isWrongMine = revealed && isMine && !isCorrect;
+        return (
+          <button
+            key={choice}
+            type="button"
+            onClick={() => onChoose(choice)}
+            disabled={!canAnswer || sending !== null}
+            aria-pressed={isMine}
+            className={cn(
+              'flex min-h-[3.2rem] w-full items-center gap-2 rounded-xl border-2 px-3 py-2 text-left text-sm font-bold transition-colors',
+              isCorrect
+                ? 'border-emerald-400 bg-emerald-500/20 text-white'
+                : isWrongMine
+                  ? 'border-rose-400 bg-rose-500/15 text-white'
+                  : isMine
+                    ? 'border-cyan-300 bg-cyan-400/15 text-white'
+                    : canAnswer
+                      ? 'border-white/15 bg-white/5 text-white/85 hover:border-cyan-300/60 active:scale-[0.99]'
+                      : 'border-white/10 bg-white/5 text-white/60',
+            )}
+          >
+            <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-white/10 text-xs font-black">{String.fromCharCode(65 + i)}</span>
+            <span className="min-w-0 flex-1">{choice}</span>
+            {sending === choice ? (
+              <span className="shrink-0 text-[0.65rem] font-extrabold text-cyan-200 uppercase">Sending…</span>
+            ) : isCorrect ? (
+              <Icon name="check" className="h-4 w-4 shrink-0 text-emerald-300" strokeWidth={2.6} />
+            ) : isWrongMine ? (
+              <Icon name="x" className="h-4 w-4 shrink-0 text-rose-300" strokeWidth={2.6} />
+            ) : isMine ? (
+              <Icon name="check" className="h-4 w-4 shrink-0 text-cyan-200" strokeWidth={2.6} />
+            ) : null}
+          </button>
+        );
+      })}
+    </div>
+  );
+}
+
+function PlayerQuizCard({ game, offset, teams, myTeamId, sendGame }: { game: PlayerGame & { view: ChoiceQuizView }; offset: number; teams: PlayerState['teams']; myTeamId: string | null; sendGame: SendPlayerAction }) {
   const view = game.view;
   const cd = useCountdown(game.timer, offset);
-  if (!view || view.kind !== 'choice-quiz') {
-    return (
-      <Card>
-        <div className="flex items-center justify-between gap-2">
-          <div className="text-xs font-extrabold tracking-[0.22em] text-white/50 uppercase">Now playing</div>
-          <span className="rounded-full bg-emerald-400/15 px-2.5 py-1 text-[0.65rem] font-extrabold text-emerald-100 uppercase">{PLAY_MODE_INFO['all-playing'].short}</span>
-        </div>
-        <div className="mt-1 text-xl font-extrabold">{game.name}</div>
-        <div className="mt-1 text-sm text-white/60">
-          {game.phase === 'game_complete'
-            ? 'Game finished — waiting for the host.'
-            : 'Watch the TV or listen to the host. This game runs on the host phone; your phone shows scores and any private prompts.'}
-        </div>
-      </Card>
-    );
-  }
+  const [sending, setSending] = useState<string | null>(null);
+  const [pending, setPending] = useState<string | null>(null);
+  const [sendError, setSendError] = useState<string | null>(null);
+
+  useEffect(() => {
+    setPending(null);
+    setSendError(null);
+  }, [game.round, view.prompt]);
+
+  useEffect(() => {
+    if (pending && view.myAnswer === pending) setPending(null);
+  }, [view.myAnswer, pending]);
+
+  const choose = async (choice: string) => {
+    if (sending || !view.canAnswer) return;
+    setSending(choice);
+    setSendError(null);
+    const res = await sendGame({ type: 'submit_choice', choice });
+    setSending(null);
+    if (res.ok) setPending(choice);
+    else setSendError(res.error ?? 'Could not send your answer. Try again.');
+  };
+
   const formatKind = view.formatKind ?? 'choice';
   const answerText = view.correctAnswer ?? '';
   const answerChoiceIndex = formatKind === 'choice' && view.choices ? view.choices.findIndex((choice) => choice === answerText) : -1;
   const answerDisplay = answerChoiceIndex >= 0 ? `${String.fromCharCode(65 + answerChoiceIndex)}. ${answerText}` : answerText;
   const awardedTeam = view.awardedTeamId ? teams.find((t) => t.id === view.awardedTeamId) : undefined;
-  const timerLive = game.timer && game.timer.status !== 'idle' && game.timer.status !== 'expired';
+  const myAnswer = pending ?? view.myAnswer ?? null;
+  const timer = game.timer;
+  const timerLive = !!timer && timer.status !== 'idle';
+  const timerUrgent = !!timer && timer.status === 'running' && cd.seconds <= 5;
+  const timerExpired = timer?.status === 'expired' || (timer?.status === 'running' && cd.expired);
+  const activeTeam = teams.find((t) => t.active) ?? null;
+  const waitingForOtherTeam = !view.revealed && !view.canAnswer && !!activeTeam && activeTeam.id !== myTeamId && !timerExpired;
+  const answerStatus = view.canAnswer
+    ? myAnswer
+      ? `Your answer: ${myAnswer}. You can change it until time is up.`
+      : 'Tap an answer on your phone.'
+    : waitingForOtherTeam
+      ? `Waiting for ${activeTeam!.name} to answer.`
+      : timerExpired
+        ? myAnswer
+          ? "Time's up. Your answer is locked in."
+          : "Time's up. Answers are closed."
+        : myAnswer
+          ? 'Answers are closed. Your answer is locked in.'
+          : 'Answers are closed.';
   return (
     <Card className="space-y-3">
       <div className="flex flex-wrap items-center gap-1.5">
-        <span className="rounded-full bg-emerald-400/15 px-2.5 py-1 text-[0.65rem] font-extrabold text-emerald-100 uppercase">{PLAY_MODE_INFO['all-playing'].short}</span>
+        <PlayerModeBadge mode={game.playMode} />
         <span className="text-xs font-extrabold tracking-[0.18em] text-white/50 uppercase">Round {Math.max(1, game.round)} of {game.totalRounds}</span>
         {timerLive && (
-          <span className={cn('ml-auto rounded-full px-2.5 py-1 font-mono text-sm font-black tabular-nums', cd.seconds <= 5 ? 'bg-rose-500/25 text-rose-100' : 'bg-white/10 text-white')}>
-            {game.timer!.status === 'paused' ? 'Paused' : formatClock(cd.seconds)}
+          <span className={cn('ml-auto rounded-full px-2.5 py-1 font-mono text-sm font-black tabular-nums', timerUrgent ? 'bg-rose-500/25 text-rose-100' : 'bg-white/10 text-white/80')}>
+            {timer!.status === 'paused' ? 'Paused' : timer!.status === 'expired' || cd.expired ? "Time's up" : formatClock(cd.seconds)}
           </span>
         )}
       </div>
+      {game.activeTeamName && !view.revealed && <p className="text-xs font-bold text-white/50">{game.activeTeamName} is up</p>}
       {view.prompt && <h2 className="text-xl leading-snug font-extrabold">{view.prompt}</h2>}
       {formatKind === 'clues' && (view.clues ?? []).length > 0 && (
         <ol className="space-y-1.5">
@@ -62,18 +173,28 @@ function PlayerAllPlayingCard({ game, offset, teams }: { game: NonNullable<Playe
         </ol>
       )}
       {formatKind === 'choice' && view.choices && (
-        <div className="grid gap-1.5">
-          {view.choices.map((choice, i) => {
-            const isCorrect = !!view.revealed && choice === answerText;
-            return (
-              <div key={choice} className={cn('flex items-center gap-2 rounded-xl border px-3 py-2 text-sm font-bold', isCorrect ? 'border-emerald-400 bg-emerald-500/20 text-white' : 'border-white/10 bg-white/5 text-white/80')}>
-                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-white/10 text-xs font-black">{String.fromCharCode(65 + i)}</span>
-                <span className="min-w-0 flex-1">{choice}</span>
-                {isCorrect && <Icon name="check" className="h-4 w-4 text-emerald-300" strokeWidth={2.6} />}
-              </div>
-            );
-          })}
-        </div>
+        <>
+          <PlayerChoiceGrid
+            choices={view.choices}
+            myAnswer={myAnswer}
+            answerText={answerText}
+            revealed={!!view.revealed}
+            canAnswer={!!view.canAnswer && sending === null}
+            sending={sending}
+            onChoose={(choice) => void choose(choice)}
+          />
+          {sendError && (
+            <p role="alert" className="rounded-xl border border-rose-400/35 bg-rose-500/15 px-3 py-2 text-center text-xs font-bold text-rose-100">
+              {sendError}
+            </p>
+          )}
+          {!view.revealed && <p className="text-center text-xs font-semibold text-white/55">{answerStatus}</p>}
+          {!view.revealed && (view.answeredPlayerCount ?? 0) > 0 && (
+            <p className="text-center text-[0.68rem] font-bold text-white/40">
+              {view.answeredPlayerCount} player{view.answeredPlayerCount === 1 ? '' : 's'} answered
+            </p>
+          )}
+        </>
       )}
       {view.revealed ? (
         <div className="space-y-2">
@@ -82,6 +203,15 @@ function PlayerAllPlayingCard({ game, offset, teams }: { game: NonNullable<Playe
               <div className="text-[0.65rem] font-extrabold tracking-[0.18em] text-emerald-200 uppercase">Answer</div>
               <div className="text-lg font-black">{answerDisplay}</div>
             </div>
+          )}
+          {formatKind === 'choice' && (
+            <p className={cn('rounded-xl border px-3 py-2 text-center text-xs font-bold', myAnswer && myAnswer === answerText ? 'border-emerald-400/40 bg-emerald-500/10 text-emerald-100' : 'border-white/10 bg-white/5 text-white/65')}>
+              {myAnswer
+                ? myAnswer === answerText
+                  ? `You picked ${myAnswer}. Correct!`
+                  : `You picked ${myAnswer}. Not correct this time.`
+                : 'You did not pick an answer.'}
+            </p>
           )}
           {view.verdict === 'correct' && (
             <p className="rounded-2xl border border-emerald-400/40 bg-emerald-500/10 px-3 py-2 text-center text-sm font-extrabold text-emerald-200">
@@ -92,8 +222,153 @@ function PlayerAllPlayingCard({ game, offset, teams }: { game: NonNullable<Playe
           {view.skipped && <p className="text-center text-sm text-white/55">No points this turn.</p>}
         </div>
       ) : (
-        <p className="text-center text-xs font-semibold text-white/50">Answer aloud or write it down. The answer appears when the timer ends or the host reveals it.</p>
+        formatKind !== 'choice' && <p className="text-center text-xs font-semibold text-white/50">Answer aloud or write it down. The answer appears when the timer ends or the host reveals it.</p>
       )}
+    </Card>
+  );
+}
+
+function PlayerFinalShowdownCard({ game, offset, sendGame }: { game: PlayerGame & { view: FinalShowdownView }; offset: number; sendGame: SendPlayerAction }) {
+  const view = game.view;
+  const cd = useCountdown(game.timer, offset);
+  const [sending, setSending] = useState<string | null>(null);
+  const [pending, setPending] = useState<string | null>(null);
+  const [sendError, setSendError] = useState<string | null>(null);
+
+  useEffect(() => {
+    setPending(null);
+    setSendError(null);
+  }, [game.round, view.stage, view.prompt]);
+
+  useEffect(() => {
+    if (pending && view.myAnswer === pending) setPending(null);
+  }, [view.myAnswer, pending]);
+
+  const choose = async (choice: string) => {
+    if (sending || !view.canAnswer) return;
+    setSending(choice);
+    setSendError(null);
+    const res = await sendGame({ type: 'submit_choice', choice });
+    setSending(null);
+    if (res.ok) setPending(choice);
+    else setSendError(res.error ?? 'Could not send your answer. Try again.');
+  };
+
+  const myAnswer = pending ?? view.myAnswer ?? null;
+  const timer = game.timer;
+  const timerLive = !!timer && timer.status !== 'idle';
+  const timerUrgent = !!timer && timer.status === 'running' && cd.seconds <= 5;
+  return (
+    <Card className="space-y-3">
+      <div className="flex flex-wrap items-center gap-1.5">
+        <PlayerModeBadge mode={game.playMode} />
+        <span className="text-xs font-extrabold tracking-[0.18em] text-white/50 uppercase">Final Showdown</span>
+        {timerLive && (
+          <span className={cn('ml-auto rounded-full px-2.5 py-1 font-mono text-sm font-black tabular-nums', timerUrgent ? 'bg-rose-500/25 text-rose-100' : 'bg-white/10 text-white/80')}>
+            {timer!.status === 'paused' ? 'Paused' : timer!.status === 'expired' || cd.expired ? "Time's up" : formatClock(cd.seconds)}
+          </span>
+        )}
+      </div>
+      {view.stage === 'intro' || view.stage === 'wagering' ? (
+        <>
+          <div className="text-xl font-extrabold">{game.name}</div>
+          <p className="text-sm text-white/65">
+            {view.stage === 'intro'
+              ? 'Get ready for the final question. The host starts the wager round.'
+              : (view.note ?? view.message ?? 'The host is taking wagers. The question appears on your phone when wagers lock.')}
+          </p>
+        </>
+      ) : (
+        <>
+          {view.category && <span className="inline-block rounded-full bg-white/8 px-3 py-1 text-xs font-bold text-white/70">{view.category}</span>}
+          {view.prompt && <h2 className="text-xl leading-snug font-extrabold">{view.prompt}</h2>}
+          {view.stage === 'question' && view.choices && (
+            <>
+              <PlayerChoiceGrid
+                choices={view.choices}
+                myAnswer={myAnswer}
+                answerText={view.correctAnswer ?? ''}
+                revealed={!!view.revealed}
+                canAnswer={!!view.canAnswer && sending === null}
+                sending={sending}
+                onChoose={(choice) => void choose(choice)}
+              />
+              {sendError && (
+                <p role="alert" className="rounded-xl border border-rose-400/35 bg-rose-500/15 px-3 py-2 text-center text-xs font-bold text-rose-100">
+                  {sendError}
+                </p>
+              )}
+              <p className="text-center text-xs font-semibold text-white/55">
+                {view.canAnswer
+                  ? myAnswer
+                    ? `Your answer: ${myAnswer}. You can change it until time is up.`
+                    : 'Tap an answer on your phone.'
+                  : myAnswer
+                    ? "Time's up. Your answer is locked in."
+                    : "Time's up. Answers are closed."}
+              </p>
+              {(view.answeredPlayerCount ?? 0) > 0 && (
+                <p className="text-center text-[0.68rem] font-bold text-white/40">
+                  {view.answeredPlayerCount} player{view.answeredPlayerCount === 1 ? '' : 's'} answered
+                </p>
+              )}
+            </>
+          )}
+          {view.stage === 'revealed' && (
+            <div className="space-y-2">
+              {view.correctAnswer && (
+                <div className="rounded-2xl border border-emerald-400/40 bg-emerald-500/15 p-3">
+                  <div className="text-[0.65rem] font-extrabold tracking-[0.18em] text-emerald-200 uppercase">Answer</div>
+                  <div className="text-lg font-black">{view.correctAnswer}</div>
+                </div>
+              )}
+              {view.choices && (
+                <PlayerChoiceGrid
+                  choices={view.choices}
+                  myAnswer={myAnswer}
+                  answerText={view.correctAnswer ?? ''}
+                  revealed
+                  canAnswer={false}
+                  sending={null}
+                  onChoose={() => {}}
+                />
+              )}
+              {myAnswer && view.correctAnswer && (
+                <p className={cn('rounded-xl border px-3 py-2 text-center text-xs font-bold', myAnswer === view.correctAnswer ? 'border-emerald-400/40 bg-emerald-500/10 text-emerald-100' : 'border-white/10 bg-white/5 text-white/65')}>
+                  {myAnswer === view.correctAnswer ? `You picked ${myAnswer}. Correct!` : `You picked ${myAnswer}. Not correct this time.`}
+                </p>
+              )}
+              {view.explanation && <p className="rounded-2xl border border-white/10 bg-white/5 p-3 text-center text-xs text-white/65">{view.explanation}</p>}
+              <p className="text-center text-xs text-white/50">The host is marking each team right or wrong.</p>
+            </div>
+          )}
+        </>
+      )}
+    </Card>
+  );
+}
+
+function PlayerWatchCard({ game, offset }: { game: PlayerGame; offset: number }) {
+  const cd = useCountdown(game.timer, offset);
+  const timer = game.timer;
+  const showTimer = !!timer && timer.status !== 'idle';
+  return (
+    <Card>
+      <div className="flex items-center justify-between gap-2">
+        <div className="text-xs font-extrabold tracking-[0.22em] text-white/50 uppercase">Now playing</div>
+        <PlayerModeBadge mode={game.playMode} />
+      </div>
+      <div className="mt-1 text-xl font-extrabold">{game.name}</div>
+      {showTimer && (
+        <div className="mt-1 font-mono text-sm font-black text-white/70 tabular-nums">
+          {timer!.status === 'paused' ? 'Paused' : timer!.status === 'expired' || cd.expired ? "Time's up" : formatClock(cd.seconds)}
+        </div>
+      )}
+      <div className="mt-1 text-sm text-white/60">
+        {game.phase === 'game_complete'
+          ? 'Game finished — waiting for the host.'
+          : 'Watch the TV or listen to the host. Your phone shows scores and any private prompts.'}
+      </div>
     </Card>
   );
 }
@@ -134,7 +409,7 @@ function PlayerControllerCard({ game, offset }: { game: NonNullable<PlayerState[
 }
 
 function PlayerHome({ creds, onLeave }: { creds: PlayerCreds; onLeave: () => void }) {
-  const { state, reveal, status, error, offset } = usePlayerSocket(creds);
+  const { state, reveal, status, error, offset, sendGame } = usePlayerSocket(creds);
   const [showSecret, setShowSecret] = useState(false);
   const [board, setBoard] = useState<'teams' | 'players'>('teams');
 
@@ -191,6 +466,7 @@ function PlayerHome({ creds, onLeave }: { creds: PlayerCreds; onLeave: () => voi
           Leave
         </Button>
       </header>
+      <SiteNav />
 
       <Card className="stage-card relative flex items-center gap-3 overflow-hidden">
         {state.team ? (
@@ -233,8 +509,12 @@ function PlayerHome({ creds, onLeave }: { creds: PlayerCreds; onLeave: () => voi
           </div>
         </Card>
       ) : state.game ? (
-        state.playMode === 'all-playing' ? (
-          <PlayerAllPlayingCard game={state.game} offset={offset} teams={teams} />
+        state.game.view?.kind === 'choice-quiz' ? (
+          <PlayerQuizCard game={state.game as PlayerGame & { view: ChoiceQuizView }} offset={offset} teams={teams} myTeamId={state.team?.id ?? null} sendGame={sendGame} />
+        ) : state.game.view?.kind === 'final-showdown' ? (
+          <PlayerFinalShowdownCard game={state.game as PlayerGame & { view: FinalShowdownView }} offset={offset} sendGame={sendGame} />
+        ) : state.playMode === 'all-playing' ? (
+          <PlayerWatchCard game={state.game} offset={offset} />
         ) : (
           <PlayerControllerCard game={state.game} offset={offset} />
         )
@@ -320,7 +600,7 @@ function PlayerHome({ creds, onLeave }: { creds: PlayerCreds; onLeave: () => voi
         )}
       </div>
 
-      <p className="mt-auto text-center text-xs text-white/40">This is the player view. Host controls live only on the host phone.</p>
+      <p className="mt-auto text-center text-xs text-white/40">Pick answers on this phone when a quiz shows choices. Host controls live only on the host phone.</p>
 
       {/* Private reveal targeted at this player */}
       {reveal && (
@@ -477,8 +757,9 @@ export function JoinPage() {
           <Icon name="mic" className="h-3.5 w-3.5" /> GAME NIGHT
         </Link>
         <h1 className="heading-xl mt-2 text-3xl">Join the game</h1>
-        <p className="mx-auto mt-2 max-w-xs text-sm leading-relaxed text-white/60">Your phone becomes your team's private screen. The action stays on the TV and the host's phone.</p>
+        <p className="mx-auto mt-2 max-w-xs text-sm leading-relaxed text-white/60">Pick answers on your phone when a quiz shows choices. Scores, prompts and host controls stay in sync with the TV and host phone.</p>
       </header>
+      <SiteNav />
       {error && (
         <div role="alert" className="rounded-2xl border border-red-400/35 bg-red-500/15 px-4 py-3 text-sm font-semibold text-red-100">
           {error}

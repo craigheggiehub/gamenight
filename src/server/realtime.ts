@@ -1,6 +1,6 @@
 import type { WebSocket, WebSocketServer } from 'ws';
 import type { ClientMessage, ServerMessage } from '../shared/protocol';
-import type { ControllerState, PrivateReveal, PublicState, PlayerState } from '../shared/types';
+import type { ControllerState, PlayerAction, PrivateReveal, PublicState, PlayerState } from '../shared/types';
 import { SessionEngine } from './engine/session';
 import { GameError, type InternalSession } from './engine/types';
 import type { Store } from './db';
@@ -86,6 +86,9 @@ export class RealtimeHub {
         return;
       case 'action':
         this.handleAction(conn, msg.actionId, msg.action);
+        return;
+      case 'player_action':
+        this.handlePlayerAction(conn, msg.actionId, msg.action);
         return;
       default:
         return;
@@ -200,6 +203,41 @@ export class RealtimeHub {
       } else {
         console.error('[hub] action failed', err);
         this.send(conn, { type: 'ack', actionId: id, ok: false, error: 'Something went wrong. Please try again.', code: 'server_error' });
+      }
+    }
+  }
+
+  private handlePlayerAction(conn: Conn, actionId: unknown, action: unknown): void {
+    const id = typeof actionId === 'string' ? actionId : '';
+    const deny = (error: string, code?: string) => {
+      if (id) this.send(conn, { type: 'ack', actionId: id, ok: false, error, code });
+    };
+    if (conn.role !== 'player' || !conn.sessionId || !conn.playerId) {
+      deny('Only a joined player phone can send a player answer.', 'forbidden');
+      return;
+    }
+    const session = this.engine.get(conn.sessionId);
+    if (!session) {
+      deny('Session not found.', 'not_found');
+      return;
+    }
+    if (!session.players.some((p) => p.id === conn.playerId)) {
+      deny('You were removed from the session.', 'player_removed');
+      return;
+    }
+    if (!action || typeof action !== 'object' || typeof (action as any).type !== 'string') {
+      deny('Invalid player action.');
+      return;
+    }
+    try {
+      this.engine.applyPlayerAction(conn.sessionId, conn.playerId, action as PlayerAction, id || undefined);
+      if (id) this.send(conn, { type: 'ack', actionId: id, ok: true });
+    } catch (err) {
+      if (err instanceof GameError) {
+        deny(err.message, err.code);
+      } else {
+        console.error('[hub] player action failed', err);
+        deny('Something went wrong. Please try again.', 'server_error');
       }
     }
   }

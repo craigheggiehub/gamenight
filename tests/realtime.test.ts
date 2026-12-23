@@ -314,6 +314,78 @@ describe('player devices and permissions', () => {
     alice.client.close();
     bob.client.close();
   });
+
+  it('lets joined players select and send choice answers on their phone', async () => {
+    const s = await newSession();
+    const ctrl = await ControllerDriver.connect(wsUrl, s.sessionId, s.controllerKey);
+    const display = await connectDisplay(wsUrl, { sessionCode: s.code, pairCode: s.pairCode });
+    await ctrl.act({ type: 'add_team', name: 'Alpha' });
+    await ctrl.act({ type: 'add_team', name: 'Beta' });
+    const [alpha, beta] = ctrl.state.session.teams.map((t) => t.id);
+
+    const aliceJoin = await postJson(`${base}/api/sessions/join`, { code: s.code, name: 'Alice', teamId: alpha });
+    const bobJoin = await postJson(`${base}/api/sessions/join`, { code: s.code, name: 'Bob', teamId: beta });
+    const alice = await connectPlayer(wsUrl, { sessionId: s.sessionId, playerId: aliceJoin.body.playerId, playerToken: aliceJoin.body.playerToken });
+    const bob = await connectPlayer(wsUrl, { sessionId: s.sessionId, playerId: bobJoin.body.playerId, playerToken: bobJoin.body.playerToken });
+
+    await ctrl.act({ type: 'start_game', gameId: 'quiz-night', config: { rounds: 1, formats: ['multiple-choice'], timerSeconds: 30 } });
+    await ctrl.game({ type: 'start' });
+    await waitUntil(() => ctrl.latest.game?.phase === 'question', 2000, 'quiz question');
+    const activeTeamId = ctrl.latest.game!.activeTeamId;
+    const activeIsAlpha = activeTeamId === alpha;
+    const activePlayer = activeIsAlpha ? alice : bob;
+    const activePlayerName = activeIsAlpha ? 'Alice' : 'Bob';
+    const otherPlayer = activeIsAlpha ? bob : alice;
+    await waitUntil(() => {
+      const state = activePlayer.client.lastState() as any;
+      return state?.game?.view?.kind === 'choice-quiz';
+    }, 2000, 'quiz view on player phone');
+    const activeView = (activePlayer.client.lastState() as any).game.view as any;
+    const choices: string[] = activeView.choices;
+    expect(choices.length).toBeGreaterThan(1);
+    expect(activeView.canAnswer).toBe(true);
+    expect(activeView.correctAnswer).toBeUndefined();
+    expect((otherPlayer.client.lastState() as any)?.game?.view?.canAnswer).toBe(false);
+    expect((otherPlayer.client.lastState() as any)?.game?.view?.myAnswer).toBeNull();
+    const choice = choices[0];
+
+    // A player on the other team cannot answer during this team's turn.
+    const otherMark = otherPlayer.client.messages.length;
+    otherPlayer.client.send({ type: 'player_action', actionId: 'player-answer-other', action: { type: 'submit_choice', choice } });
+    const otherAck = await otherPlayer.client.waitFor((m) => m.type === 'ack' && m.actionId === 'player-answer-other', otherMark);
+    expect(otherAck.ok).toBe(false);
+
+    const mark = activePlayer.client.messages.length;
+    activePlayer.client.send({ type: 'player_action', actionId: 'player-answer-1', action: { type: 'submit_choice', choice } });
+    const ack = await activePlayer.client.waitFor((m) => m.type === 'ack' && m.actionId === 'player-answer-1', mark);
+    expect(ack.ok).toBe(true);
+    await waitUntil(() => (activePlayer.client.lastState() as any)?.game?.view?.myAnswer === choice, 2000, 'saved answer on player phone');
+    expect((activePlayer.client.lastState() as any).game.view.myAnswer).toBe(choice);
+    expect((otherPlayer.client.lastState() as any)?.game?.view?.myAnswer).toBeNull();
+    await waitUntil(() => (ctrl.latest.game!.view as any).answeredPlayerCount === 1, 2000, 'host answer count');
+
+    // Invalid choices are rejected and nothing is revealed early.
+    const badMark = activePlayer.client.messages.length;
+    activePlayer.client.send({ type: 'player_action', actionId: 'player-answer-2', action: { type: 'submit_choice', choice: 'Not a real choice' } });
+    const badAck = await activePlayer.client.waitFor((m) => m.type === 'ack' && m.actionId === 'player-answer-2', badMark);
+    expect(badAck.ok).toBe(false);
+    expect(JSON.stringify(display.client.lastState())).not.toContain('playerAnswers');
+    expect(JSON.stringify(display.client.lastState())).not.toContain('myAnswer');
+
+    // After reveal the host can see the phone pick for scoring, while the TV still has no player answer list.
+    await ctrl.game({ type: 'reveal' });
+    await waitUntil(() => (ctrl.latest.game!.view as any).revealed === true, 2000, 'host reveal');
+    const revealedView = ctrl.latest.game!.view as any;
+    expect(revealedView.playerAnswers).toEqual([expect.objectContaining({ playerName: activePlayerName, answer: choice })]);
+    expect((activePlayer.client.lastState() as any).game.view.myAnswer).toBe(choice);
+    await waitUntil(() => display.client.messages.some((m) => m.type === 'state' && m.state?.game?.view?.revealed === true), 2000, 'TV reveal');
+    expect(JSON.stringify(display.client.lastState())).not.toContain('playerAnswers');
+    expect(JSON.stringify(display.client.lastState())).not.toContain('myAnswer');
+
+    alice.client.close();
+    bob.client.close();
+    display.client.close();
+  });
 });
 
 describe('controller security', () => {

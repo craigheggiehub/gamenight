@@ -1,4 +1,4 @@
-import type { ContentItem, GameMeta } from '../../shared/types';
+import type { ContentItem, GameMeta, PlayerAnswerSummary } from '../../shared/types';
 import type { GameModule, GameRuntime, ViewRuntime } from '../engine/types';
 import { GameError } from '../engine/types';
 import { defaultContentFilter, readInt } from './helpers';
@@ -19,6 +19,7 @@ export function createFinalShowdownModule(meta: GameMeta): GameModule {
     s.item = picked.item;
     s.poolExhausted = !!picked.exhausted || !!s.poolExhausted;
     s.wagers = {};
+    s.playerAnswers = {};
     s.locked = false;
     s.judgments = {};
     s.pointsByTeam = {};
@@ -55,6 +56,7 @@ export function createFinalShowdownModule(meta: GameMeta): GameModule {
       rt.instance.state = {
         questionIndex: -1,
         wagers: {},
+        playerAnswers: {},
         locked: false,
         judgments: {},
         pointsByTeam: {},
@@ -135,6 +137,29 @@ export function createFinalShowdownModule(meta: GameMeta): GameModule {
           throw new GameError('Unknown action for this game.');
       }
     },
+    playerAction(rt, player, action) {
+      if (action.type !== 'submit_choice') throw new GameError('Unknown player action.');
+      const inst = rt.instance;
+      const s = inst.state;
+      if (inst.phase !== 'question' || s.revealed) throw new GameError('Answers are closed.');
+      if (inst.timer?.status === 'expired') throw new GameError('Time is up. Answers are closed.');
+      const item = s.item as ContentItem | undefined;
+      const choice = typeof action.choice === 'string' ? action.choice : '';
+      if (!item?.choices?.includes(choice)) throw new GameError('That is not one of the choices.');
+      if (!s.playerAnswers || typeof s.playerAnswers !== 'object') s.playerAnswers = {};
+      (s.playerAnswers as Record<string, string>)[player.id] = choice;
+    },
+
+    playerView(rt, player) {
+      const view = buildView(rt, false) as Record<string, any>;
+      const inst = rt.instance;
+      const s = inst.state;
+      const answers = (s.playerAnswers ?? {}) as Record<string, string>;
+      view.myAnswer = inst.phase === 'question' || inst.phase === 'revealed' ? (answers[player.id] ?? null) : null;
+      view.canAnswer = inst.phase === 'question' && !s.revealed && inst.timer?.status !== 'expired';
+      return view as any;
+    },
+
     onTimerExpired(rt) {
       const inst = rt.instance;
       const s = inst.state;
@@ -180,7 +205,25 @@ export function createFinalShowdownModule(meta: GameMeta): GameModule {
             : 'Reveal settled. Host marks each team right or wrong on the phone.',
       poolExhausted: !!s.poolExhausted,
     };
+    if (stage === 'question' || stage === 'revealed') {
+      const answers = (s.playerAnswers ?? {}) as Record<string, string>;
+      view.answeredPlayerCount = rt.session.players.filter((p) => answers[p.id] !== undefined).length;
+    }
     if (!forController) return view;
+    if (stage === 'revealed') {
+      const answers = (s.playerAnswers ?? {}) as Record<string, string>;
+      const norm = (value: string) => value.trim().toLowerCase();
+      const list: PlayerAnswerSummary[] = rt.session.players
+        .filter((p) => answers[p.id] !== undefined)
+        .map((p) => ({
+          playerId: p.id,
+          playerName: p.name,
+          teamId: p.teamId,
+          answer: answers[p.id],
+          correct: norm(answers[p.id]) === norm(item.correctAnswer ?? ''),
+        }));
+      view.playerAnswers = list;
+    }
     return {
       ...view,
       wagers: s.wagers ?? {},

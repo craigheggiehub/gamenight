@@ -1,4 +1,4 @@
-import type { ContentItem, GameMeta } from '../../shared/types';
+import type { ContentItem, GameMeta, PlayerAnswerSummary } from '../../shared/types';
 import type { GameModule, GameRuntime, InternalSession, ViewRuntime } from '../engine/types';
 import { GameError } from '../engine/types';
 import { defaultContentFilter, readInt, readStringArray } from './helpers';
@@ -96,6 +96,7 @@ export function createChoiceQuizModule(opts: {
     s.awardedPlayerId = null;
     s.awardedPlayerName = null;
     s.teamAnswer = null;
+    s.playerAnswers = {};
     s.guesses = [];
     s.submittedTeamIds = [];
     s.closestTeamIds = null;
@@ -211,6 +212,7 @@ export function createChoiceQuizModule(opts: {
         turnQueue: queue,
         turnIndex: -1,
         cluesRevealed: 0,
+        playerAnswers: {},
         guesses: [],
         submittedTeamIds: [],
         revealed: false,
@@ -325,7 +327,7 @@ export function createChoiceQuizModule(opts: {
           if (inst.phase !== 'revealed') throw new GameError('Reveal the answer first.');
           if (s.skipped) throw new GameError('This question was skipped. Use score controls to add points.');
           if (rt.session.settings.playMode === 'all-playing') {
-            throw new GameError('Tap a team or player to assign points, or choose no one got it right.');
+            throw new GameError('Tap the team that was asked (or one of its players) to assign points, or choose no one got it right.');
           }
           if (s.format === 'closest-answer') throw new GameError('Use "Award closest" for a Closest Answer question.');
           const result = action.result === 'correct' ? 'correct' : action.result === 'wrong' ? 'wrong' : null;
@@ -342,6 +344,9 @@ export function createChoiceQuizModule(opts: {
           }
           const teamId = String(action.teamId ?? '');
           if (!rt.team(teamId)) throw new GameError('Unknown team.');
+          if (!inst.activeTeamId || teamId !== inst.activeTeamId) {
+            throw new GameError('Points can only go to the team that was asked. Use the Points panel to adjust scores.');
+          }
           const item = s.item as ContentItem;
           const spec = formatById.get(s.format)!;
           const pts = pointsFor(item, s.cluesRevealed, spec.kind);
@@ -367,6 +372,9 @@ export function createChoiceQuizModule(opts: {
           }
           const player = rt.session.players.find((p) => p.id === String(action.playerId ?? ''));
           if (!player) throw new GameError('Unknown player.');
+          if (!inst.activeTeamId || player.teamId !== inst.activeTeamId) {
+            throw new GameError('Points can only go to a player on the team that was asked. Use the Points panel to adjust scores.');
+          }
           const item = s.item as ContentItem;
           const spec = formatById.get(s.format)!;
           const pts = pointsFor(item, s.cluesRevealed, spec.kind);
@@ -412,6 +420,40 @@ export function createChoiceQuizModule(opts: {
         default:
           throw new GameError('Unknown action for this game.');
       }
+    },
+
+    playerAction(rt, player, action) {
+      if (action.type !== 'submit_choice') throw new GameError('Unknown player action.');
+      const inst = rt.instance;
+      const s = inst.state;
+      if (inst.phase !== 'question' || s.revealed) throw new GameError('Answers are closed.');
+      if (inst.timer?.status === 'expired') throw new GameError('Time is up. Answers are closed.');
+      const spec = formatById.get(s.format);
+      if (!spec || spec.kind !== 'choice') throw new GameError('This question does not take phone choices.');
+      if (!inst.activeTeamId || player.teamId !== inst.activeTeamId) throw new GameError("It is not your team's turn to answer.");
+      const item = s.item as ContentItem;
+      const choice = typeof action.choice === 'string' ? action.choice : '';
+      if (!item.choices?.includes(choice)) throw new GameError('That is not one of the choices.');
+      if (!s.playerAnswers || typeof s.playerAnswers !== 'object') s.playerAnswers = {};
+      (s.playerAnswers as Record<string, string>)[player.id] = choice;
+    },
+
+    playerView(rt, player) {
+      const view = buildView(rt, false) as Record<string, any>;
+      const inst = rt.instance;
+      const s = inst.state;
+      const spec = s.format ? formatById.get(s.format) : undefined;
+      const answers = (s.playerAnswers ?? {}) as Record<string, string>;
+      view.myAnswer = spec?.kind === 'choice' ? (answers[player.id] ?? null) : null;
+      view.canAnswer =
+        !!spec &&
+        spec.kind === 'choice' &&
+        inst.phase === 'question' &&
+        !s.revealed &&
+        inst.timer?.status !== 'expired' &&
+        !!inst.activeTeamId &&
+        player.teamId === inst.activeTeamId;
+      return view as any;
     },
 
     onTimerExpired(rt) {
@@ -506,6 +548,10 @@ export function createChoiceQuizModule(opts: {
       submittedTeamIds: spec.kind === 'closest' ? s.submittedTeamIds : undefined,
       poolExhausted: !!s.poolExhausted,
     };
+    if (spec.kind === 'choice') {
+      const answers = (s.playerAnswers ?? {}) as Record<string, string>;
+      view.answeredPlayerCount = rt.session.players.filter((p) => answers[p.id] !== undefined).length;
+    }
     if (revealed) {
       view.correctAnswer = item.correctAnswer ?? String(item.numericAnswer ?? '');
       view.explanation = item.explanation ?? null;
@@ -531,6 +577,19 @@ export function createChoiceQuizModule(opts: {
           };
       view.teamAnswer = s.teamAnswer ?? null;
       view.poolExhausted = !!s.poolExhausted;
+      if (revealed && spec.kind === 'choice') {
+        const answers = (s.playerAnswers ?? {}) as Record<string, string>;
+        const list: PlayerAnswerSummary[] = rt.session.players
+          .filter((p) => answers[p.id] !== undefined)
+          .map((p) => ({
+            playerId: p.id,
+            playerName: p.name,
+            teamId: p.teamId,
+            answer: answers[p.id],
+            correct: norm(answers[p.id]) === norm(item.correctAnswer ?? ''),
+          }));
+        view.playerAnswers = list;
+      }
     }
     return view;
   }

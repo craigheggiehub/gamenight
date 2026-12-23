@@ -4,6 +4,7 @@ import type { ContentItem } from '../../shared/types';
 import type { ContentOverride } from '../../server/content';
 import { Aurora, Button, Card, cn } from '../components/ui';
 import { Icon } from '../components/Icon';
+import { SiteNav } from '../components/SiteNav';
 
 // Minimal content-administration console. It talks to the ADMIN_KEY-protected
 // endpoints; when the server has no ADMIN_KEY configured everything is disabled.
@@ -283,6 +284,7 @@ export function AdminPage() {
         <span className="text-xs font-extrabold tracking-[0.24em] text-white/50 uppercase">Content admin</span>
         <span className="w-12" />
       </header>
+      <SiteNav />
 
       <div>
         <h1 className="text-3xl font-black">Content administration</h1>

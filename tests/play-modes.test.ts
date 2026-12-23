@@ -44,7 +44,7 @@ describe('play modes: settings', () => {
 });
 
 describe('Controller mode: Quiz Night', () => {
-  it('keeps the answer hidden when the timer expires and lets the quizmaster award any team', () => {
+  it('keeps the answer hidden when the timer expires and awards only the team that was asked', () => {
     const { engine } = makeEngine();
     const fx = setupSession(engine, { teams: ['Alpha', 'Beta', 'Gamma'], playersPerTeam: 1 });
     act(engine, fx.sessionId, { type: 'start_game', gameId: 'quiz-night', config: { rounds: 2, formats: ['multiple-choice'], timerSeconds: 30 } });
@@ -62,10 +62,34 @@ describe('Controller mode: Quiz Night', () => {
     expect((pubBefore.game!.view as any).correctAnswer).toBeUndefined();
     expect(JSON.stringify(pubBefore)).not.toContain(explanation);
     expect(JSON.stringify(pubBefore)).not.toContain('"secret"');
-    const alphaPlayer = playerState(engine, fx.sessionId, 'Alpha P1');
-    expect(alphaPlayer.state.game?.view).toBeUndefined();
-    expect(JSON.stringify(alphaPlayer.state)).not.toContain(correct);
-    expect(JSON.stringify(alphaPlayer.state)).not.toContain(explanation);
+    // Joined phones can see the public question. Only the team that was asked can pick an answer.
+    const activeTeamId = before.game!.activeTeamId!;
+    const activeTeamName = before.session.teams.find((t) => t.id === activeTeamId)!.name;
+    const activePlayer = playerState(engine, fx.sessionId, `${activeTeamName} P1`);
+    const activeView = activePlayer.state.game?.view as any;
+    expect(activeView.kind).toBe('choice-quiz');
+    expect(activeView.prompt).toBe(view.prompt);
+    expect(activeView.choices).toEqual(view.choices);
+    expect(activeView.myAnswer).toBeNull();
+    expect(activeView.canAnswer).toBe(true);
+    expect(activeView.correctAnswer).toBeUndefined();
+    expect(activeView.secret).toBeUndefined();
+    expect(JSON.stringify(activePlayer.state)).not.toContain('"correctAnswer"');
+    expect(JSON.stringify(activePlayer.state)).not.toContain(explanation);
+    const otherPlayerName = fx.playerNames.find((name) => name !== `${activeTeamName} P1`)!;
+    const otherPlayer = playerState(engine, fx.sessionId, otherPlayerName);
+    expect((otherPlayer.state.game?.view as any).canAnswer).toBe(false);
+    expect(() => engine.applyPlayerAction(fx.sessionId, otherPlayer.player.id, { type: 'submit_choice', choice: view.choices[0] })).toThrow(/not your team/i);
+
+    // The joined player can pick a choice on their phone; the host sees the pick after the reveal.
+    const activeChoice = view.choices.find((c: string) => c !== correct);
+    engine.applyPlayerAction(fx.sessionId, activePlayer.player.id, { type: 'submit_choice', choice: activeChoice });
+    const afterChoice = playerState(engine, fx.sessionId, `${activeTeamName} P1`);
+    expect((afterChoice.state.game?.view as any).myAnswer).toBe(activeChoice);
+    expect((ctrl(engine, fx.sessionId).game!.view as any).answeredPlayerCount).toBe(1);
+    // Another player's phone never receives someone else's choice.
+    expect((otherPlayer.state.game?.view as any).myAnswer).toBeNull();
+    expect(() => engine.applyPlayerAction(fx.sessionId, activePlayer.player.id, { type: 'submit_choice', choice: 'Not a choice' })).toThrow(/choices/i);
 
     // Timer runs out in controller mode: the timer expires, but the answer stays hidden until the host acts.
     vi.advanceTimersByTime(31_000);
@@ -77,8 +101,10 @@ describe('Controller mode: Quiz Night', () => {
     expect(JSON.stringify(pub(engine, fx.sessionId))).not.toContain(explanation);
     expect(() => gact(engine, fx.sessionId, { type: 'answer', choice: correct })).toThrow(/closed/i);
 
-    // The quizmaster taps the team that got it right: points go to that team and the answer is revealed.
-    const winner = fx.teamIds[2]; // Gamma, not the team that was up first
+    // The quizmaster can only award the team that was asked.
+    const otherTeamId = fx.teamIds.find((id) => id !== activeTeamId)!;
+    expect(() => gact(engine, fx.sessionId, { type: 'award_team', teamId: otherTeamId })).toThrow(/team that was asked/i);
+    const winner = activeTeamId;
     const roundPoints: number = (ctrl(engine, fx.sessionId).game!.view as any).pointsAvailable;
     gact(engine, fx.sessionId, { type: 'award_team', teamId: winner });
 
@@ -92,13 +118,19 @@ describe('Controller mode: Quiz Night', () => {
     expect(afterView.awarded).toBe(roundPoints);
     expect(afterView.awardedPlayerName).toBeNull();
     expect(awarded.session.teams.find((t) => t.id === winner)!.totalScore).toBe(roundPoints);
-    expect(awarded.session.teams.find((t) => t.id === before.game!.activeTeamId!)!.totalScore).toBe(0);
-    // The team that was up stays the active team; the winner is recorded separately for the TV line.
-    expect(awarded.game!.activeTeamId).toBe(before.game!.activeTeamId);
+    expect(awarded.session.teams.find((t) => t.id === otherTeamId)!.totalScore).toBe(0);
+    // The team that was up stays the active team.
+    expect(awarded.game!.activeTeamId).toBe(activeTeamId);
     expect(afterView.awardedTeamId).toBe(winner);
     expect((engine.get(fx.sessionId)!.game!.state.turnLog as any[])[0]).toMatchObject({ teamId: winner, outcome: 'correct', points: roundPoints });
     expect((pub(engine, fx.sessionId).game!.view as any).awardedTeamId).toBe(winner);
     expect((pub(engine, fx.sessionId).game!.view as any).correctAnswer).toBe(correct);
+
+    // The host sees the phone pick marked right or wrong after revealing.
+    const phoneAnswers = (afterView as any).playerAnswers as any[];
+    expect(phoneAnswers).toHaveLength(1);
+    expect(phoneAnswers[0]).toMatchObject({ playerName: `${activeTeamName} P1`, answer: activeChoice, correct: activeChoice === correct });
+    expect((pub(engine, fx.sessionId).game!.view as any).playerAnswers).toBeUndefined();
 
     // The host can move on and the next turn is ready.
     gact(engine, fx.sessionId, { type: 'next' });
@@ -133,18 +165,20 @@ describe('All Playing mode: Quiz Night', () => {
     expect((pubBefore.game!.view as any).correctAnswer).toBeUndefined();
     expect(JSON.stringify(pubBefore)).not.toContain('"secret"');
     expect(JSON.stringify(pubBefore)).not.toContain('"correctAnswer"');
-    const alphaPlayer = playerState(engine, fx.sessionId, 'Alpha P1');
-    expect(alphaPlayer.state.playMode).toBe('all-playing');
-    expect(alphaPlayer.state.game?.playMode).toBe('all-playing');
-    expect((alphaPlayer.state.game?.view as any).kind).toBe('choice-quiz');
-    expect((alphaPlayer.state.game?.view as any).prompt).toBe(prompt);
-    expect((alphaPlayer.state.game?.view as any).choices).toEqual(view.choices);
-    expect(JSON.stringify(alphaPlayer.state)).not.toContain('"correctAnswer"');
-    expect(alphaPlayer.state.game?.timer?.status).toBe('running');
+    const activeTeamName = started.session.teams.find((t) => t.id === activeTeam)!.name;
+    const activePlayer = playerState(engine, fx.sessionId, `${activeTeamName} P1`);
+    expect(activePlayer.state.playMode).toBe('all-playing');
+    expect(activePlayer.state.game?.playMode).toBe('all-playing');
+    expect((activePlayer.state.game?.view as any).kind).toBe('choice-quiz');
+    expect((activePlayer.state.game?.view as any).prompt).toBe(prompt);
+    expect((activePlayer.state.game?.view as any).choices).toEqual(view.choices);
+    expect(JSON.stringify(activePlayer.state)).not.toContain('"correctAnswer"');
+    expect(activePlayer.state.game?.timer?.status).toBe('running');
 
     // In All Playing, the host cannot assign points before the answer is revealed.
-    expect(() => gact(engine, fx.sessionId, { type: 'award_team', teamId: fx.teamIds[1] })).toThrow(/timer|reveal/i);
-    expect(() => gact(engine, fx.sessionId, { type: 'award_player', playerId: alphaPlayer.player.id })).toThrow(/timer|reveal/i);
+    const otherTeamId = fx.teamIds.find((id) => id !== activeTeam)!;
+    expect(() => gact(engine, fx.sessionId, { type: 'award_team', teamId: otherTeamId })).toThrow(/timer|reveal/i);
+    expect(() => gact(engine, fx.sessionId, { type: 'award_player', playerId: activePlayer.player.id })).toThrow(/timer|reveal/i);
 
     // Timer runs out: the answer is revealed on TV and phones, and points wait for assignment.
     vi.advanceTimersByTime(31_000);
@@ -166,14 +200,15 @@ describe('All Playing mode: Quiz Night', () => {
     expect((playerState(engine, fx.sessionId, 'Alpha P1').state.game?.view as any).revealed).toBe(true);
     expect(() => gact(engine, fx.sessionId, { type: 'verdict', result: 'correct' })).toThrow(/assign|no one/i);
 
-    // Assign the answer to a team (not necessarily the team that was up).
-    const winnerTeam = fx.teamIds[1];
+    // Only the team that was asked can get the points.
+    expect(() => gact(engine, fx.sessionId, { type: 'award_team', teamId: otherTeamId })).toThrow(/team that was asked/i);
+    const winnerTeam = activeTeam;
     const points: number = revealedView.pointsAvailable;
     gact(engine, fx.sessionId, { type: 'award_team', teamId: winnerTeam });
     const teamAwarded = ctrl(engine, fx.sessionId);
     expect((teamAwarded.game!.view as any).awardedTeamId).toBe(winnerTeam);
     expect(teamAwarded.session.teams.find((t) => t.id === winnerTeam)!.totalScore).toBe(points);
-    expect(teamAwarded.session.teams.find((t) => t.id === activeTeam)!.totalScore).toBe(0);
+    expect(teamAwarded.session.teams.find((t) => t.id === otherTeamId)!.totalScore).toBe(0);
     expect(teamAwarded.game!.activeTeamId).toBe(activeTeam);
     expect((pub(engine, fx.sessionId).game!.view as any).awardedTeamId).toBe(winnerTeam);
     expect((engine.get(fx.sessionId)!.game!.state.turnLog as any[])[0]).toMatchObject({ teamId: winnerTeam, outcome: 'correct', points });
@@ -186,23 +221,107 @@ describe('All Playing mode: Quiz Night', () => {
     expect((manuallyRevealed.game!.view as any).revealed).toBe(true);
     expect((manuallyRevealed.game!.view as any).awaitingAssignment).toBe(true);
 
-    // Assign the answer to one individual player: personal points only, team totals do not change.
-    const betaPlayer = playerState(engine, fx.sessionId, 'Beta P1');
-    const teamTotalBefore = manuallyRevealed.session.teams.find((t) => t.id === betaPlayer.player.teamId!)!.totalScore;
-    const playerPointsBefore = betaPlayer.player.points;
+    // Assign the answer to one individual player on the active team: personal points only, team totals do not change.
+    const nextActiveTeamId = manuallyRevealed.game!.activeTeamId!;
+    const nextActiveTeamName = manuallyRevealed.session.teams.find((t) => t.id === nextActiveTeamId)!.name;
+    const activeTeamPlayer = playerState(engine, fx.sessionId, `${nextActiveTeamName} P1`);
+    const otherTeamPlayerName = fx.playerNames.find((name) => name !== `${nextActiveTeamName} P1`)!;
+    const otherTeamPlayer = playerState(engine, fx.sessionId, otherTeamPlayerName);
+    expect(() => gact(engine, fx.sessionId, { type: 'award_player', playerId: otherTeamPlayer.player.id })).toThrow(/team that was asked/i);
+    const teamTotalBefore = manuallyRevealed.session.teams.find((t) => t.id === activeTeamPlayer.player.teamId!)!.totalScore;
+    const playerPointsBefore = activeTeamPlayer.player.points;
     const questionPoints: number = (manuallyRevealed.game!.view as any).pointsAvailable;
-    gact(engine, fx.sessionId, { type: 'award_player', playerId: betaPlayer.player.id });
+    gact(engine, fx.sessionId, { type: 'award_player', playerId: activeTeamPlayer.player.id });
     const playerAwarded = ctrl(engine, fx.sessionId);
     const afterView = playerAwarded.game!.view as any;
     expect(afterView.verdict).toBe('correct');
-    expect(afterView.awardedPlayerId).toBe(betaPlayer.player.id);
-    expect(afterView.awardedPlayerName).toBe('Beta P1');
+    expect(afterView.awardedPlayerId).toBe(activeTeamPlayer.player.id);
+    expect(afterView.awardedPlayerName).toBe(`${nextActiveTeamName} P1`);
     expect(afterView.awardedTeamId).toBeNull();
-    expect(playerAwarded.session.players.find((p) => p.id === betaPlayer.player.id)!.points).toBe(playerPointsBefore + questionPoints);
-    expect(playerAwarded.session.teams.find((t) => t.id === betaPlayer.player.teamId!)!.totalScore).toBe(teamTotalBefore);
-    expect((pub(engine, fx.sessionId).game!.view as any).awardedPlayerName).toBe('Beta P1');
-    expect((playerState(engine, fx.sessionId, 'Beta P1').state.game?.view as any).awardedPlayerName).toBe('Beta P1');
-    expect((engine.get(fx.sessionId)!.game!.state.turnLog as any[])[1]).toMatchObject({ teamId: betaPlayer.player.teamId, outcome: 'correct', points: questionPoints });
+    expect(playerAwarded.session.players.find((p) => p.id === activeTeamPlayer.player.id)!.points).toBe(playerPointsBefore + questionPoints);
+    expect(playerAwarded.session.teams.find((t) => t.id === activeTeamPlayer.player.teamId!)!.totalScore).toBe(teamTotalBefore);
+    expect((pub(engine, fx.sessionId).game!.view as any).awardedPlayerName).toBe(`${nextActiveTeamName} P1`);
+    expect((playerState(engine, fx.sessionId, `${nextActiveTeamName} P1`).state.game?.view as any).awardedPlayerName).toBe(`${nextActiveTeamName} P1`);
+    expect((engine.get(fx.sessionId)!.game!.state.turnLog as any[])[1]).toMatchObject({ teamId: activeTeamPlayer.player.teamId, outcome: 'correct', points: questionPoints });
+  });
+});
+
+describe('Player phone answers', () => {
+  it('records choice answers in TV + scoreboard mode without revealing early, then shows them to the host at time-up', () => {
+    const { engine } = makeEngine();
+    const fx = setupSession(engine, { teams: ['Alpha', 'Beta'], playersPerTeam: 1 });
+    setMode(engine, fx.sessionId, 'all-playing');
+    act(engine, fx.sessionId, { type: 'start_game', gameId: 'quiz-night', config: { rounds: 1, formats: ['multiple-choice'], timerSeconds: 30 } });
+    gact(engine, fx.sessionId, { type: 'start' });
+
+    const started = ctrl(engine, fx.sessionId);
+    const view = started.game!.view as any;
+    const choices: string[] = view.choices;
+    const activeTeamName = started.session.teams.find((t) => t.id === started.game!.activeTeamId)!.name;
+    const active = playerState(engine, fx.sessionId, `${activeTeamName} P1`);
+    expect((active.state.game?.view as any).canAnswer).toBe(true);
+    expect((active.state.game?.view as any).myAnswer).toBeNull();
+    expect(JSON.stringify(active.state)).not.toContain('"correctAnswer"');
+    const inactiveName = fx.playerNames.find((name) => name !== `${activeTeamName} P1`)!;
+    const inactive = playerState(engine, fx.sessionId, inactiveName);
+    expect((inactive.state.game?.view as any).canAnswer).toBe(false);
+    expect(() => engine.applyPlayerAction(fx.sessionId, inactive.player.id, { type: 'submit_choice', choice: choices[0] })).toThrow(/not your team/i);
+
+    engine.applyPlayerAction(fx.sessionId, active.player.id, { type: 'submit_choice', choice: choices[0] });
+    const afterPick = playerState(engine, fx.sessionId, `${activeTeamName} P1`);
+    expect((afterPick.state.game?.view as any).myAnswer).toBe(choices[0]);
+    const hostDuring = ctrl(engine, fx.sessionId);
+    expect((hostDuring.game!.view as any).answeredPlayerCount).toBe(1);
+    expect((hostDuring.game!.view as any).revealed).toBe(false);
+    expect((hostDuring.game!.view as any).playerAnswers).toBeUndefined();
+    expect(JSON.stringify(active.state)).not.toContain('"correctAnswer"');
+    expect(JSON.stringify(afterPick.state)).not.toContain('"correctAnswer"');
+
+    // Player can change their choice until time runs out.
+    engine.applyPlayerAction(fx.sessionId, active.player.id, { type: 'submit_choice', choice: choices[1] });
+    expect((playerState(engine, fx.sessionId, `${activeTeamName} P1`).state.game?.view as any).myAnswer).toBe(choices[1]);
+
+    vi.advanceTimersByTime(31_000);
+    const revealed = ctrl(engine, fx.sessionId);
+    const revealedView = revealed.game!.view as any;
+    expect(revealedView.revealed).toBe(true);
+    expect((revealedView.playerAnswers as any[])[0]).toMatchObject({
+      playerName: `${activeTeamName} P1`,
+      answer: choices[1],
+      correct: choices[1] === revealedView.correctAnswer,
+    });
+    const afterTime = playerState(engine, fx.sessionId, `${activeTeamName} P1`);
+    expect((afterTime.state.game?.view as any).myAnswer).toBe(choices[1]);
+    expect((afterTime.state.game?.view as any).canAnswer).toBe(false);
+    expect(() => engine.applyPlayerAction(fx.sessionId, active.player.id, { type: 'submit_choice', choice: choices[0] })).toThrow(/closed/i);
+  });
+
+  it('accepts player choice answers during the Final Showdown question and shows them to the host at reveal', () => {
+    const { engine } = makeEngine();
+    const fx = setupSession(engine, { teams: ['Alpha', 'Beta'], playersPerTeam: 1 });
+    act(engine, fx.sessionId, { type: 'start_game', gameId: 'final-showdown', config: { rounds: 1, timerSeconds: 30 } });
+    gact(engine, fx.sessionId, { type: 'start' });
+    gact(engine, fx.sessionId, { type: 'lock_wagers' });
+
+    const question = ctrl(engine, fx.sessionId).game!.view as any;
+    expect(question.stage).toBe('question');
+    const choices: string[] = question.choices;
+    const alpha = playerState(engine, fx.sessionId, 'Alpha P1');
+    expect((alpha.state.game?.view as any).canAnswer).toBe(true);
+    expect((alpha.state.game?.view as any).myAnswer).toBeNull();
+
+    engine.applyPlayerAction(fx.sessionId, alpha.player.id, { type: 'submit_choice', choice: choices[0] });
+    expect((playerState(engine, fx.sessionId, 'Alpha P1').state.game?.view as any).myAnswer).toBe(choices[0]);
+    expect((ctrl(engine, fx.sessionId).game!.view as any).answeredPlayerCount).toBe(1);
+
+    gact(engine, fx.sessionId, { type: 'reveal' });
+    const revealedView = ctrl(engine, fx.sessionId).game!.view as any;
+    expect(revealedView.stage).toBe('revealed');
+    expect(revealedView.playerAnswers).toEqual([
+      expect.objectContaining({ playerName: 'Alpha P1', answer: choices[0], correct: choices[0] === revealedView.correctAnswer }),
+    ]);
+    expect((pub(engine, fx.sessionId).game!.view as any).playerAnswers).toBeUndefined();
+    expect((pub(engine, fx.sessionId).game!.view as any).myAnswer).toBeUndefined();
   });
 });
 

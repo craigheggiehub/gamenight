@@ -2,6 +2,7 @@ import type {
   Action,
   ControllerState,
   GameMeta,
+  PlayerAction,
   PlayerState,
   PrivateReveal,
   PublicState,
@@ -13,6 +14,7 @@ export type ClientMessage =
   | { type: 'auth'; role: 'display'; sessionCode?: string; pairCode?: string; displayToken?: string }
   | { type: 'auth'; role: 'player'; sessionId: string; playerId: string; playerToken: string }
   | { type: 'action'; actionId: string; action: Action }
+  | { type: 'player_action'; actionId: string; action: PlayerAction }
   | { type: 'ping'; t: number };
 
 export type ServerMessage =
