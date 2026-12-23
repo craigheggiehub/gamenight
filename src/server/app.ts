@@ -104,6 +104,7 @@ export function createApp(opts: AppOptions = {}): GameNightApp {
       const { session, controllerKey } = engine.createSession({
         format: body.format as GameplayFormat | undefined,
         name: typeof body.name === 'string' ? body.name : undefined,
+        playMode: body.playMode === 'all-playing' ? 'all-playing' : body.playMode === 'controller' ? 'controller' : undefined,
       });
       res.status(201).json({ sessionId: session.id, controllerKey, code: session.code, pairCode: session.pairCode });
     } catch (err) {

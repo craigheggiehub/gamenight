@@ -5,7 +5,7 @@ import type {
   PublicSessionInfo,
   RecoverResponse,
 } from '../../shared/protocol';
-import type { GameplayFormat } from '../../shared/types';
+import type { GameplayFormat, PlayMode } from '../../shared/types';
 
 export class ApiError extends Error {
   status: number;
@@ -38,8 +38,8 @@ async function request<T>(url: string, init?: RequestInit): Promise<T> {
   return data as T;
 }
 
-export function createSession(format: GameplayFormat, name?: string): Promise<CreateSessionResponse & { pairCode: string }> {
-  return request('/api/sessions', { method: 'POST', body: JSON.stringify({ format, name }) });
+export function createSession(format: GameplayFormat, name?: string, playMode?: PlayMode): Promise<CreateSessionResponse & { pairCode: string }> {
+  return request('/api/sessions', { method: 'POST', body: JSON.stringify({ format, name, playMode }) });
 }
 
 export function recoverSession(code: string): Promise<RecoverResponse> {

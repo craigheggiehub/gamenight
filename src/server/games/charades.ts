@@ -59,6 +59,7 @@ export function createCharadeModule(opts: CharadeOptions): GameModule {
     s.item = picked.item;
     s.poolExhausted = !!picked.exhausted || !!s.poolExhausted;
     s.promptStatus = 'waiting';
+    s.promptOnController = false;
     s.correctCount = 0;
     s.awarded = false;
     s.scored = false;
@@ -126,6 +127,7 @@ export function createCharadeModule(opts: CharadeOptions): GameModule {
     });
     inst.phase = 'result';
     rt.stopTimer();
+    rt.hidePrivate();
   }
 
   function finishSculpt(rt: GameRuntime, guesserTeamId: string | null) {
@@ -151,6 +153,7 @@ export function createCharadeModule(opts: CharadeOptions): GameModule {
     s.turnLog.push({ round: inst.round, teamId: inst.activeTeamId, prompt: item.prompt, points, correct: points > 0, guessedByTeamId: guesserTeamId });
     inst.phase = 'result';
     rt.stopTimer();
+    rt.hidePrivate();
   }
 
   const module: GameModule = {
@@ -191,6 +194,7 @@ export function createCharadeModule(opts: CharadeOptions): GameModule {
         turnQueue: rt.planTurns(rounds),
         turnIndex: -1,
         promptStatus: 'waiting',
+        promptOnController: false,
         correctCount: 0,
         awarded: false,
         scored: false,
@@ -236,10 +240,14 @@ export function createCharadeModule(opts: CharadeOptions): GameModule {
           const item = s.item as ContentItem;
           const teamId = inst.activeTeamId as string;
           const { title, note } = privateNote(rt);
-          if (variant === 'sound-effects-charades') {
-            // One performer opens the prompt; default to the team target.
-            rt.showPrivate({ kind: 'team', id: teamId }, title, item.prompt, note);
+          const playMode = rt.session.settings.playMode;
+          const onController = action.onController === true || playMode === 'controller';
+          s.promptOnController = onController;
+          if (playMode === 'all-playing' && onController) {
+            // All Playing fallback: show on the host phone only when no team phone is available.
+            rt.showPrivate({ kind: 'host' }, title, item.prompt, note);
           } else {
+            // Controller pass-the-phone and All Playing both target the acting team.
             rt.showPrivate({ kind: 'team', id: teamId }, title, item.prompt, note);
           }
           s.promptStatus = 'open';
@@ -247,17 +255,17 @@ export function createCharadeModule(opts: CharadeOptions): GameModule {
         }
         case 'close_prompt': {
           if (inst.phase !== 'handoff' || s.promptStatus !== 'open') throw new GameError('Open the prompt first.');
+          if (!s.promptOnController) throw new GameError('The prompt is on team phones. Start the timer when the team is ready.');
           rt.hidePrivate();
           s.promptStatus = 'hidden';
-          if (isSculpture) {
-            inst.phase = 'ready';
-          } else {
-            inst.phase = 'ready';
-          }
+          inst.phase = 'ready';
           return;
         }
         case 'begin_turn': {
-          if (inst.phase !== 'ready' || s.promptStatus !== 'hidden') throw new GameError('Hide the prompt before starting the timer.');
+          const readyFromPhone = inst.phase === 'ready' && s.promptStatus === 'hidden';
+          const teamPhonePrompt =
+            rt.session.settings.playMode === 'all-playing' && inst.phase === 'handoff' && s.promptStatus === 'open' && !s.promptOnController;
+          if (!readyFromPhone && !teamPhonePrompt) throw new GameError('Hide or send the prompt before starting the timer.');
           s.promptStatus = 'running';
           if (isSculpture) {
             inst.phase = 'prep';
@@ -367,7 +375,9 @@ export function createCharadeModule(opts: CharadeOptions): GameModule {
         stage === 'handoff'
           ? inst.phase === 'ready'
             ? 'Phone passed. Get ready…'
-            : `${team?.name ?? 'Team'}, get ready…`
+            : s.promptStatus === 'open' && !s.promptOnController
+              ? `Prompt sent to ${team?.name ?? 'team'} phones. Get ready…`
+              : `${team?.name ?? 'Team'}, get ready…`
           : stage === 'acting'
             ? variant === 'sound-effects-charades'
               ? 'Make some noise!'
@@ -394,6 +404,9 @@ export function createCharadeModule(opts: CharadeOptions): GameModule {
       ...publicView,
       prompt: item.prompt,
       promptStatus: s.promptStatus,
+      playMode: rt.session.settings.playMode,
+      promptOnController: !!s.promptOnController,
+      promptSentToTeam: s.promptStatus === 'open' && !s.promptOnController,
       canOpenPrompt: inst.phase === 'handoff' && s.promptStatus === 'waiting',
       guesserName: s.guesserName ?? null,
       guesserPlayerId: s.guesserPlayerId ?? null,

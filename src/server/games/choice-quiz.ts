@@ -92,6 +92,9 @@ export function createChoiceQuizModule(opts: {
     s.scored = false;
     s.verdict = null;
     s.awarded = 0;
+    s.awardedTeamId = null;
+    s.awardedPlayerId = null;
+    s.awardedPlayerName = null;
     s.teamAnswer = null;
     s.guesses = [];
     s.submittedTeamIds = [];
@@ -102,6 +105,12 @@ export function createChoiceQuizModule(opts: {
 
   function addPoints(rt: GameRuntime, teamId: string, points: number, reason: string) {
     if (points > 0) rt.award(teamId, points, reason);
+  }
+
+  // Stop a live clock without erasing the "time is up" expired state on the TV.
+  function stopClock(rt: GameRuntime) {
+    const status = rt.instance.timer?.status;
+    if (status === 'running' || status === 'paused') rt.stopTimer();
   }
 
   function logTurn(rt: GameRuntime, outcome: 'correct' | 'wrong' | 'skipped', points: number, teamId?: string) {
@@ -129,6 +138,9 @@ export function createChoiceQuizModule(opts: {
     s.scored = true;
     s.verdict = correct ? 'correct' : 'wrong';
     s.awarded = pts;
+    s.awardedTeamId = correct ? teamId : null;
+    s.awardedPlayerId = null;
+    s.awardedPlayerName = null;
     if (correct) addPoints(rt, teamId, pts, `${meta.name}: correct answer`);
     logTurn(rt, correct ? 'correct' : 'wrong', pts);
   }
@@ -206,6 +218,9 @@ export function createChoiceQuizModule(opts: {
         scored: false,
         verdict: null,
         awarded: 0,
+        awardedTeamId: null,
+        awardedPlayerId: null,
+        awardedPlayerName: null,
         closestTeamIds: null,
         turnLog: [],
         poolExhausted: false,
@@ -242,12 +257,13 @@ export function createChoiceQuizModule(opts: {
         }
         case 'answer': {
           if (inst.phase !== 'question') throw new GameError('Answers are closed.');
+          if (inst.timer?.status === 'expired') throw new GameError('Time is up. Answers are closed.');
           const spec = formatById.get(s.format)!;
           if (spec.kind !== 'choice') throw new GameError('This question needs the host to reveal the answer.');
           const item = s.item as ContentItem;
           const choice = typeof action.choice === 'string' ? action.choice : '';
           if (!item.choices?.includes(choice)) throw new GameError('That is not one of the choices.');
-          rt.stopTimer();
+          stopClock(rt);
           s.teamAnswer = choice;
           s.revealed = true;
           inst.phase = 'revealed';
@@ -274,7 +290,7 @@ export function createChoiceQuizModule(opts: {
           if (s.format !== 'closest-answer') throw new GameError('Guesses are only used in Closest Answer.');
           if (inst.phase !== 'question') throw new GameError('Answers are already locked.');
           if ((s.guesses as any[]).length === 0) throw new GameError('Enter at least one team guess before locking.');
-          rt.stopTimer();
+          stopClock(rt);
           s.revealed = true;
           inst.phase = 'revealed';
           s.closestTeamIds = computeClosest(rt);
@@ -283,7 +299,7 @@ export function createChoiceQuizModule(opts: {
         }
         case 'reveal': {
           if (inst.phase !== 'question') throw new GameError('The answer is already revealed.');
-          rt.stopTimer();
+          stopClock(rt);
           s.revealed = true;
           inst.phase = 'revealed';
           if (s.format === 'closest-answer') {
@@ -308,10 +324,76 @@ export function createChoiceQuizModule(opts: {
         case 'verdict': {
           if (inst.phase !== 'revealed') throw new GameError('Reveal the answer first.');
           if (s.skipped) throw new GameError('This question was skipped. Use score controls to add points.');
+          if (rt.session.settings.playMode === 'all-playing') {
+            throw new GameError('Tap a team or player to assign points, or choose no one got it right.');
+          }
           if (s.format === 'closest-answer') throw new GameError('Use "Award closest" for a Closest Answer question.');
           const result = action.result === 'correct' ? 'correct' : action.result === 'wrong' ? 'wrong' : null;
           if (!result) throw new GameError('Choose correct or wrong.');
           applyVerdict(rt, result === 'correct');
+          return;
+        }
+        case 'award_team': {
+          if (s.format === 'closest-answer') throw new GameError('Use "Award closest" for a Closest Answer question.');
+          if (s.scored) throw new GameError('Points for this turn are already settled. Use score controls to adjust.');
+          if (s.skipped) throw new GameError('This question was skipped. Use score controls to add points.');
+          if (inst.phase !== 'revealed' && rt.session.settings.playMode !== 'controller') {
+            throw new GameError('Wait for the timer or reveal the answer before assigning points.');
+          }
+          const teamId = String(action.teamId ?? '');
+          if (!rt.team(teamId)) throw new GameError('Unknown team.');
+          const item = s.item as ContentItem;
+          const spec = formatById.get(s.format)!;
+          const pts = pointsFor(item, s.cluesRevealed, spec.kind);
+          stopClock(rt);
+          s.revealed = true;
+          inst.phase = 'revealed';
+          s.scored = true;
+          s.verdict = 'correct';
+          s.awarded = pts;
+          s.awardedTeamId = teamId;
+          s.awardedPlayerId = null;
+          s.awardedPlayerName = null;
+          inst.activeTeamId = teamId;
+          addPoints(rt, teamId, pts, `${meta.name}: correct answer`);
+          logTurn(rt, 'correct', pts, teamId);
+          return;
+        }
+        case 'award_player': {
+          if (s.format === 'closest-answer') throw new GameError('Use "Award closest" for a Closest Answer question.');
+          if (s.scored) throw new GameError('Points for this turn are already settled. Use score controls to adjust.');
+          if (s.skipped) throw new GameError('This question was skipped. Use score controls to add points.');
+          if (inst.phase !== 'revealed' && rt.session.settings.playMode !== 'controller') {
+            throw new GameError('Wait for the timer or reveal the answer before assigning points.');
+          }
+          const player = rt.session.players.find((p) => p.id === String(action.playerId ?? ''));
+          if (!player) throw new GameError('Unknown player.');
+          const item = s.item as ContentItem;
+          const spec = formatById.get(s.format)!;
+          const pts = pointsFor(item, s.cluesRevealed, spec.kind);
+          stopClock(rt);
+          s.revealed = true;
+          inst.phase = 'revealed';
+          s.scored = true;
+          s.verdict = 'correct';
+          s.awarded = pts;
+          s.awardedTeamId = null;
+          s.awardedPlayerId = player.id;
+          s.awardedPlayerName = player.name;
+          rt.awardPlayer(player.id, pts, `${meta.name}: correct answer`);
+          logTurn(rt, 'correct', pts, player.teamId ?? undefined);
+          return;
+        }
+        case 'no_answer': {
+          if (inst.phase !== 'revealed') throw new GameError('Reveal the answer before closing this question.');
+          if (s.scored) throw new GameError('Points for this turn are already settled.');
+          if (s.format === 'closest-answer') throw new GameError('Use "Award closest" for a Closest Answer question.');
+          s.skipped = true;
+          s.scored = true;
+          s.verdict = null;
+          s.awarded = 0;
+          stopClock(rt);
+          logTurn(rt, 'skipped', 0);
           return;
         }
         case 'award_closest': {
@@ -337,18 +419,31 @@ export function createChoiceQuizModule(opts: {
       const inst = rt.instance;
       const s = inst.state;
       if (inst.phase !== 'question') return;
-      s.revealed = true;
-      inst.phase = 'revealed';
-      s.skipped = true;
+      // Controller mode: the quizmaster decides when to reveal. The timer stops,
+      // but the answer stays hidden until the host reveals or awards points.
+      if (rt.session.settings.playMode === 'controller') return;
       if (s.format === 'closest-answer' && (s.guesses as any[]).length > 0) {
+        s.revealed = true;
+        inst.phase = 'revealed';
         s.skipped = false;
         s.closestTeamIds = computeClosest(rt);
         const cfg = getConfig(rt as any);
         if (cfg.autoScore) awardClosest(rt);
-      } else {
+      } else if (s.format === 'closest-answer') {
+        s.revealed = true;
+        inst.phase = 'revealed';
+        s.skipped = true;
         s.scored = true;
         s.verdict = null;
         logTurn(rt, 'skipped', 0);
+      } else {
+        // All Playing: reveal the answer when the timer runs out, then let the
+        // host assign points to a team or a player (or close with no answer).
+        s.revealed = true;
+        inst.phase = 'revealed';
+        s.skipped = false;
+        s.scored = false;
+        s.verdict = null;
       }
     },
 
@@ -400,6 +495,12 @@ export function createChoiceQuizModule(opts: {
       scored: !!s.scored,
       verdict: s.verdict,
       awarded: s.awarded ?? 0,
+      awardedTeamId: s.awardedTeamId ?? null,
+      awardedPlayerId: s.awardedPlayerId ?? null,
+      awardedPlayerName: s.awardedPlayerName ?? null,
+      playMode: rt.session.settings.playMode,
+      awaitingAssignment: revealed && !s.scored && !s.skipped && s.verdict === null && spec.kind !== 'closest',
+      pointsAvailable: pointsFor(item, s.cluesRevealed, spec.kind),
       autoScore: cfg.autoScore,
       pointsForWhoAmI: spec.kind === 'clues' && !s.scored ? pointsFor(item, s.cluesRevealed, spec.kind) : undefined,
       pointsSchedule: spec.kind === 'clues' ? CLUE_POINTS : undefined,

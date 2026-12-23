@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import type { GameLibraryEntry } from '../../shared/protocol';
-import { CHILD_AGE_GROUPS, CHILD_AGE_GROUP_INFO, type Player, type SessionSettings, type Team } from '../../shared/types';
+import { CHILD_AGE_GROUPS, CHILD_AGE_GROUP_INFO, PLAY_MODE_INFO, type Player, type SessionSettings, type Team } from '../../shared/types';
 import { timerWithPrefs, usePrefs } from '../lib/prefs';
 import { Badge, Button, Card, Modal, Segmented, Stepper, Toggle, cn } from '../components/ui';
 import { GameIcon, Icon } from '../components/Icon';
@@ -158,6 +158,15 @@ export function GameConfigSheet({
           {game.supportsTV && <Badge className="border-cyan-300/30 bg-cyan-400/10 text-cyan-100"><Icon name="tv" className="h-3.5 w-3.5" /> TV ready</Badge>}
         </div>
         <p className="text-sm text-white/75">{game.description}</p>
+        <div className="rounded-2xl border border-white/10 bg-black/25 px-3 py-2.5 text-sm">
+          <div className="font-extrabold text-white/85">Play mode: {PLAY_MODE_INFO[settings.playMode].label}</div>
+          <p className="mt-0.5 text-xs leading-relaxed text-white/55">
+            {settings.playMode === 'all-playing'
+              ? 'Questions show on the TV and joined player phones. Answers stay hidden until the timer ends or you reveal, then you assign points to a team or player.'
+              : 'One quizmaster phone runs the game. Answers stay hidden on the TV until you reveal, then tap the team or player who got it right.'}
+            {' '}Change this in Night settings.
+          </p>
+        </div>
         {childGroup && (
           <div className="rounded-2xl border border-amber-300/30 bg-amber-400/10 px-3 py-2 text-sm font-semibold text-amber-100">
             <span className="inline-flex items-start gap-1.5"><Icon name="child" className="mt-0.5 h-4 w-4 shrink-0" /> <span>Child mode: this game will use questions and prompts for ages {CHILD_AGE_GROUP_INFO[childGroup].short}.</span></span>

@@ -231,6 +231,8 @@ export function HostPage() {
   useEffect(() => {
     const reveal = state?.privateReveal ?? null;
     if (!reveal) return;
+    // All Playing prompts go to team or player phones; only host-targeted reveals open on the controller.
+    if (state?.session.settings.playMode === 'all-playing' && reveal.target?.kind !== 'host') return;
     setOverlay((current) => {
       if (current && current.id === reveal.id) return current;
       sound.play('reveal');

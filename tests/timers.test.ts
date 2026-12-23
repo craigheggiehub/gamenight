@@ -16,16 +16,17 @@ afterEach(() => {
   vi.useRealTimers();
 });
 
-function startQuiz(engine: SessionEngine, sessionId: string, timerSeconds = 30, formats = ['multiple-choice']) {
+function startQuiz(engine: SessionEngine, sessionId: string, timerSeconds = 30, formats = ['multiple-choice'], playMode?: 'controller' | 'all-playing') {
+  if (playMode) act(engine, sessionId, { type: 'update_settings', settings: { playMode } });
   act(engine, sessionId, { type: 'start_game', gameId: 'quiz-night', config: { rounds: 1, formats, timerSeconds } });
   gact(engine, sessionId, { type: 'start' });
 }
 
 describe('server-authoritative timers', () => {
-  it('expires on time, closes answers and reveals the answer with no points', () => {
+  it('All Playing: expires on time, closes answers, reveals the answer and waits for assignment', () => {
     const { engine } = makeEngine();
     const fx = setupSession(engine, { teams: ['Alpha', 'Beta'], playersPerTeam: 0 });
-    startQuiz(engine, fx.sessionId, 30);
+    startQuiz(engine, fx.sessionId, 30, ['multiple-choice'], 'all-playing');
     const started = ctrl(engine, fx.sessionId);
     expect(started.game!.timer.status).toBe('running');
     expect(started.game!.timer.endsAt! - started.game!.timer.startedAt!).toBe(30000);
@@ -41,13 +42,20 @@ describe('server-authoritative timers', () => {
     c = ctrl(engine, fx.sessionId);
     expect(c.game!.phase).toBe('revealed');
     expect(c.game!.timer.status).toBe('expired');
-    expect((c.game!.view as any).skipped).toBe(true);
-    expect((c.game!.view as any).scored).toBe(true);
+    expect((c.game!.view as any).revealed).toBe(true);
+    expect((c.game!.view as any).awaitingAssignment).toBe(true);
+    expect((c.game!.view as any).scored).toBe(false);
+    expect((c.game!.view as any).skipped).toBe(false);
     expect(c.session.teams.find((t) => t.id === active)!.totalScore).toBe(0);
     expect((pub(engine, fx.sessionId).game!.view as any).revealed).toBe(true);
 
-    // Late answers are rejected after expiry.
+    // Late answers are rejected after expiry. In All Playing the host assigns points (or closes the question).
     expect(() => gact(engine, fx.sessionId, { type: 'answer', choice: correct })).toThrow(/closed/i);
+    expect(() => gact(engine, fx.sessionId, { type: 'verdict', result: 'correct' })).toThrow(/assign|no one/i);
+    gact(engine, fx.sessionId, { type: 'no_answer' });
+    c = ctrl(engine, fx.sessionId);
+    expect((c.game!.view as any).skipped).toBe(true);
+    expect((c.game!.view as any).scored).toBe(true);
     expect(() => gact(engine, fx.sessionId, { type: 'verdict', result: 'correct' })).toThrow(/skipped/i);
 
     // Refreshing or re-reading state does not reset the expired timer or restart it.
@@ -66,7 +74,7 @@ describe('server-authoritative timers', () => {
   it('pause stops the countdown, resume continues it and extend adds only the requested time', () => {
     const { engine } = makeEngine();
     const fx = setupSession(engine, { teams: ['Alpha', 'Beta'], playersPerTeam: 0 });
-    startQuiz(engine, fx.sessionId, 30);
+    startQuiz(engine, fx.sessionId, 30, ['multiple-choice'], 'all-playing');
     const startEndsAt = ctrl(engine, fx.sessionId).game!.timer.endsAt!;
 
     vi.advanceTimersByTime(10_000);
@@ -209,7 +217,7 @@ describe('server-authoritative timers', () => {
     let store = new Store(dbPath);
     let engine = new SessionEngine({ store, content });
     const fx = setupSession(engine, { teams: ['Alpha', 'Beta'], playersPerTeam: 0 });
-    startQuiz(engine, fx.sessionId, 30);
+    startQuiz(engine, fx.sessionId, 30, ['multiple-choice'], 'all-playing');
     const endsAt = ctrl(engine, fx.sessionId).game!.timer.endsAt!;
     vi.advanceTimersByTime(12_000);
     engine.dispose();
@@ -226,7 +234,8 @@ describe('server-authoritative timers', () => {
     const c = ctrl(engine, fx.sessionId);
     expect(c.game!.phase).toBe('revealed');
     expect(c.game!.timer.status).toBe('expired');
-    expect((c.game!.view as any).skipped).toBe(true);
+    expect((c.game!.view as any).revealed).toBe(true);
+    expect((c.game!.view as any).awaitingAssignment).toBe(true);
     engine.dispose();
     store.close();
     fs.rmSync(dir, { recursive: true, force: true });

@@ -53,6 +53,7 @@ export function createTelephoneModule(meta: GameMeta): GameModule {
     s.poolExhausted = !!picked.exhausted || !!s.poolExhausted;
     s.actorIndex = 0;
     s.promptStatus = 'waiting';
+    s.promptOnController = false;
     s.finalGuess = '';
     s.correct = null;
     s.scored = false;
@@ -80,6 +81,7 @@ export function createTelephoneModule(meta: GameMeta): GameModule {
     const cfg = cfgOf(rt as any);
     const chain = s.chain as ChainPlayer[];
     rt.stopTimer();
+    rt.hidePrivate();
     const next = (s.actorIndex as number) + 1;
     if (next > chain.length - 2) {
       rt.instance.phase = 'final_guess';
@@ -134,6 +136,7 @@ export function createTelephoneModule(meta: GameMeta): GameModule {
         chain: [] as ChainPlayer[],
         actorIndex: 0,
         promptStatus: 'waiting',
+        promptOnController: false,
         finalGuess: '',
         correct: null,
         scored: false,
@@ -166,18 +169,32 @@ export function createTelephoneModule(meta: GameMeta): GameModule {
           if (inst.phase !== 'handoff' || s.promptStatus !== 'waiting') throw new GameError('The prompt cannot be opened now.');
           const first = chain[0];
           const item = s.item as ContentItem;
+          const playMode = rt.session.settings.playMode;
+          const onController = action.onController === true || playMode === 'controller';
+          s.promptOnController = onController;
           rt.showPrivate(
-            { kind: 'player', id: first.playerId },
+            playMode === 'all-playing' && onController ? { kind: 'host' } : { kind: 'player', id: first.playerId },
             `🤫 Your secret prompt — ${first.name}`,
             item.prompt,
-            `Pass the phone to ${first.name} only. Act it out for ${chain[1]?.name ?? 'the next player'} without words. Then hide the prompt and return the phone to the host.`,
+            onController
+              ? `Pass the phone to ${first.name} only. Act it out for ${chain[1]?.name ?? 'the next player'} without words. Then hide the prompt and return the phone to the host.`
+              : `Keep this phone with you. Act it out for ${chain[1]?.name ?? 'the next player'} without words. The prompt disappears when your turn ends.`,
           );
           s.promptStatus = 'open';
           return;
         }
         case 'close_prompt': {
           if (inst.phase !== 'handoff' || s.promptStatus !== 'open') throw new GameError('Open the prompt first.');
+          if (!s.promptOnController) throw new GameError('The prompt is on the first player\'s phone.');
           rt.hidePrivate();
+          beginActing(rt, 0);
+          return;
+        }
+        case 'begin_acting': {
+          if (inst.phase !== 'handoff' || s.promptStatus !== 'open') throw new GameError('Send the prompt first.');
+          if (rt.session.settings.playMode !== 'all-playing' || s.promptOnController) {
+            throw new GameError('Hide the prompt on the host phone before starting.');
+          }
           beginActing(rt, 0);
           return;
         }
@@ -189,6 +206,7 @@ export function createTelephoneModule(meta: GameMeta): GameModule {
         case 'finish_guess': {
           if (inst.phase !== 'final_guess') throw new GameError('The final guess has not started yet.');
           rt.stopTimer();
+          rt.hidePrivate();
           s.finalGuess = typeof action.guess === 'string' ? action.guess.replace(/\s+/g, ' ').trim().slice(0, 80) : '';
           s.promptStatus = 'done';
           inst.phase = 'result';
@@ -240,6 +258,7 @@ export function createTelephoneModule(meta: GameMeta): GameModule {
       if (inst.phase === 'acting') {
         advanceActor(rt);
       } else if (inst.phase === 'final_guess') {
+        rt.hidePrivate();
         s.finalGuess = '';
         inst.phase = 'result';
       }
@@ -276,7 +295,10 @@ export function createTelephoneModule(meta: GameMeta): GameModule {
     let message: string;
     if (inst.phase === 'handoff') {
       stage = 'handoff';
-      message = `Pass the phone to ${chain[0].name}`;
+      message =
+        rt.session.settings.playMode === 'all-playing' && !s.promptOnController
+          ? `${chain[0].name}, check your phone`
+          : `Pass the phone to ${chain[0].name}`;
     } else if (inst.phase === 'acting') {
       stage = 'acting';
       message = `${chain[actorIndex].name} is acting for ${chain[actorIndex + 1].name}`;
@@ -312,6 +334,9 @@ export function createTelephoneModule(meta: GameMeta): GameModule {
       firstPlayerId: chain[0].playerId,
       prompt: stage === 'result' ? item.prompt : null,
       promptOpen: s.promptStatus === 'open',
+      promptOnController: !!s.promptOnController,
+      canStartActing: inst.phase === 'handoff' && s.promptStatus === 'open' && !s.promptOnController,
+      playMode: rt.session.settings.playMode,
       canNext: inst.phase === 'result',
       scored: !!s.scored,
     };

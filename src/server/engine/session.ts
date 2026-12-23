@@ -18,6 +18,7 @@ import {
   type GameResult,
   type Player,
   type PlayerState,
+  type PlayMode,
   type PrivateTarget,
   type PublicGameView,
   type PublicPlayer,
@@ -101,6 +102,9 @@ export class SessionEngine {
       else if (!isChildAgeGroup(p.ageGroup)) p.ageGroup = '8-10';
       if (typeof p.points !== 'number' || !Number.isFinite(p.points)) p.points = 0;
     }
+    if (session.settings.playMode !== 'controller' && session.settings.playMode !== 'all-playing') {
+      session.settings.playMode = 'controller';
+    }
     this.sessions.set(session.id, session);
     this.armTimer(session);
     return session;
@@ -122,10 +126,11 @@ export class SessionEngine {
     return loaded ? this.cache(loaded) : null;
   }
 
-  createSession(opts: { format?: GameplayFormat; name?: string } = {}): { session: InternalSession; controllerKey: string } {
+  createSession(opts: { format?: GameplayFormat; name?: string; playMode?: PlayMode } = {}): { session: InternalSession; controllerKey: string } {
     const now = this.now();
     const formats: GameplayFormat[] = ['teams', 'individual', 'coop', 'quick', 'mixed'];
     const format: GameplayFormat = opts.format && formats.includes(opts.format) ? opts.format : 'teams';
+    const playMode: PlayMode = opts.playMode === 'all-playing' ? 'all-playing' : 'controller';
     let code = makeSessionCode();
     let guard = 0;
     while (this.store.loadSessionByCode(code) && guard++ < 50) code = makeSessionCode();
@@ -143,7 +148,7 @@ export class SessionEngine {
       status: 'setup',
       teams: [],
       players: [],
-      settings: { ...DEFAULT_SETTINGS },
+      settings: { ...DEFAULT_SETTINGS, playMode },
       scoreEvents: [],
       nextScoreSeq: 1,
       usedContentIds: [],
@@ -537,6 +542,21 @@ export class SessionEngine {
           gameName: GAME_MAP[instance.gameId]?.name,
         });
       },
+      awardPlayer(playerId, delta, reason) {
+        const player = session.players.find((p) => p.id === playerId);
+        if (!player) return;
+        engine.addScoreEvent(session, {
+          teamId: player.teamId ?? '',
+          playerId: player.id,
+          delta,
+          kind: delta >= 0 ? 'player_award' : 'player_deduct',
+          reason,
+          now,
+          gameId: instance.gameId,
+          gameInstanceId: instance.id,
+          gameName: GAME_MAP[instance.gameId]?.name,
+        });
+      },
       startTimer(ms, label) {
         instance.timer = { status: 'running', durationMs: ms, startedAt: now, endsAt: now + ms, label };
       },
@@ -609,6 +629,10 @@ export class SessionEngine {
         if (patch.scoringMode !== undefined) {
           if (!['native', 'championship'].includes(patch.scoringMode)) throw new GameError('Invalid scoring mode.');
           next.scoringMode = patch.scoringMode;
+        }
+        if (patch.playMode !== undefined) {
+          if (!['controller', 'all-playing'].includes(patch.playMode)) throw new GameError('Invalid play mode.');
+          next.playMode = patch.playMode;
         }
         if (patch.defaultTimerSeconds !== undefined) {
           const n = Number(patch.defaultTimerSeconds);
@@ -1093,6 +1117,7 @@ export class SessionEngine {
       status: session.status,
       format: session.format,
       scoringMode: session.settings.scoringMode,
+      playMode: session.settings.playMode,
       teams: this.publicTeams(session),
       players: this.publicPlayers(session),
       game: gameEnvelope,
@@ -1167,6 +1192,10 @@ export class SessionEngine {
     const team = session.teams.find((t) => t.id === player.teamId) ?? null;
     const mod = session.game ? GAME_MODULES[session.game.gameId] : undefined;
     const activeTeam = session.game?.activeTeamId ? session.teams.find((t) => t.id === session.game!.activeTeamId) : undefined;
+    const playerGameView =
+      session.game && mod && session.settings.playMode === 'all-playing'
+        ? mod.publicView({ session, instance: session.game, content: this.content })
+        : undefined;
     return {
       role: 'player',
       serverNow: now,
@@ -1187,10 +1216,14 @@ export class SessionEngine {
               round: session.game.round,
               totalRounds: session.game.totalRounds,
               activeTeamName: activeTeam?.name,
+              playMode: session.settings.playMode,
+              timer: session.game.timer,
+              view: playerGameView,
             }
           : null,
       status: session.status,
       scoringMode: session.settings.scoringMode,
+      playMode: session.settings.playMode,
       champion: session.champion,
     };
   }

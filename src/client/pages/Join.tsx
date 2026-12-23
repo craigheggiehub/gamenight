@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import type { PublicSessionInfo } from '../../shared/protocol';
-import { CHILD_AGE_GROUPS, CHILD_AGE_GROUP_INFO, type ChildAgeGroup, type PlayerKind } from '../../shared/types';
+import { CHILD_AGE_GROUPS, CHILD_AGE_GROUP_INFO, PLAY_MODE_INFO, type ChildAgeGroup, type PlayerKind, type PlayerState } from '../../shared/types';
+import { formatClock, useCountdown } from '../lib/useCountdown';
 import { fetchPublicSession, joinSession } from '../lib/api';
 import { usePlayerSocket } from '../lib/socket';
 import { clearPlayerCreds, loadPlayerCreds, savePlayerCreds, type PlayerCreds } from '../lib/storage';
@@ -13,6 +14,85 @@ import { PlayerAvatar, RankBadge } from '../components/Leaderboard';
 // Joined player device view (strictly restricted: no host controls, no secrets
 // unless the server targets this player with a private reveal)
 // ---------------------------------------------------------------------------
+function PlayerAllPlayingCard({ game, offset }: { game: NonNullable<PlayerState['game']>; offset: number }) {
+  const view = game.view;
+  const cd = useCountdown(game.timer, offset);
+  if (!view || view.kind !== 'choice-quiz') {
+    return (
+      <Card>
+        <div className="flex items-center justify-between gap-2">
+          <div className="text-xs font-extrabold tracking-[0.22em] text-white/50 uppercase">Now playing</div>
+          <span className="rounded-full bg-emerald-400/15 px-2.5 py-1 text-[0.65rem] font-extrabold text-emerald-100 uppercase">{PLAY_MODE_INFO['all-playing'].short}</span>
+        </div>
+        <div className="mt-1 text-xl font-extrabold">{game.name}</div>
+        <div className="mt-1 text-sm text-white/60">
+          {game.phase === 'game_complete' ? 'Game finished — waiting for the host.' : 'Watch the TV and get ready. Your phone will show the question when it is time.'}
+        </div>
+      </Card>
+    );
+  }
+  const formatKind = view.formatKind ?? 'choice';
+  const answerText = view.correctAnswer ?? '';
+  const timerLive = game.timer && game.timer.status !== 'idle' && game.timer.status !== 'expired';
+  return (
+    <Card className="space-y-3">
+      <div className="flex flex-wrap items-center gap-1.5">
+        <span className="rounded-full bg-emerald-400/15 px-2.5 py-1 text-[0.65rem] font-extrabold text-emerald-100 uppercase">{PLAY_MODE_INFO['all-playing'].short}</span>
+        <span className="text-xs font-extrabold tracking-[0.18em] text-white/50 uppercase">Round {Math.max(1, game.round)} of {game.totalRounds}</span>
+        {timerLive && (
+          <span className={cn('ml-auto rounded-full px-2.5 py-1 font-mono text-sm font-black tabular-nums', cd.seconds <= 5 ? 'bg-rose-500/25 text-rose-100' : 'bg-white/10 text-white')}>
+            {game.timer!.status === 'paused' ? 'Paused' : formatClock(cd.seconds)}
+          </span>
+        )}
+      </div>
+      {view.prompt && <h2 className="text-xl leading-snug font-extrabold">{view.prompt}</h2>}
+      {formatKind === 'clues' && (view.clues ?? []).length > 0 && (
+        <ol className="space-y-1.5">
+          {(view.clues ?? []).map((clue, i) => (
+            <li key={i} className="flex gap-2 rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-sm text-white/85">
+              <span className="font-black text-cyan-300">{i + 1}</span>
+              <span>{clue}</span>
+            </li>
+          ))}
+        </ol>
+      )}
+      {formatKind === 'choice' && view.choices && (
+        <div className="grid gap-1.5">
+          {view.choices.map((choice, i) => {
+            const isCorrect = !!view.revealed && choice === answerText;
+            return (
+              <div key={choice} className={cn('flex items-center gap-2 rounded-xl border px-3 py-2 text-sm font-bold', isCorrect ? 'border-emerald-400 bg-emerald-500/20 text-white' : 'border-white/10 bg-white/5 text-white/80')}>
+                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-white/10 text-xs font-black">{String.fromCharCode(65 + i)}</span>
+                <span className="min-w-0 flex-1">{choice}</span>
+                {isCorrect && <Icon name="check" className="h-4 w-4 text-emerald-300" strokeWidth={2.6} />}
+              </div>
+            );
+          })}
+        </div>
+      )}
+      {view.revealed ? (
+        <div className="space-y-2">
+          {(formatKind === 'choice' || formatKind === 'clues') && answerText && (
+            <div className="rounded-2xl border border-emerald-400/40 bg-emerald-500/15 p-3">
+              <div className="text-[0.65rem] font-extrabold tracking-[0.18em] text-emerald-200 uppercase">Answer</div>
+              <div className="text-lg font-black">{answerText}</div>
+            </div>
+          )}
+          {view.verdict === 'correct' && (
+            <p className="rounded-2xl border border-emerald-400/40 bg-emerald-500/10 px-3 py-2 text-center text-sm font-extrabold text-emerald-200">
+              {view.awardedPlayerName ? `${view.awardedPlayerName} +${view.awarded ?? 0} points` : `${view.awardedTeamId ? 'A team' : 'Correct'} +${view.awarded ?? 0} points`}
+            </p>
+          )}
+          {!view.scored && !view.skipped && view.verdict === null && <p className="text-center text-sm text-white/65">Answer revealed. The host is choosing who gets the points.</p>}
+          {view.skipped && <p className="text-center text-sm text-white/55">No points this turn.</p>}
+        </div>
+      ) : (
+        <p className="text-center text-xs font-semibold text-white/50">Answer aloud or write it down. The answer appears when the timer ends or the host reveals it.</p>
+      )}
+    </Card>
+  );
+}
+
 function PlayerHome({ creds, onLeave }: { creds: PlayerCreds; onLeave: () => void }) {
   const { state, reveal, status, error, setReveal } = usePlayerSocket(creds);
   const [showSecret, setShowSecret] = useState(false);
@@ -113,14 +193,22 @@ function PlayerHome({ creds, onLeave }: { creds: PlayerCreds; onLeave: () => voi
           </div>
         </Card>
       ) : state.game ? (
-        <Card>
-          <div className="text-xs font-extrabold tracking-[0.22em] text-white/50 uppercase">Now playing</div>
-          <div className="mt-1 text-xl font-extrabold">{state.game.name}</div>
-          <div className="mt-1 text-sm text-white/60">
-            {state.game.phase === 'game_complete' ? 'Game finished — waiting for the host.' : `Round ${Math.max(1, state.game.round)} of ${state.game.totalRounds}`}
-            {state.game.activeTeamName ? ` · ${state.game.activeTeamName} is up` : ''}
-          </div>
-        </Card>
+        state.playMode === 'all-playing' ? (
+          <PlayerAllPlayingCard game={state.game} offset={Date.now() - state.serverNow} />
+        ) : (
+          <Card>
+            <div className="flex items-center justify-between gap-2">
+              <div className="text-xs font-extrabold tracking-[0.22em] text-white/50 uppercase">Now playing</div>
+              <span className="rounded-full bg-violet-400/15 px-2.5 py-1 text-[0.65rem] font-extrabold text-violet-100 uppercase">{PLAY_MODE_INFO.controller.short}</span>
+            </div>
+            <div className="mt-1 text-xl font-extrabold">{state.game.name}</div>
+            <div className="mt-1 text-sm text-white/60">
+              {state.game.phase === 'game_complete' ? 'Game finished — waiting for the host.' : `Round ${Math.max(1, state.game.round)} of ${state.game.totalRounds}`}
+              {state.game.activeTeamName ? ` · ${state.game.activeTeamName} is up` : ''}
+            </div>
+            <p className="mt-2 text-xs text-white/45">The quizmaster phone runs this game. Watch the TV for the question and answer.</p>
+          </Card>
+        )
       ) : (
         <Card className="text-sm text-white/65">The host is setting things up. Keep this page open — your private prompts will appear here when it is your turn.</Card>
       )}

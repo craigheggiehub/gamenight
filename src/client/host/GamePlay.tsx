@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { GameLibraryEntry } from '../../shared/protocol';
+import { PLAY_MODE_INFO } from '../../shared/types';
 import type {
   BlanketyControllerView,
   CategoriesControllerView,
@@ -129,6 +130,9 @@ function QuizControls({ state, game, view, run }: { state: ControllerState; game
   const [drafts, setDrafts] = useState<Record<string, string>>({});
   const [busy, setBusy] = useState(false);
   const teams = [...state.session.teams].sort((a, b) => a.order - b.order);
+  const players = state.session.players;
+  const playMode = state.session.settings.playMode;
+  const allPlaying = playMode === 'all-playing';
   const isLast = game.round >= game.totalRounds;
 
   useEffect(() => {
@@ -156,6 +160,9 @@ function QuizControls({ state, game, view, run }: { state: ControllerState; game
   const explanation = view.explanation ?? view.secret?.explanation ?? '';
   const allClues = view.secret?.allClues ?? view.clues ?? [];
   const cluesShown = view.clues?.length ?? 0;
+  const awardedTeam = view.awardedTeamId ? teams.find((t) => t.id === view.awardedTeamId) : null;
+  const awardedPlayerName = view.awardedPlayerName ?? (view.awardedPlayerId ? players.find((p) => p.id === view.awardedPlayerId)?.name ?? null : null);
+  const pointsAvailable = view.pointsAvailable ?? 0;
 
   const submitClosest = async (teamId: string) => {
     const raw = drafts[teamId];
@@ -197,6 +204,7 @@ function QuizControls({ state, game, view, run }: { state: ControllerState; game
     <div className="space-y-3">
       <div className="flex flex-wrap items-center gap-1.5">
         <span className="rounded-full bg-cyan-400/15 px-3 py-1 text-xs font-extrabold text-cyan-100 uppercase">{view.formatLabel ?? 'Question'}</span>
+        <span className={cn('rounded-full px-3 py-1 text-xs font-extrabold uppercase', allPlaying ? 'bg-emerald-400/15 text-emerald-100' : 'bg-violet-400/15 text-violet-100')}>{PLAY_MODE_INFO[playMode].short}</span>
         {view.category && <span className="rounded-full bg-white/8 px-3 py-1 text-xs font-bold text-white/70">{view.category}</span>}
         <span className="ml-auto">
           <TeamPill state={state} teamId={game.activeTeamId} />
@@ -232,22 +240,19 @@ function QuizControls({ state, game, view, run }: { state: ControllerState; game
         </div>
       )}
 
-      {/* CHOICE formats */}
+      {/* CHOICE formats — host reference list. Points are assigned with the winner buttons. */}
       {formatKind === 'choice' && view.choices && (
         <>
-          {!revealed && <p className="text-sm font-semibold text-white/55">Tap the answer the team gave.</p>}
+          {!revealed && <p className="text-sm font-semibold text-white/55">{allPlaying ? 'Read the question aloud. The answer stays hidden on the TV and player phones until the timer ends or you reveal it.' : 'Ask the question. The answer stays hidden on the TV until you pick who got it right.'}</p>}
           <div className="grid gap-2">
             {view.choices.map((choice, i) => {
               const isCorrect = choice === view.secret?.correctAnswer;
               const isTeamAnswer = view.teamAnswer === choice;
               return (
-                <button
+                <div
                   key={choice}
-                  type="button"
-                  disabled={revealed}
-                  onClick={() => void run({ type: 'answer', choice })}
                   className={cn(
-                    'flex min-h-[3.4rem] w-full items-center gap-3 rounded-2xl border-2 px-4 py-2.5 text-left text-lg font-bold transition-all',
+                    'flex min-h-[3.4rem] w-full items-center gap-3 rounded-2xl border-2 px-4 py-2.5 text-left text-lg font-bold',
                     revealed
                       ? isCorrect
                         ? 'border-emerald-400 bg-emerald-500/20 text-white'
@@ -255,8 +260,8 @@ function QuizControls({ state, game, view, run }: { state: ControllerState; game
                           ? 'border-rose-400 bg-rose-500/15 text-white/85'
                           : 'border-white/8 bg-white/4 text-white/40'
                       : isCorrect
-                        ? 'border-cyan-300/70 bg-cyan-400/10 text-white active:scale-[0.98]'
-                        : 'border-white/12 bg-white/5 text-white active:scale-[0.98]',
+                        ? 'border-cyan-300/70 bg-cyan-400/10 text-white'
+                        : 'border-white/12 bg-white/5 text-white',
                   )}
                 >
                   <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white/10 text-sm font-black text-white/70">{String.fromCharCode(65 + i)}</span>
@@ -266,7 +271,7 @@ function QuizControls({ state, game, view, run }: { state: ControllerState; game
                   ) : isCorrect ? (
                     <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-cyan-400/20 px-2 py-0.5 text-[0.65rem] font-black text-cyan-100"><Icon name="check" className="h-3 w-3" strokeWidth={2.8} /> ANSWER</span>
                   ) : null}
-                </button>
+                </div>
               );
             })}
           </div>
@@ -344,10 +349,60 @@ function QuizControls({ state, game, view, run }: { state: ControllerState; game
         </div>
       )}
 
-      {!revealed && formatKind !== 'closest' && (
-        <Button variant="secondary" size="lg" className="w-full" onClick={() => run({ type: 'reveal' })}>
-          <Icon name="eye" className="h-4 w-4" /> Reveal Answer (no team answered)
+      {!revealed && formatKind !== 'closest' && allPlaying && (
+        <Button size="lg" className="w-full" onClick={() => run({ type: 'reveal' })}>
+          <Icon name="eye" className="h-4 w-4" /> Reveal Answer Now
         </Button>
+      )}
+
+      {/* Winner buttons: controller mode awards straight from the question; all playing assigns after reveal. */}
+      {formatKind !== 'closest' && (allPlaying ? revealed : true) && (
+        <Card className="space-y-3">
+          {!view.scored && !view.skipped ? (
+            <>
+              <div>
+                <h3 className="text-xl font-black">Who got it right?</h3>
+                <p className="mt-1 text-sm text-white/60">
+                  {!revealed
+                    ? 'Tap a team or player. Their points are added and the answer is revealed on the TV.'
+                    : allPlaying
+                      ? 'Tap a team or one player to give them the points. The answer is already on screen.'
+                      : 'Tap a team or one player to give them the points.'}
+                </p>
+              </div>
+              <div className="grid grid-cols-2 gap-2">
+                {teams.map((t) => (
+                  <Button key={t.id} size="xl" variant="success" onClick={() => void run({ type: 'award_team', teamId: t.id })}>
+                    <TeamGlyph icon={t.icon} className="h-5 w-5" /> {t.name} +{pointsAvailable}
+                  </Button>
+                ))}
+              </div>
+              {players.length > 0 && (
+                <details className="rounded-2xl border border-white/10 bg-black/25 p-3">
+                  <summary className="cursor-pointer text-sm font-extrabold text-white/75">Award one player instead</summary>
+                  <div className="mt-2 grid grid-cols-2 gap-2">
+                    {players.map((p) => (
+                      <Button key={p.id} size="lg" variant="secondary" onClick={() => void run({ type: 'award_player', playerId: p.id })}>
+                        <span className="truncate">{p.name}</span>
+                      </Button>
+                    ))}
+                  </div>
+                </details>
+              )}
+              <Button variant="secondary" size="lg" className="w-full" onClick={() => void run(revealed ? { type: 'no_answer' } : { type: 'reveal', skip: true })}>
+                <Icon name="x" className="h-4 w-4" /> No one got it right
+              </Button>
+            </>
+          ) : view.scored && view.verdict === 'correct' ? (
+            <div className="rounded-2xl border border-emerald-400/50 bg-emerald-500/15 px-4 py-3 text-center text-lg font-black text-emerald-200">
+              <span className="inline-flex items-center gap-1.5"><Icon name="check" className="h-5 w-5" strokeWidth={2.6} /> {awardedPlayerName ?? awardedTeam?.name ?? 'Winner'} +{view.awarded ?? 0} points</span>
+            </div>
+          ) : view.scored && view.verdict === 'wrong' ? (
+            <div className="rounded-2xl border border-rose-400/40 bg-rose-500/10 px-4 py-3 text-center text-lg font-black text-rose-200">Wrong — no points</div>
+          ) : (
+            <p className="text-center text-sm font-bold text-white/55">No one got it right — no points this turn.</p>
+          )}
+        </Card>
       )}
 
       {/* Revealed answer for choice and clues */}
@@ -363,26 +418,6 @@ function QuizControls({ state, game, view, run }: { state: ControllerState; game
               {explanation}
             </div>
           )}
-          {view.verdict === 'correct' && (
-            <div className="rounded-2xl border border-emerald-400/50 bg-emerald-500/15 px-4 py-3 text-center text-lg font-black text-emerald-200">
-              <Icon name="check" className="h-5 w-5" strokeWidth={2.6} /> Correct! +{view.awarded ?? 0} points
-            </div>
-          )}
-          {view.verdict === 'wrong' && <div className="inline-flex w-full items-center justify-center gap-1.5 rounded-2xl border border-rose-400/40 bg-rose-500/10 px-4 py-3 text-center text-lg font-black text-rose-200"><Icon name="x" className="h-5 w-5" strokeWidth={2.6} /> Wrong — no points</div>}
-          {!view.verdict && !view.scored && !view.skipped && (
-            <div>
-              <div className="mb-2 text-xs font-extrabold tracking-[0.2em] text-white/55 uppercase">Was the team right?</div>
-              <div className="grid grid-cols-2 gap-2">
-                <Button size="xl" variant="success" onClick={() => run({ type: 'verdict', result: 'correct' })}>
-                  <Icon name="check" className="h-5 w-5" strokeWidth={2.6} /> Correct
-                </Button>
-                <Button size="xl" variant="secondary" onClick={() => run({ type: 'verdict', result: 'wrong' })}>
-                  <Icon name="x" className="h-5 w-5" strokeWidth={2.6} /> Wrong
-                </Button>
-              </div>
-            </div>
-          )}
-          {view.skipped && !view.verdict && <p className="text-center text-sm font-bold text-white/55">Nobody answered — no points awarded.</p>}
         </div>
       )}
 
@@ -390,9 +425,13 @@ function QuizControls({ state, game, view, run }: { state: ControllerState; game
 
       {revealed && (
         <>
-          {formatKind === 'closest' && !view.scored && !view.skipped && (view.closestTeamIds ?? []).length > 0 ? null : (
-            <NextButton isLast={isLast} label="Next Question" onClick={() => run({ type: 'next' })} />
-          )}
+          {formatKind === 'closest'
+            ? !view.scored && !view.skipped && (view.closestTeamIds ?? []).length > 0
+              ? null
+              : <NextButton isLast={isLast} label="Next Question" onClick={() => run({ type: 'next' })} />
+            : view.scored || view.skipped
+              ? <NextButton isLast={isLast} label="Next Question" onClick={() => run({ type: 'next' })} />
+              : null}
         </>
       )}
     </div>
@@ -413,23 +452,28 @@ function CharadeControls({ state, game, view, meta, run }: { state: ControllerSt
   const teamPlayers = (team?.playerIds ?? []).map((pid) => state.session.players.find((p) => p.id === pid)).filter(Boolean) as { id: string; name: string }[];
   const otherTeams = state.session.teams.filter((t) => t.active && t.id !== view.teamId).sort((a, b) => a.order - b.order);
   const promptHidden = view.promptStatus === 'hidden';
+  const allPlaying = state.session.settings.playMode === 'all-playing';
+  const promptSentToTeam = !!view.promptSentToTeam;
 
   return (
     <div className="space-y-3">
       <div className="flex flex-wrap items-center gap-2">
         <TeamPill state={state} teamId={view.teamId} />
+        <span className={cn('rounded-full px-3 py-1 text-xs font-extrabold uppercase', allPlaying ? 'bg-emerald-400/15 text-emerald-100' : 'bg-violet-400/15 text-violet-100')}>{PLAY_MODE_INFO[state.session.settings.playMode].short}</span>
         {view.variation && <span className="rounded-full bg-amber-400/15 px-3 py-1 text-xs font-extrabold text-amber-100">Variation: {view.variation}</span>}
       </div>
 
-      {view.stage === 'handoff' && !promptHidden && (
+      {view.stage === 'handoff' && !promptHidden && !promptSentToTeam && (
         <Card className="space-y-3">
-          <h3 className="flex items-center gap-2 text-xl font-black"><Icon name="eyeOff" className="h-5 w-5 text-amber-200" /> Show the secret prompt</h3>
+          <h3 className="flex items-center gap-2 text-xl font-black"><Icon name="eyeOff" className="h-5 w-5 text-amber-200" /> {allPlaying ? 'Send the secret prompt' : 'Show the secret prompt'}</h3>
           <p className="text-sm text-white/65">
-            {variant === 'reverse-charades'
-              ? 'Pass the phone to the acting team only. Choose the guesser first, and make sure they look away.'
-              : variant === 'sound-effects-charades'
-                ? 'Pass the phone to the sound performer. No words, no gestures — sound effects only.'
-                : 'Pass the phone to the sculpting team. They will get sculpting time, then the other teams guess.'}
+            {allPlaying
+              ? `The secret prompt goes only to ${team?.name ?? 'the acting team'}'s joined phones. The TV and other teams never see it.`
+              : variant === 'reverse-charades'
+                ? 'Pass the phone to the acting team only. Choose the guesser first, and make sure they look away.'
+                : variant === 'sound-effects-charades'
+                  ? 'Pass the phone to the sound performer. No words, no gestures — sound effects only.'
+                  : 'Pass the phone to the sculpting team. They will get sculpting time, then the other teams guess.'}
           </p>
           {variant === 'reverse-charades' && (
             <div>
@@ -465,9 +509,26 @@ function CharadeControls({ state, game, view, meta, run }: { state: ControllerSt
             </div>
           )}
           <Button size="xl" disabled={!view.canOpenPrompt} onClick={() => void run({ type: 'open_prompt' })}>
-            <Icon name="eye" className="h-5 w-5" /> Open Private Prompt for {team?.name ?? 'the team'}
+            <Icon name="eye" className="h-5 w-5" /> {allPlaying ? 'Send Prompt to Team Phones' : `Open Private Prompt for ${team?.name ?? 'the team'}`}
           </Button>
+          {allPlaying && (
+            <Button variant="secondary" size="lg" className="w-full" disabled={!view.canOpenPrompt} onClick={() => void run({ type: 'open_prompt', onController: true })}>
+              <Icon name="eyeOff" className="h-4 w-4" /> No team phone? Show on this phone instead
+            </Button>
+          )}
           {!view.canOpenPrompt && <p className="text-sm font-semibold text-amber-200">Prompt is already open on this phone.</p>}
+        </Card>
+      )}
+
+      {view.stage === 'handoff' && promptSentToTeam && (
+        <Card className="space-y-3">
+          <h3 className="flex items-center gap-2 text-xl font-black"><Icon name="check" className="h-5 w-5 text-emerald-300" /> Prompt sent to team phones</h3>
+          <p className="text-sm text-white/65">
+            Only {team?.name ?? 'the acting team'} can see the prompt on their phones. The TV stays clean. Start the timer when the team is ready.
+          </p>
+          <Button size="xl" variant="success" onClick={() => void run({ type: 'begin_turn' })}>
+            <Icon name="play" className="h-5 w-5" /> {isSculpture ? 'Start Sculpting Timer' : 'Start Timer & Begin Turn'}
+          </Button>
         </Card>
       )}
 
@@ -562,10 +623,39 @@ function TelephoneControls({ state, game, view, meta, run }: { state: Controller
   }
   const last = view.players[view.players.length - 1];
   const first = view.players[0];
+  const allPlaying = state.session.settings.playMode === 'all-playing';
+  const promptOnThisPhone = !!view.promptOnController;
 
   return (
     <div className="space-y-3">
-      {view.stage === 'handoff' && (
+      {view.stage === 'handoff' && allPlaying && (
+        <Card className="space-y-3">
+          <h3 className="flex items-center gap-2 text-xl font-black"><Icon name="phoneHandset" className="h-5 w-5 text-amber-200" /> {view.promptOpen && !promptOnThisPhone ? `${first?.name ?? 'Player 1'}, check your phone` : `${first?.name ?? 'Player 1'}, get ready on your phone`}</h3>
+          <p className="text-sm text-white/65">
+            Only {first?.name ?? 'the first player'} sees the secret prompt, on their own phone. They will act it out for {view.players[1]?.name ?? 'the next player'} without words. The TV keeps the chain hidden.
+          </p>
+          {!view.promptOpen && (
+            <>
+              <Button size="xl" onClick={() => void run({ type: 'open_prompt' })}>
+                <Icon name="eye" className="h-5 w-5" /> Send Secret Prompt to {first?.name ?? 'Player 1'}'s Phone
+              </Button>
+              <Button variant="secondary" size="lg" className="w-full" onClick={() => void run({ type: 'open_prompt', onController: true })}>
+                <Icon name="eyeOff" className="h-4 w-4" /> No phone? Show on this phone instead
+              </Button>
+            </>
+          )}
+          {view.promptOpen && !promptOnThisPhone && view.canStartActing && (
+            <Button size="xl" variant="success" onClick={() => void run({ type: 'begin_acting' })}>
+              <Icon name="play" className="h-5 w-5" /> Start Acting
+            </Button>
+          )}
+          {view.promptOpen && promptOnThisPhone && (
+            <p className="text-sm font-semibold text-amber-200">Hide the prompt on this phone to start acting.</p>
+          )}
+        </Card>
+      )}
+
+      {view.stage === 'handoff' && !allPlaying && (
         <Card className="space-y-3">
           <h3 className="flex items-center gap-2 text-xl font-black"><Icon name="phoneHandset" className="h-5 w-5 text-amber-200" /> Pass the phone to {first?.name ?? 'the first player'}</h3>
           <p className="text-sm text-white/65">

@@ -4,9 +4,11 @@ import type { GameLibraryEntry, GameLibraryResponse } from '../../shared/protoco
 import {
   DEFAULT_TEAM_NAMES,
   FORMAT_INFO,
+  PLAY_MODE_INFO,
   TEAM_COLORS,
   TEAM_ICONS,
   type GameplayFormat,
+  type PlayMode,
 } from '../../shared/types';
 import { createSession, fetchGames } from '../lib/api';
 import { useControllerSocket } from '../lib/socket';
@@ -25,6 +27,7 @@ export function SetupPage() {
   const navigate = useNavigate();
   const [step, setStep] = useState(0);
   const [format, setFormat] = useState<GameplayFormat>('teams');
+  const [playMode, setPlayMode] = useState<PlayMode>('controller');
   const [name, setName] = useState('');
   const [creds, setCreds] = useState<ControllerCreds | null>(null);
   const [busy, setBusy] = useState(false);
@@ -49,7 +52,7 @@ export function SetupPage() {
     setError(null);
     setBusy(true);
     try {
-      const res = await createSession(format, name.trim() || undefined);
+      const res = await createSession(format, name.trim() || undefined, playMode);
       const next: ControllerCreds = { sessionId: res.sessionId, controllerKey: res.controllerKey, code: res.code };
       saveCreds(next);
       setCreds(next);
@@ -152,6 +155,33 @@ export function SetupPage() {
                 </span>
               </button>
             ))}
+          </div>
+          <div>
+            <div className="mb-1.5 text-[0.68rem] font-extrabold tracking-[0.16em] text-white/55 uppercase">Play mode</div>
+            <div className="grid grid-cols-2 gap-2.5">
+              {(['controller', 'all-playing'] as PlayMode[]).map((m) => (
+                <button
+                  key={m}
+                  type="button"
+                  onClick={() => setPlayMode(m)}
+                  aria-pressed={playMode === m}
+                  className={cn(
+                    'rounded-2xl border-2 p-3 text-left transition-all',
+                    playMode === m
+                      ? 'border-cyan-300/60 bg-gradient-to-br from-cyan-400/12 via-violet-500/10 to-pink-500/10 shadow-lg shadow-cyan-500/10'
+                      : 'border-white/10 bg-white/4 hover:border-white/20 hover:bg-white/8',
+                  )}
+                >
+                  <span className="flex items-center justify-between gap-2">
+                    <span className="block font-extrabold">{PLAY_MODE_INFO[m].label}</span>
+                    <span className={cn('flex h-5 w-5 shrink-0 items-center justify-center rounded-full border-2', playMode === m ? 'border-cyan-200 bg-cyan-300 text-slate-950' : 'border-white/25')}>
+                      {playMode === m ? <Icon name="check" className="h-3 w-3" strokeWidth={2.8} /> : ''}
+                    </span>
+                  </span>
+                </button>
+              ))}
+            </div>
+            <p className="mt-2 text-xs leading-relaxed text-white/55">{PLAY_MODE_INFO[playMode].description}</p>
           </div>
           <label className="block">
             <span className="mb-1.5 block text-[0.68rem] font-extrabold tracking-[0.16em] text-white/55 uppercase">Session name (optional)</span>

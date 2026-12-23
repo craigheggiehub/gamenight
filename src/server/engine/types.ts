@@ -85,6 +85,8 @@ export interface GameRuntime extends ViewRuntime {
   pickItem(gameType: string, predicate?: (item: ContentItem) => boolean): { item: ContentItem; exhausted: boolean } | null;
   pickItemAny(gameTypes: string[], predicate?: (item: ContentItem) => boolean): { item: ContentItem; exhausted: boolean } | null;
   award(teamId: string, delta: number, reason: string): void;
+  /** Personal bonus points for one player. Does not change team totals. */
+  awardPlayer(playerId: string, delta: number, reason: string): void;
   startTimer(ms: number, label?: string): void;
   stopTimer(): void;
   showPrivate(target: PrivateTarget, title: string, prompt: string, note?: string): void;

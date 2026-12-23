@@ -524,9 +524,10 @@ export function QuizTv({ state, game, view, offset }: { state: PublicState; game
               <div className="tv-title mt-1 text-4xl sm:text-5xl xl:text-6xl">{answer}</div>
             </div>
             {view.explanation && <p className="mx-auto max-w-3xl text-base text-white/70 sm:text-xl">{view.explanation}</p>}
-            {view.skipped && !view.verdict && <p className="text-base font-bold text-white/50 sm:text-lg">Nobody answered — no points this round.</p>}
-            {view.verdict === 'correct' && <p className="inline-flex items-center gap-2 text-xl font-black text-emerald-300 sm:text-2xl"><Icon name="check" className="h-7 w-7" strokeWidth={2.6} /> {activeTeam?.name ?? 'Team'} scores{view.awarded ? ` +${view.awarded}` : ''}!</p>}
+            {view.skipped && !view.verdict && <p className="text-base font-bold text-white/50 sm:text-lg">No one got it right — no points this round.</p>}
+            {view.verdict === 'correct' && <p className="inline-flex items-center gap-2 text-xl font-black text-emerald-300 sm:text-2xl"><Icon name="check" className="h-7 w-7" strokeWidth={2.6} /> {view.awardedPlayerName ?? activeTeam?.name ?? 'Team'} scores{view.awarded ? ` +${view.awarded}` : ''}!</p>}
             {view.verdict === 'wrong' && <p className="inline-flex items-center gap-2 text-xl font-black text-rose-300 sm:text-2xl"><Icon name="x" className="h-7 w-7" strokeWidth={2.6} /> Not this time, {activeTeam?.name ?? 'team'}.</p>}
+            {view.awaitingAssignment && <p className="anim-pulse-soft text-base font-extrabold tracking-wide text-cyan-200 sm:text-xl">Who got it right? The host is awarding the points.</p>}
           </div>
         )}
       </div>

@@ -5,6 +5,8 @@ export type Difficulty = 'easy' | 'medium' | 'hard';
 export type DifficultyPref = Difficulty | 'mixed';
 export type PhysicalLevel = 'none' | 'low' | 'medium' | 'high';
 export type ScoringMode = 'native' | 'championship';
+
+export type PlayMode = 'controller' | 'all-playing';
 export type PhysicalPref = 'all' | 'low' | 'medium';
 
 export const TEAM_COLORS = [
@@ -93,6 +95,7 @@ export interface SessionSettings {
   difficulty: DifficultyPref;
   familyFriendly: boolean;
   scoringMode: ScoringMode;
+  playMode: PlayMode;
   defaultTimerSeconds: number;
   rounds: number;
   physical: PhysicalPref;
@@ -103,6 +106,7 @@ export const DEFAULT_SETTINGS: SessionSettings = {
   difficulty: 'mixed',
   familyFriendly: true,
   scoringMode: 'championship',
+  playMode: 'controller',
   defaultTimerSeconds: 30,
   rounds: 6,
   physical: 'all',
@@ -209,6 +213,12 @@ export interface ChoiceQuizView {
   scored?: boolean;
   verdict?: 'correct' | 'wrong' | null;
   awarded?: number;
+  awardedTeamId?: string | null;
+  awardedPlayerId?: string | null;
+  awardedPlayerName?: string | null;
+  playMode?: PlayMode;
+  awaitingAssignment?: boolean;
+  pointsAvailable?: number;
   pointsSchedule?: number[];
   autoScore?: boolean;
   note?: string;
@@ -249,6 +259,9 @@ export interface CharadeControllerView extends CharadeView {
   prompt: string | null; // full prompt for host only
   promptStatus: 'waiting' | 'open' | 'hidden' | 'running' | 'done';
   canOpenPrompt: boolean;
+  playMode?: PlayMode;
+  promptOnController?: boolean;
+  promptSentToTeam?: boolean;
   guesserName?: string | null;
   guesserPlayerId?: string | null;
   guessedByTeamId?: string | null;
@@ -278,6 +291,9 @@ export interface TelephoneControllerView extends TelephoneView {
   firstPlayerId?: string;
   canNext: boolean;
   promptOpen?: boolean;
+  promptOnController?: boolean;
+  canStartActing?: boolean;
+  playMode?: PlayMode;
   scored?: boolean;
 }
 
@@ -451,6 +467,7 @@ export interface PublicState {
   status: SessionStatus;
   format: GameplayFormat;
   scoringMode: ScoringMode;
+  playMode: PlayMode;
   teams: PublicTeam[];
   players: PublicPlayer[];
   game: PublicGameEnvelope | null;
@@ -514,9 +531,19 @@ export interface PlayerState {
   teams: PublicTeam[];
   players: PublicPlayer[];
   points: number;
-  game: { name: string; phase: string; round: number; totalRounds: number; activeTeamName?: string } | null;
+  game: {
+    name: string;
+    phase: string;
+    round: number;
+    totalRounds: number;
+    activeTeamName?: string;
+    playMode?: PlayMode;
+    timer?: TimerState;
+    view?: PublicGameView;
+  } | null;
   status: SessionStatus;
   scoringMode: ScoringMode;
+  playMode: PlayMode;
   champion: { teamIds: string[]; decidedBy: ScoringMode } | null;
 }
 
@@ -653,6 +680,19 @@ export const SCORING_MODE_INFO: Record<ScoringMode, { label: string; description
   native: {
     label: 'Native points',
     description: 'Every point scored in a game is added to the overall total.',
+  },
+};
+
+export const PLAY_MODE_INFO: Record<PlayMode, { label: string; short: string; description: string }> = {
+  controller: {
+    label: 'Controller',
+    short: 'Controller',
+    description: 'One quizmaster phone runs the game. Answers stay hidden on the TV and player phones until you reveal them. Tap the team or player who got it right to award points.',
+  },
+  'all-playing': {
+    label: 'All Playing',
+    short: 'All Playing',
+    description: 'Everyone plays. Questions show on the TV and joined player phones. Answers stay hidden until the timer runs out or you tap reveal, then assign points to a team or a player.',
   },
 };
 

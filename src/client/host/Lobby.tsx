@@ -5,6 +5,7 @@ import {
   CHILD_AGE_GROUP_INFO,
   DEFAULT_TEAM_NAMES,
   FORMAT_INFO,
+  PLAY_MODE_INFO,
   SCORING_MODE_INFO,
   TEAM_COLORS,
   TEAM_ICONS,
@@ -15,6 +16,7 @@ import {
   type DifficultyPref,
   type GameplayFormat,
   type PhysicalPref,
+  type PlayMode,
   type Player,
   type PlayerKind,
   type ScoringMode,
@@ -785,6 +787,18 @@ function NightTab({
       <Card>
         <SectionTitle>Gameplay</SectionTitle>
         <div className="space-y-3">
+          <div>
+            <div className="mb-1.5 text-xs font-extrabold tracking-wide text-white/55 uppercase">Play mode</div>
+            <Segmented
+              options={[
+                { value: 'controller', label: 'Controller' },
+                { value: 'all-playing', label: 'All Playing' },
+              ]}
+              value={s.playMode}
+              onChange={(v) => setSettings({ playMode: v as PlayMode })}
+            />
+            <p className="mt-1.5 text-xs text-white/50">{PLAY_MODE_INFO[s.playMode].description}</p>
+          </div>
           <div>
             <div className="mb-1.5 text-xs font-extrabold tracking-wide text-white/55 uppercase">Scoring mode</div>
             <Segmented
