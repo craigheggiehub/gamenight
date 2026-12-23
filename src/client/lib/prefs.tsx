@@ -62,6 +62,7 @@ export function PrefsProvider({ children }: { children: ReactNode }) {
     sound.setEnabled(prefs.sound);
     sound.setMusicEnabled(prefs.music);
     sound.setVolume(prefs.volume);
+    if (prefs.music) sound.preloadBackgroundMusic();
   }, [prefs]);
 
   // Browsers only allow audio after a user gesture: unlock on the first interaction.

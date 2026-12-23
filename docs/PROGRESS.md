@@ -11,7 +11,7 @@ Updated: 23 December 2026.
 
 **Session, teams, players, scoring**
 - Session creation with 6-character code + 4-digit pair code + controller key (hashed server-side); rename; format; settings (difficulty, family-friendly, physical preference, scoring mode, default timer, default rounds, turn order).
-- Dynamic teams (no hard-coded max), name/colour/icon/order/delete, players, unassigned players, join by player phone (`/api/sessions/join` + token), presence tracking. Team editor offers 40 colour swatches, a custom colour picker and 40 vector icons.
+- Dynamic teams (no hard-coded max), name/colour/icon/order/delete, players, unassigned players, join by player phone (`/api/sessions/join` + token), presence tracking. Team editor offers 40 colour swatches, a custom colour picker and 100 vector icons with quick picks.
 - Score ledger with award/deduct/correction/undo/championship events, native totals, championship totals `[10,7,5,3,2,1]` with competition ranking, native vs championship standings, champion tie-breaks, reset scores, reset unused questions, cross-game persistence.
 - Recovery codes (one-time, 10 min) rotate the controller key and lock out the old controller socket.
 
@@ -31,7 +31,7 @@ Updated: 23 December 2026.
 **Clients**
 - Home (hero, Start, Quick Play, How It Works, Settings modal: sound effects, background music, volume, reduced motion/high contrast/large text/extra-large/extended timers, recover host, links; speaker button in the nav).
 - Setup wizard: Format → Teams (add, rename, colour/icon editor, reorder, delete) → Players (add, edit, Adult/Child + child age group) → Connect TV (code, pair code, QR, link, live status, skip allowed) → Select Game (library reused).
-- Host panel: Scores tab (pairing card with QR, live TV/player status, ranked scoreboard, tap-to-adjust score sheet with +1/+5/+10/+25, deductions, custom, undo, history), Teams tab (CRUD, 40 colours + custom colour picker, 40 icons, reorder, player assignment, two-tap delete), Games tab (search/filter, metadata, content counts, config sheet), Night tab (Smart Night, settings, recovery code, resets, end session).
+- Host panel: Scores tab (pairing card with QR, live TV/player status, ranked scoreboard, tap-to-adjust score sheet with +1/+5/+10/+25, deductions, custom, undo, history), Teams tab (CRUD, 40 colours + custom colour picker, 100 icons with quick picks, reorder, player assignment, two-tap delete), Games tab (search/filter, metadata, content counts, config sheet), Night tab (Smart Night, settings, recovery code, resets, end session).
 - Gameplay: controller components for all seven view families, shared timer bar, game-complete podium with next playlist stage / play again / another game / end night, leave confirmation, quick score sheet, toasts, reconnect banner, ended-champion screen with reopen/fresh night.
 - TV display: pairing screen, welcome with team cards, per-game TV screens for all games, podium, champion celebration with confetti, timer rings, animated score ticker, event sounds, reconnect overlay, viewport-height typography scaling, sound panel and fullscreen toggles.
 - Player page: join by code, pick team, restricted home, tap-to-reveal private prompt overlay with auto-hide.

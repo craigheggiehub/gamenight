@@ -1,4 +1,4 @@
-import { TEAM_COLORS, TEAM_ICONS } from '../../shared/types';
+import { TEAM_COLORS, TEAM_ICONS, TEAM_QUICK_ICONS } from '../../shared/types';
 import { TeamGlyph } from './Icon';
 import { cn } from './ui';
 
@@ -45,26 +45,41 @@ export function TeamColourPicker({
   );
 }
 
-/** Shared vector icon picker for team editors. */
+function IconButton({ icon, selected, onChange }: { icon: string; selected: boolean; onChange: (icon: string) => void }) {
+  return (
+    <button
+      type="button"
+      aria-label={`Icon ${icon}`}
+      aria-pressed={selected}
+      onClick={() => onChange(icon)}
+      className={cn(
+        'flex h-8 w-8 items-center justify-center rounded-xl font-black sm:h-9 sm:w-9',
+        selected ? 'bg-white text-[#0B1026] shadow-md' : 'bg-white/8 text-white/70 hover:bg-white/14',
+      )}
+    >
+      <TeamGlyph icon={icon} />
+    </button>
+  );
+}
+
+/** Shared vector icon picker for team editors, with a quick-picks row. */
 export function TeamIconPicker({ icon, onChange }: { icon: string; onChange: (icon: string) => void }) {
+  const moreIcons = TEAM_ICONS.filter((ic) => !TEAM_QUICK_ICONS.includes(ic));
   return (
     <div className="mt-3">
-      <div className="mb-1.5 text-[0.68rem] font-extrabold tracking-[0.2em] text-white/45 uppercase">Icon</div>
+      <div className="mb-1.5 flex items-center justify-between gap-2">
+        <span className="text-[0.68rem] font-extrabold tracking-[0.2em] text-white/45 uppercase">Quick picks</span>
+        <span className="text-[0.68rem] font-bold text-white/35">{TEAM_ICONS.length} icons</span>
+      </div>
       <div className="flex flex-wrap gap-1.5">
-        {TEAM_ICONS.map((ic) => (
-          <button
-            key={ic}
-            type="button"
-            aria-label={`Icon ${ic}`}
-            aria-pressed={icon === ic}
-            onClick={() => onChange(ic)}
-            className={cn(
-              'flex h-8 w-8 items-center justify-center rounded-xl font-black sm:h-9 sm:w-9',
-              icon === ic ? 'bg-white text-[#0B1026] shadow-md' : 'bg-white/8 text-white/70 hover:bg-white/14',
-            )}
-          >
-            <TeamGlyph icon={ic} />
-          </button>
+        {TEAM_QUICK_ICONS.map((ic) => (
+          <IconButton key={ic} icon={ic} selected={icon === ic} onChange={onChange} />
+        ))}
+      </div>
+      <div className="mt-3 mb-1.5 text-[0.68rem] font-extrabold tracking-[0.2em] text-white/45 uppercase">More icons</div>
+      <div className="flex max-h-52 flex-wrap gap-1.5 overflow-y-auto pr-1 sm:max-h-60">
+        {moreIcons.map((ic) => (
+          <IconButton key={ic} icon={ic} selected={icon === ic} onChange={onChange} />
         ))}
       </div>
     </div>

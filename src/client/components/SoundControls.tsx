@@ -20,7 +20,7 @@ export function SoundControls({ onToast }: { onToast?: (msg: string) => void }) 
       />
       <Toggle
         label="Background music"
-        description="The soft loop on the lobby and intro screens, and the winner fanfare."
+        description="The soft loop from the home screen through setup, lobby and intros, plus the winner fanfare."
         checked={prefs.music}
         onChange={(v) => setPref('music', v)}
       />

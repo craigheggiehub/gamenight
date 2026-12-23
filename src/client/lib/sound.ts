@@ -97,6 +97,8 @@ class SoundEngine {
   private retrying = false;
   private backgroundBuffer: AudioBuffer | null = null;
   private backgroundLoad: Promise<AudioBuffer | null> | null = null;
+  private backgroundData: ArrayBuffer | null = null;
+  private backgroundPrefetch: Promise<ArrayBuffer | null> | null = null;
 
   setEnabled(v: boolean): void {
     this.enabled = v;
@@ -143,10 +145,41 @@ class SoundEngine {
         if (!AC) return;
         this.ctx = new AC();
       }
-      if (this.ctx.state === 'suspended') void this.ctx.resume();
+      const ctx = this.ctx;
+      if (ctx.state === 'suspended') {
+        void ctx
+          .resume()
+          .then(() => {
+            if (ctx.state !== 'running') return;
+            const name = this.requestedMusic;
+            if (name && this.musicEnabled && this.volume > 0.001 && !this.musicPlaying) this.playMusic(name);
+          })
+          .catch(() => undefined);
+      }
     } catch {
       /* audio unavailable */
     }
+  }
+
+  /** Fetch the music file early so playback starts immediately once audio is allowed. */
+  preloadBackgroundMusic(): void {
+    if (typeof fetch !== 'function' || this.backgroundData || this.backgroundPrefetch) return;
+    this.backgroundPrefetch = fetch(BACKGROUND_MUSIC_URL)
+      .then((res) => {
+        const type = res.headers.get('content-type') || '';
+        if (!res.ok || (!type.startsWith('audio/') && type !== 'application/octet-stream')) {
+          throw new Error('Background music file not available');
+        }
+        return res.arrayBuffer();
+      })
+      .then((data) => {
+        this.backgroundData = data;
+        return data;
+      })
+      .catch(() => null)
+      .finally(() => {
+        this.backgroundPrefetch = null;
+      });
   }
 
   private tone(ctx: Ctx, freq: number, start: number, duration: number, type: OscillatorType, gain: number, slideTo?: number, dest?: AudioNode | null): void {
@@ -254,17 +287,12 @@ class SoundEngine {
     if (this.backgroundBuffer) return this.backgroundBuffer;
     if (typeof fetch !== 'function') return null;
     if (!this.backgroundLoad) {
-      this.backgroundLoad = fetch(BACKGROUND_MUSIC_URL)
-        .then((res) => {
-          const type = res.headers.get('content-type') || '';
-          if (!res.ok || (!type.startsWith('audio/') && type !== 'application/octet-stream')) {
-            throw new Error('Background music file not available');
-          }
-          return res.arrayBuffer();
-        })
-        .then((data) => ctx.decodeAudioData(data))
+      this.preloadBackgroundMusic();
+      const dataPromise = this.backgroundPrefetch ?? Promise.resolve(this.backgroundData);
+      this.backgroundLoad = dataPromise
+        .then((data) => (data ? ctx.decodeAudioData(data.slice(0)) : null))
         .then((buffer) => {
-          this.backgroundBuffer = buffer;
+          if (buffer) this.backgroundBuffer = buffer;
           return buffer;
         })
         .catch(() => null)
@@ -429,15 +457,7 @@ class SoundEngine {
     this.unlock();
     const ctx = this.ctx;
     if (!ctx) return;
-    if (ctx.state !== 'running') {
-      void ctx
-        .resume()
-        .then(() => {
-          if (this.musicEnabled && this.volume > 0.001 && this.requestedMusic === name && ctx.state === 'running') this.playMusic(name, delay);
-        })
-        .catch(() => undefined);
-      return;
-    }
+    if (ctx.state !== 'running') return;
     if (this.musicPlaying === name && this.musicStop) return;
     this.haltMusic();
     const token = ++this.musicToken;
