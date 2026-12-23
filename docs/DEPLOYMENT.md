@@ -105,6 +105,18 @@ WantedBy=multi-user.target
 - Run **one** Node process per database. There is no multi-instance WebSocket fan-out. For a bigger deployment, put sticky sessions in front of multiple instances with a shared PostgreSQL store, or keep one process (a single Node process comfortably handles many living-room sessions).
 - Session documents grow with the score history and used-content ids; this is small (kilobytes per session). Inactive sessions (no changes for 24 hours) are removed automatically at startup and hourly, including their teams, players, scores, devices and events.
 
+### Render auto-deploy after CI checks
+
+The live Render service (`homefun-game-night`) deploys only after the GitHub Actions CI workflow passes on `main`.
+
+- `.github/workflows/ci.yml` runs on each push to `main`. It installs dependencies, validates content, builds the app and runs the tests.
+- `render.yaml` sets `autoDeployTrigger: checksPass` for the service.
+- In the Render Dashboard, open the service and go to **Settings → Build & Deploy → Auto-Deploy**. Select **After CI Checks Pass** and save.
+- If the service is managed by a Blueprint, make sure Blueprint **Auto Sync** is on, or click **Manual sync**, so Render applies `autoDeployTrigger: checksPass` from `render.yaml`.
+- No GitHub secret or deploy hook is needed. If CI fails, Render does not deploy and the previous live version stays online.
+
+After a push, check that the GitHub Actions run passes, then confirm that `GET /api/health` reports the new `commit` SHA.
+
 ### Render storage
 
 Render's free web instance has ephemeral storage and sleeps when idle. The Blueprint sets `GAME_NIGHT_PERSISTENT=false`, so `/api/health` reports `persistentStorage: false` and the app shows a "Demo storage" warning before a game starts. A restart, redeploy or sleep still wipes sessions, scores and recovery codes on the free plan.
