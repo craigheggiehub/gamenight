@@ -959,8 +959,12 @@ describe('catalog and content', () => {
   it('has a full Character Quiz picture pack with local original images', () => {
     const { engine } = makeEngine();
     const items = engine.content.byType('character-quiz');
-    expect(items.length).toBeGreaterThanOrEqual(24);
-    expect(items.filter((i) => i.category === 'Video Game Characters').length).toBeGreaterThanOrEqual(12);
+    expect(items.length).toBeGreaterThanOrEqual(36);
+    expect(items.filter((i) => i.category === 'Video Game Characters').length).toBeGreaterThanOrEqual(24);
+    const characterNames = items.map((i) => i.correctAnswer);
+    for (const name of ['Wario', 'Waluigi', 'Rosalina', 'Princess Daisy', 'Bowser Jr.', 'Samus Aran', 'Master Chief', 'Lara Croft', 'Kratos', 'Nathan Drake', 'Solid Snake', 'Ezio Auditore']) {
+      expect(characterNames).toContain(name);
+    }
     for (const item of items) {
       expect(item.format).toBe('multiple-choice');
       expect(item.choices).toHaveLength(4);
