@@ -109,6 +109,11 @@ export class Store {
         note TEXT,
         updated_at INTEGER NOT NULL
       );
+      CREATE TABLE IF NOT EXISTS content_recent (
+        item_id TEXT PRIMARY KEY,
+        game_type TEXT NOT NULL,
+        used_at INTEGER NOT NULL
+      );
     `);
   }
 
@@ -258,6 +263,26 @@ export class Store {
          ON CONFLICT(id) DO UPDATE SET deactivated = excluded.deactivated, flagged = excluded.flagged, note = excluded.note, updated_at = excluded.updated_at`,
       )
       .run(o.id, o.deactivated ? 1 : 0, o.flagged ? 1 : 0, o.note ?? null, o.updatedAt);
+  }
+
+  // --- Recently served content (across sessions) ---
+  loadRecentContent(): Record<string, string[]> {
+    const rows = this.db.prepare('SELECT game_type, item_id FROM content_recent ORDER BY used_at ASC').all() as { game_type: string; item_id: string }[];
+    const out: Record<string, string[]> = {};
+    for (const row of rows) {
+      if (!out[row.game_type]) out[row.game_type] = [];
+      out[row.game_type].push(row.item_id);
+    }
+    return out;
+  }
+
+  recordRecentContent(gameType: string, itemId: string, now: number): void {
+    this.db
+      .prepare(
+        `INSERT INTO content_recent (item_id, game_type, used_at) VALUES (?, ?, ?)
+         ON CONFLICT(item_id) DO UPDATE SET game_type = excluded.game_type, used_at = excluded.used_at`,
+      )
+      .run(itemId, gameType, now);
   }
 
   close(): void {

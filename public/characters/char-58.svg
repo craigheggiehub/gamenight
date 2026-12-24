@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#172554"/><stop offset="1" stop-color="#7f1d1d"/></linearGradient>
+  <radialGradient id="glow" cx="50%" cy="44%" r="58%"><stop offset="0" stop-color="#93c5fd" stop-opacity=".62"/><stop offset="1" stop-color="#93c5fd" stop-opacity="0"/></radialGradient>
+  <linearGradient id="suit" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde047"/><stop offset="1" stop-color="#93c5fd"/></linearGradient>
+</defs>
+<rect width="512" height="512" rx="48" fill="url(#bg)"/>
+<circle cx="256" cy="232" r="238" fill="url(#glow)"/>
+<polygon points="72,64 82,64 74,82 84,82 68,106 74,88 64,88" fill="#fde047" opacity=".55" transform="rotate(0 72 82)"/><polygon points="438,90 448,90 440,108 450,108 434,132 440,114 430,114" fill="#fde047" opacity=".55" transform="rotate(24 438 108)"/><polygon points="82,380 92,380 84,398 94,398 78,422 84,404 74,404" fill="#fde047" opacity=".55" transform="rotate(48 82 398)"/><polygon points="430,352 440,352 432,370 442,370 426,394 432,376 422,376" fill="#fde047" opacity=".55" transform="rotate(72 430 370)"/><polygon points="410,34 420,34 412,52 422,52 406,76 412,58 402,58" fill="#fde047" opacity=".55" transform="rotate(96 410 52)"/>
+
+  <path d="M76 512 C82 416 150 374 256 374 C362 374 430 416 436 512 Z" fill="#dc2626" stroke="#7f1d1d" stroke-width="9"/>
+  <path d="M104 512 C108 438 154 404 210 390 L220 512 Z" fill="#b91c1c" stroke="#7f1d1d" stroke-width="7"/>
+  <path d="M408 512 C404 438 358 404 302 390 L292 512 Z" fill="#b91c1c" stroke="#7f1d1d" stroke-width="7"/>
+  <path d="M132 458 C142 414 188 386 256 386 C324 386 370 414 380 458 L372 512 H140 Z" fill="#cbd5e1" stroke="#475569" stroke-width="9"/>
+  <circle cx="172" cy="438" r="30" fill="#94a3b8" stroke="#475569" stroke-width="6"/>
+  <circle cx="340" cy="438" r="30" fill="#94a3b8" stroke="#475569" stroke-width="6"/>
+  <circle cx="256" cy="444" r="28" fill="#94a3b8" stroke="#475569" stroke-width="6"/>
+  <path d="M158 222 C118 160 166 84 256 84 C346 84 394 160 354 222 C374 302 362 380 330 420 C314 364 326 302 306 248 C282 224 230 224 206 248 C186 302 198 364 182 420 C150 380 138 302 158 222 Z" fill="#fde68a" stroke="#b45309" stroke-width="8"/>
+  <ellipse cx="256" cy="276" rx="86" ry="96" fill="#f5c9a6" stroke="#78350f" stroke-width="7"/>
+  <path d="M170 232 C196 182 228 156 256 156 C284 156 316 182 342 232 C316 210 288 198 256 198 C224 198 196 210 170 232 Z" fill="#fef08a" stroke="#b45309" stroke-width="6"/>
+  <g><ellipse cx="222" cy="276" rx="16" ry="19" fill="#fff" stroke="#78350f" stroke-width="4"/><ellipse cx="222" cy="278" rx="8.8" ry="11.78" fill="#2563eb"/><circle cx="222" cy="278" r="4.16" fill="#111827"/><circle cx="218.48" cy="271.25" r="3.2" fill="#fff"/><ellipse cx="290" cy="276" rx="16" ry="19" fill="#fff" stroke="#78350f" stroke-width="4"/><ellipse cx="290" cy="278" rx="8.8" ry="11.78" fill="#2563eb"/><circle cx="290" cy="278" r="4.16" fill="#111827"/><circle cx="286.48" cy="271.25" r="3.2" fill="#fff"/></g>
+  <path d="M176 250 L228 238 M336 250 L284 238" stroke="#b45309" stroke-width="12" stroke-linecap="round"/>
+  <path d="M256 288 L236 322 L276 322 Z" fill="#e0a57d" stroke="#78350f" stroke-width="4"/>
+  <path d="M194 320 C210 348 232 366 256 366 C280 366 302 348 318 320 C304 356 284 388 256 392 C228 388 208 356 194 320 Z" fill="#d97706" stroke="#92400e" stroke-width="6"/>
+  <path d="M228 350 Q256 368 284 350" fill="none" stroke="#7f1d1d" stroke-width="7" stroke-linecap="round"/>
+  <path d="M296 404 L342 512" stroke="#78350f" stroke-width="18" stroke-linecap="round"/>
+  <path d="M296 404 L342 512" stroke="#b45309" stroke-width="8" stroke-linecap="round"/>
+  <rect x="320" y="424" width="126" height="74" rx="14" fill="#cbd5e1" stroke="#475569" stroke-width="9" transform="rotate(22 383 461)"/>
+  <path d="M350 432 L404 454 M342 452 L396 474" stroke="#64748b" stroke-width="7" transform="rotate(22 383 461)"/>
+  <polygon points="464,404 446,438 472,438 452,480 496,428 470,428" fill="#fde047" stroke="#b45309" stroke-width="5" stroke-linejoin="round"/>
+  
+<rect x="12" y="12" width="488" height="488" rx="40" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="4"/>
+</svg>

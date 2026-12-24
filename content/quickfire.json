@@ -2044,7 +2044,7 @@
       "gameType": "categories",
       "category": "Around the World",
       "difficulty": "medium",
-      "prompt": "Capital cities in Europe",
+      "prompt": "Things that are sticky",
       "familyFriendly": true
     },
     {
@@ -2092,7 +2092,7 @@
       "gameType": "categories",
       "category": "Wordplay",
       "difficulty": "easy",
-      "prompt": "Words that rhyme with “light”",
+      "prompt": "Fruits that are red",
       "familyFriendly": true
     },
     {

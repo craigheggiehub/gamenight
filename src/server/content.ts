@@ -111,7 +111,8 @@ export function validateContentItems(items: unknown[]): { accepted: ContentItem[
   const rejected: ValidationIssue[] = [];
   const seenIds = new Set<string>();
   const seenPrompts = new Set<string>();
-  const key = (it: ContentItem) => `${it.gameType}::${it.prompt.trim().toLowerCase()}${it.format === 'who-am-i' ? '::' + (it.correctAnswer ?? '').toLowerCase() : ''}`;
+  const promptText = (value: string) => value.toLowerCase().normalize('NFKC').replace(/[^\p{L}\p{N}\p{Extended_Pictographic}]+/gu, ' ').trim();
+  const key = (it: ContentItem) => `${it.gameType}::${promptText(it.prompt)}${it.format === 'who-am-i' ? '::' + promptText(it.correctAnswer ?? '') : ''}`;
   // Prompts are unique within each audience: adult/general content and each child age group.
   // The same simple prompt can appear for different age groups, because those pools are used separately.
   const audiences = (it: ContentItem) => (Array.isArray(it.ageGroups) && it.ageGroups.length > 0 ? [...it.ageGroups].sort() : ['adult']);
@@ -178,7 +179,13 @@ export class ContentStore {
   }
 
   private rebuildDerived(): void {
-    // Final Showdown draws on the hardest multiple-choice questions from the quiz pack.
+    // Use the dedicated Final Showdown pack when one is loaded. Older or custom
+    // content sets without one fall back to the hardest Quiz Night questions.
+    if (this.baseItems.some((i) => i.gameType === 'final-showdown')) {
+      this.derivedFinal = [];
+      return;
+    }
+    // Fallback: derive from the hardest multiple-choice questions in the quiz pack.
     const quiz = this.baseItems.filter((i) => i.gameType === 'quiz-night' && i.format === 'multiple-choice');
     const hard = quiz.filter((i) => i.difficulty === 'hard');
     const source = hard.length >= 8 ? hard : quiz;

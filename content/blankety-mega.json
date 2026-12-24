@@ -1,0 +1,726 @@
+{
+  "pack": "blankety-mega",
+  "version": "1.0.0",
+  "items": [
+    {
+      "id": "bbm-001",
+      "gameType": "blankety-blank",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "prompt": "A terrible thing to find in your kettle is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-002",
+      "gameType": "blankety-blank",
+      "category": "Silly",
+      "difficulty": "medium",
+      "prompt": "A terrible superpower for a librarian would be ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-003",
+      "gameType": "blankety-blank",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "prompt": "The worst thing to find in a fruit bowl is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-004",
+      "gameType": "blankety-blank",
+      "category": "Animals",
+      "difficulty": "easy",
+      "prompt": "The worst thing to hear your vet say is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-005",
+      "gameType": "blankety-blank",
+      "category": "Home",
+      "difficulty": "easy",
+      "prompt": "The worst thing to find in your garden after a storm is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-006",
+      "gameType": "blankety-blank",
+      "category": "Travel",
+      "difficulty": "easy",
+      "prompt": "The worst thing to hear the train announcer say is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-007",
+      "gameType": "blankety-blank",
+      "category": "Movies",
+      "difficulty": "easy",
+      "prompt": "The worst thing to find in a cinema seat is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-008",
+      "gameType": "blankety-blank",
+      "category": "Books",
+      "difficulty": "easy",
+      "prompt": "A silly thing to bring to a book club is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-009",
+      "gameType": "blankety-blank",
+      "category": "Music",
+      "difficulty": "easy",
+      "prompt": "The worst thing to hear at a concert is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-010",
+      "gameType": "blankety-blank",
+      "category": "Television",
+      "difficulty": "easy",
+      "prompt": "A terrible title for a new soap opera is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-011",
+      "gameType": "blankety-blank",
+      "category": "Games",
+      "difficulty": "easy",
+      "prompt": "The best thing about an old board game is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-012",
+      "gameType": "blankety-blank",
+      "category": "Technology",
+      "difficulty": "easy",
+      "prompt": "The worst thing to find on your laptop screen is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-013",
+      "gameType": "blankety-blank",
+      "category": "School",
+      "difficulty": "easy",
+      "prompt": "The worst thing to hear your teacher say is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-014",
+      "gameType": "blankety-blank",
+      "category": "Science",
+      "difficulty": "easy",
+      "prompt": "A silly thing to bring to a science lesson is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-015",
+      "gameType": "blankety-blank",
+      "category": "Work",
+      "difficulty": "easy",
+      "prompt": "Something every office desk has is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-016",
+      "gameType": "blankety-blank",
+      "category": "Party",
+      "difficulty": "easy",
+      "prompt": "The worst thing to find in a party bag is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-017",
+      "gameType": "blankety-blank",
+      "category": "Nature",
+      "difficulty": "easy",
+      "prompt": "The best thing to do during a thunderstorm is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-018",
+      "gameType": "blankety-blank",
+      "category": "Space",
+      "difficulty": "easy",
+      "prompt": "The worst thing to discover on a spaceship is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-019",
+      "gameType": "blankety-blank",
+      "category": "Silly",
+      "difficulty": "easy",
+      "prompt": "Something you should never teach a parrot is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-020",
+      "gameType": "blankety-blank",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "prompt": "Something you should never add to a cup of tea is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-021",
+      "gameType": "blankety-blank",
+      "category": "Animals",
+      "difficulty": "easy",
+      "prompt": "A silly thing to teach a dog is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-022",
+      "gameType": "blankety-blank",
+      "category": "Home",
+      "difficulty": "easy",
+      "prompt": "Something you should never plant in a small pot is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-023",
+      "gameType": "blankety-blank",
+      "category": "Travel",
+      "difficulty": "easy",
+      "prompt": "A terrible thing to find in your hotel shower is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-024",
+      "gameType": "blankety-blank",
+      "category": "Movies",
+      "difficulty": "easy",
+      "prompt": "A terrible idea for a sequel would be ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-025",
+      "gameType": "blankety-blank",
+      "category": "Technology",
+      "difficulty": "easy",
+      "prompt": "Something you should never send in a group chat is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-026",
+      "gameType": "blankety-blank",
+      "category": "School",
+      "difficulty": "easy",
+      "prompt": "Something every school PE kit smells of is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-027",
+      "gameType": "blankety-blank",
+      "category": "Work",
+      "difficulty": "easy",
+      "prompt": "The worst thing to hear in a performance review is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-028",
+      "gameType": "blankety-blank",
+      "category": "Party",
+      "difficulty": "easy",
+      "prompt": "The best thing about a surprise party is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-029",
+      "gameType": "blankety-blank",
+      "category": "Nature",
+      "difficulty": "easy",
+      "prompt": "The worst thing to find in a snowman is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-030",
+      "gameType": "blankety-blank",
+      "category": "Space",
+      "difficulty": "easy",
+      "prompt": "Something you should never say to an alien is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-031",
+      "gameType": "blankety-blank",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "prompt": "The worst thing to hear a satnav say is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-032",
+      "gameType": "blankety-blank",
+      "category": "Silly",
+      "difficulty": "easy",
+      "prompt": "The worst thing to find in a treasure chest is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-033",
+      "gameType": "blankety-blank",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "prompt": "A terrible topping for a pancake is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-034",
+      "gameType": "blankety-blank",
+      "category": "Animals",
+      "difficulty": "easy",
+      "prompt": "Something you should never give a hamster is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-035",
+      "gameType": "blankety-blank",
+      "category": "Home",
+      "difficulty": "easy",
+      "prompt": "A silly thing to use as a garden gnome is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-036",
+      "gameType": "blankety-blank",
+      "category": "Travel",
+      "difficulty": "easy",
+      "prompt": "Something you should never do with a boarding pass is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-037",
+      "gameType": "blankety-blank",
+      "category": "Movies",
+      "difficulty": "easy",
+      "prompt": "Something you should never shout at a film screen is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-038",
+      "gameType": "blankety-blank",
+      "category": "Technology",
+      "difficulty": "easy",
+      "prompt": "A terrible password hint would be ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-039",
+      "gameType": "blankety-blank",
+      "category": "School",
+      "difficulty": "easy",
+      "prompt": "The best thing about a school trip is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-040",
+      "gameType": "blankety-blank",
+      "category": "Work",
+      "difficulty": "easy",
+      "prompt": "A silly thing to wear to work from home is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-041",
+      "gameType": "blankety-blank",
+      "category": "Party",
+      "difficulty": "easy",
+      "prompt": "Something you should never do with a party popper is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-042",
+      "gameType": "blankety-blank",
+      "category": "Nature",
+      "difficulty": "easy",
+      "prompt": "The best thing about a frosty morning is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-043",
+      "gameType": "blankety-blank",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "prompt": "Something every kitchen table has on it is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-044",
+      "gameType": "blankety-blank",
+      "category": "Silly",
+      "difficulty": "easy",
+      "prompt": "A silly thing to say to a dragon is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-045",
+      "gameType": "blankety-blank",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "prompt": "The best thing to dip in melted cheese is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-046",
+      "gameType": "blankety-blank",
+      "category": "Animals",
+      "difficulty": "easy",
+      "prompt": "The worst thing to find in a fish tank is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-047",
+      "gameType": "blankety-blank",
+      "category": "Home",
+      "difficulty": "easy",
+      "prompt": "The worst thing to see your neighbour doing in their garden is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-048",
+      "gameType": "blankety-blank",
+      "category": "Travel",
+      "difficulty": "easy",
+      "prompt": "The worst thing to see from a plane window is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-049",
+      "gameType": "blankety-blank",
+      "category": "Movies",
+      "difficulty": "easy",
+      "prompt": "The best film to watch on a rainy day is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-050",
+      "gameType": "blankety-blank",
+      "category": "School",
+      "difficulty": "easy",
+      "prompt": "The worst thing to find in your school locker is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-051",
+      "gameType": "blankety-blank",
+      "category": "Work",
+      "difficulty": "easy",
+      "prompt": "A terrible nickname for a new colleague is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-052",
+      "gameType": "blankety-blank",
+      "category": "Party",
+      "difficulty": "easy",
+      "prompt": "The worst thing to hear at a birthday party is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-053",
+      "gameType": "blankety-blank",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "prompt": "A bad time for your phone to run out of battery is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-054",
+      "gameType": "blankety-blank",
+      "category": "Silly",
+      "difficulty": "easy",
+      "prompt": "A silly thing to do at a job interview is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-055",
+      "gameType": "blankety-blank",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "prompt": "Something you should never put in a sandwich is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-056",
+      "gameType": "blankety-blank",
+      "category": "Animals",
+      "difficulty": "easy",
+      "prompt": "A terrible name for a racehorse is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-057",
+      "gameType": "blankety-blank",
+      "category": "Home",
+      "difficulty": "easy",
+      "prompt": "Something every garden shed hides is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-058",
+      "gameType": "blankety-blank",
+      "category": "Travel",
+      "difficulty": "easy",
+      "prompt": "A silly thing to pack for a trip to the desert is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-059",
+      "gameType": "blankety-blank",
+      "category": "Movies",
+      "difficulty": "easy",
+      "prompt": "Something you should never say to a film critic is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-060",
+      "gameType": "blankety-blank",
+      "category": "Party",
+      "difficulty": "easy",
+      "prompt": "Something you should never say at a birthday dinner is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-061",
+      "gameType": "blankety-blank",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "prompt": "The best thing to find in a coat pocket you have not worn for a year is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-062",
+      "gameType": "blankety-blank",
+      "category": "Silly",
+      "difficulty": "easy",
+      "prompt": "The best thing to name a pet tortoise is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-063",
+      "gameType": "blankety-blank",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "prompt": "A terrible flavour for a birthday cake is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-064",
+      "gameType": "blankety-blank",
+      "category": "Animals",
+      "difficulty": "easy",
+      "prompt": "Something every cat owner knows is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-065",
+      "gameType": "blankety-blank",
+      "category": "Home",
+      "difficulty": "easy",
+      "prompt": "The worst thing to find in your attic is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-066",
+      "gameType": "blankety-blank",
+      "category": "Travel",
+      "difficulty": "easy",
+      "prompt": "The worst thing to hear from a tour guide is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-067",
+      "gameType": "blankety-blank",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "prompt": "Something you should never put in a dishwasher is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-068",
+      "gameType": "blankety-blank",
+      "category": "Silly",
+      "difficulty": "easy",
+      "prompt": "Something you should never use as a hat is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-069",
+      "gameType": "blankety-blank",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "prompt": "The worst thing to find at the bottom of a crisp packet is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-070",
+      "gameType": "blankety-blank",
+      "category": "Animals",
+      "difficulty": "easy",
+      "prompt": "The best animal to have at a party is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-071",
+      "gameType": "blankety-blank",
+      "category": "Home",
+      "difficulty": "easy",
+      "prompt": "A terrible colour to paint your front door is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-072",
+      "gameType": "blankety-blank",
+      "category": "Travel",
+      "difficulty": "easy",
+      "prompt": "Something you should never take on a ferry is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-073",
+      "gameType": "blankety-blank",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "prompt": "The most confusing thing to read in a hurry is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-074",
+      "gameType": "blankety-blank",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "prompt": "Something every good picnic needs is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-075",
+      "gameType": "blankety-blank",
+      "category": "Animals",
+      "difficulty": "easy",
+      "prompt": "A silly thing to wear to walk a dog is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-076",
+      "gameType": "blankety-blank",
+      "category": "Home",
+      "difficulty": "easy",
+      "prompt": "Something you should never leave on the stairs is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-077",
+      "gameType": "blankety-blank",
+      "category": "Travel",
+      "difficulty": "easy",
+      "prompt": "The worst thing to find in your rucksack after a walk is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-078",
+      "gameType": "blankety-blank",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "prompt": "A silly thing to keep in your sock drawer is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-079",
+      "gameType": "blankety-blank",
+      "category": "Silly",
+      "difficulty": "easy",
+      "prompt": "A silly thing to write on a birthday card is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-080",
+      "gameType": "blankety-blank",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "prompt": "A silly thing to bring to a barbecue is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-081",
+      "gameType": "blankety-blank",
+      "category": "Animals",
+      "difficulty": "easy",
+      "prompt": "The worst pet to take on a bus is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-082",
+      "gameType": "blankety-blank",
+      "category": "Home",
+      "difficulty": "easy",
+      "prompt": "The best thing to see outside your window on a sunny day is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-083",
+      "gameType": "blankety-blank",
+      "category": "Travel",
+      "difficulty": "easy",
+      "prompt": "The best thing to bring home from a day out is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-084",
+      "gameType": "blankety-blank",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "prompt": "Something you should never say to a taxi driver is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-085",
+      "gameType": "blankety-blank",
+      "category": "Silly",
+      "difficulty": "easy",
+      "prompt": "The worst thing to find in a magician's hat is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-086",
+      "gameType": "blankety-blank",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "prompt": "The best thing to eat with your fingers is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-087",
+      "gameType": "blankety-blank",
+      "category": "Animals",
+      "difficulty": "easy",
+      "prompt": "Something you should never put in a bird feeder is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-088",
+      "gameType": "blankety-blank",
+      "category": "Home",
+      "difficulty": "easy",
+      "prompt": "Something you should never do with a hose is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-089",
+      "gameType": "blankety-blank",
+      "category": "Travel",
+      "difficulty": "easy",
+      "prompt": "Something you should never do in a hotel corridor is ______.",
+      "familyFriendly": true
+    },
+    {
+      "id": "bbm-090",
+      "gameType": "blankety-blank",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "prompt": "The worst thing to find in your umbrella is ______.",
+      "familyFriendly": true
+    }
+  ]
+}

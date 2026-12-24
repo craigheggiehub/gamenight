@@ -1,0 +1,4746 @@
+{
+  "pack": "higher-lower-mega",
+  "version": "1.0.0",
+  "items": [
+    {
+      "id": "holm-001",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Ceres is about 939 km across. Is the diameter of Pluto higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Pluto is about 2,377 km across. That is higher than the diameter of Ceres.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-002",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Uranus is about 50,724 km across. Is the diameter of Saturn higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Saturn is about 116,460 km across. That is higher than the diameter of Uranus.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-003",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Venus is about 12,104 km across. Is the diameter of Neptune higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Neptune is about 49,244 km across. That is higher than the diameter of Venus.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-004",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "Titan is about 5,150 km across. Is the diameter of Europa higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Europa is about 3,122 km across. That is lower than the diameter of Titan.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-005",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Venus is about 12,104 km across. Is the diameter of Uranus higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Uranus is about 50,724 km across. That is higher than the diameter of Venus.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-006",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Ganymede is about 5,268 km across. Is the diameter of Europa higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Europa is about 3,122 km across. That is lower than the diameter of Ganymede.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-007",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Venus is about 12,104 km across. Is the diameter of Saturn higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Saturn is about 116,460 km across. That is higher than the diameter of Venus.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-008",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "Earth is about 12,742 km across. Is the diameter of Mercury higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Mercury is about 4,879 km across. That is lower than the diameter of Earth.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-009",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Ceres is about 939 km across. Is the diameter of Ganymede higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Ganymede is about 5,268 km across. That is higher than the diameter of Ceres.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-010",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Saturn is about 116,460 km across. Is the diameter of Ganymede higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Ganymede is about 5,268 km across. That is lower than the diameter of Saturn.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-011",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Mercury is about 4,879 km across. Is the diameter of Uranus higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Uranus is about 50,724 km across. That is higher than the diameter of Mercury.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-012",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "Jupiter is about 139,820 km across. Is the diameter of Titan higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Titan is about 5,150 km across. That is lower than the diameter of Jupiter.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-013",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Mercury orbits the Sun at an average distance of about 57.9 million km. Is the average distance of Venus from the Sun higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Venus orbits the Sun at an average distance of about 108.2 million km. That is higher than the average distance from the Sun of Mercury.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-014",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Mars orbits the Sun at an average distance of about 227.9 million km. Is the average distance of Venus from the Sun higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Venus orbits the Sun at an average distance of about 108.2 million km. That is lower than the average distance from the Sun of Mars.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-015",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Saturn orbits the Sun at an average distance of about 1,434 million km. Is the average distance of Neptune from the Sun higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Neptune orbits the Sun at an average distance of about 4,495 million km. That is higher than the average distance from the Sun of Saturn.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-016",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "Saturn orbits the Sun at an average distance of about 1,434 million km. Is the average distance of Earth from the Sun higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Earth orbits the Sun at an average distance of about 149.6 million km. That is lower than the average distance from the Sun of Saturn.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-017",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Venus orbits the Sun at an average distance of about 108.2 million km. Is the average distance of Saturn from the Sun higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Saturn orbits the Sun at an average distance of about 1,434 million km. That is higher than the average distance from the Sun of Venus.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-018",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Neptune takes about 16.1 hours to spin once on its axis. Is the time Saturn takes to spin once on its axis higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Saturn takes about 10.7 hours to spin once on its axis. That is lower than the rotation time of Neptune.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-019",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Jupiter takes about 9.9 hours to spin once on its axis. Is the time Neptune takes to spin once on its axis higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Neptune takes about 16.1 hours to spin once on its axis. That is higher than the rotation time of Jupiter.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-020",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "Mercury takes about 1,407.6 hours to spin once on its axis. Is the time Earth takes to spin once on its axis higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Earth takes about 23.9 hours to spin once on its axis. That is lower than the rotation time of Mercury.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-021",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Saturn takes about 10.7 hours to spin once on its axis. Is the time Earth takes to spin once on its axis higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Earth takes about 23.9 hours to spin once on its axis. That is higher than the rotation time of Saturn.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-022",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Mars takes about 24.6 hours to spin once on its axis. Is the time Saturn takes to spin once on its axis higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Saturn takes about 10.7 hours to spin once on its axis. That is lower than the rotation time of Mars.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-023",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The average temperature of Pluto is about -229°C. Is the average temperature of Neptune higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The average temperature of Neptune is about -200°C. That is higher than the average temperature of Pluto.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-024",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The average temperature of Saturn is about -140°C. Is the average temperature of Neptune higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The average temperature of Neptune is about -200°C. That is lower than the average temperature of Saturn.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-025",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The average temperature of Neptune is about -200°C. Is the average temperature of Jupiter higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The average temperature of Jupiter is about -110°C. That is higher than the average temperature of Neptune.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-026",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The average temperature of Mars is about -65°C. Is the average temperature of Neptune higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The average temperature of Neptune is about -200°C. That is lower than the average temperature of Mars.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-027",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The average temperature of Pluto is about -229°C. Is the average temperature of Earth higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The average temperature of Earth is about 15°C. That is higher than the average temperature of Pluto.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-028",
+      "gameType": "higher-or-lower",
+      "category": "Mountains",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "Mount Kosciuszko is about 2,228 metres tall. Is the height of Ben Nevis higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Ben Nevis is about 1,345 metres tall. That is lower than the height of Mount Kosciuszko.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-029",
+      "gameType": "higher-or-lower",
+      "category": "Mountains",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Aconcagua is about 6,961 metres tall. Is the height of Nanga Parbat higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Nanga Parbat is about 8,126 metres tall. That is higher than the height of Aconcagua.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-030",
+      "gameType": "higher-or-lower",
+      "category": "Mountains",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Mount Elbrus is about 5,642 metres tall. Is the height of Mount Fuji higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Mount Fuji is about 3,776 metres tall. That is lower than the height of Mount Elbrus.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-031",
+      "gameType": "higher-or-lower",
+      "category": "Mountains",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Mont Blanc is about 4,808 metres tall. Is the height of Aconcagua higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Aconcagua is about 6,961 metres tall. That is higher than the height of Mont Blanc.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-032",
+      "gameType": "higher-or-lower",
+      "category": "Mountains",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "Manaslu is about 8,163 metres tall. Is the height of Mount Elbrus higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Mount Elbrus is about 5,642 metres tall. That is lower than the height of Manaslu.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-033",
+      "gameType": "higher-or-lower",
+      "category": "Mountains",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Aconcagua is about 6,961 metres tall. Is the height of Lhotse higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Lhotse is about 8,516 metres tall. That is higher than the height of Aconcagua.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-034",
+      "gameType": "higher-or-lower",
+      "category": "Mountains",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Kilimanjaro is about 5,895 metres tall. Is the height of Snowdon higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Snowdon is about 1,085 metres tall. That is lower than the height of Kilimanjaro.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-035",
+      "gameType": "higher-or-lower",
+      "category": "Mountains",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Mont Blanc is about 4,808 metres tall. Is the height of Cho Oyu higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Cho Oyu is about 8,188 metres tall. That is higher than the height of Mont Blanc.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-036",
+      "gameType": "higher-or-lower",
+      "category": "Mountains",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "Nanga Parbat is about 8,126 metres tall. Is the height of Ben Nevis higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Ben Nevis is about 1,345 metres tall. That is lower than the height of Nanga Parbat.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-037",
+      "gameType": "higher-or-lower",
+      "category": "Mountains",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Ben Nevis is about 1,345 metres tall. Is the height of Dhaulagiri higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Dhaulagiri is about 8,167 metres tall. That is higher than the height of Ben Nevis.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-038",
+      "gameType": "higher-or-lower",
+      "category": "Mountains",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "K2 is about 8,611 metres tall. Is the height of Mount Fuji higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Mount Fuji is about 3,776 metres tall. That is lower than the height of K2.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-039",
+      "gameType": "higher-or-lower",
+      "category": "Rivers",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The River Shannon is about 360 km long. Is the length of the River Rhine higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The River Rhine is about 1,233 km long. That is higher than the length of the River Shannon.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-040",
+      "gameType": "higher-or-lower",
+      "category": "Rivers",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The River Amazon is about 6,400 km long. Is the length of the River Yenisei higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The River Yenisei is about 5,539 km long. That is lower than the length of the River Amazon.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-041",
+      "gameType": "higher-or-lower",
+      "category": "Rivers",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The River Thames is about 346 km long. Is the length of the River Murray higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The River Murray is about 2,508 km long. That is higher than the length of the River Thames.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-042",
+      "gameType": "higher-or-lower",
+      "category": "Rivers",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The River Mississippi is about 3,767 km long. Is the length of the River Murray higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The River Murray is about 2,508 km long. That is lower than the length of the River Mississippi.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-043",
+      "gameType": "higher-or-lower",
+      "category": "Rivers",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The River Mississippi is about 3,767 km long. Is the length of the River Congo higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The River Congo is about 4,700 km long. That is higher than the length of the River Mississippi.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-044",
+      "gameType": "higher-or-lower",
+      "category": "Rivers",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The River Indus is about 3,180 km long. Is the length of the River Trent higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The River Trent is about 297 km long. That is lower than the length of the River Indus.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-045",
+      "gameType": "higher-or-lower",
+      "category": "Rivers",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The River Indus is about 3,180 km long. Is the length of the River Ob higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The River Ob is about 5,410 km long. That is higher than the length of the River Indus.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-046",
+      "gameType": "higher-or-lower",
+      "category": "Rivers",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The River Amur is about 4,444 km long. Is the length of the River Rhine higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The River Rhine is about 1,233 km long. That is lower than the length of the River Amur.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-047",
+      "gameType": "higher-or-lower",
+      "category": "Rivers",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The River Murray is about 2,508 km long. Is the length of the Yellow River higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Yellow River is about 5,464 km long. That is higher than the length of the River Murray.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-048",
+      "gameType": "higher-or-lower",
+      "category": "Rivers",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The River Ob is about 5,410 km long. Is the length of the River Thames higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The River Thames is about 346 km long. That is lower than the length of the River Ob.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-049",
+      "gameType": "higher-or-lower",
+      "category": "Deserts",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Namib Desert covers about 81,000 km². Is the area of the Atacama Desert higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Atacama Desert covers about 105,000 km². That is higher than the area of the Namib Desert.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-050",
+      "gameType": "higher-or-lower",
+      "category": "Deserts",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The Great Victoria Desert covers about 647,000 km². Is the area of the Thar Desert higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Thar Desert covers about 200,000 km². That is lower than the area of the Great Victoria Desert.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-051",
+      "gameType": "higher-or-lower",
+      "category": "Deserts",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Patagonian Desert covers about 673,000 km². Is the area of the Arabian Desert higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Arabian Desert covers about 2,330,000 km². That is higher than the area of the Patagonian Desert.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-052",
+      "gameType": "higher-or-lower",
+      "category": "Deserts",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The Kalahari Desert covers about 900,000 km². Is the area of the Mojave Desert higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Mojave Desert covers about 124,000 km². That is lower than the area of the Kalahari Desert.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-053",
+      "gameType": "higher-or-lower",
+      "category": "Deserts",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Mojave Desert covers about 124,000 km². Is the area of the Arabian Desert higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Arabian Desert covers about 2,330,000 km². That is higher than the area of the Mojave Desert.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-054",
+      "gameType": "higher-or-lower",
+      "category": "Lakes",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Loch Ness covers about 56 km². Is the area of Lake Windermere higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Lake Windermere covers about 14.8 km². That is lower than the area of Loch Ness.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-055",
+      "gameType": "higher-or-lower",
+      "category": "Lakes",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Lake Onega covers about 9,700 km². Is the area of Lake Winnipeg higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Lake Winnipeg covers about 24,400 km². That is higher than the area of Lake Onega.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-056",
+      "gameType": "higher-or-lower",
+      "category": "Lakes",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "Lake Malawi covers about 29,600 km². Is the area of Lake Ladoga higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Lake Ladoga covers about 17,700 km². That is lower than the area of Lake Malawi.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-057",
+      "gameType": "higher-or-lower",
+      "category": "Lakes",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Lake Malawi covers about 29,600 km². Is the area of Lake Superior higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Lake Superior covers about 82,100 km². That is higher than the area of Lake Malawi.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-058",
+      "gameType": "higher-or-lower",
+      "category": "Lakes",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Great Bear Lake covers about 31,000 km². Is the area of Lake Windermere higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Lake Windermere covers about 14.8 km². That is lower than the area of Great Bear Lake.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-059",
+      "gameType": "higher-or-lower",
+      "category": "Countries",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Iceland covers about 103,000 km². Is the area of the United Kingdom higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The United Kingdom covers about 243,610 km². That is higher than the area of Iceland.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-060",
+      "gameType": "higher-or-lower",
+      "category": "Countries",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "Brazil covers about 8,515,767 km². Is the area of Argentina higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Argentina covers about 2,780,400 km². That is lower than the area of Brazil.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-061",
+      "gameType": "higher-or-lower",
+      "category": "Countries",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Sweden covers about 450,295 km². Is the area of Mauritania higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Mauritania covers about 1,030,700 km². That is higher than the area of Sweden.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-062",
+      "gameType": "higher-or-lower",
+      "category": "Countries",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The Democratic Republic of the Congo covers about 2,344,858 km². Is the area of Mongolia higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Mongolia covers about 1,564,116 km². That is lower than the area of the Democratic Republic of the Congo.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-063",
+      "gameType": "higher-or-lower",
+      "category": "Countries",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Nigeria covers about 923,768 km². Is the area of Chad higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Chad covers about 1,284,000 km². That is higher than the area of Nigeria.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-064",
+      "gameType": "higher-or-lower",
+      "category": "Countries",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "Angola covers about 1,246,700 km². Is the area of Japan higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Japan covers about 377,975 km². That is lower than the area of Angola.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-065",
+      "gameType": "higher-or-lower",
+      "category": "Countries",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "France covers about 551,695 km². Is the area of Sudan higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Sudan covers about 1,886,068 km². That is higher than the area of France.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-066",
+      "gameType": "higher-or-lower",
+      "category": "Countries",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Angola covers about 1,246,700 km². Is the area of Iceland higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Iceland covers about 103,000 km². That is lower than the area of Angola.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-067",
+      "gameType": "higher-or-lower",
+      "category": "Countries",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Finland covers about 338,455 km². Is the area of Mexico higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Mexico covers about 1,964,375 km². That is higher than the area of Finland.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-068",
+      "gameType": "higher-or-lower",
+      "category": "Countries",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The United States covers about 9,833,517 km². Is the area of France higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "France covers about 551,695 km². That is lower than the area of the United States.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-069",
+      "gameType": "higher-or-lower",
+      "category": "World Population",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Iceland has about 0.39 million people. Is the population of New Zealand higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "New Zealand has about 5.2 million people. That is higher than the population of Iceland.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-070",
+      "gameType": "higher-or-lower",
+      "category": "World Population",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Canada has about 39 million people. Is the population of Sweden higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Sweden has about 10.5 million people. That is lower than the population of Canada.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-071",
+      "gameType": "higher-or-lower",
+      "category": "World Population",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Nigeria has about 223 million people. Is the population of China higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "China has about 1,425 million people. That is higher than the population of Nigeria.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-072",
+      "gameType": "higher-or-lower",
+      "category": "World Population",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "Indonesia has about 277 million people. Is the population of Mexico higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Mexico has about 128 million people. That is lower than the population of Indonesia.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-073",
+      "gameType": "higher-or-lower",
+      "category": "World Population",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Russia has about 144 million people. Is the population of India higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "India has about 1,428 million people. That is higher than the population of Russia.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-074",
+      "gameType": "higher-or-lower",
+      "category": "World Population",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Germany has about 84 million people. Is the population of the Netherlands higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Netherlands has about 18 million people. That is lower than the population of Germany.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-075",
+      "gameType": "higher-or-lower",
+      "category": "World Population",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Thailand has about 72 million people. Is the population of Brazil higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Brazil has about 216 million people. That is higher than the population of Thailand.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-076",
+      "gameType": "higher-or-lower",
+      "category": "World Population",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "Mexico has about 128 million people. Is the population of Spain higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Spain has about 48 million people. That is lower than the population of Mexico.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-077",
+      "gameType": "higher-or-lower",
+      "category": "World Population",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Tanzania has about 67 million people. Is the population of the United States higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The United States has about 335 million people. That is higher than the population of Tanzania.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-078",
+      "gameType": "higher-or-lower",
+      "category": "World Population",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Ethiopia has about 126 million people. Is the population of Iceland higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Iceland has about 0.39 million people. That is lower than the population of Ethiopia.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-079",
+      "gameType": "higher-or-lower",
+      "category": "UK Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The area of the Norfolk Broads is about 303 km². Is the area of Exmoor National Park higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The area of Exmoor National Park is about 693 km². That is higher than the area of the Norfolk Broads.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-080",
+      "gameType": "higher-or-lower",
+      "category": "UK Geography",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The area of the South Downs National Park is about 1,627 km². Is the area of Northumberland National Park higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The area of Northumberland National Park is about 1,050 km². That is lower than the area of the South Downs National Park.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-081",
+      "gameType": "higher-or-lower",
+      "category": "UK Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The area of Loch Lomond and the Trossachs National Park is about 1,865 km². Is the area of the Cairngorms National Park higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The area of the Cairngorms National Park is about 4,528 km². That is higher than the area of Loch Lomond and the Trossachs National Park.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-082",
+      "gameType": "higher-or-lower",
+      "category": "UK Geography",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The area of the Cairngorms National Park is about 4,528 km². Is the area of the South Downs National Park higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The area of the South Downs National Park is about 1,627 km². That is lower than the area of the Cairngorms National Park.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-083",
+      "gameType": "higher-or-lower",
+      "category": "Skyscrapers",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Jin Mao Tower is about 421 metres tall. Is the height of the Guangzhou International Finance Center higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Guangzhou International Finance Center is about 440 metres tall. That is higher than the height of Jin Mao Tower.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-084",
+      "gameType": "higher-or-lower",
+      "category": "Skyscrapers",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The Lotte World Tower is about 555 metres tall. Is the height of Taipei 101 higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Taipei 101 is about 508 metres tall. That is lower than the height of the Lotte World Tower.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-085",
+      "gameType": "higher-or-lower",
+      "category": "Skyscrapers",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Shanghai World Financial Center is about 492 metres tall. Is the height of the Lotte World Tower higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Lotte World Tower is about 555 metres tall. That is higher than the height of the Shanghai World Financial Center.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-086",
+      "gameType": "higher-or-lower",
+      "category": "Skyscrapers",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The Ping An Finance Centre is about 599 metres tall. Is the height of the Shanghai World Financial Center higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Shanghai World Financial Center is about 492 metres tall. That is lower than the height of the Ping An Finance Centre.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-087",
+      "gameType": "higher-or-lower",
+      "category": "Skyscrapers",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Taipei 101 is about 508 metres tall. Is the height of the Shanghai Tower higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Shanghai Tower is about 632 metres tall. That is higher than the height of Taipei 101.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-088",
+      "gameType": "higher-or-lower",
+      "category": "Skyscrapers",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The Shanghai World Financial Center is about 492 metres tall. Is the height of Al Hamra Tower higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Al Hamra Tower is about 413 metres tall. That is lower than the height of the Shanghai World Financial Center.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-089",
+      "gameType": "higher-or-lower",
+      "category": "Skyscrapers",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Willis Tower is about 442 metres tall. Is the height of the Makkah Royal Clock Tower higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Makkah Royal Clock Tower is about 601 metres tall. That is higher than the height of the Willis Tower.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-090",
+      "gameType": "higher-or-lower",
+      "category": "Skyscrapers",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The Makkah Royal Clock Tower is about 601 metres tall. Is the height of Jin Mao Tower higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Jin Mao Tower is about 421 metres tall. That is lower than the height of the Makkah Royal Clock Tower.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-091",
+      "gameType": "higher-or-lower",
+      "category": "Landmarks",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Angel of the North is about 20 metres tall. Is the height of Christ the Redeemer statue higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Christ the Redeemer statue is about 30 metres tall. That is higher than the height of the Angel of the North.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-092",
+      "gameType": "higher-or-lower",
+      "category": "Landmarks",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The Empire State Building is about 443 metres tall. Is the height of the KL Tower higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The KL Tower is about 421 metres tall. That is lower than the height of the Empire State Building.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-093",
+      "gameType": "higher-or-lower",
+      "category": "Landmarks",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "St Paul's Cathedral is about 111 metres tall. Is the height of Blackpool Tower higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Blackpool Tower is about 158 metres tall. That is higher than the height of St Paul's Cathedral.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-094",
+      "gameType": "higher-or-lower",
+      "category": "Landmarks",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The Statue of Liberty is about 93 metres tall. Is the height of the Angel of the North higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Angel of the North is about 20 metres tall. That is lower than the height of the Statue of Liberty.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-095",
+      "gameType": "higher-or-lower",
+      "category": "Landmarks",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Shard is about 310 metres tall. Is the height of the Milad Tower higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Milad Tower is about 435 metres tall. That is higher than the height of the Shard.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-096",
+      "gameType": "higher-or-lower",
+      "category": "Landmarks",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The Lotus Tower in Colombo is about 350 metres tall. Is the height of the London Eye higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The London Eye is about 135 metres tall. That is lower than the height of the Lotus Tower in Colombo.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-097",
+      "gameType": "higher-or-lower",
+      "category": "Landmarks",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The London Eye is about 135 metres tall. Is the height of the KL Tower higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The KL Tower is about 421 metres tall. That is higher than the height of the London Eye.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-098",
+      "gameType": "higher-or-lower",
+      "category": "Landmarks",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The Canton Tower is about 604 metres tall. Is the height of Sydney Tower higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Sydney Tower is about 309 metres tall. That is lower than the height of the Canton Tower.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-099",
+      "gameType": "higher-or-lower",
+      "category": "Landmarks",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Elizabeth Tower is about 96 metres tall. Is the height of the Empire State Building higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Empire State Building is about 443 metres tall. That is higher than the height of the Elizabeth Tower.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-100",
+      "gameType": "higher-or-lower",
+      "category": "Landmarks",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The Tokyo Skytree is about 634 metres tall. Is the height of Salisbury Cathedral spire higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Salisbury Cathedral spire is about 123 metres tall. That is lower than the height of the Tokyo Skytree.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-101",
+      "gameType": "higher-or-lower",
+      "category": "Bridges",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The main span of the Menai Suspension Bridge is about 176 metres. Is the main span of the Clifton Suspension Bridge higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The main span of the Clifton Suspension Bridge is about 214 metres. That is higher than the main span of the Menai Suspension Bridge.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-102",
+      "gameType": "higher-or-lower",
+      "category": "Bridges",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The main span of the Akashi Kaikyo Bridge is about 1,991 metres. Is the main span of the Verrazzano-Narrows Bridge higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The main span of the Verrazzano-Narrows Bridge is about 1,298 metres. That is lower than the main span of the Akashi Kaikyo Bridge.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-103",
+      "gameType": "higher-or-lower",
+      "category": "Bridges",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The main span of the Severn Bridge is about 988 metres. Is the main span of the Golden Gate Bridge higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The main span of the Golden Gate Bridge is about 1,280 metres. That is higher than the main span of the Severn Bridge.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-104",
+      "gameType": "higher-or-lower",
+      "category": "Bridges",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The main span of the Akashi Kaikyo Bridge is about 1,991 metres. Is the main span of the Forth Road Bridge higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The main span of the Forth Road Bridge is about 1,006 metres. That is lower than the main span of the Akashi Kaikyo Bridge.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-105",
+      "gameType": "higher-or-lower",
+      "category": "Bridges",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The main span of the Brooklyn Bridge is about 486 metres. Is the main span of the Verrazzano-Narrows Bridge higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The main span of the Verrazzano-Narrows Bridge is about 1,298 metres. That is higher than the main span of the Brooklyn Bridge.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-106",
+      "gameType": "higher-or-lower",
+      "category": "Landmark History",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Notre-Dame de Paris was completed in 1345. Is the year Salisbury Cathedral was completed higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Salisbury Cathedral was completed in 1258. That is lower than the completion year of Notre-Dame de Paris.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-107",
+      "gameType": "higher-or-lower",
+      "category": "Landmark History",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Taj Mahal was completed in 1653. Is the year the Statue of Liberty was completed higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Statue of Liberty was completed in 1886. That is higher than the completion year of the Taj Mahal.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-108",
+      "gameType": "higher-or-lower",
+      "category": "Landmark History",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The CN Tower was completed in 1976. Is the year the Empire State Building was completed higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Empire State Building was completed in 1931. That is lower than the completion year of the CN Tower.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-109",
+      "gameType": "higher-or-lower",
+      "category": "Landmark History",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Florence Cathedral was completed in 1436. Is the year the Eiffel Tower was completed higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Eiffel Tower was completed in 1889. That is higher than the completion year of Florence Cathedral.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-110",
+      "gameType": "higher-or-lower",
+      "category": "Landmark History",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The Burj Khalifa was completed in 2010. Is the year the Empire State Building was completed higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Empire State Building was completed in 1931. That is lower than the completion year of the Burj Khalifa.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-111",
+      "gameType": "higher-or-lower",
+      "category": "Landmark History",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Eiffel Tower was completed in 1889. Is the year the Burj Khalifa was completed higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Burj Khalifa was completed in 2010. That is higher than the completion year of the Eiffel Tower.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-112",
+      "gameType": "higher-or-lower",
+      "category": "Landmark History",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The London Eye was completed in 2000. Is the year Florence Cathedral was completed higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Florence Cathedral was completed in 1436. That is lower than the completion year of the London Eye.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-113",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "An octopus can live to about 2 years. Is the lifespan of a hamster higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A hamster can live to about 3 years. That is higher than the lifespan of an octopus.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-114",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A rabbit can live to about 9 years. Is the lifespan of a mouse higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A mouse can live to about 2 years. That is lower than the lifespan of a rabbit.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-115",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "An African grey parrot can live to about 50 years. Is the lifespan of a cockatoo higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A cockatoo can live to about 60 years. That is higher than the lifespan of an African grey parrot.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-116",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "An orangutan can live to about 45 years. Is the lifespan of a giraffe higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A giraffe can live to about 25 years. That is lower than the lifespan of an orangutan.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-117",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A cow can live to about 20 years. Is the lifespan of a koi carp higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A koi carp can live to about 40 years. That is higher than the lifespan of a cow.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-118",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "An alligator can live to about 50 years. Is the lifespan of an owl higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "An owl can live to about 20 years. That is lower than the lifespan of an alligator.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-119",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "An eagle can live to about 30 years. Is the lifespan of a blue whale higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A blue whale can live to about 90 years. That is higher than the lifespan of an eagle.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-120",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "A chimpanzee can live to about 50 years. Is the lifespan of a lion higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A lion can live to about 15 years. That is lower than the lifespan of a chimpanzee.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-121",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A lion can live to about 15 years. Is the lifespan of an African elephant higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "An African elephant can live to about 65 years. That is higher than the lifespan of a lion.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-122",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A sea turtle can live to about 80 years. Is the lifespan of a dog higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A dog can live to about 13 years. That is lower than the lifespan of a sea turtle.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-123",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "An adult mouse weighs about 0.03 kg. Is the weight of an adult rabbit higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "An adult rabbit weighs about 2 kg. That is higher than the weight of an adult mouse.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-124",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "An adult saltwater crocodile weighs about 500 kg. Is the weight of an adult polar bear higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "An adult polar bear weighs about 450 kg. That is lower than the weight of an adult saltwater crocodile.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-125",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "An adult Komodo dragon weighs about 70 kg. Is the weight of an adult lion higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "An adult lion weighs about 190 kg. That is higher than the weight of an adult Komodo dragon.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-126",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "An adult pig weighs about 120 kg. Is the weight of an adult dog higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "An adult dog weighs about 25 kg. That is lower than the weight of an adult pig.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-127",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "An adult dog weighs about 25 kg. Is the weight of an adult lion higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "An adult lion weighs about 190 kg. That is higher than the weight of an adult dog.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-128",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "An adult giraffe weighs about 1,200 kg. Is the weight of an adult Komodo dragon higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "An adult Komodo dragon weighs about 70 kg. That is lower than the weight of an adult giraffe.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-129",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "An adult swan weighs about 11 kg. Is the weight of an adult saltwater crocodile higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "An adult saltwater crocodile weighs about 500 kg. That is higher than the weight of an adult swan.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-130",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "An adult blue whale weighs about 150,000 kg. Is the weight of an adult sheep higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "An adult sheep weighs about 70 kg. That is lower than the weight of an adult blue whale.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-131",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The top speed of a honeybee is about 25 km/h. Is the top speed of a hippopotamus higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The top speed of a hippopotamus is about 30 km/h. That is higher than the top speed of a honeybee.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-132",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The top speed of a human sprinter is about 37 km/h. Is the top speed of a honeybee higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The top speed of a honeybee is about 25 km/h. That is lower than the top speed of a human sprinter.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-133",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The top speed of a great white shark is about 56 km/h. Is the top speed of a racehorse higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The top speed of a racehorse is about 65 km/h. That is higher than the top speed of a great white shark.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-134",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The top speed of an orca is about 56 km/h. Is the top speed of a human sprinter higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The top speed of a human sprinter is about 37 km/h. That is lower than the top speed of an orca.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-135",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The top speed of a honeybee is about 25 km/h. Is the top speed of a dragonfly higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The top speed of a dragonfly is about 55 km/h. That is higher than the top speed of a honeybee.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-136",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The top speed of a great white shark is about 56 km/h. Is the top speed of a honeybee higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The top speed of a honeybee is about 25 km/h. That is lower than the top speed of a great white shark.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-137",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The top speed of an elephant is about 40 km/h. Is the top speed of an ostrich higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The top speed of an ostrich is about 70 km/h. That is higher than the top speed of an elephant.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-138",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The top speed of a pronghorn is about 88 km/h. Is the top speed of a human sprinter higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The top speed of a human sprinter is about 37 km/h. That is lower than the top speed of a pronghorn.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-139",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "An elephant has about 26 teeth. Is the number of teeth of an adult cat higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "An adult cat has about 30 teeth. That is higher than the number of teeth of an elephant.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-140",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "An alligator has about 80 teeth. Is the number of teeth of a crocodile higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A crocodile has about 60 teeth. That is lower than the number of teeth of an alligator.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-141",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "An adult cat has about 30 teeth. Is the number of teeth of a crocodile higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A crocodile has about 60 teeth. That is higher than the number of teeth of an adult cat.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-142",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A crocodile has about 60 teeth. Is the number of teeth of an elephant higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "An elephant has about 26 teeth. That is lower than the number of teeth of a crocodile.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-143",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A mouse is usually pregnant for about 20 days. Is the pregnancy length of a rabbit higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A rabbit is usually pregnant for about 31 days. That is higher than the pregnancy length of a mouse.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-144",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "A giraffe is usually pregnant for about 450 days. Is the pregnancy length of a horse higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A horse is usually pregnant for about 340 days. That is lower than the pregnancy length of a giraffe.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-145",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A cat is usually pregnant for about 65 days. Is the pregnancy length of a cow higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A cow is usually pregnant for about 283 days. That is higher than the pregnancy length of a cat.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-146",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A lion is usually pregnant for about 110 days. Is the pregnancy length of a rabbit higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A rabbit is usually pregnant for about 31 days. That is lower than the pregnancy length of a lion.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-147",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A mouse is usually pregnant for about 20 days. Is the pregnancy length of a lion higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A lion is usually pregnant for about 110 days. That is higher than the pregnancy length of a mouse.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-148",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "A cow is usually pregnant for about 283 days. Is the pregnancy length of a mouse higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A mouse is usually pregnant for about 20 days. That is lower than the pregnancy length of a cow.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-149",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The resting heart rate of an elephant is about 30 beats per minute. Is the resting heart rate of a horse higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The resting heart rate of a horse is about 40 beats per minute. That is higher than the resting heart rate of an elephant.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-150",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The resting heart rate of a hummingbird is about 1,200 beats per minute. Is the resting heart rate of a mouse higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The resting heart rate of a mouse is about 500 beats per minute. That is lower than the resting heart rate of a hummingbird.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-151",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The resting heart rate of a rabbit is about 200 beats per minute. Is the resting heart rate of a hummingbird higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The resting heart rate of a hummingbird is about 1,200 beats per minute. That is higher than the resting heart rate of a rabbit.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-152",
+      "gameType": "higher-or-lower",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The resting heart rate of a rabbit is about 200 beats per minute. Is the resting heart rate of an elephant higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The resting heart rate of an elephant is about 30 beats per minute. That is lower than the resting heart rate of a rabbit.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-153",
+      "gameType": "higher-or-lower",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "An adult human's thyroid gland weighs about 0.02 kg. Is the weight of an adult human's pancreas higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "An adult human's pancreas weighs about 0.1 kg. That is higher than the weight of an adult human's thyroid gland.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-154",
+      "gameType": "higher-or-lower",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "An adult human's brain weighs about 1.4 kg. Is the weight of an adult human's pair of lungs higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "An adult human's pair of lungs weighs about 1 kg. That is lower than the weight of an adult human's brain.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-155",
+      "gameType": "higher-or-lower",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "An adult human's pancreas weighs about 0.1 kg. Is the weight of an adult human's heart higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "An adult human's heart weighs about 0.3 kg. That is higher than the weight of an adult human's pancreas.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-156",
+      "gameType": "higher-or-lower",
+      "category": "Human Body",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "An adult human's skin weighs about 4 kg. Is the weight of an adult human's brain higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "An adult human's brain weighs about 1.4 kg. That is lower than the weight of an adult human's skin.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-157",
+      "gameType": "higher-or-lower",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "An adult human's heart weighs about 0.3 kg. Is the weight of an adult human's liver higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "An adult human's liver weighs about 1.5 kg. That is higher than the weight of an adult human's heart.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-158",
+      "gameType": "higher-or-lower",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "An adult human's liver weighs about 1.5 kg. Is the weight of an adult human's kidney higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "An adult human's kidney weighs about 0.15 kg. That is lower than the weight of an adult human's liver.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-159",
+      "gameType": "higher-or-lower",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "An adult human's kidney weighs about 0.15 kg. Is the weight of an adult human's skin higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "An adult human's skin weighs about 4 kg. That is higher than the weight of an adult human's kidney.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-160",
+      "gameType": "higher-or-lower",
+      "category": "Human Body",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "In an average adult, the humerus is about 0.33 metres long. Is the length of the radius in an average adult higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "In an average adult, the radius is about 0.26 metres long. That is lower than the length of the humerus.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-161",
+      "gameType": "higher-or-lower",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "In an average adult, the spine is about 0.7 metres long. Is the length of the large intestine in an average adult higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "In an average adult, the large intestine is about 1.5 metres long. That is higher than the length of the spine.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-162",
+      "gameType": "higher-or-lower",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "In an average adult, the spine is about 0.7 metres long. Is the length of the tibia in an average adult higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "In an average adult, the tibia is about 0.4 metres long. That is lower than the length of the spine.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-163",
+      "gameType": "higher-or-lower",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "In an average adult, the radius is about 0.26 metres long. Is the length of the femur in an average adult higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "In an average adult, the femur is about 0.48 metres long. That is higher than the length of the radius.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-164",
+      "gameType": "higher-or-lower",
+      "category": "Human Body",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "In an average adult, the femur is about 0.48 metres long. Is the length of the oesophagus in an average adult higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "In an average adult, the oesophagus is about 0.25 metres long. That is lower than the length of the femur.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-165",
+      "gameType": "higher-or-lower",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "In an average adult, the oesophagus is about 0.25 metres long. Is the length of the spine in an average adult higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "In an average adult, the spine is about 0.7 metres long. That is higher than the length of the oesophagus.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-166",
+      "gameType": "higher-or-lower",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A human ankle has 7 bones. Is the number of bones in the middle ear higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The middle ear has 3 bones. That is lower than the number of bones in a human ankle.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-167",
+      "gameType": "higher-or-lower",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A human skull has 22 bones. Is the number of bones in a human rib cage higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A human rib cage has 24 bones. That is higher than the number of bones in a human skull.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-168",
+      "gameType": "higher-or-lower",
+      "category": "Human Body",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "A human wrist has 8 bones. Is the number of bones in the middle ear higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The middle ear has 3 bones. That is lower than the number of bones in a human wrist.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-169",
+      "gameType": "higher-or-lower",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A human skull has 22 bones. Is the number of bones in a human foot higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A human foot has 26 bones. That is higher than the number of bones in a human skull.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-170",
+      "gameType": "higher-or-lower",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A human skull has 22 bones. Is the number of bones in the middle ear higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The middle ear has 3 bones. That is lower than the number of bones in a human skull.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-171",
+      "gameType": "higher-or-lower",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A human skull has 22 bones. Is the number of bones in a human hand higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A human hand has 27 bones. That is higher than the number of bones in a human skull.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-172",
+      "gameType": "higher-or-lower",
+      "category": "Human Body",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "A human foot has 26 bones. Is the number of bones in a human ankle higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A human ankle has 7 bones. That is lower than the number of bones in a human foot.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-173",
+      "gameType": "higher-or-lower",
+      "category": "Sport",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A basketball team has 5 players on the field. Is the number of players in a volleyball team higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A volleyball team has 6 players on the field. That is higher than the number of players in a basketball team.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-174",
+      "gameType": "higher-or-lower",
+      "category": "Sport",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A rugby union team has 15 players on the field. Is the number of players in a rugby league team higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A rugby league team has 13 players on the field. That is lower than the number of players in a rugby union team.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-175",
+      "gameType": "higher-or-lower",
+      "category": "Sport",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A baseball team has 9 players on the field. Is the number of players in a rugby league team higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A rugby league team has 13 players on the field. That is higher than the number of players in a baseball team.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-176",
+      "gameType": "higher-or-lower",
+      "category": "Sport",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "A rugby league team has 13 players on the field. Is the number of players in a netball team higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A netball team has 7 players on the field. That is lower than the number of players in a rugby league team.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-177",
+      "gameType": "higher-or-lower",
+      "category": "Sport",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A netball team has 7 players on the field. Is the number of players in a rugby union team higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A rugby union team has 15 players on the field. That is higher than the number of players in a netball team.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-178",
+      "gameType": "higher-or-lower",
+      "category": "Sport",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The length of a snooker table is about 3.57 metres. Is the length of a table tennis table higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The length of a table tennis table is about 2.74 metres. That is lower than the length of a snooker table.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-179",
+      "gameType": "higher-or-lower",
+      "category": "Sport",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The length of an Olympic swimming pool is about 50 metres. Is the length of an ice hockey rink higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The length of an ice hockey rink is about 60 metres. That is higher than the length of an Olympic swimming pool.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-180",
+      "gameType": "higher-or-lower",
+      "category": "Sport",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The length of an Olympic swimming pool is about 50 metres. Is the length of a tennis court higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The length of a tennis court is about 23.77 metres. That is lower than the length of an Olympic swimming pool.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-181",
+      "gameType": "higher-or-lower",
+      "category": "Sport",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The length of a tennis court is about 23.77 metres. Is the length of an ice hockey rink higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The length of an ice hockey rink is about 60 metres. That is higher than the length of a tennis court.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-182",
+      "gameType": "higher-or-lower",
+      "category": "Sport",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The length of a tennis court is about 23.77 metres. Is the length of a table tennis table higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The length of a table tennis table is about 2.74 metres. That is lower than the length of a tennis court.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-183",
+      "gameType": "higher-or-lower",
+      "category": "Sport",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A table tennis ball is about 4 centimetres across. Is the diameter of a golf ball higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A golf ball is about 4.27 centimetres across. That is higher than the diameter of a table tennis ball.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-184",
+      "gameType": "higher-or-lower",
+      "category": "Sport",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "A softball is about 9.7 centimetres across. Is the diameter of a cricket ball higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A cricket ball is about 7.2 centimetres across. That is lower than the diameter of a softball.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-185",
+      "gameType": "higher-or-lower",
+      "category": "Sport",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A softball is about 9.7 centimetres across. Is the diameter of a basketball higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A basketball is about 24 centimetres across. That is higher than the diameter of a softball.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-186",
+      "gameType": "higher-or-lower",
+      "category": "Sport",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A volleyball is about 21 centimetres across. Is the diameter of a tennis ball higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A tennis ball is about 6.7 centimetres across. That is lower than the diameter of a volleyball.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-187",
+      "gameType": "higher-or-lower",
+      "category": "Sport",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "An Olympic 100 metres race is 100 metres long. Is the length of an Olympic 200 metres race higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "An Olympic 200 metres race is 200 metres long. That is higher than the length of an Olympic 100 metres race.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-188",
+      "gameType": "higher-or-lower",
+      "category": "Sport",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "An Olympic 5,000 metres race is 5,000 metres long. Is the length of an Olympic 1,500 metres race higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "An Olympic 1,500 metres race is 1,500 metres long. That is lower than the length of an Olympic 5,000 metres race.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-189",
+      "gameType": "higher-or-lower",
+      "category": "Sport",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "An Olympic 200 metres race is 200 metres long. Is the length of an Olympic 800 metres race higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "An Olympic 800 metres race is 800 metres long. That is higher than the length of an Olympic 200 metres race.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-190",
+      "gameType": "higher-or-lower",
+      "category": "Sport",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "An Olympic marathon race is 42,195 metres long. Is the length of an Olympic 5,000 metres race higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "An Olympic 5,000 metres race is 5,000 metres long. That is lower than the length of an Olympic marathon race.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-191",
+      "gameType": "higher-or-lower",
+      "category": "Sport",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "An Olympic 800 metres race is 800 metres long. Is the length of an Olympic 10,000 metres race higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "An Olympic 10,000 metres race is 10,000 metres long. That is higher than the length of an Olympic 800 metres race.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-192",
+      "gameType": "higher-or-lower",
+      "category": "Sport",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "An Olympic 10,000 metres race is 10,000 metres long. Is the length of an Olympic 400 metres race higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "An Olympic 400 metres race is 400 metres long. That is lower than the length of an Olympic 10,000 metres race.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-193",
+      "gameType": "higher-or-lower",
+      "category": "Sport",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "An Olympic 400 metres race is 400 metres long. Is the length of an Olympic marathon race higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "An Olympic marathon race is 42,195 metres long. That is higher than the length of an Olympic 400 metres race.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-194",
+      "gameType": "higher-or-lower",
+      "category": "Sport",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A yellow snooker ball is worth 2 points. Is the value of a red snooker ball higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A red snooker ball is worth 1 point. That is lower than the value of a yellow snooker ball.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-195",
+      "gameType": "higher-or-lower",
+      "category": "Sport",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A pink snooker ball is worth 6 points. Is the value of a black snooker ball higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A black snooker ball is worth 7 points. That is higher than the value of a pink snooker ball.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-196",
+      "gameType": "higher-or-lower",
+      "category": "Sport",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "A black snooker ball is worth 7 points. Is the value of a blue snooker ball higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A blue snooker ball is worth 5 points. That is lower than the value of a black snooker ball.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-197",
+      "gameType": "higher-or-lower",
+      "category": "Sport",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A red snooker ball is worth 1 point. Is the value of a blue snooker ball higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A blue snooker ball is worth 5 points. That is higher than the value of a red snooker ball.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-198",
+      "gameType": "higher-or-lower",
+      "category": "Transport",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The Boeing 737-800 is about 39.5 metres long. Is the length of the Space Shuttle orbiter higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Space Shuttle orbiter is about 37.2 metres long. That is lower than the length of the Boeing 737-800.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-199",
+      "gameType": "higher-or-lower",
+      "category": "Transport",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Boeing 737-800 is about 39.5 metres long. Is the length of the Airbus A350-900 higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Airbus A350-900 is about 66.8 metres long. That is higher than the length of the Boeing 737-800.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-200",
+      "gameType": "higher-or-lower",
+      "category": "Transport",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The Airbus A350-900 is about 66.8 metres long. Is the length of the Space Shuttle orbiter higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Space Shuttle orbiter is about 37.2 metres long. That is lower than the length of the Airbus A350-900.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-201",
+      "gameType": "higher-or-lower",
+      "category": "Transport",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Icon of the Seas is about 365 metres long. Is the length of the Seawise Giant higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Seawise Giant is about 458.5 metres long. That is higher than the length of the Icon of the Seas.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-202",
+      "gameType": "higher-or-lower",
+      "category": "Transport",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The Seawise Giant is about 458.5 metres long. Is the length of the Queen Mary 2 higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Queen Mary 2 is about 345 metres long. That is lower than the length of the Seawise Giant.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-203",
+      "gameType": "higher-or-lower",
+      "category": "Transport",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Space Shuttle orbiter is about 37.2 metres long. Is the length of the Boeing 747-8 higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Boeing 747-8 is about 76.3 metres long. That is higher than the length of the Space Shuttle orbiter.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-204",
+      "gameType": "higher-or-lower",
+      "category": "Transport",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The Hindenburg is about 245 metres long. Is the length of the Concorde higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Concorde is about 61.7 metres long. That is lower than the length of the Hindenburg.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-205",
+      "gameType": "higher-or-lower",
+      "category": "Transport",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Boeing 777-300ER is about 73.9 metres long. Is the length of the Emma Maersk higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Emma Maersk is about 397 metres long. That is higher than the length of the Boeing 777-300ER.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-206",
+      "gameType": "higher-or-lower",
+      "category": "Transport",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The Icon of the Seas is about 365 metres long. Is the length of the Concorde higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Concorde is about 61.7 metres long. That is lower than the length of the Icon of the Seas.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-207",
+      "gameType": "higher-or-lower",
+      "category": "Transport",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The top speed of a freestyle swimmer is about 8 km/h. Is the top speed of a marathon runner higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The top speed of a marathon runner is about 20 km/h. That is higher than the top speed of a freestyle swimmer.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-208",
+      "gameType": "higher-or-lower",
+      "category": "Transport",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The top speed of a maglev train is about 430 km/h. Is the top speed of a Formula 1 car higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The top speed of a Formula 1 car is about 360 km/h. That is lower than the top speed of a maglev train.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-209",
+      "gameType": "higher-or-lower",
+      "category": "Transport",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The top speed of a racing cyclist is about 70 km/h. Is the top speed of a high-speed train higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The top speed of a high-speed train is about 300 km/h. That is higher than the top speed of a racing cyclist.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-210",
+      "gameType": "higher-or-lower",
+      "category": "Transport",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The top speed of a family car is about 180 km/h. Is the top speed of a cargo ship higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The top speed of a cargo ship is about 35 km/h. That is lower than the top speed of a family car.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-211",
+      "gameType": "higher-or-lower",
+      "category": "Transport",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The top speed of a cargo ship is about 35 km/h. Is the top speed of a high-speed train higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The top speed of a high-speed train is about 300 km/h. That is higher than the top speed of a cargo ship.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-212",
+      "gameType": "higher-or-lower",
+      "category": "Transport",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The top speed of a Formula 1 car is about 360 km/h. Is the top speed of a cargo ship higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The top speed of a cargo ship is about 35 km/h. That is lower than the top speed of a Formula 1 car.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-213",
+      "gameType": "higher-or-lower",
+      "category": "Transport",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The top speed of a passenger ferry is about 40 km/h. Is the top speed of a commercial jet higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The top speed of a commercial jet is about 900 km/h. That is higher than the top speed of a passenger ferry.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-214",
+      "gameType": "higher-or-lower",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A CD holds about 700 MB. Is the capacity of A floppy disk higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A floppy disk holds about 1.44 MB. That is lower than the capacity of a CD.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-215",
+      "gameType": "higher-or-lower",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A CD holds about 700 MB. Is the capacity of A single-layer DVD higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A single-layer DVD holds about 4,700 MB. That is higher than the capacity of a CD.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-216",
+      "gameType": "higher-or-lower",
+      "category": "Technology",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "A single-layer Blu-ray disc holds about 25,000 MB. Is the capacity of A single-layer DVD higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A single-layer DVD holds about 4,700 MB. That is lower than the capacity of a single-layer Blu-ray disc.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-217",
+      "gameType": "higher-or-lower",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A floppy disk holds about 1.44 MB. Is the capacity of A single-layer DVD higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A single-layer DVD holds about 4,700 MB. That is higher than the capacity of a floppy disk.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-218",
+      "gameType": "higher-or-lower",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A 720p screen has about 921,600 pixels. Is the number of pixels on a VGA screen higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A VGA screen has about 307,200 pixels. That is lower than the number of pixels of a 720p screen.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-219",
+      "gameType": "higher-or-lower",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A 1080p screen has about 2,073,600 pixels. Is the number of pixels on a 4K screen higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A 4K screen has about 8,294,400 pixels. That is higher than the number of pixels of a 1080p screen.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-220",
+      "gameType": "higher-or-lower",
+      "category": "Technology",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "A 1080p screen has about 2,073,600 pixels. Is the number of pixels on a VGA screen higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A VGA screen has about 307,200 pixels. That is lower than the number of pixels of a 1080p screen.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-221",
+      "gameType": "higher-or-lower",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A 1080p screen has about 2,073,600 pixels. Is the number of pixels on a 8K screen higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A 8K screen has about 33,177,600 pixels. That is higher than the number of pixels of a 1080p screen.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-222",
+      "gameType": "higher-or-lower",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A phone battery supplies about 3.7 volts. Is the voltage of An AA battery higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "An AA battery supplies about 1.5 volts. That is lower than the voltage of a phone battery.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-223",
+      "gameType": "higher-or-lower",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A US mains socket supplies about 120 volts. Is the voltage of A UK mains socket higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A UK mains socket supplies about 230 volts. That is higher than the voltage of a US mains socket.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-224",
+      "gameType": "higher-or-lower",
+      "category": "Technology",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "A UK mains socket supplies about 230 volts. Is the voltage of A car battery higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A car battery supplies about 12 volts. That is lower than the voltage of a UK mains socket.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-225",
+      "gameType": "higher-or-lower",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Google launched in 1998. Is the launch year of Wikipedia higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Wikipedia launched in 2001. That is higher than the launch year of Google.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-226",
+      "gameType": "higher-or-lower",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "TikTok launched in 2016. Is the launch year of the first Android phone higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The first Android phone launched in 2008. That is lower than the launch year of TikTok.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-227",
+      "gameType": "higher-or-lower",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The iPhone launched in 2007. Is the launch year of ChatGPT higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "ChatGPT launched in 2022. That is higher than the launch year of the iPhone.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-228",
+      "gameType": "higher-or-lower",
+      "category": "Film",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "Toy Story runs for about 81 minutes. Is the runtime of Bambi higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Bambi runs for about 70 minutes. That is lower than the runtime of Toy Story.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-229",
+      "gameType": "higher-or-lower",
+      "category": "Film",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "E.T. the Extra-Terrestrial runs for about 115 minutes. Is the runtime of Jurassic Park higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Jurassic Park runs for about 127 minutes. That is higher than the runtime of E.T. the Extra-Terrestrial.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-230",
+      "gameType": "higher-or-lower",
+      "category": "Film",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Star Wars: A New Hope runs for about 121 minutes. Is the runtime of Home Alone higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Home Alone runs for about 103 minutes. That is lower than the runtime of Star Wars: A New Hope.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-231",
+      "gameType": "higher-or-lower",
+      "category": "Film",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Finding Nemo runs for about 100 minutes. Is the runtime of Jaws higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Jaws runs for about 124 minutes. That is higher than the runtime of Finding Nemo.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-232",
+      "gameType": "higher-or-lower",
+      "category": "Film",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "Avatar runs for about 162 minutes. Is the runtime of Moana higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Moana runs for about 107 minutes. That is lower than the runtime of Avatar.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-233",
+      "gameType": "higher-or-lower",
+      "category": "Film",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Beauty and the Beast runs for about 84 minutes. Is the runtime of E.T. the Extra-Terrestrial higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "E.T. the Extra-Terrestrial runs for about 115 minutes. That is higher than the runtime of Beauty and the Beast.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-234",
+      "gameType": "higher-or-lower",
+      "category": "Film",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Jaws runs for about 124 minutes. Is the runtime of The Little Mermaid higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Little Mermaid runs for about 83 minutes. That is lower than the runtime of Jaws.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-235",
+      "gameType": "higher-or-lower",
+      "category": "Film",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Toy Story runs for about 81 minutes. Is the runtime of Inception higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Inception runs for about 148 minutes. That is higher than the runtime of Toy Story.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-236",
+      "gameType": "higher-or-lower",
+      "category": "Film",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The Wizard of Oz was released in 1939. Is the release year of Snow White and the Seven Dwarfs higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Snow White and the Seven Dwarfs was released in 1937. That is lower than the release year of the Wizard of Oz.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-237",
+      "gameType": "higher-or-lower",
+      "category": "Film",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Star Wars: A New Hope was released in 1977. Is the release year of Home Alone higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Home Alone was released in 1990. That is higher than the release year of Star Wars: A New Hope.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-238",
+      "gameType": "higher-or-lower",
+      "category": "Film",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Titanic was released in 1997. Is the release year of Beauty and the Beast higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Beauty and the Beast was released in 1991. That is lower than the release year of Titanic.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-239",
+      "gameType": "higher-or-lower",
+      "category": "Film",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Finding Nemo was released in 2003. Is the release year of Coco higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Coco was released in 2017. That is higher than the release year of Finding Nemo.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-240",
+      "gameType": "higher-or-lower",
+      "category": "Film",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "Encanto was released in 2021. Is the release year of Shrek higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Shrek was released in 2001. That is lower than the release year of Encanto.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-241",
+      "gameType": "higher-or-lower",
+      "category": "Film",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Jurassic Park was released in 1993. Is the release year of Coco higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Coco was released in 2017. That is higher than the release year of Jurassic Park.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-242",
+      "gameType": "higher-or-lower",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A banjo has 5 strings. Is the number of strings on a violin higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A violin has 4 strings. That is lower than the number of strings of a banjo.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-243",
+      "gameType": "higher-or-lower",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A mandolin has 8 strings. Is the number of strings on a concert harp higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A concert harp has 47 strings. That is higher than the number of strings of a mandolin.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-244",
+      "gameType": "higher-or-lower",
+      "category": "Music",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "A concert harp has 47 strings. Is the number of strings on a sitar higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A sitar has 7 strings. That is lower than the number of strings of a concert harp.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-245",
+      "gameType": "higher-or-lower",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A standard guitar has 6 strings. Is the number of strings on a concert harp higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A concert harp has 47 strings. That is higher than the number of strings of a standard guitar.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-246",
+      "gameType": "higher-or-lower",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Tchaikovsky wrote 6 numbered symphonies. Is the number of numbered symphonies written by Brahms higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Brahms wrote 4 numbered symphonies. That is lower than the number of numbered symphonies written by Tchaikovsky.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-247",
+      "gameType": "higher-or-lower",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Tchaikovsky wrote 6 numbered symphonies. Is the number of numbered symphonies written by Mahler higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Mahler wrote 9 numbered symphonies. That is higher than the number of numbered symphonies written by Tchaikovsky.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-248",
+      "gameType": "higher-or-lower",
+      "category": "Food and Drink",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "A 100 g portion of apple contains about 52 kilocalories. Is the calories in a 100 g portion of carrot higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A 100 g portion of carrot contains about 41 kilocalories. That is lower than the calorie content of apple.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-249",
+      "gameType": "higher-or-lower",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A 100 g portion of cheddar cheese contains about 402 kilocalories. Is the calories in a 100 g portion of almonds higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A 100 g portion of almonds contains about 579 kilocalories. That is higher than the calorie content of cheddar cheese.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-250",
+      "gameType": "higher-or-lower",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A 100 g portion of cheddar cheese contains about 402 kilocalories. Is the calories in a 100 g portion of egg higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A 100 g portion of egg contains about 155 kilocalories. That is lower than the calorie content of cheddar cheese.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-251",
+      "gameType": "higher-or-lower",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A 100 g portion of egg contains about 155 kilocalories. Is the calories in a 100 g portion of almonds higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A 100 g portion of almonds contains about 579 kilocalories. That is higher than the calorie content of egg.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-252",
+      "gameType": "higher-or-lower",
+      "category": "Food and Drink",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "A 100 g portion of dark chocolate contains about 546 kilocalories. Is the calories in a 100 g portion of whole milk higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A 100 g portion of whole milk contains about 61 kilocalories. That is lower than the calorie content of dark chocolate.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-253",
+      "gameType": "higher-or-lower",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A typical blueberry weighs about 1.5 grams. Is the weight of a typical strawberry higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A typical strawberry weighs about 12 grams. That is higher than the weight of a typical blueberry.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-254",
+      "gameType": "higher-or-lower",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A typical tomato weighs about 120 grams. Is the weight of a typical carrot higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A typical carrot weighs about 60 grams. That is lower than the weight of a typical tomato.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-255",
+      "gameType": "higher-or-lower",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A typical orange weighs about 150 grams. Is the weight of a typical cucumber higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A typical cucumber weighs about 300 grams. That is higher than the weight of a typical orange.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-256",
+      "gameType": "higher-or-lower",
+      "category": "Food and Drink",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "A typical pineapple weighs about 1,000 grams. Is the weight of a typical tomato higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A typical tomato weighs about 120 grams. That is lower than the weight of a typical pineapple.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-257",
+      "gameType": "higher-or-lower",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A teaspoon holds about 5 millilitres. Is the volume of a tablespoon higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A tablespoon holds about 15 millilitres. That is higher than the volume of a teaspoon.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-258",
+      "gameType": "higher-or-lower",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A can of soft drink holds about 330 millilitres. Is the volume of a teaspoon higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A teaspoon holds about 5 millilitres. That is lower than the volume of a can of soft drink.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-259",
+      "gameType": "higher-or-lower",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A tablespoon holds about 15 millilitres. Is the volume of a pint of milk higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A pint of milk holds about 568 millilitres. That is higher than the volume of a tablespoon.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-260",
+      "gameType": "higher-or-lower",
+      "category": "Food and Drink",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "A block of butter weighs about 250 grams. Is the weight of a chocolate bar higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A chocolate bar weighs about 45 grams. That is lower than the weight of a block of butter.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-261",
+      "gameType": "higher-or-lower",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A bag of sugar weighs about 1,000 grams. Is the weight of a bag of flour higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A bag of flour weighs about 1,500 grams. That is higher than the weight of a bag of sugar.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-262",
+      "gameType": "higher-or-lower",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A bag of flour weighs about 1,500 grams. Is the weight of a loaf of bread higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A loaf of bread weighs about 800 grams. That is lower than the weight of a bag of flour.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-263",
+      "gameType": "higher-or-lower",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A chocolate bar weighs about 45 grams. Is the weight of a loaf of bread higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A loaf of bread weighs about 800 grams. That is higher than the weight of a chocolate bar.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-264",
+      "gameType": "higher-or-lower",
+      "category": "Everyday",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "April has 30 days in a common year. Is the number of days in February in a common year higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "February has 28 days in a common year. That is lower than the number of days in April.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-265",
+      "gameType": "higher-or-lower",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "February has 28 days in a common year. Is the number of days in September in a common year higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "September has 30 days in a common year. That is higher than the number of days in February.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-266",
+      "gameType": "higher-or-lower",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "January has 31 days in a common year. Is the number of days in February in a common year higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "February has 28 days in a common year. That is lower than the number of days in January.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-267",
+      "gameType": "higher-or-lower",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "February has 28 days in a common year. Is the number of days in May in a common year higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "May has 31 days in a common year. That is higher than the number of days in February.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-268",
+      "gameType": "higher-or-lower",
+      "category": "Everyday",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "A UK 1p coin is about 20.3 millimetres across. Is the diameter of a UK 5p coin higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A UK 5p coin is about 18 millimetres across. That is lower than the diameter of a UK 1p coin.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-269",
+      "gameType": "higher-or-lower",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A UK 5p coin is about 18 millimetres across. Is the diameter of a UK 20p coin higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A UK 20p coin is about 21.4 millimetres across. That is higher than the diameter of a UK 5p coin.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-270",
+      "gameType": "higher-or-lower",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A UK £1 coin is about 23.43 millimetres across. Is the diameter of a UK 5p coin higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A UK 5p coin is about 18 millimetres across. That is lower than the diameter of a UK £1 coin.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-271",
+      "gameType": "higher-or-lower",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A UK 1p coin is about 20.3 millimetres across. Is the diameter of a UK 2p coin higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A UK 2p coin is about 25.9 millimetres across. That is higher than the diameter of a UK 1p coin.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-272",
+      "gameType": "higher-or-lower",
+      "category": "Everyday",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "A5 paper is about 210 millimetres along its longer side. Is the longer side of A6 paper higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A6 paper is about 148 millimetres along its longer side. That is lower than the longer side of A5 paper.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-273",
+      "gameType": "higher-or-lower",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "A4 paper is about 297 millimetres along its longer side. Is the longer side of A2 paper higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A2 paper is about 594 millimetres along its longer side. That is higher than the longer side of A4 paper.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-274",
+      "gameType": "higher-or-lower",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A1 paper is about 841 millimetres along its longer side. Is the longer side of US Letter paper higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "US Letter paper is about 279 millimetres along its longer side. That is lower than the longer side of A1 paper.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-275",
+      "gameType": "higher-or-lower",
+      "category": "Nature",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Loch Morar reaches a depth of about 310 metres. Is the depth of Lake Superior higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Lake Superior reaches a depth of about 406 metres. That is higher than the depth of Loch Morar.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-276",
+      "gameType": "higher-or-lower",
+      "category": "Nature",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The Caspian Sea reaches a depth of about 1,025 metres. Is the depth of Crater Lake higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Crater Lake reaches a depth of about 594 metres. That is lower than the depth of the Caspian Sea.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-277",
+      "gameType": "higher-or-lower",
+      "category": "Nature",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Lake Tanganyika reaches a depth of about 1,470 metres. Is the depth of the Java Trench higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Java Trench reaches a depth of about 7,450 metres. That is higher than the depth of Lake Tanganyika.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-278",
+      "gameType": "higher-or-lower",
+      "category": "Nature",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Lake Tanganyika reaches a depth of about 1,470 metres. Is the depth of Loch Morar higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Loch Morar reaches a depth of about 310 metres. That is lower than the depth of Lake Tanganyika.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-279",
+      "gameType": "higher-or-lower",
+      "category": "Nature",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Loch Ness reaches a depth of about 230 metres. Is the depth of Lake Baikal higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Lake Baikal reaches a depth of about 1,642 metres. That is higher than the depth of Loch Ness.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-280",
+      "gameType": "higher-or-lower",
+      "category": "Nature",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "Iguazu Falls is about 82 metres high. Is the height of Niagara Falls higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Niagara Falls is about 51 metres high. That is lower than the height of Iguazu Falls.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-281",
+      "gameType": "higher-or-lower",
+      "category": "Nature",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Niagara Falls is about 51 metres high. Is the height of Victoria Falls higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Victoria Falls is about 108 metres high. That is higher than the height of Niagara Falls.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-282",
+      "gameType": "higher-or-lower",
+      "category": "Nature",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Yosemite Falls is about 739 metres high. Is the height of Iguazu Falls higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Iguazu Falls is about 82 metres high. That is lower than the height of Yosemite Falls.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-283",
+      "gameType": "higher-or-lower",
+      "category": "Nature",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "London gets about 600 millimetres of rain a year. Is the annual rainfall of Edinburgh higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Edinburgh gets about 700 millimetres of rain a year. That is higher than the annual rainfall of London.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-284",
+      "gameType": "higher-or-lower",
+      "category": "Nature",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "Mawsynram gets about 11,871 millimetres of rain a year. Is the annual rainfall of New York higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "New York gets about 1,200 millimetres of rain a year. That is lower than the annual rainfall of Mawsynram.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-285",
+      "gameType": "higher-or-lower",
+      "category": "Nature",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "London gets about 600 millimetres of rain a year. Is the annual rainfall of Cardiff higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Cardiff gets about 1,150 millimetres of rain a year. That is higher than the annual rainfall of London.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-286",
+      "gameType": "higher-or-lower",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Iceland covers about 103,000 km². Is the area of Ireland higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Ireland covers about 84,421 km². That is lower than the area of Iceland.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-287",
+      "gameType": "higher-or-lower",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Cuba covers about 105,806 km². Is the area of Sulawesi higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Sulawesi covers about 180,681 km². That is higher than the area of Cuba.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-288",
+      "gameType": "higher-or-lower",
+      "category": "Geography",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "Baffin Island covers about 507,451 km². Is the area of Ellesmere Island higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Ellesmere Island covers about 196,236 km². That is lower than the area of Baffin Island.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-289",
+      "gameType": "higher-or-lower",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Sulawesi covers about 180,681 km². Is the area of Borneo higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Borneo covers about 748,168 km². That is higher than the area of Sulawesi.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-290",
+      "gameType": "higher-or-lower",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The sealing of Magna Carta happened in 1215. Is the year of the Battle of Hastings higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Battle of Hastings happened in 1066. That is lower than the year of the sealing of Magna Carta.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-291",
+      "gameType": "higher-or-lower",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The end of the First World War happened in 1918. Is the year of the end of the Second World War higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The end of the Second World War happened in 1945. That is higher than the year of the end of the First World War.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-292",
+      "gameType": "higher-or-lower",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The sinking of the Titanic happened in 1912. Is the year of the Battle of Waterloo higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Battle of Waterloo happened in 1815. That is lower than the year of the sinking of the Titanic.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-293",
+      "gameType": "higher-or-lower",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The American Declaration of Independence happened in 1776. Is the year of the first modern Olympic Games higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The first modern Olympic Games happened in 1896. That is higher than the year of the American Declaration of Independence.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-294",
+      "gameType": "higher-or-lower",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The first modern Olympic Games happened in 1896. Is the year of the Great Fire of London higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The Great Fire of London happened in 1666. That is lower than the year of the first modern Olympic Games.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-295",
+      "gameType": "higher-or-lower",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Great Fire of London happened in 1666. Is the year of the sinking of the Titanic higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The sinking of the Titanic happened in 1912. That is higher than the year of the Great Fire of London.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-296",
+      "gameType": "higher-or-lower",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The end of the Second World War happened in 1945. Is the year of the American Declaration of Independence higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The American Declaration of Independence happened in 1776. That is lower than the year of the end of the Second World War.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-297",
+      "gameType": "higher-or-lower",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The Battle of Hastings happened in 1066. Is the year of the sinking of the Titanic higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The sinking of the Titanic happened in 1912. That is higher than the year of the Battle of Hastings.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-298",
+      "gameType": "higher-or-lower",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "Anne ruled for about 12 years. Is the length of the reign of Edward VII higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Edward VII ruled for about 9 years. That is lower than the reign of Anne.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-299",
+      "gameType": "higher-or-lower",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "Charles II ruled for about 25 years. Is the length of the reign of Henry VIII higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Henry VIII ruled for about 38 years. That is higher than the reign of Charles II.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-300",
+      "gameType": "higher-or-lower",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "Elizabeth II ruled for about 70 years. Is the length of the reign of Elizabeth I higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Elizabeth I ruled for about 44 years. That is lower than the reign of Elizabeth II.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-301",
+      "gameType": "higher-or-lower",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "George V ruled for about 26 years. Is the length of the reign of Elizabeth II higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "Elizabeth II ruled for about 70 years. That is higher than the reign of George V.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-302",
+      "gameType": "higher-or-lower",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The first practical light bulb dates from 1879. Is the year of the first telephone call higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The first telephone call dates from 1876. That is lower than the year of the first practical light bulb.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-303",
+      "gameType": "higher-or-lower",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "higher-or-lower",
+      "prompt": "The invention of the World Wide Web dates from 1989. Is the year of the first YouTube video higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The first YouTube video dates from 2005. That is higher than the year of the invention of the World Wide Web.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-304",
+      "gameType": "higher-or-lower",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "higher-or-lower",
+      "prompt": "The first email dates from 1971. Is the year of the first telephone call higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "The first telephone call dates from 1876. That is lower than the year of the first email.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-305",
+      "gameType": "higher-or-lower",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A standard chess set has 32 pieces. Is the number of pieces in a standard draughts set higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A standard draughts set has 24 pieces, 12 for each player, so it is lower than the 32 pieces in a chess set.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-306",
+      "gameType": "higher-or-lower",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A standard deck of playing cards has 52 cards. Is the number of tiles in a standard English Scrabble set higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A standard English Scrabble set has 100 letter tiles, which is higher than the 52 cards in a deck.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-307",
+      "gameType": "higher-or-lower",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A standard Monopoly board has 40 spaces. Is the number of squares on a chessboard higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A chessboard has 64 squares, higher than the 40 spaces on a Monopoly board.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-308",
+      "gameType": "higher-or-lower",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A standard snooker set has 22 balls. Is the number of balls in a standard pool set higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A standard pool set has 16 balls, lower than the 22 balls in a snooker set.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-309",
+      "gameType": "higher-or-lower",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A standard dartboard has 20 numbered sectors. Is the number of pockets on a snooker table higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "A snooker table has 6 pockets, lower than the 20 numbered sectors on a dartboard.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-310",
+      "gameType": "higher-or-lower",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "A standard cube-shaped die has 6 faces. Is the number of faces on a twenty-sided die higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "A twenty-sided die has 20 faces, higher than the 6 faces on a standard cube-shaped die.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-311",
+      "gameType": "higher-or-lower",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "One foot is about 30.5 centimetres long. Is one yard higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "One yard is 3 feet, or about 91.4 centimetres, so it is higher than one foot.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-312",
+      "gameType": "higher-or-lower",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "One mile is about 1.6 kilometres long. Is one kilometre higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "One kilometre is shorter than one mile. One mile is about 1.6 kilometres.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-313",
+      "gameType": "higher-or-lower",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "One metre is 100 centimetres long. Is one yard higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "One yard is about 91.4 centimetres, lower than 100 centimetres in a metre.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-314",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The Sun is about 1,392,700 km across. Is the diameter of Jupiter higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Jupiter is about 139,820 km across, lower than the diameter of the Sun.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-315",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The Moon is about 384,400 km from Earth. Is the diameter of Earth higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Lower",
+      "explanation": "Earth is about 12,742 km across, much lower than the 384,400 km between Earth and the Moon.",
+      "familyFriendly": true
+    },
+    {
+      "id": "holm-316",
+      "gameType": "higher-or-lower",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "higher-or-lower",
+      "prompt": "The Sun is about 4.6 billion years old. Is the age of the Universe higher or lower?",
+      "choices": [
+        "Higher",
+        "Lower"
+      ],
+      "correctAnswer": "Higher",
+      "explanation": "The Universe is about 13.8 billion years old, higher than the 4.6 billion years of the Sun.",
+      "familyFriendly": true
+    }
+  ]
+}

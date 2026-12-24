@@ -959,7 +959,7 @@ describe('catalog and content', () => {
   it('has a full Character Quiz picture pack with local original images', () => {
     const { engine } = makeEngine();
     const items = engine.content.byType('character-quiz');
-    expect(items.length).toBeGreaterThanOrEqual(36);
+    expect(items.length).toBeGreaterThanOrEqual(100);
     expect(items.filter((i) => i.category === 'Video Game Characters').length).toBeGreaterThanOrEqual(24);
     const characterNames = items.map((i) => i.correctAnswer);
     for (const name of ['Wario', 'Waluigi', 'Rosalina', 'Princess Daisy', 'Bowser Jr.', 'Samus Aran', 'Master Chief', 'Lara Croft', 'Kratos', 'Nathan Drake', 'Solid Snake', 'Ezio Auditore']) {
@@ -976,6 +976,73 @@ describe('catalog and content', () => {
       expect(item.media!.alt?.toLowerCase() ?? '').not.toContain(item.correctAnswer!.toLowerCase());
     }
     expect([...new Set(items.map((i) => i.category))].sort()).toEqual(['Film Characters', 'Pocket Creatures', 'Super Heroes', 'Video Game Characters']);
+  });
+
+  it('meets the adult question target for every game and keeps Final Showdown and Odd One Out unique', () => {
+    const { engine } = makeEngine();
+    const targets: Record<string, number> = {
+      'quiz-night': 1000,
+      'christmas-quiz': 500,
+      'reverse-charades': 500,
+      'christmas-charades': 200,
+      'telephone-charades': 200,
+      'sound-effects-charades': 300,
+      'human-sculptures': 250,
+      'blankety-blank': 500,
+      'five-second-challenge': 500,
+      categories: 500,
+      'odd-one-out': 500,
+      'emoji-decoder': 300,
+      'character-quiz': 100,
+      'guess-the-year': 200,
+      'fact-or-fiction': 500,
+      'higher-or-lower': 500,
+      'final-showdown': 100,
+    };
+    for (const [gameType, target] of Object.entries(targets)) {
+      const adult = engine.content.byType(gameType).filter((item) => !Array.isArray(item.ageGroups) || item.ageGroups.length === 0);
+      expect(adult.length, `${gameType} adult pool`).toBeGreaterThanOrEqual(target);
+    }
+    const final = engine.content.byType('final-showdown');
+    expect(final).toHaveLength(100);
+    expect(new Set(final.map((item) => item.prompt)).size).toBe(100);
+    const odd = engine.content.byType('odd-one-out').filter((item) => !Array.isArray(item.ageGroups) || item.ageGroups.length === 0);
+    const choiceSets = odd.map((item) => [...(item.choices ?? [])].sort().join('|'));
+    expect(new Set(choiceSets).size).toBe(choiceSets.length);
+    let maxShared = 0;
+    for (let i = 0; i < odd.length; i++) {
+      const left = new Set(odd[i].choices!.map((choice) => choice.toLowerCase()));
+      for (let j = i + 1; j < odd.length; j++) {
+        let shared = 0;
+        for (const choice of odd[j].choices!) if (left.has(choice.toLowerCase())) shared++;
+        if (shared > maxShared) maxShared = shared;
+      }
+    }
+    expect(maxShared).toBeLessThan(3);
+  });
+
+  it('avoids recently used questions across sessions and picks at random from what is left', () => {
+    const items = Array.from({ length: 10 }, (_, i) => ({
+      id: `recent-${i}`,
+      gameType: 'quiz-night',
+      category: 'Test',
+      difficulty: 'easy',
+      format: 'multiple-choice',
+      prompt: `Test question ${i}?`,
+      choices: ['A', 'B', 'C', 'D'],
+      correctAnswer: 'A',
+      explanation: 'Because A.',
+      familyFriendly: true,
+    }));
+    const { engine } = makeEngine({ items });
+    const firstPicks: string[] = [];
+    for (let i = 0; i < 4; i++) {
+      const fx = setupSession(engine, { teams: ['Alpha'], playersPerTeam: 0 });
+      act(engine, fx.sessionId, { type: 'start_game', gameId: 'quiz-night', config: { rounds: 1, formats: ['multiple-choice'], timerSeconds: 30 } });
+      gact(engine, fx.sessionId, { type: 'start' });
+      firstPicks.push(engine.get(fx.sessionId)!.usedContentIds[0]);
+    }
+    expect(new Set(firstPicks).size).toBe(4);
   });
 
   it('every advertised game has a module and playable content', () => {

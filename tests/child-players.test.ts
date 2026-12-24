@@ -89,6 +89,32 @@ describe('Child players', () => {
     expect(runQuiz({ childAge: '5-7', formats: ['closest-answer'] })).toBe('How many days are in a week?');
   });
 
+  it('uses unused general questions after the tailored child questions run out instead of repeating', () => {
+    const items = [
+      ...FIXTURE,
+      mkItem({ id: 'adult-mc-2', prompt: 'Second adult question?' }),
+      mkItem({ id: 'adult-mc-3', prompt: 'Third adult question?' }),
+    ];
+    const { engine } = makeEngine({ items });
+    const fx = setupSession(engine, { teams: ['Alpha'], playersPerTeam: 0 });
+    act(engine, fx.sessionId, { type: 'add_player', name: 'Player', teamId: fx.teamIds[0], kind: 'child', ageGroup: '5-7' });
+    act(engine, fx.sessionId, { type: 'start_game', gameId: 'quiz-night', config: { rounds: 3, formats: ['multiple-choice'], timerSeconds: 30 } });
+    gact(engine, fx.sessionId, { type: 'start' });
+    const prompts: string[] = [];
+    for (let r = 0; r < 3; r++) {
+      const view = ctrl(engine, fx.sessionId).game!.view as any;
+      prompts.push(view.prompt);
+      gact(engine, fx.sessionId, { type: 'answer', choice: view.secret.correctAnswer });
+      gact(engine, fx.sessionId, { type: 'next' });
+    }
+    expect(prompts[0]).toBe('Young child multiple choice?');
+    expect(new Set(prompts).size).toBe(3);
+    expect(prompts.slice(1)).not.toContain('Young child multiple choice?');
+    for (const prompt of prompts.slice(1)) {
+      expect(['Adult multiple choice?', 'Second adult question?', 'Third adult question?']).toContain(prompt);
+    }
+  });
+
   it('uses the youngest child age group when several children play, including the bundled child packs', () => {
     const { engine, content } = makeEngine();
     const fx = setupSession(engine, { teams: ['Alpha', 'Beta'], playersPerTeam: 0 });

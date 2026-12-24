@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#831843"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+  <radialGradient id="glow" cx="50%" cy="44%" r="58%"><stop offset="0" stop-color="#fbcfe8" stop-opacity=".62"/><stop offset="1" stop-color="#fbcfe8" stop-opacity="0"/></radialGradient>
+  <linearGradient id="suit" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f9a8d4"/><stop offset="1" stop-color="#fbcfe8"/></linearGradient>
+</defs>
+<rect width="512" height="512" rx="48" fill="url(#bg)"/>
+<circle cx="256" cy="232" r="238" fill="url(#glow)"/>
+<polygon points="58,59 60.91,66 68.46,66.6 62.71,71.53 64.47,78.9 58,74.95 51.53,78.9 53.29,71.53 47.54,66.6 55.09,66" fill="#f9a8d4" stroke="none" stroke-width="4" stroke-linejoin="round"/><circle cx="448" cy="88" r="4" fill="#f9a8d4" opacity=".55"/><polygon points="86,411.2 88.33,416.8 94.37,417.28 89.77,421.22 91.17,427.12 86,423.96 80.83,427.12 82.23,421.22 77.63,417.28 83.67,416.8" fill="#f9a8d4" stroke="none" stroke-width="4" stroke-linejoin="round"/><circle cx="430" cy="390" r="6" fill="#f9a8d4" opacity=".55"/><polygon points="408,41.4 409.75,45.6 414.28,45.96 410.82,48.92 411.88,53.34 408,50.97 404.12,53.34 405.18,48.92 401.72,45.96 406.25,45.6" fill="#f9a8d4" stroke="none" stroke-width="4" stroke-linejoin="round"/><circle cx="70" cy="218" r="3" fill="#f9a8d4" opacity=".55"/><polygon points="448,233.2 450.33,238.8 456.37,239.28 451.77,243.22 453.17,249.12 448,245.96 442.83,249.12 444.23,243.22 439.63,239.28 445.67,238.8" fill="#f9a8d4" stroke="none" stroke-width="4" stroke-linejoin="round"/><circle cx="132" cy="58" r="3" fill="#f9a8d4" opacity=".55"/><polygon points="390,431.4 391.75,435.6 396.28,435.96 392.82,438.92 393.88,443.34 390,440.97 386.12,443.34 387.18,438.92 383.72,435.96 388.25,435.6" fill="#f9a8d4" stroke="none" stroke-width="4" stroke-linejoin="round"/>
+
+  <path d="M180 172 C148 128 132 88 136 58 C178 66 220 102 242 148 Z" fill="#f472b6" stroke="#9d174d" stroke-width="8"/>
+  <path d="M332 172 C364 128 380 88 376 58 C334 66 292 102 270 148 Z" fill="#f472b6" stroke="#9d174d" stroke-width="8"/>
+  <path d="M206 166 C190 136 180 106 180 86 C204 94 228 116 240 144 Z" fill="#f9a8d4"/>
+  <path d="M306 166 C322 136 332 106 332 86 C308 94 284 116 272 144 Z" fill="#f9a8d4"/>
+  <ellipse cx="256" cy="330" rx="142" ry="132" fill="#f9a8d4" stroke="#9d174d" stroke-width="9"/>
+  <ellipse cx="256" cy="346" rx="108" ry="96" fill="#fbcfe8" opacity=".5"/>
+  <path d="M196 258 C146 272 132 330 162 378 C180 350 192 318 200 286 Z" fill="#f472b6" stroke="#9d174d" stroke-width="8"/>
+  <path d="M316 258 C366 272 380 330 350 378 C332 350 320 318 312 286 Z" fill="#f472b6" stroke="#9d174d" stroke-width="8"/>
+  <ellipse cx="198" cy="268" rx="52" ry="62" fill="#fff" stroke="#9d174d" stroke-width="7"/>
+  <ellipse cx="314" cy="268" rx="52" ry="62" fill="#fff" stroke="#9d174d" stroke-width="7"/>
+  <ellipse cx="204" cy="272" rx="37" ry="47" fill="#0ea5e9" stroke="#075985" stroke-width="6"/>
+  <ellipse cx="308" cy="272" rx="37" ry="47" fill="#0ea5e9" stroke="#075985" stroke-width="6"/>
+  <circle cx="190" cy="254" r="14" fill="#fff" opacity=".9"/><circle cx="294" cy="254" r="14" fill="#fff" opacity=".9"/>
+  <circle cx="220" cy="290" r="6" fill="#fff" opacity=".7"/><circle cx="324" cy="290" r="6" fill="#fff" opacity=".7"/>
+  <path d="M232 332 C244 352 268 352 280 332 C272 346 240 346 232 332 Z" fill="#9d174d"/>
+  <ellipse cx="182" cy="328" rx="22" ry="13" fill="#fb7185" opacity=".55"/>
+  <ellipse cx="330" cy="328" rx="22" ry="13" fill="#fb7185" opacity=".55"/>
+  <path d="M228 190 C208 160 224 124 260 134 C294 142 300 176 274 190 C288 168 268 150 248 158 C234 164 232 178 238 190 Z" fill="#f472b6" stroke="#9d174d" stroke-width="7" stroke-linejoin="round"/>
+  <ellipse cx="186" cy="438" rx="54" ry="34" fill="#f472b6" stroke="#9d174d" stroke-width="8"/>
+  <ellipse cx="326" cy="438" rx="54" ry="34" fill="#f472b6" stroke="#9d174d" stroke-width="8"/>
+  
+<rect x="12" y="12" width="488" height="488" rx="40" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="4"/>
+</svg>

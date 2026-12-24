@@ -1,0 +1,3516 @@
+{
+  "pack": "fact-or-fiction-mega",
+  "version": "1.0.0",
+  "items": [
+    {
+      "id": "fofm-001",
+      "gameType": "fact-or-fiction",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Beatles were formed in Liverpool.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Beatles formed in Liverpool in 1960.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-002",
+      "gameType": "fact-or-fiction",
+      "category": "Language",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The letter \"e\" is the least common letter in English.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "\"E\" is the most common letter in English writing.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-003",
+      "gameType": "fact-or-fiction",
+      "category": "Language",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "\"Their\", \"there\" and \"they're\" all mean the same thing.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "\"Their\" shows possession, \"there\" shows place, and \"they're\" means \"they are\".",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-004",
+      "gameType": "fact-or-fiction",
+      "category": "Film and TV",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "\"Peppa Pig\" is produced in France.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "\"Peppa Pig\" is produced in the United Kingdom.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-005",
+      "gameType": "fact-or-fiction",
+      "category": "Film and TV",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The first Academy Awards ceremony took place in 1929.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The first Academy Awards were held in Hollywood in May 1929.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-006",
+      "gameType": "fact-or-fiction",
+      "category": "Film and TV",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The first \"Harry Potter\" book was published in 1990.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "\"Harry Potter and the Philosopher's Stone\" was first published in 1997.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-007",
+      "gameType": "fact-or-fiction",
+      "category": "Language",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "An antonym is a word that has the same meaning as another word.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "An antonym is a word with the opposite meaning. A synonym has the same or a similar meaning.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-008",
+      "gameType": "fact-or-fiction",
+      "category": "Language",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "The word \"octopus\" comes from Latin.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "\"Octopus\" comes from Greek words meaning eight-footed.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-009",
+      "gameType": "fact-or-fiction",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The word \"piano\" is short for \"pianoforte\", meaning soft-loud.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Pianoforte comes from Italian words meaning soft and loud.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-010",
+      "gameType": "fact-or-fiction",
+      "category": "Language",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The word \"quick\" is an adverb.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "\"Quick\" is an adjective. \"Quickly\" is the adverb.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-011",
+      "gameType": "fact-or-fiction",
+      "category": "Film and TV",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The character James Bond was created by writer Ian Fleming.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Ian Fleming wrote the James Bond novels, starting with Casino Royale in 1953.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-012",
+      "gameType": "fact-or-fiction",
+      "category": "Language",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "A haiku has five lines.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "A traditional haiku has three lines, often with 5, 7 and 5 syllables.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-013",
+      "gameType": "fact-or-fiction",
+      "category": "Language",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A synonym is a word that means the opposite of another word.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "A synonym has the same or a similar meaning. A word with the opposite meaning is an antonym.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-014",
+      "gameType": "fact-or-fiction",
+      "category": "United Kingdom",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Isle of Wight is part of Scotland.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Isle of Wight is part of England, off the south coast.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-015",
+      "gameType": "fact-or-fiction",
+      "category": "United Kingdom",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The White Cliffs of Dover are made of granite.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The White Cliffs of Dover are made of chalk.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-016",
+      "gameType": "fact-or-fiction",
+      "category": "United Kingdom",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Windsor Castle is located in Scotland.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Windsor Castle is in Berkshire, England.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-017",
+      "gameType": "fact-or-fiction",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Angel of the North is a statue in Cardiff.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Angel of the North is in Gateshead, near Newcastle upon Tyne.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-018",
+      "gameType": "fact-or-fiction",
+      "category": "Weather and Nature",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Mangrove forests grow in salty coastal water.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Mangroves are trees that grow in salty, shallow water along tropical coasts.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-019",
+      "gameType": "fact-or-fiction",
+      "category": "Weather and Nature",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Coral bleaching happens when corals lose the algae that live inside them.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Corals turn white when they lose their tiny algae partners, often because of heat stress.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-020",
+      "gameType": "fact-or-fiction",
+      "category": "Music",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "The piano was invented by Bartolomeo Cristofori.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Bartolomeo Cristofori, an Italian instrument maker, invented the piano around 1700.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-021",
+      "gameType": "fact-or-fiction",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Beatles song \"Yesterday\" was written by Paul McCartney.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Paul McCartney wrote \"Yesterday\", though it is credited to Lennon and McCartney.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-022",
+      "gameType": "fact-or-fiction",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Bob Dylan won the Nobel Prize in Literature in 2016.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Bob Dylan was awarded the Nobel Prize in Literature in 2016 for his songwriting.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-023",
+      "gameType": "fact-or-fiction",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The sitar is an instrument associated with India.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The sitar is a stringed instrument widely used in Indian classical music.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-024",
+      "gameType": "fact-or-fiction",
+      "category": "Music",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "The Rolling Stones are a British rock band formed in London in 1962.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Rolling Stones formed in London in 1962.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-025",
+      "gameType": "fact-or-fiction",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A ukulele usually has four strings.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A standard ukulele has four strings.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-026",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "An octopus has three hearts.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Two hearts pump blood to the gills and a third pumps it to the rest of the body.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-027",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "All birds can fly.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Penguins, ostriches, emus and kiwis are birds that cannot fly.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-028",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "A snail has thousands of tiny teeth on a tongue-like ribbon called a radula.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Snails use the radula to scrape food, and some species have more than 10,000 tiny teeth.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-029",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Snakes have external ears.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Snakes have no external ears. They sense vibrations through their bodies and jaw bones.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-030",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A group of ferrets is called a business.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A group of ferrets is known as a business.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-031",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "An owl can rotate its eyes in their sockets like a human can.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "An owl's eyes are held in place by bony tubes, so the owl turns its whole head instead.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-032",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "A group of otters resting together in water is called a raft.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Otters in water are called a raft, while a group on land is often called a romp.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-033",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A starfish has a backbone.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "A starfish is an invertebrate and has no backbone.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-034",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A mantis shrimp has one of the fastest punches in the animal kingdom.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A mantis shrimp can strike prey with its club-like front limbs at very high speed.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-035",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A porcupine can shoot its quills at an attacker.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Porcupine quills come loose when touched, but the animal cannot shoot them.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-036",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "A bat's wing is supported by long finger bones.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The thin skin of a bat's wing stretches between long finger bones.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-037",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "All penguins live in Antarctica.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Penguins also live in South America, Africa, Australia, New Zealand and other places in the Southern Hemisphere.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-038",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A lobster has teeth in its stomach.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Lobsters grind food with teeth in a stomach structure called the gastric mill.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-039",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A jellyfish is a type of fish.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "A jellyfish is an invertebrate animal, not a fish.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-040",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "The Arctic tern makes one of the longest migrations of any animal.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Arctic terns fly between the Arctic and Antarctic each year, a round trip of tens of thousands of kilometres.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-041",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Heat always flows from a colder object to a hotter object.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Heat flows naturally from a hotter object to a colder one.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-042",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A wood frog can survive being partly frozen during winter.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Wood frogs let much of their body freeze and thaw again in spring.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-043",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Atoms are the smallest particles in the universe.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Atoms are made of smaller particles, such as protons, neutrons and electrons, and those are made of even smaller parts.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-044",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Seahorses are fish.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Seahorses are small fish that breathe with gills and have fins.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-045",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The chemical symbol for iron is Ir.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Iron is Fe. Ir is the symbol for iridium.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-046",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A hummingbird is the only bird that can fly backwards.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Hummingbirds can hover and fly backwards, which other birds cannot do for long.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-047",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "According to Newton's first law, an object needs a continuous force to keep moving at a constant speed in a straight line.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "An object keeps moving at constant speed in a straight line unless a resultant force acts on it.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-048",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Leatherback sea turtles can dive to depths of more than 1,000 metres.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Leatherbacks regularly dive hundreds of metres and can go deeper than 1,000 metres.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-049",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A convex lens makes things look smaller.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "A convex lens can magnify things. A concave lens makes things look smaller.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-050",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A group of owls is called a parliament.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A group of owls is commonly called a parliament.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-051",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Electrons orbit the nucleus in fixed, flat rings like planets around the Sun.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Modern science describes electrons as occupying orbitals, which are regions of probability rather than fixed rings.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-052",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "A butterfly's wings are covered in tiny overlapping scales.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The scales give butterfly wings their colours and patterns.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-053",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Table sugar is a chemical element.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Table sugar is a compound called sucrose, made of carbon, hydrogen and oxygen.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-054",
+      "gameType": "fact-or-fiction",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Kangaroos cannot walk backwards.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The shape of a kangaroo's legs and tail makes walking backwards very difficult.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-055",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "All metals are magnetic.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Only some metals, such as iron, nickel and cobalt, are strongly magnetic. Aluminium and copper are not.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-056",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Ice floats on water because it is less dense than liquid water.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Water expands as it freezes, so ice takes up more space and is less dense than liquid water.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-057",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Copper is a poor conductor of electricity.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Copper is an excellent conductor and is widely used in electrical wires.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-058",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A neutral atom has the same number of protons and electrons.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The positive and negative charges balance in a neutral atom.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-059",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Helium is heavier than air.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Helium is much lighter than air, which is why helium balloons float.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-060",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Table salt is made of sodium and chlorine.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Table salt is sodium chloride, a compound of sodium and chlorine.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-061",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A catalyst gets used up during a chemical reaction.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "A catalyst speeds up a reaction but is not used up by it.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-062",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The chemical symbol for gold is Au.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Au comes from the Latin word aurum, meaning gold.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-063",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Mars is larger than Earth.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Mars is about half the width of Earth.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-064",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Energy can change form, but it cannot be created or destroyed in an isolated system.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "This is the law of conservation of energy.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-065",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Venus has a thick atmosphere made mostly of oxygen.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Venus has a thick atmosphere that is mostly carbon dioxide.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-066",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Red litmus paper turns blue in an alkali.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Red litmus turns blue in an alkali, while blue litmus turns red in an acid.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-067",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Comets are made mostly of metal.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Comets are mostly ice, dust and rock.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-068",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "The speed of light in a vacuum is exactly 299,792,458 metres per second.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The speed of light in a vacuum is fixed at exactly 299,792,458 metres per second.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-069",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Pluto is larger than the Moon.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Moon is about 3,475 km across, while Pluto is about 2,377 km across.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-070",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Ozone is a form of oxygen with three atoms per molecule.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Ozone is made of three oxygen atoms, written O3.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-071",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Sputnik 1 was launched in 1969.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Sputnik 1 was launched in 1957. It was the first artificial satellite.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-072",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Gases spread through the air by diffusion.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Gas particles move and mix with each other, a process called diffusion.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-073",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The first person to walk on the Moon was Yuri Gagarin.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Neil Armstrong was the first person to walk on the Moon. Yuri Gagarin was the first person in space.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-074",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A polarised lens can reduce glare reflected from water or glass.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Polarised lenses block light vibrating in certain directions, which cuts glare from reflective surfaces.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-075",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Neptune was discovered before Uranus.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Uranus was discovered in 1781 and Neptune in 1846.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-076",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Radium was discovered by Marie and Pierre Curie.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Curies discovered radium in 1898 while working with pitchblende.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-077",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Mars has no seasons because it has no tilt.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Mars is tilted on its axis, so it has seasons.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-078",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Dry ice is solid carbon dioxide.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Dry ice is frozen carbon dioxide and turns directly from a solid to a gas.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-079",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Space is completely silent because there is no light.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Space is silent because there is almost no air to carry sound, not because of a lack of light.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-080",
+      "gameType": "fact-or-fiction",
+      "category": "Science",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Pure water has a pH of 7 at room temperature.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "At about 25°C, pure water is neutral with a pH of 7.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-081",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Earth is at the centre of the Solar System.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The planets orbit the Sun, which is at the centre of the Solar System.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-082",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Sun gets its energy from nuclear fusion of hydrogen into helium.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Hydrogen nuclei fuse in the Sun's core and release huge amounts of energy.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-083",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Sahara is the largest desert in the world.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Antarctica is the largest desert. The Sahara is the largest hot desert.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-084",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Jupiter's Great Red Spot is a giant storm larger than Earth.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Great Red Spot is a huge storm in Jupiter's atmosphere that is wider than Earth.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-085",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The River Rhine flows into the Black Sea.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The River Rhine flows into the North Sea.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-086",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Moon's surface is covered in a fine dust called regolith.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Regolith is the loose dust and broken rock that covers the Moon.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-087",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Lake Victoria is the source of the River Amazon.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Amazon rises in the Andes. Lake Victoria is a source of the Nile.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-088",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "A solar eclipse happens when the Moon passes between Earth and the Sun.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "During a solar eclipse, the Moon blocks the Sun's light from reaching part of Earth.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-089",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The capital of Brazil is Rio de Janeiro.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The capital of Brazil is Brasília. Rio de Janeiro was the capital until 1960.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-090",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Saturn's moon Enceladus has geysers that shoot water vapour into space.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Jets of water vapour and ice particles erupt from Enceladus's icy surface.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-091",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Greenland is the largest country in the world by area.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Russia is the largest country by area. Greenland is a large island and an autonomous territory of Denmark.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-092",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "A meteor is a streak of light made when a space rock burns up in Earth's atmosphere.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The bright streak is caused by a meteoroid heating up as it enters the atmosphere.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-093",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Mount Etna is located in Greece.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Mount Etna is on the island of Sicily in Italy.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-094",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Sun is about 4.6 billion years old.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Scientists estimate the Sun formed about 4.6 billion years ago.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-095",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Equator passes through Canada.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Equator passes through northern South America, Africa and Southeast Asia. Canada lies far to the north.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-096",
+      "gameType": "fact-or-fiction",
+      "category": "Space",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Jupiter has rings.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Jupiter has a faint ring system made of dust particles.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-097",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Yellow River is the longest river in the world.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Nile and the Amazon are longer. The Yellow River is the second-longest river in China.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-098",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Amazon rainforest is the largest tropical rainforest in the world.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Amazon covers much of northern South America and is the largest tropical rainforest.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-099",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Rocky Mountains are in South America.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Rocky Mountains are in North America. The Andes are in South America.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-100",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Mount Kosciuszko is the highest mountain in mainland Australia.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Mount Kosciuszko is about 2,228 metres tall and is mainland Australia's highest peak.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-101",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Pacific Ocean is smaller than the Indian Ocean.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Pacific is the largest ocean. The Indian Ocean is smaller.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-102",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The River Danube flows through Vienna.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Danube flows through Vienna and several other European capitals.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-103",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Great Lakes are located on the border between the USA and Mexico.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Great Lakes lie on the border between the USA and Canada.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-104",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "The Strait of Gibraltar separates Spain from Morocco.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The narrow Strait of Gibraltar lies between Spain and Morocco.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-105",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The River Thames flows through Paris.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Thames flows through London. The Seine flows through Paris.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-106",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The capital of New Zealand is Wellington.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Wellington is the capital of New Zealand, on the North Island.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-107",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Second World War ended in 1965.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Second World War ended in 1945.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-108",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "The Great Rift Valley runs through East Africa.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The East African Rift is a major part of the Great Rift Valley system.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-109",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Aztec Empire was located in South America.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Aztec Empire was in central Mexico, in North America.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-110",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Panama Canal connects the Atlantic and Pacific Oceans.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Panama Canal links the Atlantic Ocean and the Pacific Ocean.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-111",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Magna Carta was signed by Queen Victoria.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Magna Carta was sealed by King John in 1215.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-112",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Iceland sits on the Mid-Atlantic Ridge.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Iceland is an island on the Mid-Atlantic Ridge, where two tectonic plates pull apart.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-113",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Rosetta Stone was written in English and French.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Rosetta Stone carries ancient Egyptian hieroglyphs, a later Egyptian script and ancient Greek.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-114",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The city of Venice is built on a group of small islands in a lagoon.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Venice is built across many small islands in the Venetian Lagoon.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-115",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The first underground railway in the world opened in Paris.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The first underground railway opened in London in 1863, the Metropolitan Railway.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-116",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "The prime meridian passes through Greenwich in London.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The prime meridian, 0° longitude, passes through Greenwich.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-117",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The American Declaration of Independence was signed in 1876.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Declaration of Independence was adopted in 1776.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-118",
+      "gameType": "fact-or-fiction",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The island of Madagascar lies off the east coast of Africa.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Madagascar is a large island in the Indian Ocean off the east coast of Africa.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-119",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Ottoman Empire was based in Japan.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Ottoman Empire was based in Anatolia and southeastern Europe, around modern Turkey.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-120",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "The Berlin Wall fell in 1989.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Berlin Wall was opened on the night of 9 November 1989.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-121",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The French Revolution began in 1889.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The French Revolution began in 1789.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-122",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Julius Caesar was assassinated on the Ides of March in 44 BC.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Julius Caesar was killed on 15 March, the Ides of March, in 44 BC.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-123",
+      "gameType": "fact-or-fiction",
+      "category": "Sport",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Wimbledon is the newest of tennis's four major tournaments.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Wimbledon is the oldest tennis tournament in the world, first held in 1877.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-124",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "The Great Exhibition of 1851 was held in a glass building called the Crystal Palace in London.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Crystal Palace was built in Hyde Park for the Great Exhibition of 1851.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-125",
+      "gameType": "fact-or-fiction",
+      "category": "Sport",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Summer Olympic Games are held every two years.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Summer Olympics are held every four years.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-126",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The printing press in Europe was developed by Johannes Gutenberg in the 15th century.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Gutenberg developed a movable-type printing press in Europe in the 1400s.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-127",
+      "gameType": "fact-or-fiction",
+      "category": "Sport",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A standard dartboard has numbers from 1 to 25.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "A standard dartboard has numbers from 1 to 20.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-128",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Anne Boleyn was the second wife of Henry VIII.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Anne Boleyn was Henry VIII's second wife and the mother of Elizabeth I.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-129",
+      "gameType": "fact-or-fiction",
+      "category": "Sport",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Boston Marathon is run in Canada.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The Boston Marathon is run in Boston, in the United States.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-130",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Nelson Mandela was released from prison in 1990.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Nelson Mandela was released on 11 February 1990 after 27 years in prison.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-131",
+      "gameType": "fact-or-fiction",
+      "category": "Sport",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "In tennis, a score of zero is called a duck.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Zero in tennis is called love. A duck is a cricket term for a batsman out for zero.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-132",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "The city of Pompeii was buried by ash from Mount Vesuvius in AD 79.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Mount Vesuvius erupted in AD 79 and buried Pompeii under ash and pumice.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-133",
+      "gameType": "fact-or-fiction",
+      "category": "Sport",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A hat-trick always means scoring three goals.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "A hat-trick can also mean three wickets in three balls in cricket or three wins in a row in other sports.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-134",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Apollo 11 landed on the Moon in July 1969.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Apollo 11 landed on the Moon on 20 July 1969.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-135",
+      "gameType": "fact-or-fiction",
+      "category": "Sport",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The FIFA World Cup is held every two years.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The FIFA World Cup is held every four years.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-136",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "The Book of Kells is an illustrated manuscript created by monks in Ireland.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Book of Kells was made by monks in Ireland around the year 800.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-137",
+      "gameType": "fact-or-fiction",
+      "category": "Sport",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A snooker table is oval.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "A snooker table is rectangular with six pockets.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-138",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Great Fire of London started in a bakery in Pudding Lane in 1666.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The fire began in Thomas Farriner's bakery in Pudding Lane in September 1666.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-139",
+      "gameType": "fact-or-fiction",
+      "category": "Sport",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "In chess, the king can move any number of squares in a straight line.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The king moves one square in any direction. The queen can move any number of squares in a straight line.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-140",
+      "gameType": "fact-or-fiction",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "The Rosetta Stone helped scholars understand ancient Egyptian hieroglyphs.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Because the stone had the same text in three scripts, it helped experts decode hieroglyphs.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-141",
+      "gameType": "fact-or-fiction",
+      "category": "Sport",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Sumo wrestling originated in Hawaii.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Sumo is a traditional Japanese sport with ancient roots in Japan.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-142",
+      "gameType": "fact-or-fiction",
+      "category": "Sport",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Rugby World Cup is held every four years.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The men's Rugby World Cup takes place every four years.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-143",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Rice is a type of wheat.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Rice and wheat are different cereal grains.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-144",
+      "gameType": "fact-or-fiction",
+      "category": "Sport",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Pelé won three FIFA World Cups with Brazil.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Pelé won the World Cup with Brazil in 1958, 1962 and 1970.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-145",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Naan is a type of bread from Mexico.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Naan is a flatbread from South and Central Asia, not Mexico.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-146",
+      "gameType": "fact-or-fiction",
+      "category": "Sport",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Tour de France finishes in Paris.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Tour de France usually finishes on the Champs-Élysées in Paris.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-147",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Mozzarella is traditionally made from sheep's milk.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Traditional mozzarella is made from the milk of Italian water buffalo. Cow's milk is also common.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-148",
+      "gameType": "fact-or-fiction",
+      "category": "Sport",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "In cricket, an over usually has six balls.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A standard over in cricket has six legal deliveries.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-149",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Honey is made by wasps.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Honey is made by bees. Wasps do not make honey.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-150",
+      "gameType": "fact-or-fiction",
+      "category": "Sport",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The five Olympic rings represent five inhabited continents.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The five rings are widely said to stand for Africa, the Americas, Asia, Europe and Oceania.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-151",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A legume is a type of fish.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "A legume is a plant in the pea and bean family, or its seed pod.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-152",
+      "gameType": "fact-or-fiction",
+      "category": "Sport",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "The Boat Race is a rowing race between Oxford and Cambridge universities.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Boat Race is an annual rowing race between Oxford and Cambridge.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-153",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Maple syrup comes from the sap of oak trees.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Maple syrup comes from the sap of sugar maple trees.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-154",
+      "gameType": "fact-or-fiction",
+      "category": "Sport",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The Super Bowl is the championship game of American football's NFL.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Super Bowl decides the champion of the National Football League.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-155",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Sourdough bread is raised only by baking powder.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Sourdough is raised by wild yeast and bacteria kept in a starter.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-156",
+      "gameType": "fact-or-fiction",
+      "category": "Sport",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "The World Snooker Championship is held at the Crucible Theatre in Sheffield.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The World Snooker Championship has been held at the Crucible Theatre since 1977.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-157",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Saffron is the cheapest spice in the world.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Saffron is one of the most expensive spices in the world because harvesting it takes so much handwork.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-158",
+      "gameType": "fact-or-fiction",
+      "category": "Sport",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A tennis court is longer than a badminton court.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A tennis court is about 23.77 metres long. A badminton court is about 13.4 metres long.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-159",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Pineapple belongs to the citrus family.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Pineapple is a tropical fruit in the bromeliad family. It is not a citrus fruit.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-160",
+      "gameType": "fact-or-fiction",
+      "category": "Sport",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "In football, a penalty kick is taken from 12 yards from the goal line.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A penalty kick in football is taken from 12 yards, about 11 metres, from the goal line.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-161",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Windows 1.0 was released in 1995.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Windows 1.0 was released in 1985. Windows 95 came out in 1995.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-162",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A traditional Victoria sponge has jam and cream between two sponge cakes.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A Victoria sponge is typically two sponge layers filled with jam and whipped cream.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-163",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The first Apple computer was called the iMac.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The first Apple computer was the Apple I. The iMac came much later, in 1998.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-164",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Wasabi is a member of the horseradish family.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Wasabi is a plant in the same family as horseradish and mustard.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-165",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Linux is a proprietary operating system owned by Microsoft.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Linux is an open-source operating system kernel created by Linus Torvalds. It is not owned by Microsoft.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-166",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Dark chocolate contains more cocoa solids than milk chocolate.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Dark chocolate has a higher percentage of cocoa solids and usually less sugar than milk chocolate.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-167",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A terabyte is smaller than a gigabyte.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "A terabyte is larger than a gigabyte. One terabyte is about 1,000 gigabytes.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-168",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Chickpeas are the main ingredient in hummus.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Hummus is made mainly from chickpeas, tahini, olive oil, lemon and garlic.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-169",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A URL is the same thing as a website's password.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "A URL is a web address. A password is a secret used to sign in.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-170",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Sushi rice is usually seasoned with rice vinegar.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Sushi rice is seasoned with rice vinegar, sugar and salt.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-171",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "RAM keeps its data when the power is turned off.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "RAM is volatile memory, so it loses its data when the power is turned off.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-172",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Tofu is made from soya beans.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Tofu is made by curdling soya milk.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-173",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The Cloud stores your files only on your own device.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Cloud storage keeps files on remote servers that you reach over the internet.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-174",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Cayenne pepper is made from dried and ground chilli peppers.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Cayenne is a ground spice made from dried red chilli peppers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-175",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Email was invented after the World Wide Web.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Email was developed in the early 1970s. The World Wide Web was invented in 1989.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-176",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Meringue is made from whipped egg whites and sugar.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Meringue is made by whipping egg whites with sugar.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-177",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Wi-Fi is a type of mobile phone network.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Wi-Fi is a wireless local network technology. Mobile phone networks use cellular technology such as 4G and 5G.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-178",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Vindaloo is a curry dish associated with Goa in India.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Vindaloo is a fiery curry with Portuguese-influenced roots in Goa.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-179",
+      "gameType": "fact-or-fiction",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The human body has four lungs.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Humans have two lungs, one on each side of the chest.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-180",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Paprika is made from dried sweet peppers.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Paprika is a ground spice made from dried peppers, often sweet red peppers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-181",
+      "gameType": "fact-or-fiction",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Blood is blue inside the body before it meets oxygen.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Blood is always red. Blood without much oxygen is a darker red.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-182",
+      "gameType": "fact-or-fiction",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A traditional Cornish pasty has a crimped edge.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "A Cornish pasty is folded and sealed with a crimped edge along one side.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-183",
+      "gameType": "fact-or-fiction",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The human body replaces all its cells every seven years.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Cells renew at very different rates. Some cells last a lifetime, such as many brain cells.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-184",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "ENIAC, one of the first electronic computers, was completed in 1945.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "ENIAC was completed at the University of Pennsylvania in 1945.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-185",
+      "gameType": "fact-or-fiction",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The funny bone is a bone.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The funny bone is not a bone. It is the ulnar nerve near the humerus bone.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-186",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The QWERTY keyboard layout was designed for typewriters in the 1870s.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Christopher Sholes and his partners developed the QWERTY layout for typewriters in the 1870s.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-187",
+      "gameType": "fact-or-fiction",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Humans have two hearts.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Humans have one heart. Octopuses have three.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-188",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "The Apple I was sold as a circuit board.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The Apple I was a circuit board for hobbyists, without a screen or case.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-189",
+      "gameType": "fact-or-fiction",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The liver produces insulin.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Insulin is made by the pancreas. The liver makes bile and carries out many other jobs.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-190",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The @ symbol is used in email addresses to separate the user name from the domain.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "An email address uses @ between the local part and the domain, as in name@example.com.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-191",
+      "gameType": "fact-or-fiction",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Arteries always carry oxygen-rich blood.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The pulmonary artery carries oxygen-poor blood from the heart to the lungs.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-192",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "The first text message was sent in 1992 and said \"Merry Christmas\".",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Neil Papworth sent the message \"Merry Christmas\" by text in December 1992.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-193",
+      "gameType": "fact-or-fiction",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The human rib cage usually has 10 pairs of ribs.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Most people have 12 pairs of ribs.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-194",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The first web browser was called WorldWideWeb, later renamed Nexus.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Tim Berners-Lee's first web browser was called WorldWideWeb and was later renamed Nexus.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-195",
+      "gameType": "fact-or-fiction",
+      "category": "Weather and Nature",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Thunder happens before lightning.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Lightning happens first. Thunder is the sound made by the rapidly heated air.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-196",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "USB stands for Universal Serial Bus.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "USB is short for Universal Serial Bus.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-197",
+      "gameType": "fact-or-fiction",
+      "category": "Weather and Nature",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A rainbow always appears as a full circle when seen from the ground.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "From the ground, a rainbow usually looks like an arc because the land blocks the rest.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-198",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The first 3D printer was invented in the 1980s.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Chuck Hull invented stereolithography, an early 3D printing method, in the 1980s.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-199",
+      "gameType": "fact-or-fiction",
+      "category": "Weather and Nature",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The ozone layer is part of the troposphere.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The ozone layer is mainly in the stratosphere, above the troposphere.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-200",
+      "gameType": "fact-or-fiction",
+      "category": "Technology",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "A QR code can be scanned by a smartphone camera.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Smartphone cameras can scan QR codes to open links or show information.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-201",
+      "gameType": "fact-or-fiction",
+      "category": "Weather and Nature",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "A tsunami is caused by strong winds at sea.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Tsunamis are usually caused by undersea earthquakes, landslides or volcanic eruptions.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-202",
+      "gameType": "fact-or-fiction",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The smallest bone in the human body is the stapes in the ear.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The stapes is a tiny stirrup-shaped bone in the middle ear.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-203",
+      "gameType": "fact-or-fiction",
+      "category": "Weather and Nature",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The coldest place on Earth is the North Pole.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The coldest recorded temperatures are in Antarctica, which is much colder than the North Pole.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-204",
+      "gameType": "fact-or-fiction",
+      "category": "Human Body",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "The human nose can recognise thousands of different smells.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The nose has many smell receptors and can tell apart thousands of different scents.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-205",
+      "gameType": "fact-or-fiction",
+      "category": "Weather and Nature",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Dew is frozen water vapour.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Dew is liquid water droplets. Frost is frozen water crystals.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-206",
+      "gameType": "fact-or-fiction",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The outer layer of skin is called the epidermis.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The epidermis is the outer layer of the skin.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-207",
+      "gameType": "fact-or-fiction",
+      "category": "Weather and Nature",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A tornado can form only over the ocean.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Tornadoes form over land. A tornado over water is called a waterspout.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-208",
+      "gameType": "fact-or-fiction",
+      "category": "Human Body",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Vitamin D can be made by the skin when exposed to sunlight.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Skin makes vitamin D when it is exposed to sunlight.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-209",
+      "gameType": "fact-or-fiction",
+      "category": "Weather and Nature",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The greenhouse effect is caused only by human activity.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "There is a natural greenhouse effect that keeps Earth warm. Human activity has increased it.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-210",
+      "gameType": "fact-or-fiction",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The diaphragm is a muscle used in breathing.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The diaphragm contracts and relaxes to help you breathe.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-211",
+      "gameType": "fact-or-fiction",
+      "category": "Weather and Nature",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "All lakes contain salt water.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Most lakes contain fresh water. Some, like the Caspian Sea and Dead Sea, are salt lakes.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-212",
+      "gameType": "fact-or-fiction",
+      "category": "Human Body",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "The cornea is the clear front part of the eye.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The cornea is the clear outer layer at the front of the eye.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-213",
+      "gameType": "fact-or-fiction",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Mozart was born in Italy.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Mozart was born in Salzburg, in modern Austria.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-214",
+      "gameType": "fact-or-fiction",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Bile is produced by the liver.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The liver makes bile, which helps the body digest fats.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-215",
+      "gameType": "fact-or-fiction",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "\"Frère Jacques\" is a Spanish nursery rhyme.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "\"Frère Jacques\" is a French nursery rhyme.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-216",
+      "gameType": "fact-or-fiction",
+      "category": "Human Body",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "The kneecap is called the patella.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The patella is the medical name for the kneecap.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-217",
+      "gameType": "fact-or-fiction",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "The treble clef is also known as the bass clef.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "The treble clef is the G clef. The bass clef is the F clef.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-218",
+      "gameType": "fact-or-fiction",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Red blood cells carry oxygen around the body using haemoglobin.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Haemoglobin in red blood cells binds oxygen and carries it around the body.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-219",
+      "gameType": "fact-or-fiction",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "\"The Four Seasons\" was composed by Mozart.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "\"The Four Seasons\" was composed by Antonio Vivaldi.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-220",
+      "gameType": "fact-or-fiction",
+      "category": "Human Body",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "The human heart has four chambers.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The heart has two atria and two ventricles.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-221",
+      "gameType": "fact-or-fiction",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "Bob Dylan was born in Canada.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "Bob Dylan was born in Duluth, Minnesota, in the United States.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-222",
+      "gameType": "fact-or-fiction",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The human body contains more water than anything else.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "About 60 percent of an adult human body is water.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-223",
+      "gameType": "fact-or-fiction",
+      "category": "Film and TV",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "The film \"Jaws\" is about a giant squid.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "\"Jaws\" is about a great white shark.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-224",
+      "gameType": "fact-or-fiction",
+      "category": "Weather and Nature",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "A hurricane, a typhoon and a cyclone are the same kind of storm with different names in different regions.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "These are all names for tropical cyclones, depending on where they happen.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-225",
+      "gameType": "fact-or-fiction",
+      "category": "Film and TV",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "\"The Lion King\" is set in the Amazon rainforest.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "\"The Lion King\" is set in the African savanna.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-226",
+      "gameType": "fact-or-fiction",
+      "category": "Weather and Nature",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Snowflakes usually have six sides.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Most snowflakes have a six-sided, six-fold symmetry because of the shape of ice crystals.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-227",
+      "gameType": "fact-or-fiction",
+      "category": "Film and TV",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "\"The Godfather\" is a science fiction film.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "\"The Godfather\" is a crime drama about a mafia family.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-228",
+      "gameType": "fact-or-fiction",
+      "category": "Weather and Nature",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "The eye of a hurricane is calmer than the surrounding storm.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "The eye is a calm region of low pressure at the centre of a hurricane.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-229",
+      "gameType": "fact-or-fiction",
+      "category": "Film and TV",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "\"Friends\" is set in Chicago.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "\"Friends\" is set in New York City.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-230",
+      "gameType": "fact-or-fiction",
+      "category": "Weather and Nature",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "Wind is caused by differences in air pressure.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Air moves from higher pressure to lower pressure, creating wind.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-231",
+      "gameType": "fact-or-fiction",
+      "category": "Film and TV",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "\"The Sound of Music\" is set in Italy.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "\"The Sound of Music\" is set in Salzburg, Austria.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-232",
+      "gameType": "fact-or-fiction",
+      "category": "Weather and Nature",
+      "difficulty": "hard",
+      "format": "true-false",
+      "prompt": "Acid rain is mainly caused by sulphur dioxide and nitrogen oxides from burning fossil fuels.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "These gases react with water in the air to form acids.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-233",
+      "gameType": "fact-or-fiction",
+      "category": "Film and TV",
+      "difficulty": "easy",
+      "format": "true-false",
+      "prompt": "In \"Jurassic Park\", the dinosaurs are cloned from mammoth DNA.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "False",
+      "explanation": "In the story, the dinosaurs are cloned from dinosaur DNA found in amber.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fofm-234",
+      "gameType": "fact-or-fiction",
+      "category": "Weather and Nature",
+      "difficulty": "medium",
+      "format": "true-false",
+      "prompt": "A cloud at ground level is called fog.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "correctAnswer": "True",
+      "explanation": "Fog is a cloud that forms at or close to ground level.",
+      "familyFriendly": true
+    }
+  ]
+}

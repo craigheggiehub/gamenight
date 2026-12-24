@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c2d12"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+  <radialGradient id="glow" cx="50%" cy="44%" r="58%"><stop offset="0" stop-color="#fef08a" stop-opacity=".62"/><stop offset="1" stop-color="#fef08a" stop-opacity="0"/></radialGradient>
+  <linearGradient id="suit" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde047"/><stop offset="1" stop-color="#fef08a"/></linearGradient>
+</defs>
+<rect width="512" height="512" rx="48" fill="url(#bg)"/>
+<circle cx="256" cy="232" r="238" fill="url(#glow)"/>
+<circle cx="68" cy="92" r="18" fill="none" stroke="#fde047" stroke-width="5" opacity=".5"/><circle cx="442" cy="116" r="14" fill="none" stroke="#fde047" stroke-width="5" opacity=".5"/><circle cx="80" cy="392" r="16" fill="none" stroke="#fde047" stroke-width="5" opacity=".5"/><circle cx="432" cy="368" r="20" fill="none" stroke="#fde047" stroke-width="5" opacity=".5"/>
+
+  <path d="M154 392 C48 394 26 302 76 246 C118 270 156 316 176 366 Z" fill="#f97316" stroke="#9a3412" stroke-width="8"/>
+  <path d="M70 254 C92 270 110 290 126 316 C104 314 88 308 78 296 C68 282 66 266 70 254 Z" fill="#fef3c7" stroke="#9a3412" stroke-width="4"/>
+  <path d="M358 392 C464 394 486 302 436 246 C394 270 356 316 336 366 Z" fill="#f97316" stroke="#9a3412" stroke-width="8"/>
+  <path d="M442 254 C420 270 402 290 386 316 C408 314 424 308 434 296 C444 282 446 266 442 254 Z" fill="#fef3c7" stroke="#9a3412" stroke-width="4"/>
+  <path d="M90 512 C104 420 170 382 256 382 C342 382 408 420 422 512 Z" fill="#f97316" stroke="#9a3412" stroke-width="9"/>
+  <path d="M192 398 C220 444 292 444 320 398 C300 430 212 430 192 398 Z" fill="#fef3c7" stroke="#9a3412" stroke-width="6"/>
+  <path d="M164 244 C138 202 130 138 154 104 C192 128 224 176 230 232 Z" fill="#f97316" stroke="#9a3412" stroke-width="8"/>
+  <path d="M348 244 C374 202 382 138 358 104 C320 128 288 176 282 232 Z" fill="#f97316" stroke="#9a3412" stroke-width="8"/>
+  <path d="M164 220 C148 188 144 148 158 128 C182 146 204 180 210 216 Z" fill="#fef3c7" stroke="#9a3412" stroke-width="5"/>
+  <path d="M348 220 C364 188 368 148 354 128 C330 146 308 180 302 216 Z" fill="#fef3c7" stroke="#9a3412" stroke-width="5"/>
+  <path d="M256 148 C332 148 382 198 382 272 C382 332 346 372 296 376 C282 378 266 378 256 376 C246 378 230 378 216 376 C166 372 130 332 130 272 C130 198 180 148 256 148 Z" fill="#f97316" stroke="#9a3412" stroke-width="8"/>
+  <path d="M156 300 C168 272 200 266 220 286 C238 306 220 350 184 352 C160 352 148 326 156 300 Z" fill="#fef3c7" stroke="#9a3412" stroke-width="6"/>
+  <path d="M356 300 C344 272 312 266 292 286 C274 306 292 350 328 352 C352 352 364 326 356 300 Z" fill="#fef3c7" stroke="#9a3412" stroke-width="6"/>
+  <ellipse cx="256" cy="312" rx="74" ry="54" fill="#fff7ed" stroke="#9a3412" stroke-width="6"/>
+  <path d="M188 250 C204 226 230 220 248 232" fill="none" stroke="#9a3412" stroke-width="9" stroke-linecap="round"/>
+  <path d="M324 250 C308 226 282 220 264 232" fill="none" stroke="#9a3412" stroke-width="9" stroke-linecap="round"/>
+  <ellipse cx="212" cy="274" rx="30" ry="36" fill="#fff" stroke="#9a3412" stroke-width="6"/>
+  <ellipse cx="300" cy="274" rx="30" ry="36" fill="#fff" stroke="#9a3412" stroke-width="6"/>
+  <circle cx="214" cy="278" r="16" fill="#0284c7"/><circle cx="298" cy="278" r="16" fill="#0284c7"/>
+  <circle cx="208" cy="270" r="6" fill="#fff"/><circle cx="292" cy="270" r="6" fill="#fff"/>
+  <ellipse cx="256" cy="314" rx="20" ry="14" fill="#1f2937"/>
+  <path d="M210 340 C232 358 280 358 302 340" fill="none" stroke="#7c2d12" stroke-width="7" stroke-linecap="round"/>
+  <path d="M356 430 C396 420 428 448 422 492 C394 502 360 484 350 454 Z" fill="#fff" stroke="#64748b" stroke-width="7"/>
+  <path d="M372 446 C388 444 402 454 406 470 M366 462 C382 474 400 478 414 476" fill="none" stroke="#94a3b8" stroke-width="5" stroke-linecap="round"/>
+  
+<rect x="12" y="12" width="488" height="488" rx="40" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="4"/>
+</svg>

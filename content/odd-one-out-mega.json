@@ -1,0 +1,4698 @@
+{
+  "pack": "odd-one-out-mega",
+  "version": "1.0.0",
+  "items": [
+    {
+      "id": "ooom-001",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Frog, Newt, Salamander, Tortoise — which is the odd one out?",
+      "choices": [
+        "Frog",
+        "Newt",
+        "Salamander",
+        "Tortoise"
+      ],
+      "correctAnswer": "Tortoise",
+      "explanation": "A tortoise is a reptile. Frogs, newts and salamanders are amphibians.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-002",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Crocodile, Komodo dragon, Iguana, Trout — which one does not fit?",
+      "choices": [
+        "Crocodile",
+        "Komodo dragon",
+        "Iguana",
+        "Trout"
+      ],
+      "correctAnswer": "Trout",
+      "explanation": "A trout is a fish. Crocodiles, Komodo dragons and iguanas are reptiles.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-003",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Bat, Shrew, Mole, Penguin — which one is different?",
+      "choices": [
+        "Bat",
+        "Shrew",
+        "Mole",
+        "Penguin"
+      ],
+      "correctAnswer": "Penguin",
+      "explanation": "A penguin is a bird. Bats, shrews and moles are mammals.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-004",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Butterfly, Moth, Dragonfly, Hummingbird — which one does not belong?",
+      "choices": [
+        "Butterfly",
+        "Moth",
+        "Dragonfly",
+        "Hummingbird"
+      ],
+      "correctAnswer": "Hummingbird",
+      "explanation": "A hummingbird is a bird. Butterflies, moths and dragonflies are insects.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-005",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Scorpion, Tick, Mite, Ladybird — which is the odd one out?",
+      "choices": [
+        "Scorpion",
+        "Tick",
+        "Mite",
+        "Ladybird"
+      ],
+      "correctAnswer": "Ladybird",
+      "explanation": "A ladybird is an insect. Scorpions, ticks and mites are arachnids.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-006",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Starfish, Sea cucumber, Sea urchin, Clownfish — which one does not fit?",
+      "choices": [
+        "Starfish",
+        "Sea cucumber",
+        "Sea urchin",
+        "Clownfish"
+      ],
+      "correctAnswer": "Clownfish",
+      "explanation": "A clownfish is a fish. Starfish, sea cucumbers and sea urchins are echinoderms.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-007",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Nautilus, Squid, Cuttlefish, Oyster — which one is different?",
+      "choices": [
+        "Nautilus",
+        "Squid",
+        "Cuttlefish",
+        "Oyster"
+      ],
+      "correctAnswer": "Oyster",
+      "explanation": "An oyster is a bivalve mollusc. Nautiluses, squid and cuttlefish are cephalopods.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-008",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Koala, Wallaby, Wombat, Panda — which one does not belong?",
+      "choices": [
+        "Koala",
+        "Wallaby",
+        "Wombat",
+        "Panda"
+      ],
+      "correctAnswer": "Panda",
+      "explanation": "A panda is a bear. Koalas, wallabies and wombats are marsupials.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-009",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Polar bear, Walrus, Arctic fox, Emperor penguin — which is the odd one out?",
+      "choices": [
+        "Polar bear",
+        "Walrus",
+        "Arctic fox",
+        "Emperor penguin"
+      ],
+      "correctAnswer": "Emperor penguin",
+      "explanation": "Emperor penguins live in the Antarctic. Polar bears, walruses and Arctic foxes live in the Arctic.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-010",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Chimpanzee, Gorilla, Orangutan, Baboon — which one does not fit?",
+      "choices": [
+        "Chimpanzee",
+        "Gorilla",
+        "Orangutan",
+        "Baboon"
+      ],
+      "correctAnswer": "Baboon",
+      "explanation": "A baboon is a monkey. Chimpanzees, gorillas and orangutans are apes.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-011",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Lemur, Loris, Bushbaby, Chimpanzee — which one is different?",
+      "choices": [
+        "Lemur",
+        "Loris",
+        "Bushbaby",
+        "Chimpanzee"
+      ],
+      "correctAnswer": "Chimpanzee",
+      "explanation": "A chimpanzee is an ape. Lemurs, lorises and bushbabies are prosimians.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-012",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Kiwi, Ostrich, Emu, Puffin — which one does not belong?",
+      "choices": [
+        "Kiwi",
+        "Ostrich",
+        "Emu",
+        "Puffin"
+      ],
+      "correctAnswer": "Puffin",
+      "explanation": "A puffin can fly. Kiwis, ostriches and emus are flightless birds.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-013",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Rabbit, Hare, Pika, Squirrel — which is the odd one out?",
+      "choices": [
+        "Rabbit",
+        "Hare",
+        "Pika",
+        "Squirrel"
+      ],
+      "correctAnswer": "Squirrel",
+      "explanation": "A squirrel is a rodent. Rabbits, hares and pikas are lagomorphs.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-014",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Shrew, Mole, Hedgehog, Badger — which one does not fit?",
+      "choices": [
+        "Shrew",
+        "Mole",
+        "Hedgehog",
+        "Badger"
+      ],
+      "correctAnswer": "Badger",
+      "explanation": "A badger is a mustelid. Shrews, moles and hedgehogs are insectivores.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-015",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Bat, Dolphin, Manatee, Shark — which one is different?",
+      "choices": [
+        "Bat",
+        "Dolphin",
+        "Manatee",
+        "Shark"
+      ],
+      "correctAnswer": "Shark",
+      "explanation": "A shark is a fish. Bats, dolphins and manatees are mammals.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-016",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Coral, Sponge, Jellyfish, Sea anemone — which one does not belong?",
+      "choices": [
+        "Coral",
+        "Sponge",
+        "Jellyfish",
+        "Sea anemone"
+      ],
+      "correctAnswer": "Sponge",
+      "explanation": "A sponge is not a cnidarian. Corals, jellyfish and sea anemones are cnidarians.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-017",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Caterpillar, Tadpole, Maggot, Butterfly — which is the odd one out?",
+      "choices": [
+        "Caterpillar",
+        "Tadpole",
+        "Maggot",
+        "Butterfly"
+      ],
+      "correctAnswer": "Butterfly",
+      "explanation": "A butterfly is an adult insect. Caterpillars, tadpoles and maggots are young stages of animals.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-018",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Reindeer, Elk, Moose, Zebra — which one does not fit?",
+      "choices": [
+        "Reindeer",
+        "Elk",
+        "Moose",
+        "Zebra"
+      ],
+      "correctAnswer": "Zebra",
+      "explanation": "A zebra is not a deer. Reindeer, elk and moose are members of the deer family.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-019",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Grasshopper, Locust, Cricket, Toad — which one is different?",
+      "choices": [
+        "Grasshopper",
+        "Locust",
+        "Cricket",
+        "Toad"
+      ],
+      "correctAnswer": "Toad",
+      "explanation": "A toad is an amphibian. Grasshoppers, locusts and crickets are insects.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-020",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Honeybee, Bumblebee, Wasp, Dragonfly — which one does not belong?",
+      "choices": [
+        "Honeybee",
+        "Bumblebee",
+        "Wasp",
+        "Dragonfly"
+      ],
+      "correctAnswer": "Dragonfly",
+      "explanation": "A dragonfly is not a bee or wasp. Honeybees, bumblebees and wasps belong to the same insect group, the Hymenoptera.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-021",
+      "gameType": "odd-one-out",
+      "category": "Animals",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Giant panda, Sloth, Armadillo, Anteater — which is the odd one out?",
+      "choices": [
+        "Giant panda",
+        "Sloth",
+        "Armadillo",
+        "Anteater"
+      ],
+      "correctAnswer": "Giant panda",
+      "explanation": "A giant panda is a bear. Sloths, armadillos and anteaters are xenarthrans, a group of mammals from the Americas.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-022",
+      "gameType": "odd-one-out",
+      "category": "Nature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Pine, Fir, Spruce, Ash — which one does not fit?",
+      "choices": [
+        "Pine",
+        "Fir",
+        "Spruce",
+        "Ash"
+      ],
+      "correctAnswer": "Ash",
+      "explanation": "An ash tree is not a conifer. Pines, firs and spruces are conifers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-023",
+      "gameType": "odd-one-out",
+      "category": "Nature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Tulip, Daffodil, Lily, Fern — which one is different?",
+      "choices": [
+        "Tulip",
+        "Daffodil",
+        "Lily",
+        "Fern"
+      ],
+      "correctAnswer": "Fern",
+      "explanation": "A fern is not a flowering plant. Tulips, daffodils and lilies are flowers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-024",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Parsnip, Beetroot, Turnip, Pea — which one does not belong?",
+      "choices": [
+        "Parsnip",
+        "Beetroot",
+        "Turnip",
+        "Pea"
+      ],
+      "correctAnswer": "Pea",
+      "explanation": "A pea is a legume grown for its seeds. Parsnips, beetroot and turnips are root vegetables.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-025",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Apple, Pear, Peach, Rhubarb — which is the odd one out?",
+      "choices": [
+        "Apple",
+        "Pear",
+        "Peach",
+        "Rhubarb"
+      ],
+      "correctAnswer": "Rhubarb",
+      "explanation": "Rhubarb is a leaf stalk used in cooking. Apples, pears and peaches are fruits.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-026",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Lemon, Grapefruit, Orange, Banana — which one does not fit?",
+      "choices": [
+        "Lemon",
+        "Grapefruit",
+        "Orange",
+        "Banana"
+      ],
+      "correctAnswer": "Banana",
+      "explanation": "A banana is not a citrus fruit. Lemons, grapefruit and oranges are citrus fruits.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-027",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Strawberry, Raspberry, Loganberry, Cherry — which one is different?",
+      "choices": [
+        "Strawberry",
+        "Raspberry",
+        "Loganberry",
+        "Cherry"
+      ],
+      "correctAnswer": "Cherry",
+      "explanation": "A cherry is not an aggregate fruit. Strawberries, raspberries and loganberries are aggregate fruits.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-028",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Almond, Cashew, Walnut, Peanut — which one does not belong?",
+      "choices": [
+        "Almond",
+        "Cashew",
+        "Walnut",
+        "Peanut"
+      ],
+      "correctAnswer": "Peanut",
+      "explanation": "A peanut is a legume. Almonds, cashews and walnuts are tree nuts.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-029",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Basmati, Jasmine, Brown, Baguette — which is the odd one out?",
+      "choices": [
+        "Basmati",
+        "Jasmine",
+        "Brown",
+        "Baguette"
+      ],
+      "correctAnswer": "Baguette",
+      "explanation": "A baguette is bread. Basmati, jasmine and brown are types of rice.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-030",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Feta, Halloumi, Paneer, Yoghurt — which one does not fit?",
+      "choices": [
+        "Feta",
+        "Halloumi",
+        "Paneer",
+        "Yoghurt"
+      ],
+      "correctAnswer": "Yoghurt",
+      "explanation": "Yoghurt is not cheese. Feta, halloumi and paneer are cheeses.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-031",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Saffron, Turmeric, Paprika, Parsley — which one is different?",
+      "choices": [
+        "Saffron",
+        "Turmeric",
+        "Paprika",
+        "Parsley"
+      ],
+      "correctAnswer": "Parsley",
+      "explanation": "Parsley is a fresh leafy herb. Saffron, turmeric and paprika are spices.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-032",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Lentil, Chickpea, Kidney bean, Oats — which one does not belong?",
+      "choices": [
+        "Lentil",
+        "Chickpea",
+        "Kidney bean",
+        "Oats"
+      ],
+      "correctAnswer": "Oats",
+      "explanation": "Oats are a cereal grain. Lentils, chickpeas and kidney beans are pulses.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-033",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Olive oil, Coconut oil, Butter, Vinegar — which is the odd one out?",
+      "choices": [
+        "Olive oil",
+        "Coconut oil",
+        "Butter",
+        "Vinegar"
+      ],
+      "correctAnswer": "Vinegar",
+      "explanation": "Vinegar is acidic and not a fat. Olive oil, coconut oil and butter are fats.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-034",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Green tea, Oolong, Matcha, Espresso — which one does not fit?",
+      "choices": [
+        "Green tea",
+        "Oolong",
+        "Matcha",
+        "Espresso"
+      ],
+      "correctAnswer": "Espresso",
+      "explanation": "Espresso is coffee. Green tea, oolong and matcha are teas.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-035",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Cantaloupe, Watermelon, Honeydew, Pineapple — which one is different?",
+      "choices": [
+        "Cantaloupe",
+        "Watermelon",
+        "Honeydew",
+        "Pineapple"
+      ],
+      "correctAnswer": "Pineapple",
+      "explanation": "A pineapple is not a melon. Cantaloupe, watermelon and honeydew are melons.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-036",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Cinnamon, Clove, Nutmeg, Vanilla — which one does not belong?",
+      "choices": [
+        "Cinnamon",
+        "Clove",
+        "Nutmeg",
+        "Vanilla"
+      ],
+      "correctAnswer": "Vanilla",
+      "explanation": "Vanilla comes from the seed pod of an orchid. Cinnamon is bark, cloves are flower buds and nutmeg is a seed.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-037",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Chicken, Turkey, Duck, Beef — which is the odd one out?",
+      "choices": [
+        "Chicken",
+        "Turkey",
+        "Duck",
+        "Beef"
+      ],
+      "correctAnswer": "Beef",
+      "explanation": "Beef comes from cattle. Chicken, turkey and duck are poultry.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-038",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Lobster, Crab, Prawn, Mussels — which one does not fit?",
+      "choices": [
+        "Lobster",
+        "Crab",
+        "Prawn",
+        "Mussels"
+      ],
+      "correctAnswer": "Mussels",
+      "explanation": "Mussels are bivalve molluscs. Lobsters, crabs and prawns are crustaceans.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-039",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Trout, Salmon, Mackerel, Octopus — which one is different?",
+      "choices": [
+        "Trout",
+        "Salmon",
+        "Mackerel",
+        "Octopus"
+      ],
+      "correctAnswer": "Octopus",
+      "explanation": "An octopus is a mollusc. Trout, salmon and mackerel are fish.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-040",
+      "gameType": "odd-one-out",
+      "category": "Food and Drink",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Spinach, Kale, Lettuce, Chickpea — which one does not belong?",
+      "choices": [
+        "Spinach",
+        "Kale",
+        "Lettuce",
+        "Chickpea"
+      ],
+      "correctAnswer": "Chickpea",
+      "explanation": "A chickpea is a pulse. Spinach, kale and lettuce are leafy green vegetables.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-041",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "France, Germany, Portugal, Brazil — which is the odd one out?",
+      "choices": [
+        "France",
+        "Germany",
+        "Portugal",
+        "Brazil"
+      ],
+      "correctAnswer": "Brazil",
+      "explanation": "Brazil is in South America. France, Germany and Portugal are in Europe.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-042",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Chile, Peru, Argentina, Mexico — which one does not fit?",
+      "choices": [
+        "Chile",
+        "Peru",
+        "Argentina",
+        "Mexico"
+      ],
+      "correctAnswer": "Mexico",
+      "explanation": "Mexico is in North America. Chile, Peru and Argentina are in South America.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-043",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Egypt, Kenya, Morocco, Spain — which one is different?",
+      "choices": [
+        "Egypt",
+        "Kenya",
+        "Morocco",
+        "Spain"
+      ],
+      "correctAnswer": "Spain",
+      "explanation": "Spain is in Europe. Egypt, Kenya and Morocco are in Africa.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-044",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Japan, China, Thailand, Australia — which one does not belong?",
+      "choices": [
+        "Japan",
+        "China",
+        "Thailand",
+        "Australia"
+      ],
+      "correctAnswer": "Australia",
+      "explanation": "Australia is not in Asia. Japan, China and Thailand are in Asia.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-045",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Amazon, Mississippi, Congo, Sahara — which is the odd one out?",
+      "choices": [
+        "Amazon",
+        "Mississippi",
+        "Congo",
+        "Sahara"
+      ],
+      "correctAnswer": "Sahara",
+      "explanation": "The Sahara is a desert. The Amazon, Mississippi and Congo are rivers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-046",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Andes, Rockies, Pyrenees, Amazon — which one does not fit?",
+      "choices": [
+        "Andes",
+        "Rockies",
+        "Pyrenees",
+        "Amazon"
+      ],
+      "correctAnswer": "Amazon",
+      "explanation": "The Amazon is a river. The Andes, Rockies and Pyrenees are mountain ranges.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-047",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Sahara, Atacama, Mojave, Everest — which one is different?",
+      "choices": [
+        "Sahara",
+        "Atacama",
+        "Mojave",
+        "Everest"
+      ],
+      "correctAnswer": "Everest",
+      "explanation": "Everest is a mountain. The Sahara, Atacama and Mojave are deserts.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-048",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Arctic Ocean, Atlantic Ocean, Indian Ocean, Great Barrier Reef — which one does not belong?",
+      "choices": [
+        "Arctic Ocean",
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Great Barrier Reef"
+      ],
+      "correctAnswer": "Great Barrier Reef",
+      "explanation": "The Great Barrier Reef is a coral reef, not an ocean. The Arctic, Atlantic and Indian are oceans.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-049",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Lake Victoria, Lake Superior, Lake Baikal, Mount Fuji — which is the odd one out?",
+      "choices": [
+        "Lake Victoria",
+        "Lake Superior",
+        "Lake Baikal",
+        "Mount Fuji"
+      ],
+      "correctAnswer": "Mount Fuji",
+      "explanation": "Mount Fuji is a mountain. Lake Victoria, Lake Superior and Lake Baikal are lakes.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-050",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Thames, Seine, Danube, Baltic Sea — which one does not fit?",
+      "choices": [
+        "Thames",
+        "Seine",
+        "Danube",
+        "Baltic Sea"
+      ],
+      "correctAnswer": "Baltic Sea",
+      "explanation": "The Baltic Sea is a sea. The Thames, Seine and Danube are rivers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-051",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Mont Blanc, Matterhorn, Mount Fuji, Rhine — which one is different?",
+      "choices": [
+        "Mont Blanc",
+        "Matterhorn",
+        "Mount Fuji",
+        "Rhine"
+      ],
+      "correctAnswer": "Rhine",
+      "explanation": "The Rhine is a river. Mont Blanc, the Matterhorn and Mount Fuji are mountains.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-052",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "France, Spain, Belgium, Brussels — which one does not belong?",
+      "choices": [
+        "France",
+        "Spain",
+        "Belgium",
+        "Brussels"
+      ],
+      "correctAnswer": "Brussels",
+      "explanation": "Brussels is a city. France, Spain and Belgium are countries.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-053",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Madrid, Lisbon, Rome, Portugal — which is the odd one out?",
+      "choices": [
+        "Madrid",
+        "Lisbon",
+        "Rome",
+        "Portugal"
+      ],
+      "correctAnswer": "Portugal",
+      "explanation": "Portugal is a country. Madrid, Lisbon and Rome are capital cities.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-054",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "London, Berlin, Madrid, Thames — which one does not fit?",
+      "choices": [
+        "London",
+        "Berlin",
+        "Madrid",
+        "Thames"
+      ],
+      "correctAnswer": "Thames",
+      "explanation": "The Thames is a river. London, Berlin and Madrid are capital cities.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-055",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Canberra, Ottawa, Wellington, Sydney — which one is different?",
+      "choices": [
+        "Canberra",
+        "Ottawa",
+        "Wellington",
+        "Sydney"
+      ],
+      "correctAnswer": "Sydney",
+      "explanation": "Sydney is not a national capital. Canberra, Ottawa and Wellington are national capitals.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-056",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Brasília, Buenos Aires, Santiago, Andes — which one does not belong?",
+      "choices": [
+        "Brasília",
+        "Buenos Aires",
+        "Santiago",
+        "Andes"
+      ],
+      "correctAnswer": "Andes",
+      "explanation": "The Andes are a mountain range. Brasília, Buenos Aires and Santiago are capital cities.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-057",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Ankara, Istanbul, Izmir, Bursa — which is the odd one out?",
+      "choices": [
+        "Ankara",
+        "Istanbul",
+        "Izmir",
+        "Bursa"
+      ],
+      "correctAnswer": "Ankara",
+      "explanation": "Ankara is the capital of Turkey. Istanbul, Izmir and Bursa are other Turkish cities.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-058",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Zurich, Geneva, Basel, Bern — which one does not fit?",
+      "choices": [
+        "Zurich",
+        "Geneva",
+        "Basel",
+        "Bern"
+      ],
+      "correctAnswer": "Bern",
+      "explanation": "Bern is the capital of Switzerland. Zurich, Geneva and Basel are other Swiss cities.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-059",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Rabat, Tunis, Algiers, Atlas Mountains — which one is different?",
+      "choices": [
+        "Rabat",
+        "Tunis",
+        "Algiers",
+        "Atlas Mountains"
+      ],
+      "correctAnswer": "Atlas Mountains",
+      "explanation": "The Atlas Mountains are a mountain range. Rabat, Tunis and Algiers are capital cities.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-060",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Abuja, Accra, Nairobi, Nile — which one does not belong?",
+      "choices": [
+        "Abuja",
+        "Accra",
+        "Nairobi",
+        "Nile"
+      ],
+      "correctAnswer": "Nile",
+      "explanation": "The Nile is a river. Abuja, Accra and Nairobi are capital cities.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-061",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Mumbai, New Delhi, Dhaka, Kathmandu — which is the odd one out?",
+      "choices": [
+        "Mumbai",
+        "New Delhi",
+        "Dhaka",
+        "Kathmandu"
+      ],
+      "correctAnswer": "Mumbai",
+      "explanation": "Mumbai is not a national capital. New Delhi, Dhaka and Kathmandu are national capitals.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-062",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Everest, Lhotse, Makalu, Danube — which one does not fit?",
+      "choices": [
+        "Everest",
+        "Lhotse",
+        "Makalu",
+        "Danube"
+      ],
+      "correctAnswer": "Danube",
+      "explanation": "The Danube is a river. Everest, Lhotse and Makalu are mountains over 8,000 metres high.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-063",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Eiffel Tower, Louvre, Arc de Triomphe, Big Ben — which one is different?",
+      "choices": [
+        "Eiffel Tower",
+        "Louvre",
+        "Arc de Triomphe",
+        "Big Ben"
+      ],
+      "correctAnswer": "Big Ben",
+      "explanation": "Big Ben is in London. The Eiffel Tower, Louvre and Arc de Triomphe are in Paris.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-064",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Colosseum, Leaning Tower of Pisa, Trevi Fountain, Parthenon — which one does not belong?",
+      "choices": [
+        "Colosseum",
+        "Leaning Tower of Pisa",
+        "Trevi Fountain",
+        "Parthenon"
+      ],
+      "correctAnswer": "Parthenon",
+      "explanation": "The Parthenon is in Athens. The Colosseum, Leaning Tower of Pisa and Trevi Fountain are in Italy.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-065",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Statue of Liberty, Golden Gate Bridge, Mount Rushmore, CN Tower — which is the odd one out?",
+      "choices": [
+        "Statue of Liberty",
+        "Golden Gate Bridge",
+        "Mount Rushmore",
+        "CN Tower"
+      ],
+      "correctAnswer": "CN Tower",
+      "explanation": "The CN Tower is in Canada. The Statue of Liberty, Golden Gate Bridge and Mount Rushmore are in the USA.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-066",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Sydney Opera House, Uluru, Great Barrier Reef, Mount Fuji — which one does not fit?",
+      "choices": [
+        "Sydney Opera House",
+        "Uluru",
+        "Great Barrier Reef",
+        "Mount Fuji"
+      ],
+      "correctAnswer": "Mount Fuji",
+      "explanation": "Mount Fuji is in Japan. The Sydney Opera House, Uluru and Great Barrier Reef are in Australia.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-067",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Machu Picchu, Iguazu Falls, Christ the Redeemer, Stonehenge — which one is different?",
+      "choices": [
+        "Machu Picchu",
+        "Iguazu Falls",
+        "Christ the Redeemer",
+        "Stonehenge"
+      ],
+      "correctAnswer": "Stonehenge",
+      "explanation": "Stonehenge is in England. Machu Picchu, Iguazu Falls and Christ the Redeemer are in South America.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-068",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Pyramids of Giza, Sphinx, Valley of the Kings, Petra — which one does not belong?",
+      "choices": [
+        "Pyramids of Giza",
+        "Sphinx",
+        "Valley of the Kings",
+        "Petra"
+      ],
+      "correctAnswer": "Petra",
+      "explanation": "Petra is in Jordan. The Pyramids of Giza, Sphinx and Valley of the Kings are in Egypt.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-069",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Taj Mahal, Red Fort, Qutub Minar, Angkor Wat — which is the odd one out?",
+      "choices": [
+        "Taj Mahal",
+        "Red Fort",
+        "Qutub Minar",
+        "Angkor Wat"
+      ],
+      "correctAnswer": "Angkor Wat",
+      "explanation": "Angkor Wat is in Cambodia. The Taj Mahal, Red Fort and Qutub Minar are in India.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-070",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Stonehenge, Tower of London, Edinburgh Castle, Colosseum — which one does not fit?",
+      "choices": [
+        "Stonehenge",
+        "Tower of London",
+        "Edinburgh Castle",
+        "Colosseum"
+      ],
+      "correctAnswer": "Colosseum",
+      "explanation": "The Colosseum is in Italy. Stonehenge, Tower of London and Edinburgh Castle are in the UK.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-071",
+      "gameType": "odd-one-out",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Snowdon, Scafell Pike, Ben Nevis, Loch Ness — which one is different?",
+      "choices": [
+        "Snowdon",
+        "Scafell Pike",
+        "Ben Nevis",
+        "Loch Ness"
+      ],
+      "correctAnswer": "Loch Ness",
+      "explanation": "Loch Ness is a lake. Snowdon, Scafell Pike and Ben Nevis are mountains in the UK.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-072",
+      "gameType": "odd-one-out",
+      "category": "United Kingdom",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Trent, Mersey, Forth, Ben Nevis — which one does not belong?",
+      "choices": [
+        "Trent",
+        "Mersey",
+        "Forth",
+        "Ben Nevis"
+      ],
+      "correctAnswer": "Ben Nevis",
+      "explanation": "Ben Nevis is a mountain. The Trent, Mersey and Forth are rivers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-073",
+      "gameType": "odd-one-out",
+      "category": "United Kingdom",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Northern Ireland, Scotland, England, Ireland — which is the odd one out?",
+      "choices": [
+        "Northern Ireland",
+        "Scotland",
+        "England",
+        "Ireland"
+      ],
+      "correctAnswer": "Ireland",
+      "explanation": "Ireland is not part of the United Kingdom. Northern Ireland, Scotland and England are.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-074",
+      "gameType": "odd-one-out",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Northern Ireland, Scotland, Wales, Dublin — which one does not fit?",
+      "choices": [
+        "Northern Ireland",
+        "Scotland",
+        "Wales",
+        "Dublin"
+      ],
+      "correctAnswer": "Dublin",
+      "explanation": "Dublin is a city. Northern Ireland, Scotland and Wales are countries of the United Kingdom.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-075",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Europe, Africa, Antarctica, Pacific — which one is different?",
+      "choices": [
+        "Europe",
+        "Africa",
+        "Antarctica",
+        "Pacific"
+      ],
+      "correctAnswer": "Pacific",
+      "explanation": "The Pacific is an ocean. Europe, Africa and Antarctica are continents.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-076",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Australia, Antarctica, Europe, Ganges — which one does not belong?",
+      "choices": [
+        "Australia",
+        "Antarctica",
+        "Europe",
+        "Ganges"
+      ],
+      "correctAnswer": "Ganges",
+      "explanation": "The Ganges is a river. Australia, Antarctica and Europe are continents.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-077",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Russia, Canada, China, Vatican City — which is the odd one out?",
+      "choices": [
+        "Russia",
+        "Canada",
+        "China",
+        "Vatican City"
+      ],
+      "correctAnswer": "Vatican City",
+      "explanation": "Vatican City is the smallest country in the world by area. Russia, Canada and China are the three largest.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-078",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Greenland, Madagascar, Iceland, Australia — which one does not fit?",
+      "choices": [
+        "Greenland",
+        "Madagascar",
+        "Iceland",
+        "Australia"
+      ],
+      "correctAnswer": "Australia",
+      "explanation": "Australia is a continent and a country. Greenland, Madagascar and Iceland are islands.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-079",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Singapore, Bahamas, Maldives, Switzerland — which one is different?",
+      "choices": [
+        "Singapore",
+        "Bahamas",
+        "Maldives",
+        "Switzerland"
+      ],
+      "correctAnswer": "Switzerland",
+      "explanation": "Switzerland is landlocked. Singapore, the Bahamas and the Maldives are island nations.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-080",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Bolivia, Paraguay, Austria, Portugal — which one does not belong?",
+      "choices": [
+        "Bolivia",
+        "Paraguay",
+        "Austria",
+        "Portugal"
+      ],
+      "correctAnswer": "Portugal",
+      "explanation": "Portugal has a coastline. Bolivia, Paraguay and Austria are landlocked.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-081",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Nepal, Mongolia, Chad, Peru — which is the odd one out?",
+      "choices": [
+        "Nepal",
+        "Mongolia",
+        "Chad",
+        "Peru"
+      ],
+      "correctAnswer": "Peru",
+      "explanation": "Peru has a coastline. Nepal, Mongolia and Chad are landlocked.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-082",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Iceland, Norway, Finland, Spain — which one does not fit?",
+      "choices": [
+        "Iceland",
+        "Norway",
+        "Finland",
+        "Spain"
+      ],
+      "correctAnswer": "Spain",
+      "explanation": "Spain is not a Nordic country. Iceland, Norway and Finland are Nordic countries.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-083",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Germany, Austria, Switzerland, Ireland — which one is different?",
+      "choices": [
+        "Germany",
+        "Austria",
+        "Switzerland",
+        "Ireland"
+      ],
+      "correctAnswer": "Ireland",
+      "explanation": "Ireland is not mainly German-speaking. Germany, Austria and Switzerland are German-speaking countries.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-084",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Mexico, Spain, Argentina, Brazil — which one does not belong?",
+      "choices": [
+        "Mexico",
+        "Spain",
+        "Argentina",
+        "Brazil"
+      ],
+      "correctAnswer": "Brazil",
+      "explanation": "Brazil is mainly Portuguese-speaking. Mexico, Spain and Argentina are mainly Spanish-speaking.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-085",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Egypt, Morocco, Iran, Algeria — which is the odd one out?",
+      "choices": [
+        "Egypt",
+        "Morocco",
+        "Iran",
+        "Algeria"
+      ],
+      "correctAnswer": "Iran",
+      "explanation": "Iran is in Asia. Egypt, Morocco and Algeria are in Africa.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-086",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Thailand, Vietnam, Cambodia, Himalayas — which one does not fit?",
+      "choices": [
+        "Thailand",
+        "Vietnam",
+        "Cambodia",
+        "Himalayas"
+      ],
+      "correctAnswer": "Himalayas",
+      "explanation": "The Himalayas are a mountain range. Thailand, Vietnam and Cambodia are countries in South-East Asia.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-087",
+      "gameType": "odd-one-out",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Jupiter, Saturn, Neptune, Ceres — which one is different?",
+      "choices": [
+        "Jupiter",
+        "Saturn",
+        "Neptune",
+        "Ceres"
+      ],
+      "correctAnswer": "Ceres",
+      "explanation": "Ceres is a dwarf planet. Jupiter, Saturn and Neptune are planets.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-088",
+      "gameType": "odd-one-out",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Neptune, Uranus, Saturn, Europa — which one does not belong?",
+      "choices": [
+        "Neptune",
+        "Uranus",
+        "Saturn",
+        "Europa"
+      ],
+      "correctAnswer": "Europa",
+      "explanation": "Europa is a moon of Jupiter. Neptune, Uranus and Saturn are planets.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-089",
+      "gameType": "odd-one-out",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Phobos, Deimos, Io, Mercury — which is the odd one out?",
+      "choices": [
+        "Phobos",
+        "Deimos",
+        "Io",
+        "Mercury"
+      ],
+      "correctAnswer": "Mercury",
+      "explanation": "Mercury is a planet. Phobos, Deimos and Io are moons.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-090",
+      "gameType": "odd-one-out",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Callisto, Ganymede, Triton, Kuiper Belt — which one does not fit?",
+      "choices": [
+        "Callisto",
+        "Ganymede",
+        "Triton",
+        "Kuiper Belt"
+      ],
+      "correctAnswer": "Kuiper Belt",
+      "explanation": "The Kuiper Belt is a region of icy bodies beyond Neptune. Callisto, Ganymede and Triton are moons.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-091",
+      "gameType": "odd-one-out",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Asteroid belt, Kuiper Belt, Oort Cloud, Milky Way — which one is different?",
+      "choices": [
+        "Asteroid belt",
+        "Kuiper Belt",
+        "Oort Cloud",
+        "Milky Way"
+      ],
+      "correctAnswer": "Milky Way",
+      "explanation": "The Milky Way is a galaxy. The asteroid belt, Kuiper Belt and Oort Cloud are regions of the Solar System.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-092",
+      "gameType": "odd-one-out",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Telescope, Microscope, Binoculars, Thermometer — which one does not belong?",
+      "choices": [
+        "Telescope",
+        "Microscope",
+        "Binoculars",
+        "Thermometer"
+      ],
+      "correctAnswer": "Thermometer",
+      "explanation": "A thermometer measures temperature. Telescopes, microscopes and binoculars are optical instruments.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-093",
+      "gameType": "odd-one-out",
+      "category": "Space",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Photosphere, Corona, Chromosphere, Crater — which is the odd one out?",
+      "choices": [
+        "Photosphere",
+        "Corona",
+        "Chromosphere",
+        "Crater"
+      ],
+      "correctAnswer": "Crater",
+      "explanation": "A crater is a bowl-shaped depression. The photosphere, corona and chromosphere are parts of the Sun.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-094",
+      "gameType": "odd-one-out",
+      "category": "Science",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Kilogram, Second, Ampere, Density — which one does not fit?",
+      "choices": [
+        "Kilogram",
+        "Second",
+        "Ampere",
+        "Density"
+      ],
+      "correctAnswer": "Density",
+      "explanation": "Density is not an SI base unit. The kilogram, second and ampere are SI base units.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-095",
+      "gameType": "odd-one-out",
+      "category": "Science",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Ampere, Kelvin, Mole, Newton — which one is different?",
+      "choices": [
+        "Ampere",
+        "Kelvin",
+        "Mole",
+        "Newton"
+      ],
+      "correctAnswer": "Newton",
+      "explanation": "The newton is a derived unit of force. The ampere, kelvin and mole are SI base units.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-096",
+      "gameType": "odd-one-out",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Evaporation, Condensation, Freezing, Magnetism — which one does not belong?",
+      "choices": [
+        "Evaporation",
+        "Condensation",
+        "Freezing",
+        "Magnetism"
+      ],
+      "correctAnswer": "Magnetism",
+      "explanation": "Magnetism is a force. Evaporation, condensation and freezing are changes of state.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-097",
+      "gameType": "odd-one-out",
+      "category": "Science",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Chloroplast, Cell wall, Large vacuole, Nucleus — which is the odd one out?",
+      "choices": [
+        "Chloroplast",
+        "Cell wall",
+        "Large vacuole",
+        "Nucleus"
+      ],
+      "correctAnswer": "Nucleus",
+      "explanation": "The nucleus is found in both plant and animal cells. Chloroplasts, cell walls and large vacuoles are typical features of plant cells.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-098",
+      "gameType": "odd-one-out",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Aorta, Artery, Capillary, Bronchus — which one does not fit?",
+      "choices": [
+        "Aorta",
+        "Artery",
+        "Capillary",
+        "Bronchus"
+      ],
+      "correctAnswer": "Bronchus",
+      "explanation": "A bronchus is part of the airway. The aorta, arteries and capillaries are blood vessels.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-099",
+      "gameType": "odd-one-out",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Femur, Tibia, Fibula, Biceps — which one is different?",
+      "choices": [
+        "Femur",
+        "Tibia",
+        "Fibula",
+        "Biceps"
+      ],
+      "correctAnswer": "Biceps",
+      "explanation": "The biceps is a muscle. The femur, tibia and fibula are leg bones.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-100",
+      "gameType": "odd-one-out",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Retina, Cornea, Iris, Cochlea — which one does not belong?",
+      "choices": [
+        "Retina",
+        "Cornea",
+        "Iris",
+        "Cochlea"
+      ],
+      "correctAnswer": "Cochlea",
+      "explanation": "The cochlea is part of the ear. The retina, cornea and iris are parts of the eye.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-101",
+      "gameType": "odd-one-out",
+      "category": "Human Body",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Enamel, Dentine, Pulp, Keratin — which is the odd one out?",
+      "choices": [
+        "Enamel",
+        "Dentine",
+        "Pulp",
+        "Keratin"
+      ],
+      "correctAnswer": "Keratin",
+      "explanation": "Keratin is found in hair and nails. Enamel, dentine and pulp are layers of a tooth.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-102",
+      "gameType": "odd-one-out",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Vitamin C, Vitamin D, Vitamin B12, Iron — which one does not fit?",
+      "choices": [
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin B12",
+        "Iron"
+      ],
+      "correctAnswer": "Iron",
+      "explanation": "Iron is a mineral. Vitamin C, vitamin D and vitamin B12 are vitamins.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-103",
+      "gameType": "odd-one-out",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Germination, Respiration, Digestion, Erosion — which one is different?",
+      "choices": [
+        "Germination",
+        "Respiration",
+        "Digestion",
+        "Erosion"
+      ],
+      "correctAnswer": "Erosion",
+      "explanation": "Erosion is a geological process. Germination, respiration and digestion are biological processes.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-104",
+      "gameType": "odd-one-out",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Igneous, Sedimentary, Metamorphic, Mineral — which one does not belong?",
+      "choices": [
+        "Igneous",
+        "Sedimentary",
+        "Metamorphic",
+        "Mineral"
+      ],
+      "correctAnswer": "Mineral",
+      "explanation": "A mineral is not a rock type. Igneous, sedimentary and metamorphic are the three main rock types.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-105",
+      "gameType": "odd-one-out",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Oxygen, Nitrogen, Argon, Steel — which is the odd one out?",
+      "choices": [
+        "Oxygen",
+        "Nitrogen",
+        "Argon",
+        "Steel"
+      ],
+      "correctAnswer": "Steel",
+      "explanation": "Steel is an alloy. Oxygen, nitrogen and argon are gases found in air.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-106",
+      "gameType": "odd-one-out",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Obsidian, Pumice, Basalt, Quartz — which one does not fit?",
+      "choices": [
+        "Obsidian",
+        "Pumice",
+        "Basalt",
+        "Quartz"
+      ],
+      "correctAnswer": "Quartz",
+      "explanation": "Obsidian, pumice and basalt are volcanic rocks. Quartz is a mineral.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-107",
+      "gameType": "odd-one-out",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Diamond, Graphite, Charcoal, Glass — which one is different?",
+      "choices": [
+        "Diamond",
+        "Graphite",
+        "Charcoal",
+        "Glass"
+      ],
+      "correctAnswer": "Glass",
+      "explanation": "Glass is not a form of carbon. Diamond, graphite and charcoal are forms of carbon.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-108",
+      "gameType": "odd-one-out",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Sound, Light, Heat, Mass — which one does not belong?",
+      "choices": [
+        "Sound",
+        "Light",
+        "Heat",
+        "Mass"
+      ],
+      "correctAnswer": "Mass",
+      "explanation": "Mass is not a form of energy. Sound, light and heat are forms of energy.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-109",
+      "gameType": "odd-one-out",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Volt, Ampere, Ohm, Newton — which is the odd one out?",
+      "choices": [
+        "Volt",
+        "Ampere",
+        "Ohm",
+        "Newton"
+      ],
+      "correctAnswer": "Newton",
+      "explanation": "The newton measures force. The volt, ampere and ohm are electrical units.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-110",
+      "gameType": "odd-one-out",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Frequency, Wavelength, Amplitude, Gravity — which one does not fit?",
+      "choices": [
+        "Frequency",
+        "Wavelength",
+        "Amplitude",
+        "Gravity"
+      ],
+      "correctAnswer": "Gravity",
+      "explanation": "Gravity is a force. Frequency, wavelength and amplitude are properties of a wave.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-111",
+      "gameType": "odd-one-out",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Milky Way, Andromeda, Triangulum, Betelgeuse — which one is different?",
+      "choices": [
+        "Milky Way",
+        "Andromeda",
+        "Triangulum",
+        "Betelgeuse"
+      ],
+      "correctAnswer": "Betelgeuse",
+      "explanation": "Betelgeuse is a star. The Milky Way, Andromeda and Triangulum are galaxies.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-112",
+      "gameType": "odd-one-out",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Sirius, Rigel, Vega, Orion — which one does not belong?",
+      "choices": [
+        "Sirius",
+        "Rigel",
+        "Vega",
+        "Orion"
+      ],
+      "correctAnswer": "Orion",
+      "explanation": "Orion is a constellation. Sirius, Rigel and Vega are stars.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-113",
+      "gameType": "odd-one-out",
+      "category": "Space",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Astronaut, Cosmonaut, Taikonaut, Sailor — which is the odd one out?",
+      "choices": [
+        "Astronaut",
+        "Cosmonaut",
+        "Taikonaut",
+        "Sailor"
+      ],
+      "correctAnswer": "Sailor",
+      "explanation": "A sailor works at sea. Astronaut, cosmonaut and taikonaut are terms for space travellers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-114",
+      "gameType": "odd-one-out",
+      "category": "Space",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Black hole, Neutron star, White dwarf, Nebula — which one does not fit?",
+      "choices": [
+        "Black hole",
+        "Neutron star",
+        "White dwarf",
+        "Nebula"
+      ],
+      "correctAnswer": "Nebula",
+      "explanation": "A nebula is a cloud of gas and dust. Black holes, neutron stars and white dwarfs are stellar remnants.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-115",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Tropic of Cancer, Equator, Prime Meridian, Arctic Circle — which one is different?",
+      "choices": [
+        "Tropic of Cancer",
+        "Equator",
+        "Prime Meridian",
+        "Arctic Circle"
+      ],
+      "correctAnswer": "Prime Meridian",
+      "explanation": "The Prime Meridian is a line of longitude. The Tropic of Cancer, Equator and Arctic Circle are lines of latitude.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-116",
+      "gameType": "odd-one-out",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Mount Everest, K2, Kangchenjunga, Dead Sea — which one does not belong?",
+      "choices": [
+        "Mount Everest",
+        "K2",
+        "Kangchenjunga",
+        "Dead Sea"
+      ],
+      "correctAnswer": "Dead Sea",
+      "explanation": "The Dead Sea is a lake and the lowest land point on Earth. Everest, K2 and Kangchenjunga are mountains over 8,000 metres high.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-117",
+      "gameType": "odd-one-out",
+      "category": "Nature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Rain, Snow, Sleet, Fog — which is the odd one out?",
+      "choices": [
+        "Rain",
+        "Snow",
+        "Sleet",
+        "Fog"
+      ],
+      "correctAnswer": "Fog",
+      "explanation": "Fog is not precipitation. Rain, snow and sleet are types of precipitation.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-118",
+      "gameType": "odd-one-out",
+      "category": "Nature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Hurricane, Typhoon, Cyclone, Tornado — which one does not fit?",
+      "choices": [
+        "Hurricane",
+        "Typhoon",
+        "Cyclone",
+        "Tornado"
+      ],
+      "correctAnswer": "Tornado",
+      "explanation": "A tornado forms over land. Hurricane, typhoon and cyclone are names for tropical storms in different parts of the world.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-119",
+      "gameType": "odd-one-out",
+      "category": "Nature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Cumulus, Stratus, Cirrus, Monsoon — which one is different?",
+      "choices": [
+        "Cumulus",
+        "Stratus",
+        "Cirrus",
+        "Monsoon"
+      ],
+      "correctAnswer": "Monsoon",
+      "explanation": "A monsoon is a seasonal pattern of wind and rain. Cumulus, stratus and cirrus are cloud types.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-120",
+      "gameType": "odd-one-out",
+      "category": "Nature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Hail, Lightning, Rainbow, Earthquake — which one does not belong?",
+      "choices": [
+        "Hail",
+        "Lightning",
+        "Rainbow",
+        "Earthquake"
+      ],
+      "correctAnswer": "Earthquake",
+      "explanation": "An earthquake is a geological event. Hail, lightning and rainbows are linked to the weather.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-121",
+      "gameType": "odd-one-out",
+      "category": "Nature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Sandstone, Limestone, Slate, Lava — which is the odd one out?",
+      "choices": [
+        "Sandstone",
+        "Limestone",
+        "Slate",
+        "Lava"
+      ],
+      "correctAnswer": "Lava",
+      "explanation": "Lava is molten rock. Sandstone, limestone and slate are solid rocks.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-122",
+      "gameType": "odd-one-out",
+      "category": "Nature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Volcano, Earthquake, Tsunami, Rainbow — which one does not fit?",
+      "choices": [
+        "Volcano",
+        "Earthquake",
+        "Tsunami",
+        "Rainbow"
+      ],
+      "correctAnswer": "Rainbow",
+      "explanation": "A rainbow is not a geological hazard. Volcanoes, earthquakes and tsunamis are geological hazards.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-123",
+      "gameType": "odd-one-out",
+      "category": "Nature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Avalanche, Landslide, Flood, Breeze — which one is different?",
+      "choices": [
+        "Avalanche",
+        "Landslide",
+        "Flood",
+        "Breeze"
+      ],
+      "correctAnswer": "Breeze",
+      "explanation": "A breeze is a light wind. Avalanches, landslides and floods are natural hazards.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-124",
+      "gameType": "odd-one-out",
+      "category": "Nature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Drought, Wildfire, Blizzard, Drizzle — which one does not belong?",
+      "choices": [
+        "Drought",
+        "Wildfire",
+        "Blizzard",
+        "Drizzle"
+      ],
+      "correctAnswer": "Drizzle",
+      "explanation": "Drizzle is light rain. Drought, wildfire and blizzard are extreme conditions.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-125",
+      "gameType": "odd-one-out",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Skull, Ribcage, Pelvis, Triceps — which is the odd one out?",
+      "choices": [
+        "Skull",
+        "Ribcage",
+        "Pelvis",
+        "Triceps"
+      ],
+      "correctAnswer": "Triceps",
+      "explanation": "The triceps is a muscle. The skull, ribcage and pelvis are bone structures.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-126",
+      "gameType": "odd-one-out",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Sight, Hearing, Smell, Gravity — which one does not fit?",
+      "choices": [
+        "Sight",
+        "Hearing",
+        "Smell",
+        "Gravity"
+      ],
+      "correctAnswer": "Gravity",
+      "explanation": "Gravity is a force. Sight, hearing and smell are senses.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-127",
+      "gameType": "odd-one-out",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Incisor, Canine, Molar, Marrow — which one is different?",
+      "choices": [
+        "Incisor",
+        "Canine",
+        "Molar",
+        "Marrow"
+      ],
+      "correctAnswer": "Marrow",
+      "explanation": "Marrow is found inside bones. Incisors, canines and molars are types of teeth.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-128",
+      "gameType": "odd-one-out",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Platelets, Plasma, Red blood cells, Neurons — which one does not belong?",
+      "choices": [
+        "Platelets",
+        "Plasma",
+        "Red blood cells",
+        "Neurons"
+      ],
+      "correctAnswer": "Neurons",
+      "explanation": "Neurons are nerve cells. Platelets, plasma and red blood cells are parts of blood.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-129",
+      "gameType": "odd-one-out",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Trachea, Oesophagus, Bronchi, Alveoli — which is the odd one out?",
+      "choices": [
+        "Trachea",
+        "Oesophagus",
+        "Bronchi",
+        "Alveoli"
+      ],
+      "correctAnswer": "Oesophagus",
+      "explanation": "The oesophagus carries food to the stomach. The trachea, bronchi and alveoli are part of the respiratory system.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-130",
+      "gameType": "odd-one-out",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Kidney, Bladder, Ureter, Pancreas — which one does not fit?",
+      "choices": [
+        "Kidney",
+        "Bladder",
+        "Ureter",
+        "Pancreas"
+      ],
+      "correctAnswer": "Pancreas",
+      "explanation": "The pancreas helps with digestion. The kidneys, bladder and ureters are part of the urinary system.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-131",
+      "gameType": "odd-one-out",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Aorta, Vein, Ventricle, Artery — which one is different?",
+      "choices": [
+        "Aorta",
+        "Vein",
+        "Ventricle",
+        "Artery"
+      ],
+      "correctAnswer": "Ventricle",
+      "explanation": "A ventricle is a heart chamber. The aorta, veins and arteries are blood vessels.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-132",
+      "gameType": "odd-one-out",
+      "category": "Human Body",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Bone, Tendon, Cartilage, Artery — which one does not belong?",
+      "choices": [
+        "Bone",
+        "Tendon",
+        "Cartilage",
+        "Artery"
+      ],
+      "correctAnswer": "Artery",
+      "explanation": "An artery is a blood vessel. Bone, tendon and cartilage are connective tissues.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-133",
+      "gameType": "odd-one-out",
+      "category": "Human Body",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Thumb, Index finger, Earlobe, Little finger — which is the odd one out?",
+      "choices": [
+        "Thumb",
+        "Index finger",
+        "Earlobe",
+        "Little finger"
+      ],
+      "correctAnswer": "Earlobe",
+      "explanation": "The earlobe is part of the ear. The thumb, index finger and little finger are fingers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-134",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Piccolo, Oboe, Bassoon, Harp — which one does not fit?",
+      "choices": [
+        "Piccolo",
+        "Oboe",
+        "Bassoon",
+        "Harp"
+      ],
+      "correctAnswer": "Harp",
+      "explanation": "The harp is a string instrument. The piccolo, oboe and bassoon are woodwind instruments.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-135",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Trombone, Tuba, French horn, Clarinet — which one is different?",
+      "choices": [
+        "Trombone",
+        "Tuba",
+        "French horn",
+        "Clarinet"
+      ],
+      "correctAnswer": "Clarinet",
+      "explanation": "The clarinet is a woodwind instrument. The trombone, tuba and French horn are brass instruments.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-136",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Xylophone, Marimba, Vibraphone, Saxophone — which one does not belong?",
+      "choices": [
+        "Xylophone",
+        "Marimba",
+        "Vibraphone",
+        "Saxophone"
+      ],
+      "correctAnswer": "Saxophone",
+      "explanation": "The saxophone is a wind instrument. The xylophone, marimba and vibraphone are mallet percussion instruments.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-137",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Snare drum, Timpani, Cymbals, Recorder — which is the odd one out?",
+      "choices": [
+        "Snare drum",
+        "Timpani",
+        "Cymbals",
+        "Recorder"
+      ],
+      "correctAnswer": "Recorder",
+      "explanation": "The recorder is a wind instrument. The snare drum, timpani and cymbals are percussion instruments.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-138",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Sitar, Banjo, Mandolin, Oboe — which one does not fit?",
+      "choices": [
+        "Sitar",
+        "Banjo",
+        "Mandolin",
+        "Oboe"
+      ],
+      "correctAnswer": "Oboe",
+      "explanation": "The oboe is a wind instrument. The sitar, banjo and mandolin are plucked string instruments.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-139",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Cello, Double bass, Viola, Trombone — which one is different?",
+      "choices": [
+        "Cello",
+        "Double bass",
+        "Viola",
+        "Trombone"
+      ],
+      "correctAnswer": "Trombone",
+      "explanation": "The trombone is a brass instrument. The cello, double bass and viola are bowed string instruments.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-140",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Piano, Harpsichord, Organ, Trumpet — which one does not belong?",
+      "choices": [
+        "Piano",
+        "Harpsichord",
+        "Organ",
+        "Trumpet"
+      ],
+      "correctAnswer": "Trumpet",
+      "explanation": "The trumpet is a brass instrument. The piano, harpsichord and organ are keyboard instruments.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-141",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Baritone, Bass, Soprano, Trumpet — which is the odd one out?",
+      "choices": [
+        "Baritone",
+        "Bass",
+        "Soprano",
+        "Trumpet"
+      ],
+      "correctAnswer": "Trumpet",
+      "explanation": "The trumpet is an instrument. Baritone, bass and soprano are types of singing voice.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-142",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Symphony, Concerto, Opera, Sonnet — which one does not fit?",
+      "choices": [
+        "Symphony",
+        "Concerto",
+        "Opera",
+        "Sonnet"
+      ],
+      "correctAnswer": "Sonnet",
+      "explanation": "A sonnet is a poem. A symphony, concerto and opera are musical forms.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-143",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Verse, Chorus, Bridge, Encore — which one is different?",
+      "choices": [
+        "Verse",
+        "Chorus",
+        "Bridge",
+        "Encore"
+      ],
+      "correctAnswer": "Encore",
+      "explanation": "An encore is an extra piece played after a performance. Verse, chorus and bridge are parts of a song.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-144",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Sharp, Flat, Natural, Staccato — which one does not belong?",
+      "choices": [
+        "Sharp",
+        "Flat",
+        "Natural",
+        "Staccato"
+      ],
+      "correctAnswer": "Staccato",
+      "explanation": "Staccato means playing notes short and detached. Sharp, flat and natural are pitch signs.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-145",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Crescendo, Fortissimo, Pianissimo, Legato — which is the odd one out?",
+      "choices": [
+        "Crescendo",
+        "Fortissimo",
+        "Pianissimo",
+        "Legato"
+      ],
+      "correctAnswer": "Legato",
+      "explanation": "Legato means playing notes smoothly and joined. Crescendo, fortissimo and pianissimo are dynamics.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-146",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Beatles, Queen, ABBA, Beethoven — which one does not fit?",
+      "choices": [
+        "Beatles",
+        "Queen",
+        "ABBA",
+        "Beethoven"
+      ],
+      "correctAnswer": "Beethoven",
+      "explanation": "Beethoven was a classical composer. The Beatles, Queen and ABBA are pop or rock bands.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-147",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Mozart, Chopin, Debussy, Elvis Presley — which one is different?",
+      "choices": [
+        "Mozart",
+        "Chopin",
+        "Debussy",
+        "Elvis Presley"
+      ],
+      "correctAnswer": "Elvis Presley",
+      "explanation": "Elvis Presley was a rock and roll singer. Mozart, Chopin and Debussy were classical composers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-148",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Taylor Swift, Adele, Ed Sheeran, Yo-Yo Ma — which one does not belong?",
+      "choices": [
+        "Taylor Swift",
+        "Adele",
+        "Ed Sheeran",
+        "Yo-Yo Ma"
+      ],
+      "correctAnswer": "Yo-Yo Ma",
+      "explanation": "Yo-Yo Ma is a classical cellist. Taylor Swift, Adele and Ed Sheeran are pop singers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-149",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Bohemian Rhapsody, Hey Jude, Imagine, Swan Lake — which is the odd one out?",
+      "choices": [
+        "Bohemian Rhapsody",
+        "Hey Jude",
+        "Imagine",
+        "Swan Lake"
+      ],
+      "correctAnswer": "Swan Lake",
+      "explanation": "Swan Lake is a ballet. Bohemian Rhapsody, Hey Jude and Imagine are pop or rock songs.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-150",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Grammy, Oscar, Tony, Nobel — which one does not fit?",
+      "choices": [
+        "Grammy",
+        "Oscar",
+        "Tony",
+        "Nobel"
+      ],
+      "correctAnswer": "Nobel",
+      "explanation": "The Nobel Prizes are not entertainment awards. The Grammy, Oscar and Tony are entertainment awards.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-151",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Conductor, Composer, Cellist, Canvas — which one is different?",
+      "choices": [
+        "Conductor",
+        "Composer",
+        "Cellist",
+        "Canvas"
+      ],
+      "correctAnswer": "Canvas",
+      "explanation": "A canvas is used for painting. A conductor, composer and cellist work in music.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-152",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Album, Single, EP, Concert — which one does not belong?",
+      "choices": [
+        "Album",
+        "Single",
+        "EP",
+        "Concert"
+      ],
+      "correctAnswer": "Concert",
+      "explanation": "A concert is a live performance. An album, single and EP are recorded releases.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-153",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Ukulele, Mandolin, Banjo, Harmonica — which is the odd one out?",
+      "choices": [
+        "Ukulele",
+        "Mandolin",
+        "Banjo",
+        "Harmonica"
+      ],
+      "correctAnswer": "Harmonica",
+      "explanation": "The harmonica is a wind instrument. The ukulele, mandolin and banjo are plucked string instruments.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-154",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Rap, Opera, Reggae, Ballet — which one does not fit?",
+      "choices": [
+        "Rap",
+        "Opera",
+        "Reggae",
+        "Ballet"
+      ],
+      "correctAnswer": "Ballet",
+      "explanation": "Ballet is a dance form. Rap, opera and reggae are music genres.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-155",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Vinyl, Cassette, CD, Radio — which one is different?",
+      "choices": [
+        "Vinyl",
+        "Cassette",
+        "CD",
+        "Radio"
+      ],
+      "correctAnswer": "Radio",
+      "explanation": "A radio receives broadcasts. Vinyl, cassette and CD are recording formats.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-156",
+      "gameType": "odd-one-out",
+      "category": "Music",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Headphones, Speaker, Microphone, Violin — which one does not belong?",
+      "choices": [
+        "Headphones",
+        "Speaker",
+        "Microphone",
+        "Violin"
+      ],
+      "correctAnswer": "Violin",
+      "explanation": "The violin is a musical instrument. Headphones, speakers and microphones are audio equipment.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-157",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Wimbledon, French Open, US Open, Ryder Cup — which is the odd one out?",
+      "choices": [
+        "Wimbledon",
+        "French Open",
+        "US Open",
+        "Ryder Cup"
+      ],
+      "correctAnswer": "Ryder Cup",
+      "explanation": "The Ryder Cup is a golf competition. Wimbledon, the French Open and the US Open are tennis Grand Slam tournaments.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-158",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Tour de France, Giro d'Italia, Vuelta a España, Wimbledon — which one does not fit?",
+      "choices": [
+        "Tour de France",
+        "Giro d'Italia",
+        "Vuelta a España",
+        "Wimbledon"
+      ],
+      "correctAnswer": "Wimbledon",
+      "explanation": "Wimbledon is a tennis tournament. The Tour de France, Giro d'Italia and Vuelta a España are cycling Grand Tours.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-159",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Olympics, Commonwealth Games, Winter Olympics, Premier League — which one is different?",
+      "choices": [
+        "Olympics",
+        "Commonwealth Games",
+        "Winter Olympics",
+        "Premier League"
+      ],
+      "correctAnswer": "Premier League",
+      "explanation": "The Premier League is a football league. The Olympics, Commonwealth Games and Winter Olympics are multi-sport events.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-160",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Premier League, La Liga, Serie A, Super Bowl — which one does not belong?",
+      "choices": [
+        "Premier League",
+        "La Liga",
+        "Serie A",
+        "Super Bowl"
+      ],
+      "correctAnswer": "Super Bowl",
+      "explanation": "The Super Bowl is the championship game of American football. The Premier League, La Liga and Serie A are football leagues.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-161",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Ballon d'Or, Golden Boot, Golden Glove, Stanley Cup — which is the odd one out?",
+      "choices": [
+        "Ballon d'Or",
+        "Golden Boot",
+        "Golden Glove",
+        "Stanley Cup"
+      ],
+      "correctAnswer": "Stanley Cup",
+      "explanation": "The Stanley Cup is an ice hockey trophy. The Ballon d'Or, Golden Boot and Golden Glove are football awards.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-162",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Try, Conversion, Scrum, Love — which one does not fit?",
+      "choices": [
+        "Try",
+        "Conversion",
+        "Scrum",
+        "Love"
+      ],
+      "correctAnswer": "Love",
+      "explanation": "Love is a tennis score. A try, conversion and scrum are rugby terms.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-163",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Birdie, Bogey, Albatross, Slam dunk — which one is different?",
+      "choices": [
+        "Birdie",
+        "Bogey",
+        "Albatross",
+        "Slam dunk"
+      ],
+      "correctAnswer": "Slam dunk",
+      "explanation": "A slam dunk is a basketball shot. A birdie, bogey and albatross are golf scores.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-164",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Ace, Deuce, Love, Strike — which one does not belong?",
+      "choices": [
+        "Ace",
+        "Deuce",
+        "Love",
+        "Strike"
+      ],
+      "correctAnswer": "Strike",
+      "explanation": "A strike is used in bowling and baseball. Ace, deuce and love are tennis terms.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-165",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Knockout, Bout, Spar, Birdie — which is the odd one out?",
+      "choices": [
+        "Knockout",
+        "Bout",
+        "Spar",
+        "Birdie"
+      ],
+      "correctAnswer": "Birdie",
+      "explanation": "A knockout, bout and spar are boxing terms. A birdie is a golf score.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-166",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Baseball, Softball, Tee-ball, Ice hockey — which one does not fit?",
+      "choices": [
+        "Baseball",
+        "Softball",
+        "Tee-ball",
+        "Ice hockey"
+      ],
+      "correctAnswer": "Ice hockey",
+      "explanation": "Ice hockey is played with sticks and a puck. Baseball, softball and tee-ball are bat-and-ball games.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-167",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Rugby, American football, Australian rules football, Basketball — which one is different?",
+      "choices": [
+        "Rugby",
+        "American football",
+        "Australian rules football",
+        "Basketball"
+      ],
+      "correctAnswer": "Basketball",
+      "explanation": "Basketball is not a code of football. Rugby, American football and Australian rules football are football codes.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-168",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Marathon, 10,000 metres, Race walking, 100 metres freestyle — which one does not belong?",
+      "choices": [
+        "Marathon",
+        "10,000 metres",
+        "Race walking",
+        "100 metres freestyle"
+      ],
+      "correctAnswer": "100 metres freestyle",
+      "explanation": "The 100 metres freestyle is a swimming event. The marathon, 10,000 metres and race walking are athletics events.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-169",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Freestyle, Butterfly, Breaststroke, Hurdles — which is the odd one out?",
+      "choices": [
+        "Freestyle",
+        "Butterfly",
+        "Breaststroke",
+        "Hurdles"
+      ],
+      "correctAnswer": "Hurdles",
+      "explanation": "Hurdles is an athletics event. Freestyle, butterfly and breaststroke are swimming strokes.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-170",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Rings, Pommel horse, Parallel bars, Balance beam — which one does not fit?",
+      "choices": [
+        "Rings",
+        "Pommel horse",
+        "Parallel bars",
+        "Balance beam"
+      ],
+      "correctAnswer": "Balance beam",
+      "explanation": "The balance beam is a women's artistic gymnastics apparatus. The rings, pommel horse and parallel bars are men's apparatus.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-171",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Foil, Épée, Sabre, Bow — which one is different?",
+      "choices": [
+        "Foil",
+        "Épée",
+        "Sabre",
+        "Bow"
+      ],
+      "correctAnswer": "Bow",
+      "explanation": "A bow is used in archery. Foil, épée and sabre are fencing weapons.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-172",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Snooker, Pool, Carom billiards, Archery — which one does not belong?",
+      "choices": [
+        "Snooker",
+        "Pool",
+        "Carom billiards",
+        "Archery"
+      ],
+      "correctAnswer": "Archery",
+      "explanation": "Archery uses a bow and arrow. Snooker, pool and carom billiards are cue sports.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-173",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Chess, Draughts, Backgammon, Snooker — which is the odd one out?",
+      "choices": [
+        "Chess",
+        "Draughts",
+        "Backgammon",
+        "Snooker"
+      ],
+      "correctAnswer": "Snooker",
+      "explanation": "Snooker is a cue sport. Chess, draughts and backgammon are board games.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-174",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Poker, Bridge, Rummy, Tennis — which one does not fit?",
+      "choices": [
+        "Poker",
+        "Bridge",
+        "Rummy",
+        "Tennis"
+      ],
+      "correctAnswer": "Tennis",
+      "explanation": "Tennis is a sport. Poker, bridge and rummy are card games.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-175",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Judo, Karate, Taekwondo, Marathon — which one is different?",
+      "choices": [
+        "Judo",
+        "Karate",
+        "Taekwondo",
+        "Marathon"
+      ],
+      "correctAnswer": "Marathon",
+      "explanation": "The marathon is a running race. Judo, karate and taekwondo are martial arts.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-176",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Formula 1, MotoGP, NASCAR, America's Cup — which one does not belong?",
+      "choices": [
+        "Formula 1",
+        "MotoGP",
+        "NASCAR",
+        "America's Cup"
+      ],
+      "correctAnswer": "America's Cup",
+      "explanation": "The America's Cup is a sailing competition. Formula 1, MotoGP and NASCAR are motorsport series.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-177",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Ashes, Test cricket, T20, Rugby — which is the odd one out?",
+      "choices": [
+        "Ashes",
+        "Test cricket",
+        "T20",
+        "Rugby"
+      ],
+      "correctAnswer": "Rugby",
+      "explanation": "Rugby is not a form of cricket. The Ashes, Test cricket and T20 are cricket terms.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-178",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Goalkeeper, Defender, Midfielder, Umpire — which one does not fit?",
+      "choices": [
+        "Goalkeeper",
+        "Defender",
+        "Midfielder",
+        "Umpire"
+      ],
+      "correctAnswer": "Umpire",
+      "explanation": "An umpire is a match official. A goalkeeper, defender and midfielder are football players.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-179",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Referee, Umpire, Linesman, Striker — which one is different?",
+      "choices": [
+        "Referee",
+        "Umpire",
+        "Linesman",
+        "Striker"
+      ],
+      "correctAnswer": "Striker",
+      "explanation": "A striker is a player. A referee, umpire and linesman are match officials.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-180",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Hockey stick, Cricket bat, Tennis racket, Boxing glove — which one does not belong?",
+      "choices": [
+        "Hockey stick",
+        "Cricket bat",
+        "Tennis racket",
+        "Boxing glove"
+      ],
+      "correctAnswer": "Boxing glove",
+      "explanation": "A boxing glove is worn on the hand. A hockey stick, cricket bat and tennis racket are used to hit a ball or puck.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-181",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Stumps, Wicket, Bail, Goalpost — which is the odd one out?",
+      "choices": [
+        "Stumps",
+        "Wicket",
+        "Bail",
+        "Goalpost"
+      ],
+      "correctAnswer": "Goalpost",
+      "explanation": "A goalpost is used in football and rugby. Stumps, a wicket and bails are cricket equipment.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-182",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Saddle, Stirrup, Bridle, Podium — which one does not fit?",
+      "choices": [
+        "Saddle",
+        "Stirrup",
+        "Bridle",
+        "Podium"
+      ],
+      "correctAnswer": "Podium",
+      "explanation": "A podium is where winners stand. A saddle, stirrup and bridle are horse-riding equipment.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-183",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Yellow card, Red card, Penalty shoot-out, Try — which one is different?",
+      "choices": [
+        "Yellow card",
+        "Red card",
+        "Penalty shoot-out",
+        "Try"
+      ],
+      "correctAnswer": "Try",
+      "explanation": "A try is a rugby score. A yellow card, red card and penalty shoot-out are football terms.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-184",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Offside, Corner, Free kick, Love — which one does not belong?",
+      "choices": [
+        "Offside",
+        "Corner",
+        "Free kick",
+        "Love"
+      ],
+      "correctAnswer": "Love",
+      "explanation": "Love is a tennis score. Offside, a corner and a free kick are football terms.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-185",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Tee, Fairway, Green, Crease — which is the odd one out?",
+      "choices": [
+        "Tee",
+        "Fairway",
+        "Green",
+        "Crease"
+      ],
+      "correctAnswer": "Crease",
+      "explanation": "A crease is a cricket marking. A tee, fairway and green are parts of a golf course.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-186",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Slam dunk, Free throw, Three-pointer, Try — which one does not fit?",
+      "choices": [
+        "Slam dunk",
+        "Free throw",
+        "Three-pointer",
+        "Try"
+      ],
+      "correctAnswer": "Try",
+      "explanation": "A try is a rugby score. A slam dunk, free throw and three-pointer are basketball terms.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-187",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Dribble, Header, Volley, Bogey — which one is different?",
+      "choices": [
+        "Dribble",
+        "Header",
+        "Volley",
+        "Bogey"
+      ],
+      "correctAnswer": "Bogey",
+      "explanation": "A bogey is a golf score. Dribbling, a header and a volley are football skills.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-188",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Long jump, High jump, Javelin, Backstroke — which one does not belong?",
+      "choices": [
+        "Long jump",
+        "High jump",
+        "Javelin",
+        "Backstroke"
+      ],
+      "correctAnswer": "Backstroke",
+      "explanation": "Backstroke is a swimming stroke. Long jump, high jump and javelin are athletics field events.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-189",
+      "gameType": "odd-one-out",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Serve, Volley, Lob, Puck — which is the odd one out?",
+      "choices": [
+        "Serve",
+        "Volley",
+        "Lob",
+        "Puck"
+      ],
+      "correctAnswer": "Puck",
+      "explanation": "A puck is used in ice hockey. A serve, volley and lob are tennis shots.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-190",
+      "gameType": "odd-one-out",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Titanic, Jaws, Avatar, Hamlet — which one does not fit?",
+      "choices": [
+        "Titanic",
+        "Jaws",
+        "Avatar",
+        "Hamlet"
+      ],
+      "correctAnswer": "Hamlet",
+      "explanation": "Hamlet is a play. Titanic, Jaws and Avatar are films.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-191",
+      "gameType": "odd-one-out",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Sherlock Holmes, Hercule Poirot, Miss Marple, James Bond — which one is different?",
+      "choices": [
+        "Sherlock Holmes",
+        "Hercule Poirot",
+        "Miss Marple",
+        "James Bond"
+      ],
+      "correctAnswer": "James Bond",
+      "explanation": "James Bond is a spy. Sherlock Holmes, Hercule Poirot and Miss Marple are fictional detectives.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-192",
+      "gameType": "odd-one-out",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Frodo Baggins, Samwise Gamgee, Gandalf, Luke Skywalker — which one does not belong?",
+      "choices": [
+        "Frodo Baggins",
+        "Samwise Gamgee",
+        "Gandalf",
+        "Luke Skywalker"
+      ],
+      "correctAnswer": "Luke Skywalker",
+      "explanation": "Luke Skywalker is from Star Wars. Frodo Baggins, Samwise Gamgee and Gandalf are from The Lord of the Rings.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-193",
+      "gameType": "odd-one-out",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Hermione Granger, Ron Weasley, Hagrid, Aslan — which is the odd one out?",
+      "choices": [
+        "Hermione Granger",
+        "Ron Weasley",
+        "Hagrid",
+        "Aslan"
+      ],
+      "correctAnswer": "Aslan",
+      "explanation": "Aslan is from The Chronicles of Narnia. Hermione Granger, Ron Weasley and Hagrid are from Harry Potter.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-194",
+      "gameType": "odd-one-out",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Batman, Superman, Spider-Man, Gandalf — which one does not fit?",
+      "choices": [
+        "Batman",
+        "Superman",
+        "Spider-Man",
+        "Gandalf"
+      ],
+      "correctAnswer": "Gandalf",
+      "explanation": "Gandalf is a wizard. Batman, Superman and Spider-Man are super heroes.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-195",
+      "gameType": "odd-one-out",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Darth Vader, Kylo Ren, Thanos, Yoda — which one is different?",
+      "choices": [
+        "Darth Vader",
+        "Kylo Ren",
+        "Thanos",
+        "Yoda"
+      ],
+      "correctAnswer": "Thanos",
+      "explanation": "Thanos is from Marvel comics and films. Darth Vader, Kylo Ren and Yoda are from Star Wars.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-196",
+      "gameType": "odd-one-out",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Iron Man, Captain America, Thor, Legolas — which one does not belong?",
+      "choices": [
+        "Iron Man",
+        "Captain America",
+        "Thor",
+        "Legolas"
+      ],
+      "correctAnswer": "Legolas",
+      "explanation": "Legolas is from The Lord of the Rings. Iron Man, Captain America and Thor are Avengers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-197",
+      "gameType": "odd-one-out",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Black Panther, Doctor Strange, Captain Marvel, Frodo Baggins — which is the odd one out?",
+      "choices": [
+        "Black Panther",
+        "Doctor Strange",
+        "Captain Marvel",
+        "Frodo Baggins"
+      ],
+      "correctAnswer": "Frodo Baggins",
+      "explanation": "Frodo Baggins is from The Lord of the Rings. Black Panther, Doctor Strange and Captain Marvel are Marvel characters.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-198",
+      "gameType": "odd-one-out",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Mario, Sonic, Pac-Man, Bart Simpson — which one does not fit?",
+      "choices": [
+        "Mario",
+        "Sonic",
+        "Pac-Man",
+        "Bart Simpson"
+      ],
+      "correctAnswer": "Bart Simpson",
+      "explanation": "Bart Simpson is a cartoon television character. Mario, Sonic and Pac-Man are video game characters.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-199",
+      "gameType": "odd-one-out",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Shrek, Fiona, Donkey, Elsa — which one is different?",
+      "choices": [
+        "Shrek",
+        "Fiona",
+        "Donkey",
+        "Elsa"
+      ],
+      "correctAnswer": "Elsa",
+      "explanation": "Elsa is from Disney's Frozen. Shrek, Fiona and Donkey are from Shrek.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-200",
+      "gameType": "odd-one-out",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Elsa, Anna, Olaf, Nemo — which one does not belong?",
+      "choices": [
+        "Elsa",
+        "Anna",
+        "Olaf",
+        "Nemo"
+      ],
+      "correctAnswer": "Nemo",
+      "explanation": "Nemo is a Pixar character. Elsa, Anna and Olaf are from Disney's Frozen.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-201",
+      "gameType": "odd-one-out",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Simba, Mufasa, Timon, Woody — which is the odd one out?",
+      "choices": [
+        "Simba",
+        "Mufasa",
+        "Timon",
+        "Woody"
+      ],
+      "correctAnswer": "Woody",
+      "explanation": "Woody is from Toy Story. Simba, Mufasa and Timon are from The Lion King.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-202",
+      "gameType": "odd-one-out",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Mulan, Moana, Merida, Aladdin — which one does not fit?",
+      "choices": [
+        "Mulan",
+        "Moana",
+        "Merida",
+        "Aladdin"
+      ],
+      "correctAnswer": "Aladdin",
+      "explanation": "Aladdin is male. Mulan, Moana and Merida are female Disney protagonists.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-203",
+      "gameType": "odd-one-out",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Cinderella, Snow White, Aurora, Peter Pan — which one is different?",
+      "choices": [
+        "Cinderella",
+        "Snow White",
+        "Aurora",
+        "Peter Pan"
+      ],
+      "correctAnswer": "Peter Pan",
+      "explanation": "Peter Pan is not a Disney princess. Cinderella, Snow White and Aurora are Disney princesses.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-204",
+      "gameType": "odd-one-out",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "The Lion King, Aladdin, Frozen, Shrek — which one does not belong?",
+      "choices": [
+        "The Lion King",
+        "Aladdin",
+        "Frozen",
+        "Shrek"
+      ],
+      "correctAnswer": "Shrek",
+      "explanation": "Shrek is a DreamWorks film. The Lion King, Aladdin and Frozen are Disney films.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-205",
+      "gameType": "odd-one-out",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Finding Nemo, Up, Brave, How to Train Your Dragon — which is the odd one out?",
+      "choices": [
+        "Finding Nemo",
+        "Up",
+        "Brave",
+        "How to Train Your Dragon"
+      ],
+      "correctAnswer": "How to Train Your Dragon",
+      "explanation": "How to Train Your Dragon is a DreamWorks film. Finding Nemo, Up and Brave are Pixar films.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-206",
+      "gameType": "odd-one-out",
+      "category": "Television",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "The Godfather, Pulp Fiction, Goodfellas, Friends — which one does not fit?",
+      "choices": [
+        "The Godfather",
+        "Pulp Fiction",
+        "Goodfellas",
+        "Friends"
+      ],
+      "correctAnswer": "Friends",
+      "explanation": "Friends is a television sitcom. The Godfather, Pulp Fiction and Goodfellas are films.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-207",
+      "gameType": "odd-one-out",
+      "category": "Television",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Breaking Bad, Stranger Things, The Crown, The Godfather — which one is different?",
+      "choices": [
+        "Breaking Bad",
+        "Stranger Things",
+        "The Crown",
+        "The Godfather"
+      ],
+      "correctAnswer": "The Godfather",
+      "explanation": "The Godfather is a film. Breaking Bad, Stranger Things and The Crown are television series.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-208",
+      "gameType": "odd-one-out",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "King Lear, Macbeth, Othello, Frankenstein — which one does not belong?",
+      "choices": [
+        "King Lear",
+        "Macbeth",
+        "Othello",
+        "Frankenstein"
+      ],
+      "correctAnswer": "Frankenstein",
+      "explanation": "Frankenstein is a novel. King Lear, Macbeth and Othello are plays by Shakespeare.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-209",
+      "gameType": "odd-one-out",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Pride and Prejudice, Emma, Mansfield Park, Frankenstein — which is the odd one out?",
+      "choices": [
+        "Pride and Prejudice",
+        "Emma",
+        "Mansfield Park",
+        "Frankenstein"
+      ],
+      "correctAnswer": "Frankenstein",
+      "explanation": "Frankenstein is not by Jane Austen. Pride and Prejudice, Emma and Mansfield Park are novels by Jane Austen.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-210",
+      "gameType": "odd-one-out",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Oliver Twist, Great Expectations, A Christmas Carol, Treasure Island — which one does not fit?",
+      "choices": [
+        "Oliver Twist",
+        "Great Expectations",
+        "A Christmas Carol",
+        "Treasure Island"
+      ],
+      "correctAnswer": "Treasure Island",
+      "explanation": "Treasure Island is not by Charles Dickens. Oliver Twist, Great Expectations and A Christmas Carol are by Dickens.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-211",
+      "gameType": "odd-one-out",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Mark Twain, George Orwell, Charles Dickens, Michelangelo — which one is different?",
+      "choices": [
+        "Mark Twain",
+        "George Orwell",
+        "Charles Dickens",
+        "Michelangelo"
+      ],
+      "correctAnswer": "Michelangelo",
+      "explanation": "Michelangelo was an artist. Mark Twain, George Orwell and Charles Dickens were writers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-212",
+      "gameType": "odd-one-out",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Agatha Christie, Arthur Conan Doyle, J.K. Rowling, Pablo Picasso — which one does not belong?",
+      "choices": [
+        "Agatha Christie",
+        "Arthur Conan Doyle",
+        "J.K. Rowling",
+        "Pablo Picasso"
+      ],
+      "correctAnswer": "Pablo Picasso",
+      "explanation": "Pablo Picasso was a painter. Agatha Christie, Arthur Conan Doyle and J.K. Rowling are authors.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-213",
+      "gameType": "odd-one-out",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Odysseus, Achilles, Hercules, Sherlock Holmes — which is the odd one out?",
+      "choices": [
+        "Odysseus",
+        "Achilles",
+        "Hercules",
+        "Sherlock Holmes"
+      ],
+      "correctAnswer": "Sherlock Holmes",
+      "explanation": "Sherlock Holmes is a fictional detective. Odysseus, Achilles and Hercules are heroes from Greek mythology.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-214",
+      "gameType": "odd-one-out",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Zeus, Poseidon, Hades, Merlin — which one does not fit?",
+      "choices": [
+        "Zeus",
+        "Poseidon",
+        "Hades",
+        "Merlin"
+      ],
+      "correctAnswer": "Merlin",
+      "explanation": "Merlin is a wizard from Arthurian legend. Zeus, Poseidon and Hades are Greek gods.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-215",
+      "gameType": "odd-one-out",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Thor, Odin, Loki, Anubis — which one is different?",
+      "choices": [
+        "Thor",
+        "Odin",
+        "Loki",
+        "Anubis"
+      ],
+      "correctAnswer": "Anubis",
+      "explanation": "Anubis is an Egyptian god. Thor, Odin and Loki are Norse gods.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-216",
+      "gameType": "odd-one-out",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Athena, Apollo, Hermes, Thor — which one does not belong?",
+      "choices": [
+        "Athena",
+        "Apollo",
+        "Hermes",
+        "Thor"
+      ],
+      "correctAnswer": "Thor",
+      "explanation": "Thor is a Norse god. Athena, Apollo and Hermes are Greek gods.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-217",
+      "gameType": "odd-one-out",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Ra, Osiris, Isis, Zeus — which is the odd one out?",
+      "choices": [
+        "Ra",
+        "Osiris",
+        "Isis",
+        "Zeus"
+      ],
+      "correctAnswer": "Zeus",
+      "explanation": "Zeus is a Greek god. Ra, Osiris and Isis are Egyptian gods.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-218",
+      "gameType": "odd-one-out",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Dracula, Frankenstein's Monster, Werewolf, Sherlock Holmes — which one does not fit?",
+      "choices": [
+        "Dracula",
+        "Frankenstein's Monster",
+        "Werewolf",
+        "Sherlock Holmes"
+      ],
+      "correctAnswer": "Sherlock Holmes",
+      "explanation": "Sherlock Holmes is a detective. Dracula, Frankenstein's Monster and the Werewolf are monsters.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-219",
+      "gameType": "odd-one-out",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Peter Rabbit, Benjamin Bunny, Jemima Puddle-Duck, Winnie-the-Pooh — which one is different?",
+      "choices": [
+        "Peter Rabbit",
+        "Benjamin Bunny",
+        "Jemima Puddle-Duck",
+        "Winnie-the-Pooh"
+      ],
+      "correctAnswer": "Winnie-the-Pooh",
+      "explanation": "Winnie-the-Pooh was created by A. A. Milne. Peter Rabbit, Benjamin Bunny and Jemima Puddle-Duck were created by Beatrix Potter.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-220",
+      "gameType": "odd-one-out",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Matilda, Charlie Bucket, James, Harry Potter — which one does not belong?",
+      "choices": [
+        "Matilda",
+        "Charlie Bucket",
+        "James",
+        "Harry Potter"
+      ],
+      "correctAnswer": "Harry Potter",
+      "explanation": "Harry Potter is from J.K. Rowling's books. Matilda, Charlie Bucket and James are Roald Dahl characters.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-221",
+      "gameType": "odd-one-out",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "The Gruffalo, Room on the Broom, The Snail and the Whale, The Very Hungry Caterpillar — which is the odd one out?",
+      "choices": [
+        "The Gruffalo",
+        "Room on the Broom",
+        "The Snail and the Whale",
+        "The Very Hungry Caterpillar"
+      ],
+      "correctAnswer": "The Very Hungry Caterpillar",
+      "explanation": "The Very Hungry Caterpillar is by Eric Carle. The Gruffalo, Room on the Broom and The Snail and the Whale are by Julia Donaldson.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-222",
+      "gameType": "odd-one-out",
+      "category": "Literature",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Murder on the Orient Express, Death on the Nile, The ABC Murders, The Big Sleep — which one does not fit?",
+      "choices": [
+        "Murder on the Orient Express",
+        "Death on the Nile",
+        "The ABC Murders",
+        "The Big Sleep"
+      ],
+      "correctAnswer": "The Big Sleep",
+      "explanation": "The Big Sleep is by Raymond Chandler. Murder on the Orient Express, Death on the Nile and The ABC Murders are by Agatha Christie.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-223",
+      "gameType": "odd-one-out",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Batman, Robin, Joker, Groot — which one is different?",
+      "choices": [
+        "Batman",
+        "Robin",
+        "Joker",
+        "Groot"
+      ],
+      "correctAnswer": "Groot",
+      "explanation": "Groot is a Marvel character. Batman, Robin and the Joker are DC characters.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-224",
+      "gameType": "odd-one-out",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Westeros, Middle-earth, Narnia, Tatooine — which one does not belong?",
+      "choices": [
+        "Westeros",
+        "Middle-earth",
+        "Narnia",
+        "Tatooine"
+      ],
+      "correctAnswer": "Tatooine",
+      "explanation": "Tatooine is a planet in Star Wars. Westeros, Middle-earth and Narnia are fictional fantasy lands.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-225",
+      "gameType": "odd-one-out",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Henry VIII, Elizabeth I, Mary I, Julius Caesar — which is the odd one out?",
+      "choices": [
+        "Henry VIII",
+        "Elizabeth I",
+        "Mary I",
+        "Julius Caesar"
+      ],
+      "correctAnswer": "Julius Caesar",
+      "explanation": "Julius Caesar was a Roman leader. Henry VIII, Elizabeth I and Mary I were Tudor monarchs of England.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-226",
+      "gameType": "odd-one-out",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Edward I, Henry V, Richard III, Charlemagne — which one does not fit?",
+      "choices": [
+        "Edward I",
+        "Henry V",
+        "Richard III",
+        "Charlemagne"
+      ],
+      "correctAnswer": "Charlemagne",
+      "explanation": "Charlemagne was king of the Franks and Holy Roman Emperor. Edward I, Henry V and Richard III were English kings.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-227",
+      "gameType": "odd-one-out",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Winston Churchill, Margaret Thatcher, Tony Blair, George Washington — which one is different?",
+      "choices": [
+        "Winston Churchill",
+        "Margaret Thatcher",
+        "Tony Blair",
+        "George Washington"
+      ],
+      "correctAnswer": "George Washington",
+      "explanation": "George Washington was a US president. Winston Churchill, Margaret Thatcher and Tony Blair were UK prime ministers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-228",
+      "gameType": "odd-one-out",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Abraham Lincoln, John F. Kennedy, Franklin D. Roosevelt, Winston Churchill — which one does not belong?",
+      "choices": [
+        "Abraham Lincoln",
+        "John F. Kennedy",
+        "Franklin D. Roosevelt",
+        "Winston Churchill"
+      ],
+      "correctAnswer": "Winston Churchill",
+      "explanation": "Winston Churchill was a UK prime minister. Abraham Lincoln, John F. Kennedy and Franklin D. Roosevelt were US presidents.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-229",
+      "gameType": "odd-one-out",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Rosa Parks, Martin Luther King Jr., Malcolm X, Napoleon Bonaparte — which is the odd one out?",
+      "choices": [
+        "Rosa Parks",
+        "Martin Luther King Jr.",
+        "Malcolm X",
+        "Napoleon Bonaparte"
+      ],
+      "correctAnswer": "Napoleon Bonaparte",
+      "explanation": "Napoleon Bonaparte was a French emperor and general. Rosa Parks, Martin Luther King Jr. and Malcolm X were US civil rights figures.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-230",
+      "gameType": "odd-one-out",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Cleopatra, Tutankhamun, Ramses II, Alexander the Great — which one does not fit?",
+      "choices": [
+        "Cleopatra",
+        "Tutankhamun",
+        "Ramses II",
+        "Alexander the Great"
+      ],
+      "correctAnswer": "Alexander the Great",
+      "explanation": "Alexander the Great was a Macedonian king. Cleopatra, Tutankhamun and Ramses II were rulers of ancient Egypt.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-231",
+      "gameType": "odd-one-out",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Genghis Khan, Kublai Khan, Marco Polo, Attila the Hun — which one is different?",
+      "choices": [
+        "Genghis Khan",
+        "Kublai Khan",
+        "Marco Polo",
+        "Attila the Hun"
+      ],
+      "correctAnswer": "Marco Polo",
+      "explanation": "Marco Polo was a merchant and explorer. Genghis Khan, Kublai Khan and Attila the Hun were conquerors and rulers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-232",
+      "gameType": "odd-one-out",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Vasco da Gama, Ferdinand Magellan, Christopher Columbus, Isaac Newton — which one does not belong?",
+      "choices": [
+        "Vasco da Gama",
+        "Ferdinand Magellan",
+        "Christopher Columbus",
+        "Isaac Newton"
+      ],
+      "correctAnswer": "Isaac Newton",
+      "explanation": "Isaac Newton was a scientist. Vasco da Gama, Ferdinand Magellan and Christopher Columbus were explorers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-233",
+      "gameType": "odd-one-out",
+      "category": "Art",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Sunflowers, The Starry Night, The Scream, Pride and Prejudice — which is the odd one out?",
+      "choices": [
+        "Sunflowers",
+        "The Starry Night",
+        "The Scream",
+        "Pride and Prejudice"
+      ],
+      "correctAnswer": "Pride and Prejudice",
+      "explanation": "Pride and Prejudice is a novel. Sunflowers, The Starry Night and The Scream are paintings.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-234",
+      "gameType": "odd-one-out",
+      "category": "Art",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Watercolour, Oil paint, Acrylic, Marble — which one does not fit?",
+      "choices": [
+        "Watercolour",
+        "Oil paint",
+        "Acrylic",
+        "Marble"
+      ],
+      "correctAnswer": "Marble",
+      "explanation": "Marble is a stone used for sculpture. Watercolour, oil paint and acrylic are painting media.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-235",
+      "gameType": "odd-one-out",
+      "category": "Art",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Canvas, Easel, Palette, Chisel — which one is different?",
+      "choices": [
+        "Canvas",
+        "Easel",
+        "Palette",
+        "Chisel"
+      ],
+      "correctAnswer": "Chisel",
+      "explanation": "A chisel is a sculpting tool. A canvas, easel and palette are used in painting.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-236",
+      "gameType": "odd-one-out",
+      "category": "Art",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Ode, Limerick, Sonnet, Symphony — which one does not belong?",
+      "choices": [
+        "Ode",
+        "Limerick",
+        "Sonnet",
+        "Symphony"
+      ],
+      "correctAnswer": "Symphony",
+      "explanation": "An ode, limerick and sonnet are forms of poetry. A symphony is a piece of music.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-237",
+      "gameType": "odd-one-out",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Biography, Autobiography, Memoir, Atlas — which is the odd one out?",
+      "choices": [
+        "Biography",
+        "Autobiography",
+        "Memoir",
+        "Atlas"
+      ],
+      "correctAnswer": "Atlas",
+      "explanation": "An atlas is a book of maps. A biography, autobiography and memoir tell a person's life story.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-238",
+      "gameType": "odd-one-out",
+      "category": "Literature",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Dictionary, Thesaurus, Encyclopedia, Novel — which one does not fit?",
+      "choices": [
+        "Dictionary",
+        "Thesaurus",
+        "Encyclopedia",
+        "Novel"
+      ],
+      "correctAnswer": "Novel",
+      "explanation": "A novel is fiction. A dictionary, thesaurus and encyclopedia are reference books.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-239",
+      "gameType": "odd-one-out",
+      "category": "Wordplay",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Comma, Apostrophe, Hyphen, Syllable — which one is different?",
+      "choices": [
+        "Comma",
+        "Apostrophe",
+        "Hyphen",
+        "Syllable"
+      ],
+      "correctAnswer": "Syllable",
+      "explanation": "A syllable is a unit of sound in a word. A comma, apostrophe and hyphen are punctuation marks.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-240",
+      "gameType": "odd-one-out",
+      "category": "Wordplay",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Simile, Metaphor, Alliteration, Haiku — which one does not belong?",
+      "choices": [
+        "Simile",
+        "Metaphor",
+        "Alliteration",
+        "Haiku"
+      ],
+      "correctAnswer": "Haiku",
+      "explanation": "A haiku is a short poem with a set syllable pattern. Simile, metaphor and alliteration are figures of speech.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-241",
+      "gameType": "odd-one-out",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Hammer, Saw, Chisel, Frying pan — which is the odd one out?",
+      "choices": [
+        "Hammer",
+        "Saw",
+        "Chisel",
+        "Frying pan"
+      ],
+      "correctAnswer": "Frying pan",
+      "explanation": "A frying pan is cookware. A hammer, saw and chisel are hand tools.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-242",
+      "gameType": "odd-one-out",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Wrench, Screwdriver, Drill, Toaster — which one does not fit?",
+      "choices": [
+        "Wrench",
+        "Screwdriver",
+        "Drill",
+        "Toaster"
+      ],
+      "correctAnswer": "Toaster",
+      "explanation": "A toaster is a kitchen appliance. A wrench, screwdriver and drill are tools.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-243",
+      "gameType": "odd-one-out",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Chopsticks, Spoon, Fork, Paintbrush — which one is different?",
+      "choices": [
+        "Chopsticks",
+        "Spoon",
+        "Fork",
+        "Paintbrush"
+      ],
+      "correctAnswer": "Paintbrush",
+      "explanation": "A paintbrush is used for painting. Chopsticks, a spoon and a fork are cutlery.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-244",
+      "gameType": "odd-one-out",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Mixing bowl, Whisk, Baking tray, Lawnmower — which one does not belong?",
+      "choices": [
+        "Mixing bowl",
+        "Whisk",
+        "Baking tray",
+        "Lawnmower"
+      ],
+      "correctAnswer": "Lawnmower",
+      "explanation": "A lawnmower cuts grass. A mixing bowl, whisk and baking tray are used for baking.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-245",
+      "gameType": "odd-one-out",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Armchair, Sofa, Stool, Saucepan — which is the odd one out?",
+      "choices": [
+        "Armchair",
+        "Sofa",
+        "Stool",
+        "Saucepan"
+      ],
+      "correctAnswer": "Saucepan",
+      "explanation": "A saucepan is cookware. An armchair, sofa and stool are furniture for sitting on.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-246",
+      "gameType": "odd-one-out",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Lamp, Lantern, Torch, Pillow — which one does not fit?",
+      "choices": [
+        "Lamp",
+        "Lantern",
+        "Torch",
+        "Pillow"
+      ],
+      "correctAnswer": "Pillow",
+      "explanation": "A pillow is bedding. A lamp, lantern and torch are sources of light.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-247",
+      "gameType": "odd-one-out",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Duvet, Blanket, Pillow, Frying pan — which one is different?",
+      "choices": [
+        "Duvet",
+        "Blanket",
+        "Pillow",
+        "Frying pan"
+      ],
+      "correctAnswer": "Frying pan",
+      "explanation": "A frying pan is cookware. A duvet, blanket and pillow are bedding.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-248",
+      "gameType": "odd-one-out",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Fridge, Freezer, Oven, Washing machine — which one does not belong?",
+      "choices": [
+        "Fridge",
+        "Freezer",
+        "Oven",
+        "Washing machine"
+      ],
+      "correctAnswer": "Washing machine",
+      "explanation": "A washing machine washes clothes. A fridge, freezer and oven are kitchen appliances.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-249",
+      "gameType": "odd-one-out",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Broom, Mop, Dustpan, Spatula — which is the odd one out?",
+      "choices": [
+        "Broom",
+        "Mop",
+        "Dustpan",
+        "Spatula"
+      ],
+      "correctAnswer": "Spatula",
+      "explanation": "A spatula is a kitchen utensil. A broom, mop and dustpan are cleaning tools.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-250",
+      "gameType": "odd-one-out",
+      "category": "Science",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Camera, Microscope, Telescope, Headphones — which one does not fit?",
+      "choices": [
+        "Camera",
+        "Microscope",
+        "Telescope",
+        "Headphones"
+      ],
+      "correctAnswer": "Headphones",
+      "explanation": "Headphones produce sound. A camera, microscope and telescope are optical devices.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-251",
+      "gameType": "odd-one-out",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Laptop, Tablet, Smartphone, Kettle — which one is different?",
+      "choices": [
+        "Laptop",
+        "Tablet",
+        "Smartphone",
+        "Kettle"
+      ],
+      "correctAnswer": "Kettle",
+      "explanation": "A kettle boils water. A laptop, tablet and smartphone are computing devices.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-252",
+      "gameType": "odd-one-out",
+      "category": "Transport",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Bicycle, Kick scooter, Skateboard, Car — which one does not belong?",
+      "choices": [
+        "Bicycle",
+        "Kick scooter",
+        "Skateboard",
+        "Car"
+      ],
+      "correctAnswer": "Car",
+      "explanation": "A car has a motor. A bicycle, kick scooter and skateboard are moved by human power.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-253",
+      "gameType": "odd-one-out",
+      "category": "Transport",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Helicopter, Aeroplane, Drone, Submarine — which is the odd one out?",
+      "choices": [
+        "Helicopter",
+        "Aeroplane",
+        "Drone",
+        "Submarine"
+      ],
+      "correctAnswer": "Submarine",
+      "explanation": "A submarine travels underwater. A helicopter, aeroplane and drone fly in the air.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-254",
+      "gameType": "odd-one-out",
+      "category": "Transport",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Canoe, Kayak, Rowing boat, Hot-air balloon — which one does not fit?",
+      "choices": [
+        "Canoe",
+        "Kayak",
+        "Rowing boat",
+        "Hot-air balloon"
+      ],
+      "correctAnswer": "Hot-air balloon",
+      "explanation": "A hot-air balloon flies in the air. A canoe, kayak and rowing boat travel on water.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-255",
+      "gameType": "odd-one-out",
+      "category": "Transport",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Tram, Train, Underground, Ferry — which one is different?",
+      "choices": [
+        "Tram",
+        "Train",
+        "Underground",
+        "Ferry"
+      ],
+      "correctAnswer": "Ferry",
+      "explanation": "A ferry travels on water. A tram, train and underground train run on rails.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-256",
+      "gameType": "odd-one-out",
+      "category": "Transport",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Anchor, Rudder, Sail, Steering wheel — which one does not belong?",
+      "choices": [
+        "Anchor",
+        "Rudder",
+        "Sail",
+        "Steering wheel"
+      ],
+      "correctAnswer": "Steering wheel",
+      "explanation": "A steering wheel is used to steer a car. An anchor, rudder and sail are parts of a boat.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-257",
+      "gameType": "odd-one-out",
+      "category": "Transport",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Wing, Tailplane, Cockpit, Hull — which is the odd one out?",
+      "choices": [
+        "Wing",
+        "Tailplane",
+        "Cockpit",
+        "Hull"
+      ],
+      "correctAnswer": "Hull",
+      "explanation": "A hull is the body of a boat or ship. A wing, tailplane and cockpit are parts of an aircraft.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-258",
+      "gameType": "odd-one-out",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Bridge, Tunnel, Viaduct, Lighthouse — which one does not fit?",
+      "choices": [
+        "Bridge",
+        "Tunnel",
+        "Viaduct",
+        "Lighthouse"
+      ],
+      "correctAnswer": "Lighthouse",
+      "explanation": "A lighthouse is a beacon for ships. A bridge, tunnel and viaduct carry a route across or through land or water.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-259",
+      "gameType": "odd-one-out",
+      "category": "Wordplay",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Cat, Hat, Bat, Dog — which one is different?",
+      "choices": [
+        "Cat",
+        "Hat",
+        "Bat",
+        "Dog"
+      ],
+      "correctAnswer": "Dog",
+      "explanation": "Cat, hat and bat rhyme. Dog does not rhyme with them.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-260",
+      "gameType": "odd-one-out",
+      "category": "Wordplay",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Knight, Knife, Castle, Table — which one does not belong?",
+      "choices": [
+        "Knight",
+        "Knife",
+        "Castle",
+        "Table"
+      ],
+      "correctAnswer": "Table",
+      "explanation": "Knight and knife have a silent k, and castle has a silent t. Table has no silent letter.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-261",
+      "gameType": "odd-one-out",
+      "category": "Wordplay",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Kayak, Level, Civic, Rocket — which is the odd one out?",
+      "choices": [
+        "Kayak",
+        "Level",
+        "Civic",
+        "Rocket"
+      ],
+      "correctAnswer": "Rocket",
+      "explanation": "Kayak, level and civic are palindromes: they read the same forwards and backwards. Rocket is not.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-262",
+      "gameType": "odd-one-out",
+      "category": "Wordplay",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Listen, Silent, Enlist, Banana — which one does not fit?",
+      "choices": [
+        "Listen",
+        "Silent",
+        "Enlist",
+        "Banana"
+      ],
+      "correctAnswer": "Banana",
+      "explanation": "Listen, silent and enlist are anagrams made from the same letters. Banana is not.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-263",
+      "gameType": "odd-one-out",
+      "category": "Wordplay",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Coffee, Balloon, Rabbit, Table — which one is different?",
+      "choices": [
+        "Coffee",
+        "Balloon",
+        "Rabbit",
+        "Table"
+      ],
+      "correctAnswer": "Table",
+      "explanation": "Coffee has a double f, balloon has double l and rabbit has double b. Table has no double letters.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-264",
+      "gameType": "odd-one-out",
+      "category": "Wordplay",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Right, Write, Rite, Orange — which one does not belong?",
+      "choices": [
+        "Right",
+        "Write",
+        "Rite",
+        "Orange"
+      ],
+      "correctAnswer": "Orange",
+      "explanation": "Right, write and rite sound the same. Orange does not share that sound.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-265",
+      "gameType": "odd-one-out",
+      "category": "Wordplay",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Teacup, Toothbrush, Rainbow, Pencil — which is the odd one out?",
+      "choices": [
+        "Teacup",
+        "Toothbrush",
+        "Rainbow",
+        "Pencil"
+      ],
+      "correctAnswer": "Pencil",
+      "explanation": "Teacup, toothbrush and rainbow are compound words made from two words. Pencil is not.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-266",
+      "gameType": "odd-one-out",
+      "category": "Wordplay",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Knee, Knot, Knock, Kettle — which one does not fit?",
+      "choices": [
+        "Knee",
+        "Knot",
+        "Knock",
+        "Kettle"
+      ],
+      "correctAnswer": "Kettle",
+      "explanation": "Knee, knot and knock begin with a silent k. The k in kettle is pronounced.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-267",
+      "gameType": "odd-one-out",
+      "category": "Wordplay",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Gate, Goat, Game, Giant — which one is different?",
+      "choices": [
+        "Gate",
+        "Goat",
+        "Game",
+        "Giant"
+      ],
+      "correctAnswer": "Giant",
+      "explanation": "Gate, goat and game begin with a hard g sound. Giant begins with a soft g sound.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-268",
+      "gameType": "odd-one-out",
+      "category": "Wordplay",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "City, Cycle, Circle, Cat — which one does not belong?",
+      "choices": [
+        "City",
+        "Cycle",
+        "Circle",
+        "Cat"
+      ],
+      "correctAnswer": "Cat",
+      "explanation": "City, cycle and circle begin with a soft c sound. Cat begins with a hard c sound.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-269",
+      "gameType": "odd-one-out",
+      "category": "Maths",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "29, 31, 37, 39 — which is the odd one out?",
+      "choices": [
+        "29",
+        "31",
+        "37",
+        "39"
+      ],
+      "correctAnswer": "39",
+      "explanation": "29, 31 and 37 are prime numbers. 39 is divisible by 3 and 13, so it is not prime.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-270",
+      "gameType": "odd-one-out",
+      "category": "Maths",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "16, 25, 36, 42 — which one does not fit?",
+      "choices": [
+        "16",
+        "25",
+        "36",
+        "42"
+      ],
+      "correctAnswer": "42",
+      "explanation": "16, 25 and 36 are square numbers. 42 is not a square number.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-271",
+      "gameType": "odd-one-out",
+      "category": "Maths",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "2, 6, 10, 5 — which one is different?",
+      "choices": [
+        "2",
+        "6",
+        "10",
+        "5"
+      ],
+      "correctAnswer": "5",
+      "explanation": "2, 6 and 10 are even numbers. 5 is an odd number.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-272",
+      "gameType": "odd-one-out",
+      "category": "Maths",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "121, 131, 151, 123 — which one does not belong?",
+      "choices": [
+        "121",
+        "131",
+        "151",
+        "123"
+      ],
+      "correctAnswer": "123",
+      "explanation": "121, 131 and 151 read the same forwards and backwards. 123 does not.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-273",
+      "gameType": "odd-one-out",
+      "category": "Wordplay",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "A, B, D, E — which is the odd one out?",
+      "choices": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "correctAnswer": "E",
+      "explanation": "The capital letters A, B and D have an enclosed space inside them. E does not.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-274",
+      "gameType": "odd-one-out",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "H, O, C, Au — which one does not fit?",
+      "choices": [
+        "H",
+        "O",
+        "C",
+        "Au"
+      ],
+      "correctAnswer": "Au",
+      "explanation": "H, O and C are one-letter chemical symbols. Au is the two-letter symbol for gold.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-275",
+      "gameType": "odd-one-out",
+      "category": "Wordplay",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Spanish, Portuguese, French, Finnish — which one is different?",
+      "choices": [
+        "Spanish",
+        "Portuguese",
+        "French",
+        "Finnish"
+      ],
+      "correctAnswer": "Finnish",
+      "explanation": "Spanish, Portuguese and French are Romance languages. Finnish is not a Romance language.",
+      "familyFriendly": true
+    },
+    {
+      "id": "ooom-276",
+      "gameType": "odd-one-out",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Spring, Summer, Autumn, December — which one does not belong?",
+      "choices": [
+        "Spring",
+        "Summer",
+        "Autumn",
+        "December"
+      ],
+      "correctAnswer": "December",
+      "explanation": "Spring, summer and autumn are seasons. December is a month.",
+      "familyFriendly": true
+    }
+  ]
+}

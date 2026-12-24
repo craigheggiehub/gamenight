@@ -1,0 +1,1621 @@
+{
+  "pack": "emoji-decoder-mega",
+  "version": "1.0.0",
+  "items": [
+    {
+      "id": "emojim-001",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🏦⛓️🌧️ — which film is this?",
+      "choices": [
+        "The Shawshank Redemption",
+        "The Shining",
+        "Scarface",
+        "Some Like It Hot"
+      ],
+      "correctAnswer": "The Shawshank Redemption",
+      "explanation": "A banker is wrongly sent to prison and plans an escape through a tunnel.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-002",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🧪🚐💰 — which show is this?",
+      "choices": [
+        "Casablanca",
+        "Dirty Dancing",
+        "Aliens",
+        "Breaking Bad"
+      ],
+      "correctAnswer": "Breaking Bad",
+      "explanation": "A chemistry teacher turns to crime to secure his family’s future.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-003",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🎩🍊💍 — which film is this?",
+      "choices": [
+        "Guardians of the Galaxy",
+        "Captain Marvel",
+        "The Godfather",
+        "Love Actually"
+      ],
+      "correctAnswer": "The Godfather",
+      "explanation": "A crime family gathers for a wedding while an ageing don chooses his successor.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-004",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🔦🚲🧇 — which show is this?",
+      "choices": [
+        "Bruce Almighty",
+        "Stranger Things",
+        "Planet of the Apes",
+        "Shazam!"
+      ],
+      "correctAnswer": "Stranger Things",
+      "explanation": "Friends in the 1980s meet a girl with powers and face creatures from another world.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-005",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🍔💼🕺 — which film is this?",
+      "choices": [
+        "Pulp Fiction",
+        "The Batman",
+        "The Usual Suspects",
+        "Gremlins"
+      ],
+      "correctAnswer": "Pulp Fiction",
+      "explanation": "Two hitmen carry a briefcase and dance in a twisty crime story.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-006",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "👑🎂📺 — which show is this?",
+      "choices": [
+        "The Usual Suspects",
+        "12 Angry Men",
+        "Stranger Things",
+        "The Crown"
+      ],
+      "correctAnswer": "The Crown",
+      "explanation": "A drama follows the life of Queen Elizabeth II and her family.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-007",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🏨❄️🪓 — which film is this?",
+      "choices": [
+        "Mr Bean",
+        "Strictly Come Dancing",
+        "The Shining",
+        "Gremlins"
+      ],
+      "correctAnswer": "The Shining",
+      "explanation": "A caretaker takes his family to an empty hotel for the winter, where he loses his mind.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-008",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "☕🛋️👫 — which show is this?",
+      "choices": [
+        "Supergirl",
+        "Friends",
+        "Fireman Sam",
+        "The X-Files"
+      ],
+      "correctAnswer": "Friends",
+      "explanation": "Six friends share flats, coffee and jokes in New York.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-009",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🦋🔒🕵️ — which film is this?",
+      "choices": [
+        "The Silence of the Lambs",
+        "The Witcher",
+        "Doctor Who",
+        "Gravity Falls"
+      ],
+      "correctAnswer": "The Silence of the Lambs",
+      "explanation": "A trainee FBI agent asks an imprisoned genius for help catching a killer.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-010",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "📄☕😐 — which show is this?",
+      "choices": [
+        "Merlin",
+        "Bridgerton",
+        "The Shawshank Redemption",
+        "The Office"
+      ],
+      "correctAnswer": "The Office",
+      "explanation": "A mockumentary follows the funny staff of a paper company.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-011",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "📺🚪🌊 — which film is this?",
+      "choices": [
+        "Baywatch",
+        "The Shining",
+        "The Truman Show",
+        "Bridgerton"
+      ],
+      "correctAnswer": "The Truman Show",
+      "explanation": "A man slowly discovers that his whole life is a television show.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-012",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🍩👨‍👩‍👧‍👦📺 — which show is this?",
+      "choices": [
+        "Singin' in the Rain",
+        "The Simpsons",
+        "The Shawshank Redemption",
+        "The Departed"
+      ],
+      "correctAnswer": "The Simpsons",
+      "explanation": "An animated family with yellow skin lives in Springfield.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-013",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🧼🥊💼 — which film is this?",
+      "choices": [
+        "Fight Club",
+        "The Green Mile",
+        "Mean Girls",
+        "The Terminator"
+      ],
+      "correctAnswer": "Fight Club",
+      "explanation": "An office worker and a soap salesman start an underground fighting club.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-014",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🧸🚗😐 — which show is this?",
+      "choices": [
+        "Dirty Dancing",
+        "Star Wars",
+        "Doctor Strange",
+        "Mr Bean"
+      ],
+      "correctAnswer": "Mr Bean",
+      "explanation": "A silent, clumsy man gets into trouble with his teddy bear and a small car.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-015",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🌀💤🏙️ — which film is this?",
+      "choices": [
+        "The Avengers",
+        "Dumb and Dumber",
+        "Inception",
+        "Star Trek"
+      ],
+      "correctAnswer": "Inception",
+      "explanation": "A team enters shared dreams to plant an idea in someone else’s mind.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-016",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🚂😊🛤️ — which show is this?",
+      "choices": [
+        "The Usual Suspects",
+        "Thomas & Friends",
+        "The Avengers",
+        "Indiana Jones"
+      ],
+      "correctAnswer": "Thomas & Friends",
+      "explanation": "A blue tank engine and his friends work on a railway.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-017",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🐀👮🚔 — which film is this?",
+      "choices": [
+        "The Departed",
+        "Dumb and Dumber",
+        "Slumdog Millionaire",
+        "Breaking Bad"
+      ],
+      "correctAnswer": "The Departed",
+      "explanation": "An undercover officer and a mole try to find each other in Boston.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-018",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "👷🔨🚜 — which show is this?",
+      "choices": [
+        "Rocky",
+        "The Office",
+        "The Traitors",
+        "Bob the Builder"
+      ],
+      "correctAnswer": "Bob the Builder",
+      "explanation": "A builder and his machines fix things in a small town.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-019",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🍝🚗🕶️ — which film is this?",
+      "choices": [
+        "Britain's Got Talent",
+        "Arrow",
+        "Goodfellas",
+        "Mr Bean"
+      ],
+      "correctAnswer": "Goodfellas",
+      "explanation": "A young man rises through the New York mob in this crime film.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-020",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "👨‍🚒🚒🐕 — which show is this?",
+      "choices": [
+        "Sesame Street",
+        "Fireman Sam",
+        "MasterChef",
+        "Only Fools and Horses"
+      ],
+      "correctAnswer": "Fireman Sam",
+      "explanation": "A firefighter rescues people in a Welsh town with his crew and dog.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-021",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🌴💰🏠 — which film is this?",
+      "choices": [
+        "Scarface",
+        "Only Fools and Horses",
+        "Countdown",
+        "Bridgerton"
+      ],
+      "correctAnswer": "Scarface",
+      "explanation": "A Cuban immigrant builds a fortune in Miami.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-022",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🐷👢🌧️ — which show is this?",
+      "choices": [
+        "Sesame Street",
+        "Derry Girls",
+        "Pulp Fiction",
+        "Peppa Pig"
+      ],
+      "correctAnswer": "Peppa Pig",
+      "explanation": "A young pig loves jumping in muddy puddles with her little brother.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-023",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "💚🛣️🐭 — which film is this?",
+      "choices": [
+        "Fight Club",
+        "Gone with the Wind",
+        "The Green Mile",
+        "Lost"
+      ],
+      "correctAnswer": "The Green Mile",
+      "explanation": "A prison guard meets an inmate with a mysterious healing gift.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-024",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🐶💙👨‍👩‍👧‍👧 — which show is this?",
+      "choices": [
+        "Die Hard",
+        "Bluey",
+        "The Departed",
+        "Breakfast at Tiffany's"
+      ],
+      "correctAnswer": "Bluey",
+      "explanation": "A blue heeler puppy plays games with her family in Australia.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-025",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "⚔️🏟️👑 — which film is this?",
+      "choices": [
+        "Gladiator",
+        "The Devil Wears Prada",
+        "Aliens",
+        "Iron Man"
+      ],
+      "correctAnswer": "Gladiator",
+      "explanation": "A Roman general becomes a gladiator and faces the emperor.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-026",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🐶🎒🚨 — which show is this?",
+      "choices": [
+        "Aliens",
+        "The Hunger Games",
+        "The Avengers",
+        "PAW Patrol"
+      ],
+      "correctAnswer": "PAW Patrol",
+      "explanation": "A boy and a team of rescue dogs solve problems in Adventure Bay.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-027",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🎹🏚️🎖️ — which film is this?",
+      "choices": [
+        "Godzilla",
+        "The Sixth Sense",
+        "The Pianist",
+        "Iron Man"
+      ],
+      "correctAnswer": "The Pianist",
+      "explanation": "A Polish pianist hides during the Second World War.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-028",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🏰🕯️🎭 — which show is this?",
+      "choices": [
+        "The Secret Life of Walter Mitty",
+        "The Traitors",
+        "Mrs Doubtfire",
+        "Saving Private Ryan"
+      ],
+      "correctAnswer": "The Traitors",
+      "explanation": "Contestants live in a castle and try to find the traitors among them.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-029",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "☕✈️🎹 — which film is this?",
+      "choices": [
+        "Casablanca",
+        "Slumdog Millionaire",
+        "The Crown",
+        "PAW Patrol"
+      ],
+      "correctAnswer": "Casablanca",
+      "explanation": "A nightclub owner must choose between love and helping a resistance hero escape.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-030",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "💃🪩🏆 — which show is this?",
+      "choices": [
+        "Friends",
+        "The Flash",
+        "The Chase",
+        "Strictly Come Dancing"
+      ],
+      "correctAnswer": "Strictly Come Dancing",
+      "explanation": "Celebrities pair with dancers and compete for a glitterball trophy.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-031",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🌬️🏰🔥 — which film is this?",
+      "choices": [
+        "The Last of Us",
+        "Only Fools and Horses",
+        "Gone with the Wind",
+        "Strictly Come Dancing"
+      ],
+      "correctAnswer": "Gone with the Wind",
+      "explanation": "A Southern belle’s life changes during the American Civil War.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-032",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🎂⛺🥧 — which show is this?",
+      "choices": [
+        "Avatar: The Last Airbender",
+        "The Great British Bake Off",
+        "The Flash",
+        "Top Gear"
+      ],
+      "correctAnswer": "The Great British Bake Off",
+      "explanation": "Amateur bakers compete in a tent in the UK.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-033",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🌧️☂️🎩 — which film is this?",
+      "choices": [
+        "Singin' in the Rain",
+        "The Chase",
+        "Lupin",
+        "The Godfather"
+      ],
+      "correctAnswer": "Singin' in the Rain",
+      "explanation": "A silent film star struggles with the arrival of talking pictures.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-034",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🎤⭐🪄 — which show is this?",
+      "choices": [
+        "Derry Girls",
+        "The Silence of the Lambs",
+        "Casablanca",
+        "Britain's Got Talent"
+      ],
+      "correctAnswer": "Britain's Got Talent",
+      "explanation": "Performers audition for a panel of judges with a buzzer for bad acts.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-035",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "👠🎷👗 — which film is this?",
+      "choices": [
+        "Singin' in the Rain",
+        "Four Weddings and a Funeral",
+        "Some Like It Hot",
+        "The Truman Show"
+      ],
+      "correctAnswer": "Some Like It Hot",
+      "explanation": "Two musicians dress as women to hide after witnessing a crime.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-036",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🍳👨‍🍳🏆 — which show is this?",
+      "choices": [
+        "Aliens",
+        "MasterChef",
+        "Singin' in the Rain",
+        "Pretty Woman"
+      ],
+      "correctAnswer": "MasterChef",
+      "explanation": "Home cooks compete to create impressive dishes.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-037",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "💎🥐🕶️ — which film is this?",
+      "choices": [
+        "Breakfast at Tiffany's",
+        "Four Weddings and a Funeral",
+        "Avatar",
+        "Captain Marvel"
+      ],
+      "correctAnswer": "Breakfast at Tiffany's",
+      "explanation": "A writer befriends a glamorous New York socialite who loves diamonds.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-038",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "👽🔦🛸 — which show is this?",
+      "choices": [
+        "The Maze Runner",
+        "The Batman",
+        "Bruce Almighty",
+        "The X-Files"
+      ],
+      "correctAnswer": "The X-Files",
+      "explanation": "Two FBI agents investigate strange cases involving aliens and the paranormal.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-039",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "👗👠📞 — which film is this?",
+      "choices": [
+        "Se7en",
+        "Gremlins",
+        "The Devil Wears Prada",
+        "Godzilla"
+      ],
+      "correctAnswer": "The Devil Wears Prada",
+      "explanation": "A young writer works for a demanding fashion magazine editor.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-040",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "📱🖤🪞 — which show is this?",
+      "choices": [
+        "Bluey",
+        "Black Mirror",
+        "The Big Lebowski",
+        "Breaking Bad"
+      ],
+      "correctAnswer": "Black Mirror",
+      "explanation": "Standalone stories explore the dark side of modern technology.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-041",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "👑💅📔 — which film is this?",
+      "choices": [
+        "Mean Girls",
+        "Breaking Bad",
+        "Thomas & Friends",
+        "Strictly Come Dancing"
+      ],
+      "correctAnswer": "Mean Girls",
+      "explanation": "A teenager joins a popular clique at her new high school.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-042",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🐺⚔️🔮 — which show is this?",
+      "choices": [
+        "Bluey",
+        "Black Mirror",
+        "Supergirl",
+        "The Witcher"
+      ],
+      "correctAnswer": "The Witcher",
+      "explanation": "A monster hunter with white hair travels a fantasy world.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-043",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "📔🚤🌧️ — which film is this?",
+      "choices": [
+        "Merlin",
+        "Gravity Falls",
+        "The Notebook",
+        "The Mandalorian"
+      ],
+      "correctAnswer": "The Notebook",
+      "explanation": "A couple separated by class and war find their way back through a story in a notebook.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-044",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🍄👧🗺️ — which show is this?",
+      "choices": [
+        "The Shawshank Redemption",
+        "The Last of Us",
+        "Top Gear",
+        "Wednesday"
+      ],
+      "correctAnswer": "The Last of Us",
+      "explanation": "A man escorts a teenage girl across America after a fungal outbreak.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-045",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "💃🍉🏨 — which film is this?",
+      "choices": [
+        "Dirty Dancing",
+        "Money Heist",
+        "Pulp Fiction",
+        "The Pianist"
+      ],
+      "correctAnswer": "Dirty Dancing",
+      "explanation": "A teenager learns to dance at a summer resort.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-046",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🪖💚👶 — which show is this?",
+      "choices": [
+        "Pulp Fiction",
+        "Goodfellas",
+        "Singin' in the Rain",
+        "The Mandalorian"
+      ],
+      "correctAnswer": "The Mandalorian",
+      "explanation": "A bounty hunter protects a small green child in space.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-047",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "👠🛍️🏨 — which film is this?",
+      "choices": [
+        "The Notebook",
+        "The Terminator",
+        "Pretty Woman",
+        "The Pianist"
+      ],
+      "correctAnswer": "Pretty Woman",
+      "explanation": "A wealthy businessman and a woman from Los Angeles spend a week together.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-048",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🟢🕰️🐍 — which show is this?",
+      "choices": [
+        "Doctor Strange",
+        "Loki",
+        "Thelma & Louise",
+        "Star Trek"
+      ],
+      "correctAnswer": "Loki",
+      "explanation": "The god of mischief gets a second chance at the Time Variance Authority.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-049",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🚗🏜️💨 — which film is this?",
+      "choices": [
+        "Thelma & Louise",
+        "Avatar",
+        "Superman",
+        "Dumb and Dumber"
+      ],
+      "correctAnswer": "Thelma & Louise",
+      "explanation": "Two friends go on the run across America after a road trip goes wrong.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-050",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🔮📺❤️ — which show is this?",
+      "choices": [
+        "Shazam!",
+        "The Sixth Sense",
+        "The Goonies",
+        "WandaVision"
+      ],
+      "correctAnswer": "WandaVision",
+      "explanation": "A witch and an android live in a sitcom world that hides a strange reality.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-051",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🎄💌🛫 — which film is this?",
+      "choices": [
+        "The King's Speech",
+        "Breaking Bad",
+        "Love Actually",
+        "The Sixth Sense"
+      ],
+      "correctAnswer": "Love Actually",
+      "explanation": "Several love stories link together in London at Christmas.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-052",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "⚡🏃🔴 — which show is this?",
+      "choices": [
+        "The Traitors",
+        "The Flash",
+        "The Goonies",
+        "The Simpsons"
+      ],
+      "correctAnswer": "The Flash",
+      "explanation": "A forensic scientist gains superspeed and fights crime in Central City.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-053",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "📔📺💘 — which film is this?",
+      "choices": [
+        "Bridget Jones's Diary",
+        "Bob the Builder",
+        "MasterChef",
+        "Arrow"
+      ],
+      "correctAnswer": "Bridget Jones's Diary",
+      "explanation": "A London woman writes a diary while trying to improve her life and find love.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-054",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🏹🟢🏙️ — which show is this?",
+      "choices": [
+        "Black Mirror",
+        "Coronation Street",
+        "Sesame Street",
+        "Arrow"
+      ],
+      "correctAnswer": "Arrow",
+      "explanation": "A billionaire returns home and fights crime as a hooded archer.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-055",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "💍💍⚰️ — which film is this?",
+      "choices": [
+        "Avatar: The Last Airbender",
+        "The Great British Sewing Bee",
+        "Four Weddings and a Funeral",
+        "Doctor Who"
+      ],
+      "correctAnswer": "Four Weddings and a Funeral",
+      "explanation": "A group of friends meet at several weddings and one funeral.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-056",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🦸‍♀️👓🔵 — which show is this?",
+      "choices": [
+        "Pulp Fiction",
+        "Supergirl",
+        "Avatar: The Last Airbender",
+        "Knight Rider"
+      ],
+      "correctAnswer": "Supergirl",
+      "explanation": "Superman’s cousin protects National City while hiding her identity.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-057",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🏢🔥👣 — which film is this?",
+      "choices": [
+        "Die Hard",
+        "The Great British Sewing Bee",
+        "Inception",
+        "Gone with the Wind"
+      ],
+      "correctAnswer": "Die Hard",
+      "explanation": "An off-duty police officer fights terrorists in a skyscraper on Christmas Eve.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-058",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🚐💎🕺 — which show is this?",
+      "choices": [
+        "Scarface",
+        "The Devil Wears Prada",
+        "Die Hard",
+        "Only Fools and Horses"
+      ],
+      "correctAnswer": "Only Fools and Horses",
+      "explanation": "Two market traders in Peckham plan schemes to get rich.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-059",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🤖🕶️👍 — which film is this?",
+      "choices": [
+        "Blade Runner",
+        "Iron Man",
+        "The Terminator",
+        "The Notebook"
+      ],
+      "correctAnswer": "The Terminator",
+      "explanation": "A cyborg travels back in time to target a young woman.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-060",
+      "gameType": "emoji-decoder",
+      "category": "Television",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "☔🏘️🍺 — which show is this?",
+      "choices": [
+        "Ace Ventura: Pet Detective",
+        "Coronation Street",
+        "Star Wars",
+        "Captain Marvel"
+      ],
+      "correctAnswer": "Coronation Street",
+      "explanation": "A long-running soap about neighbours living on a street in Salford.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-061",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "👽🥚🚀 — which film is this?",
+      "choices": [
+        "Aliens",
+        "Captain Marvel",
+        "Night at the Museum",
+        "The Sixth Sense"
+      ],
+      "correctAnswer": "Aliens",
+      "explanation": "A marine squad finds a colony overrun by creatures on a distant planet.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-062",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🌃🤖🌧️ — which film is this?",
+      "choices": [
+        "Ace Ventura: Pet Detective",
+        "Braveheart",
+        "The Secret Life of Walter Mitty",
+        "Blade Runner"
+      ],
+      "correctAnswer": "Blade Runner",
+      "explanation": "A detective hunts for androids in a rainy futuristic city.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-063",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🌌⚔️🤖 — which film is this?",
+      "choices": [
+        "Friends",
+        "PAW Patrol",
+        "Star Wars",
+        "12 Angry Men"
+      ],
+      "correctAnswer": "Star Wars",
+      "explanation": "A farm boy joins rebels to fight an empire in space.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-064",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🚀🖖👂 — which film is this?",
+      "choices": [
+        "The Flash",
+        "Star Trek",
+        "The Simpsons",
+        "The Great British Bake Off"
+      ],
+      "correctAnswer": "Star Trek",
+      "explanation": "The crew of the Enterprise explores space under a captain with pointy ears.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-065",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🌌🎧🚀 — which film is this?",
+      "choices": [
+        "Guardians of the Galaxy",
+        "Britain's Got Talent",
+        "Supergirl",
+        "Blue Peter"
+      ],
+      "correctAnswer": "Guardians of the Galaxy",
+      "explanation": "A group of misfits team up in space to protect a powerful orb.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-066",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🌊🌳👽 — which film is this?",
+      "choices": [
+        "Supergirl",
+        "Who Wants to Be a Millionaire?",
+        "Avatar: The Last Airbender",
+        "Avatar"
+      ],
+      "correctAnswer": "Avatar",
+      "explanation": "A marine travels to the moon Pandora and meets the blue Na’vi.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-067",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🐒🗽🪐 — which film is this?",
+      "choices": [
+        "Dark",
+        "The Godfather",
+        "Planet of the Apes",
+        "Blue Peter"
+      ],
+      "correctAnswer": "Planet of the Apes",
+      "explanation": "An astronaut crash-lands on a planet ruled by intelligent apes.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-068",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🏹🔥🏛️ — which film is this?",
+      "choices": [
+        "Casablanca",
+        "The Hunger Games",
+        "Baywatch",
+        "The Truman Show"
+      ],
+      "correctAnswer": "The Hunger Games",
+      "explanation": "A girl takes part in a televised survival contest in a future nation.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-069",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🏃🧱🌀 — which film is this?",
+      "choices": [
+        "The Maze Runner",
+        "Inception",
+        "Some Like It Hot",
+        "Four Weddings and a Funeral"
+      ],
+      "correctAnswer": "The Maze Runner",
+      "explanation": "A boy wakes up in a giant maze with no memory.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-070",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🎮🕶️🏁 — which film is this?",
+      "choices": [
+        "Breakfast at Tiffany's",
+        "The Terminator",
+        "Free Guy",
+        "Ready Player One"
+      ],
+      "correctAnswer": "Ready Player One",
+      "explanation": "A teenager searches for a hidden prize inside a virtual reality game.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-071",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🎮☕😃 — which film is this?",
+      "choices": [
+        "Planet of the Apes",
+        "Captain Marvel",
+        "Free Guy",
+        "The Terminator"
+      ],
+      "correctAnswer": "Free Guy",
+      "explanation": "A bank teller discovers that he is a character in a video game.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-072",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🤖❤️🦾 — which film is this?",
+      "choices": [
+        "Bruce Almighty",
+        "Iron Man",
+        "Free Guy",
+        "Joker"
+      ],
+      "correctAnswer": "Iron Man",
+      "explanation": "A billionaire builds a red-and-gold suit of armour.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-073",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🌀🧙⏳ — which film is this?",
+      "choices": [
+        "Doctor Strange",
+        "Indiana Jones",
+        "The Big Lebowski",
+        "Gremlins"
+      ],
+      "correctAnswer": "Doctor Strange",
+      "explanation": "A surgeon learns magic and protects the world from other dimensions.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-074",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "⭐👩‍🚀💥 — which film is this?",
+      "choices": [
+        "Braveheart",
+        "Stranger Things",
+        "Bluey",
+        "Captain Marvel"
+      ],
+      "correctAnswer": "Captain Marvel",
+      "explanation": "A pilot gains cosmic powers and helps protect Earth.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-075",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🦸🛡️🔨 — which film is this?",
+      "choices": [
+        "The Traitors",
+        "WandaVision",
+        "The Avengers",
+        "The Crown"
+      ],
+      "correctAnswer": "The Avengers",
+      "explanation": "A group of heroes unites to defend Earth from an alien army.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-076",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🦸👓📰 — which film is this?",
+      "choices": [
+        "Supergirl",
+        "Superman",
+        "The Traitors",
+        "The Witcher"
+      ],
+      "correctAnswer": "Superman",
+      "explanation": "A reporter with glasses secretly protects the city as a superhero.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-077",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "⚡👦🦸 — which film is this?",
+      "choices": [
+        "Shazam!",
+        "WandaVision",
+        "Call the Midwife",
+        "Gravity Falls"
+      ],
+      "correctAnswer": "Shazam!",
+      "explanation": "A boy can turn into a superhero by saying a magic word instead of a normal name.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-078",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🦇🕵️🌧️ — which film is this?",
+      "choices": [
+        "Countdown",
+        "Money Heist",
+        "The Shawshank Redemption",
+        "The Batman"
+      ],
+      "correctAnswer": "The Batman",
+      "explanation": "A masked detective follows a trail of riddles left in Gotham.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-079",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🤡🎭🏙️ — which film is this?",
+      "choices": [
+        "The Shining",
+        "The Pianist",
+        "Joker",
+        "Dark"
+      ],
+      "correctAnswer": "Joker",
+      "explanation": "A failed clown turns to crime in this villain’s origin story.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-080",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🦖🌊🏙️ — which film is this?",
+      "choices": [
+        "Bridget Jones's Diary",
+        "Godzilla",
+        "The Silence of the Lambs",
+        "Gone with the Wind"
+      ],
+      "correctAnswer": "Godzilla",
+      "explanation": "A giant monster rises from the sea and attacks a city.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-081",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🏛️🦖🌙 — which film is this?",
+      "choices": [
+        "Night at the Museum",
+        "Gone with the Wind",
+        "Dirty Dancing",
+        "The Terminator"
+      ],
+      "correctAnswer": "Night at the Museum",
+      "explanation": "A night watchman discovers that museum exhibits come alive at night.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-082",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🤠🏺🐍 — which film is this?",
+      "choices": [
+        "Bridget Jones's Diary",
+        "Guardians of the Galaxy",
+        "Doctor Strange",
+        "Indiana Jones"
+      ],
+      "correctAnswer": "Indiana Jones",
+      "explanation": "An archaeologist races to find ancient treasures and hates snakes.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-083",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🧓👶🍳 — which film is this?",
+      "choices": [
+        "Shazam!",
+        "Dumb and Dumber",
+        "Mrs Doubtfire",
+        "The Hunger Games"
+      ],
+      "correctAnswer": "Mrs Doubtfire",
+      "explanation": "A divorced father disguises himself as an elderly nanny to see his children.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-084",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🎭🟢💰 — which film is this?",
+      "choices": [
+        "The Goonies",
+        "The Mask",
+        "Joker",
+        "The Usual Suspects"
+      ],
+      "correctAnswer": "The Mask",
+      "explanation": "A bank clerk finds a magical mask that turns him into a green-faced trickster.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-085",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🕵️🐬🐾 — which film is this?",
+      "choices": [
+        "Ace Ventura: Pet Detective",
+        "Se7en",
+        "The Secret Life of Walter Mitty",
+        "Peppa Pig"
+      ],
+      "correctAnswer": "Ace Ventura: Pet Detective",
+      "explanation": "A pet detective searches for a missing dolphin.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-086",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🤪🚐🐶 — which film is this?",
+      "choices": [
+        "The Secret Life of Walter Mitty",
+        "Mr Bean",
+        "The Traitors",
+        "Dumb and Dumber"
+      ],
+      "correctAnswer": "Dumb and Dumber",
+      "explanation": "Two dim-witted friends drive across America to return a briefcase.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-087",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "🙏⚡🌤️ — which film is this?",
+      "choices": [
+        "The X-Files",
+        "Arrow",
+        "Bruce Almighty",
+        "Peppa Pig"
+      ],
+      "correctAnswer": "Bruce Almighty",
+      "explanation": "A frustrated reporter is given God’s powers for a week.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-088",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "👻👦🔮 — which film is this?",
+      "choices": [
+        "Sesame Street",
+        "The Sixth Sense",
+        "The Last of Us",
+        "Doctor Who"
+      ],
+      "correctAnswer": "The Sixth Sense",
+      "explanation": "A child psychologist helps a boy who says he can see dead people.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-089",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🚢♿☕ — which film is this?",
+      "choices": [
+        "The Usual Suspects",
+        "Call the Midwife",
+        "Bridgerton",
+        "The Great British Sewing Bee"
+      ],
+      "correctAnswer": "The Usual Suspects",
+      "explanation": "A police interview with a small-time crook reveals a twist about a criminal called Keyser Söze.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-090",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "📖🔍7️⃣ — which film is this?",
+      "choices": [
+        "Wednesday",
+        "The Godfather",
+        "Gladiator",
+        "Se7en"
+      ],
+      "correctAnswer": "Se7en",
+      "explanation": "Two detectives hunt a killer who uses the seven deadly sins.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-091",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "🎳🥛🕶️ — which film is this?",
+      "choices": [
+        "The Departed",
+        "Gone with the Wind",
+        "The Big Lebowski",
+        "The Godfather"
+      ],
+      "correctAnswer": "The Big Lebowski",
+      "explanation": "A laid-back bowler gets mixed up in a kidnapping case.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-092",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "🪖🏖️🪂 — which film is this?",
+      "choices": [
+        "Die Hard",
+        "Saving Private Ryan",
+        "Gladiator",
+        "Mean Girls"
+      ],
+      "correctAnswer": "Saving Private Ryan",
+      "explanation": "A squad is sent to find a missing paratrooper after the D-Day landings.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-093",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "⚔️🏴🎨 — which film is this?",
+      "choices": [
+        "Braveheart",
+        "Pretty Woman",
+        "Star Wars",
+        "Iron Man"
+      ],
+      "correctAnswer": "Braveheart",
+      "explanation": "A Scottish warrior leads a rebellion against England.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-094",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "📺❓🏆 — which film is this?",
+      "choices": [
+        "Guardians of the Galaxy",
+        "The Avengers",
+        "Ace Ventura: Pet Detective",
+        "Slumdog Millionaire"
+      ],
+      "correctAnswer": "Slumdog Millionaire",
+      "explanation": "A boy from Mumbai wins a game show and explains how he knew each answer.",
+      "familyFriendly": true
+    },
+    {
+      "id": "emojim-095",
+      "gameType": "emoji-decoder",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "👑🗣️🎙️ — which film is this?",
+      "choices": [
+        "Bruce Almighty",
+        "Ferris Bueller's Day Off",
+        "The King's Speech",
+        "Superman"
+      ],
+      "correctAnswer": "The King's Speech",
+      "explanation": "A king works with a speech therapist to overcome his stammer.",
+      "familyFriendly": true
+    }
+  ]
+}

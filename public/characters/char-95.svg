@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#164e63"/><stop offset="1" stop-color="#1e3a8a"/></linearGradient>
+  <radialGradient id="glow" cx="50%" cy="44%" r="58%"><stop offset="0" stop-color="#bae6fd" stop-opacity=".62"/><stop offset="1" stop-color="#bae6fd" stop-opacity="0"/></radialGradient>
+  <linearGradient id="suit" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#93c5fd"/><stop offset="1" stop-color="#bae6fd"/></linearGradient>
+</defs>
+<rect width="512" height="512" rx="48" fill="url(#bg)"/>
+<circle cx="256" cy="232" r="238" fill="url(#glow)"/>
+<polygon points="58,59 60.91,66 68.46,66.6 62.71,71.53 64.47,78.9 58,74.95 51.53,78.9 53.29,71.53 47.54,66.6 55.09,66" fill="#93c5fd" stroke="none" stroke-width="4" stroke-linejoin="round"/><circle cx="448" cy="88" r="4" fill="#93c5fd" opacity=".55"/><polygon points="86,411.2 88.33,416.8 94.37,417.28 89.77,421.22 91.17,427.12 86,423.96 80.83,427.12 82.23,421.22 77.63,417.28 83.67,416.8" fill="#93c5fd" stroke="none" stroke-width="4" stroke-linejoin="round"/><circle cx="430" cy="390" r="6" fill="#93c5fd" opacity=".55"/><polygon points="408,41.4 409.75,45.6 414.28,45.96 410.82,48.92 411.88,53.34 408,50.97 404.12,53.34 405.18,48.92 401.72,45.96 406.25,45.6" fill="#93c5fd" stroke="none" stroke-width="4" stroke-linejoin="round"/><circle cx="70" cy="218" r="3" fill="#93c5fd" opacity=".55"/><polygon points="448,233.2 450.33,238.8 456.37,239.28 451.77,243.22 453.17,249.12 448,245.96 442.83,249.12 444.23,243.22 439.63,239.28 445.67,238.8" fill="#93c5fd" stroke="none" stroke-width="4" stroke-linejoin="round"/><circle cx="132" cy="58" r="3" fill="#93c5fd" opacity=".55"/><polygon points="390,431.4 391.75,435.6 396.28,435.96 392.82,438.92 393.88,443.34 390,440.97 386.12,443.34 387.18,438.92 383.72,435.96 388.25,435.6" fill="#93c5fd" stroke="none" stroke-width="4" stroke-linejoin="round"/>
+
+  <circle cx="424" cy="112" r="44" fill="#1e3a8a" stroke="#93c5fd" stroke-width="6"/>
+  <path d="M404 108 H438 L430 128 H414 Z M422 128 V142" fill="none" stroke="#f8fafc" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M178 196 C154 154 140 112 150 82 C190 90 226 122 244 164 Z" fill="#155e75" stroke="#083344" stroke-width="8"/>
+  <path d="M334 196 C358 154 372 112 362 82 C322 90 286 122 268 164 Z" fill="#155e75" stroke="#083344" stroke-width="8"/>
+  <ellipse cx="256" cy="336" rx="160" ry="144" fill="#155e75" stroke="#083344" stroke-width="9"/>
+  <ellipse cx="256" cy="374" rx="118" ry="100" fill="#fef3c7" stroke="#155e75" stroke-width="7"/>
+  <path d="M256 152 C338 152 396 212 396 286 C396 340 354 374 300 372 C282 370 268 382 256 390 C244 382 230 370 212 372 C158 374 116 340 116 286 C116 212 174 152 256 152 Z" fill="#0e7490" stroke="#083344" stroke-width="9"/>
+  <path d="M160 224 C184 184 218 166 256 166 C294 166 328 184 352 224 C324 202 294 194 256 194 C218 194 188 202 160 224 Z" fill="#22d3ee" opacity=".35"/>
+  <ellipse cx="256" cy="314" rx="96" ry="66" fill="#fef3c7" stroke="#155e75" stroke-width="7"/>
+  <path d="M192 274 C206 294 232 294 246 274" fill="none" stroke="#083344" stroke-width="10" stroke-linecap="round"/>
+  <path d="M266 274 C280 294 306 294 320 274" fill="none" stroke="#083344" stroke-width="10" stroke-linecap="round"/>
+  <path d="M230 244 C240 236 272 236 282 244" fill="none" stroke="#083344" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="256" cy="312" rx="18" ry="12" fill="#1f2937"/>
+  <path d="M204 326 C222 348 238 354 256 354 C274 354 290 348 308 326" fill="none" stroke="#7c2d12" stroke-width="8" stroke-linecap="round"/>
+  <path d="M220 318 L228 334 L236 318 Z M276 318 L284 334 L292 318 Z" fill="#fff" stroke="#7c2d12" stroke-width="4"/>
+  <path d="M160 424 C196 458 316 458 352 424 L342 512 H170 Z" fill="#155e75" opacity=".85"/>
+  <path d="M182 468 C216 484 296 484 330 468" fill="none" stroke="#083344" stroke-width="7" stroke-linecap="round" opacity=".6"/>
+  
+<rect x="12" y="12" width="488" height="488" rx="40" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="4"/>
+</svg>

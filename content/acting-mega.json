@@ -1,0 +1,1576 @@
+{
+  "pack": "acting-mega",
+  "version": "1.0.0",
+  "items": [
+    {
+      "id": "rcm-001",
+      "gameType": "reverse-charades",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "prompt": "Struggling with a sticky ironing board",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-002",
+      "gameType": "reverse-charades",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "prompt": "Hunting for a passport at check-in",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-003",
+      "gameType": "reverse-charades",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "prompt": "Trying to open a stubborn jar of pickles",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-004",
+      "gameType": "reverse-charades",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "prompt": "Untangling a huge ball of fairy lights",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-005",
+      "gameType": "reverse-charades",
+      "category": "Everyday",
+      "difficulty": "hard",
+      "prompt": "Building flat-pack furniture with one screw left over",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-006",
+      "gameType": "reverse-charades",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "prompt": "Washing dishes while the tap sprays everywhere",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-007",
+      "gameType": "reverse-charades",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "prompt": "Hunting for keys in a messy handbag",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-008",
+      "gameType": "reverse-charades",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "prompt": "Hanging a picture frame straight on the first try",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-009",
+      "gameType": "reverse-charades",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "prompt": "Missing the bus by a millimetre",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-010",
+      "gameType": "reverse-charades",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "prompt": "Running for a lift as the doors close",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-011",
+      "gameType": "reverse-charades",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "prompt": "Juggling grocery bags while opening a door",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-012",
+      "gameType": "reverse-charades",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "prompt": "Parallel parking in a tight space",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-013",
+      "gameType": "reverse-charades",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "prompt": "Making a cup of tea during a power cut",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-014",
+      "gameType": "reverse-charades",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "prompt": "Taking a selfie with a group of friends",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-015",
+      "gameType": "reverse-charades",
+      "category": "Everyday",
+      "difficulty": "hard",
+      "prompt": "Cooking a pancake and flipping it badly",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-016",
+      "gameType": "reverse-charades",
+      "category": "Silly",
+      "difficulty": "easy",
+      "prompt": "Walking a giant dog that walks you",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-017",
+      "gameType": "reverse-charades",
+      "category": "Silly",
+      "difficulty": "easy",
+      "prompt": "Wearing socks on a slippery wooden floor",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-018",
+      "gameType": "reverse-charades",
+      "category": "Silly",
+      "difficulty": "medium",
+      "prompt": "Trying to sneeze quietly in a library",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-019",
+      "gameType": "reverse-charades",
+      "category": "Silly",
+      "difficulty": "medium",
+      "prompt": "Zipping up a waterproof coat in a gale",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-020",
+      "gameType": "reverse-charades",
+      "category": "Silly",
+      "difficulty": "medium",
+      "prompt": "Pulling a rabbit from a hat and losing it",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-021",
+      "gameType": "reverse-charades",
+      "category": "Silly",
+      "difficulty": "easy",
+      "prompt": "Getting your hand stuck in a crisp packet",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-022",
+      "gameType": "reverse-charades",
+      "category": "Silly",
+      "difficulty": "medium",
+      "prompt": "Dancing in wellies to a slow song",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-023",
+      "gameType": "reverse-charades",
+      "category": "Silly",
+      "difficulty": "medium",
+      "prompt": "Blowing up a paddling pool with your lungs",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-024",
+      "gameType": "reverse-charades",
+      "category": "Silly",
+      "difficulty": "easy",
+      "prompt": "Eating spaghetti with a spoon",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-025",
+      "gameType": "reverse-charades",
+      "category": "Silly",
+      "difficulty": "medium",
+      "prompt": "Trying to get out of a sleeping bag",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-026",
+      "gameType": "reverse-charades",
+      "category": "Adventure",
+      "difficulty": "medium",
+      "prompt": "Climbing a rope bridge over a canyon",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-027",
+      "gameType": "reverse-charades",
+      "category": "Adventure",
+      "difficulty": "medium",
+      "prompt": "Paddling a canoe in circles",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-028",
+      "gameType": "reverse-charades",
+      "category": "Adventure",
+      "difficulty": "hard",
+      "prompt": "Following a map upside down in a forest",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-029",
+      "gameType": "reverse-charades",
+      "category": "Adventure",
+      "difficulty": "medium",
+      "prompt": "Camping in the rain and fixing a tent",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-030",
+      "gameType": "reverse-charades",
+      "category": "Adventure",
+      "difficulty": "easy",
+      "prompt": "Running from a swarm of bees",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-031",
+      "gameType": "reverse-charades",
+      "category": "Adventure",
+      "difficulty": "medium",
+      "prompt": "Slipping down an icy hill on a sledge",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-032",
+      "gameType": "reverse-charades",
+      "category": "Adventure",
+      "difficulty": "hard",
+      "prompt": "Climbing a mountain in strong wind",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-033",
+      "gameType": "reverse-charades",
+      "category": "Adventure",
+      "difficulty": "hard",
+      "prompt": "Spinning a compass that points nowhere",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-034",
+      "gameType": "reverse-charades",
+      "category": "Adventure",
+      "difficulty": "medium",
+      "prompt": "Bodyboarding into a wall of foam",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-035",
+      "gameType": "reverse-charades",
+      "category": "Adventure",
+      "difficulty": "easy",
+      "prompt": "Digging for buried treasure on a beach",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-036",
+      "gameType": "reverse-charades",
+      "category": "Music",
+      "difficulty": "medium",
+      "prompt": "Forming a rock band in a garage",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-037",
+      "gameType": "reverse-charades",
+      "category": "Music",
+      "difficulty": "easy",
+      "prompt": "Beating time for a sleepy choir",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-038",
+      "gameType": "reverse-charades",
+      "category": "Music",
+      "difficulty": "medium",
+      "prompt": "Singing in a choir and forgetting the words",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-039",
+      "gameType": "reverse-charades",
+      "category": "Music",
+      "difficulty": "easy",
+      "prompt": "Playing air guitar at a school talent show",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-040",
+      "gameType": "reverse-charades",
+      "category": "Music",
+      "difficulty": "easy",
+      "prompt": "Drumming on saucepans in the kitchen",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-041",
+      "gameType": "reverse-charades",
+      "category": "Music",
+      "difficulty": "medium",
+      "prompt": "A DJ mixing records on a wobbly table",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-042",
+      "gameType": "reverse-charades",
+      "category": "Sports",
+      "difficulty": "easy",
+      "prompt": "A football team celebrating a last-minute goal",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-043",
+      "gameType": "reverse-charades",
+      "category": "Sports",
+      "difficulty": "medium",
+      "prompt": "Serving for the match in tennis",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-044",
+      "gameType": "reverse-charades",
+      "category": "Sports",
+      "difficulty": "medium",
+      "prompt": "A swimmer diving into a pool and losing their goggles",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-045",
+      "gameType": "reverse-charades",
+      "category": "Sports",
+      "difficulty": "hard",
+      "prompt": "A gymnast attempting a balance beam routine",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-046",
+      "gameType": "reverse-charades",
+      "category": "Sports",
+      "difficulty": "hard",
+      "prompt": "Running a relay race and dropping the baton",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-047",
+      "gameType": "reverse-charades",
+      "category": "Sports",
+      "difficulty": "easy",
+      "prompt": "A basketball player missing the hoop",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-048",
+      "gameType": "reverse-charades",
+      "category": "Sports",
+      "difficulty": "medium",
+      "prompt": "A golfer losing a ball in the rough",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-049",
+      "gameType": "reverse-charades",
+      "category": "Action",
+      "difficulty": "easy",
+      "prompt": "Chasing a kite across a windy park",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-050",
+      "gameType": "reverse-charades",
+      "category": "Action",
+      "difficulty": "hard",
+      "prompt": "Paddleboarding with a dog on the front",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-051",
+      "gameType": "reverse-charades",
+      "category": "Action",
+      "difficulty": "medium",
+      "prompt": "Riding a wild west horse through a storm",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-052",
+      "gameType": "reverse-charades",
+      "category": "Action",
+      "difficulty": "medium",
+      "prompt": "Swinging across a swamp on a rope",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-053",
+      "gameType": "reverse-charades",
+      "category": "Action",
+      "difficulty": "hard",
+      "prompt": "A detective searching for clues in the fog",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-054",
+      "gameType": "reverse-charades",
+      "category": "Action",
+      "difficulty": "medium",
+      "prompt": "Landing a plane with a bump",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-055",
+      "gameType": "reverse-charades",
+      "category": "Animals",
+      "difficulty": "easy",
+      "prompt": "A walrus clapping its flippers",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-056",
+      "gameType": "reverse-charades",
+      "category": "Animals",
+      "difficulty": "medium",
+      "prompt": "A troop of monkeys getting ready for bed",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-057",
+      "gameType": "reverse-charades",
+      "category": "Animals",
+      "difficulty": "easy",
+      "prompt": "A cat trying to fit in a tiny box",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-058",
+      "gameType": "reverse-charades",
+      "category": "Animals",
+      "difficulty": "easy",
+      "prompt": "A flock of seagulls stealing chips",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-059",
+      "gameType": "reverse-charades",
+      "category": "Animals",
+      "difficulty": "easy",
+      "prompt": "A family of ducks crossing a busy path",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-060",
+      "gameType": "reverse-charades",
+      "category": "Gaming",
+      "difficulty": "medium",
+      "prompt": "Beating a boss level with one life left",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-061",
+      "gameType": "reverse-charades",
+      "category": "Gaming",
+      "difficulty": "easy",
+      "prompt": "Losing the game and throwing a cushion",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-062",
+      "gameType": "reverse-charades",
+      "category": "Gaming",
+      "difficulty": "medium",
+      "prompt": "Building a blocky house in a video game",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-063",
+      "gameType": "reverse-charades",
+      "category": "Gaming",
+      "difficulty": "hard",
+      "prompt": "Driving a kart around a banana skin",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-064",
+      "gameType": "reverse-charades",
+      "category": "Christmas",
+      "difficulty": "medium",
+      "prompt": "Wrapping a present that is all corners",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-065",
+      "gameType": "reverse-charades",
+      "category": "Christmas",
+      "difficulty": "medium",
+      "prompt": "Meeting Santa and forgetting your list",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-066",
+      "gameType": "reverse-charades",
+      "category": "Christmas",
+      "difficulty": "easy",
+      "prompt": "Pulling a cracker with a shy neighbour",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-067",
+      "gameType": "reverse-charades",
+      "category": "Christmas",
+      "difficulty": "easy",
+      "prompt": "Carol singers slipping on the ice",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-068",
+      "gameType": "reverse-charades",
+      "category": "Christmas",
+      "difficulty": "medium",
+      "prompt": "Decorating a tree with a cat in it",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-069",
+      "gameType": "reverse-charades",
+      "category": "Everyday",
+      "difficulty": "hard",
+      "prompt": "Giving a class presentation that goes wrong",
+      "familyFriendly": true
+    },
+    {
+      "id": "rcm-070",
+      "gameType": "reverse-charades",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "prompt": "Interviewing for a job with a broken chair",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-001",
+      "gameType": "telephone-charades",
+      "category": "Animals",
+      "difficulty": "easy",
+      "prompt": "A meerkat guarding a lemonade stand",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-002",
+      "gameType": "telephone-charades",
+      "category": "Animals",
+      "difficulty": "easy",
+      "prompt": "A bear trying to order a taxi",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-003",
+      "gameType": "telephone-charades",
+      "category": "Animals",
+      "difficulty": "medium",
+      "prompt": "An octopus tying its own shoelaces",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-004",
+      "gameType": "telephone-charades",
+      "category": "Animals",
+      "difficulty": "easy",
+      "prompt": "A tortoise late for a job interview",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-005",
+      "gameType": "telephone-charades",
+      "category": "Animals",
+      "difficulty": "medium",
+      "prompt": "A flock of sheep practising a flash mob",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-006",
+      "gameType": "telephone-charades",
+      "category": "Animals",
+      "difficulty": "medium",
+      "prompt": "A parrot who repeats the doorbell",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-007",
+      "gameType": "telephone-charades",
+      "category": "Animals",
+      "difficulty": "easy",
+      "prompt": "A camel with a fear of sandcastles",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-008",
+      "gameType": "telephone-charades",
+      "category": "Animals",
+      "difficulty": "easy",
+      "prompt": "A dog running a book club",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-009",
+      "gameType": "telephone-charades",
+      "category": "Animals",
+      "difficulty": "easy",
+      "prompt": "A mouse packing a tiny suitcase",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-010",
+      "gameType": "telephone-charades",
+      "category": "Animals",
+      "difficulty": "medium",
+      "prompt": "A seal who keeps dropping a phone",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-011",
+      "gameType": "telephone-charades",
+      "category": "Silly",
+      "difficulty": "easy",
+      "prompt": "A bus driver who is a llama",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-012",
+      "gameType": "telephone-charades",
+      "category": "Silly",
+      "difficulty": "easy",
+      "prompt": "A robot discovering a puddle",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-013",
+      "gameType": "telephone-charades",
+      "category": "Silly",
+      "difficulty": "medium",
+      "prompt": "A chef who cannot stop singing",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-014",
+      "gameType": "telephone-charades",
+      "category": "Adventure",
+      "difficulty": "easy",
+      "prompt": "A knight looking for the wrong castle",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-015",
+      "gameType": "telephone-charades",
+      "category": "Adventure",
+      "difficulty": "medium",
+      "prompt": "A deep-sea diver finding a sock",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-016",
+      "gameType": "telephone-charades",
+      "category": "Adventure",
+      "difficulty": "easy",
+      "prompt": "A pirate with a terrible sense of direction",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-017",
+      "gameType": "telephone-charades",
+      "category": "Adventure",
+      "difficulty": "medium",
+      "prompt": "A wizard who forgot his wand at home",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-018",
+      "gameType": "telephone-charades",
+      "category": "Space",
+      "difficulty": "hard",
+      "prompt": "An astronaut trying to open a jar in space",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-019",
+      "gameType": "telephone-charades",
+      "category": "Silly",
+      "difficulty": "medium",
+      "prompt": "A detective interrogating a rubber duck",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-020",
+      "gameType": "telephone-charades",
+      "category": "Silly",
+      "difficulty": "easy",
+      "prompt": "A ghost afraid of the dark",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-021",
+      "gameType": "telephone-charades",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "prompt": "A window cleaner polishing a rainbow",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-022",
+      "gameType": "telephone-charades",
+      "category": "Music",
+      "difficulty": "easy",
+      "prompt": "A musician whose instrument is a watering can",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-023",
+      "gameType": "telephone-charades",
+      "category": "Silly",
+      "difficulty": "medium",
+      "prompt": "A royal who keeps losing a crown",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-024",
+      "gameType": "telephone-charades",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "prompt": "A hairdresser with a runaway wig",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-025",
+      "gameType": "telephone-charades",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "prompt": "A gardener chasing a runaway wheelbarrow",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-026",
+      "gameType": "telephone-charades",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "prompt": "A waiter juggling soup bowls",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-027",
+      "gameType": "telephone-charades",
+      "category": "Sports",
+      "difficulty": "medium",
+      "prompt": "A footballer who celebrates before scoring",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-028",
+      "gameType": "telephone-charades",
+      "category": "Sports",
+      "difficulty": "easy",
+      "prompt": "A cyclist who waves at everyone he passes",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-029",
+      "gameType": "telephone-charades",
+      "category": "Silly",
+      "difficulty": "hard",
+      "prompt": "A snowman stuck in a lift",
+      "familyFriendly": true
+    },
+    {
+      "id": "tcm-030",
+      "gameType": "telephone-charades",
+      "category": "Silly",
+      "difficulty": "medium",
+      "prompt": "A photographer taking a selfie with a llama",
+      "familyFriendly": true
+    },
+    {
+      "id": "sfxm-001",
+      "gameType": "sound-effects-charades",
+      "category": "Machines",
+      "difficulty": "medium",
+      "prompt": "A robot vacuum trapped under a table",
+      "familyFriendly": true,
+      "variation": "Machine sounds"
+    },
+    {
+      "id": "sfxm-002",
+      "gameType": "sound-effects-charades",
+      "category": "Machines",
+      "difficulty": "easy",
+      "prompt": "A coffee machine finishing a cup",
+      "familyFriendly": true,
+      "variation": "Machine sounds"
+    },
+    {
+      "id": "sfxm-003",
+      "gameType": "sound-effects-charades",
+      "category": "Machines",
+      "difficulty": "medium",
+      "prompt": "A two-stroke lawnmower starting up",
+      "familyFriendly": true,
+      "variation": "Machine sounds"
+    },
+    {
+      "id": "sfxm-004",
+      "gameType": "sound-effects-charades",
+      "category": "Machines",
+      "difficulty": "easy",
+      "prompt": "A tram rattling round a sharp bend",
+      "familyFriendly": true,
+      "variation": "Machine sounds"
+    },
+    {
+      "id": "sfxm-005",
+      "gameType": "sound-effects-charades",
+      "category": "Machines",
+      "difficulty": "easy",
+      "prompt": "A parking barrier refusing to lift",
+      "familyFriendly": true,
+      "variation": "Machine sounds"
+    },
+    {
+      "id": "sfxm-006",
+      "gameType": "sound-effects-charades",
+      "category": "Machines",
+      "difficulty": "medium",
+      "prompt": "A drone flying past a window",
+      "familyFriendly": true,
+      "variation": "Machine sounds"
+    },
+    {
+      "id": "sfxm-007",
+      "gameType": "sound-effects-charades",
+      "category": "Machines",
+      "difficulty": "hard",
+      "prompt": "A digger scooping up mud",
+      "familyFriendly": true,
+      "variation": "Machine sounds"
+    },
+    {
+      "id": "sfxm-008",
+      "gameType": "sound-effects-charades",
+      "category": "Machines",
+      "difficulty": "hard",
+      "prompt": "A washing machine spinning a stuck trainer",
+      "familyFriendly": true,
+      "variation": "Machine sounds"
+    },
+    {
+      "id": "sfxm-009",
+      "gameType": "sound-effects-charades",
+      "category": "Machines",
+      "difficulty": "medium",
+      "prompt": "A milk float crawling up a hill",
+      "familyFriendly": true,
+      "variation": "Machine sounds"
+    },
+    {
+      "id": "sfxm-010",
+      "gameType": "sound-effects-charades",
+      "category": "Machines",
+      "difficulty": "easy",
+      "prompt": "A remote-control car stuck in a loop",
+      "familyFriendly": true,
+      "variation": "Machine sounds"
+    },
+    {
+      "id": "sfxm-011",
+      "gameType": "sound-effects-charades",
+      "category": "Nature",
+      "difficulty": "easy",
+      "prompt": "Rain on a tent in a thunderstorm",
+      "familyFriendly": true,
+      "variation": "Environmental sounds"
+    },
+    {
+      "id": "sfxm-012",
+      "gameType": "sound-effects-charades",
+      "category": "Places",
+      "difficulty": "medium",
+      "prompt": "A busy train station announcing delays",
+      "familyFriendly": true,
+      "variation": "Environmental sounds"
+    },
+    {
+      "id": "sfxm-013",
+      "gameType": "sound-effects-charades",
+      "category": "Nature",
+      "difficulty": "medium",
+      "prompt": "Wind howling through a mountain pass",
+      "familyFriendly": true,
+      "variation": "Environmental sounds"
+    },
+    {
+      "id": "sfxm-014",
+      "gameType": "sound-effects-charades",
+      "category": "Nature",
+      "difficulty": "easy",
+      "prompt": "A rowing boat scraping over shingle",
+      "familyFriendly": true,
+      "variation": "Environmental sounds"
+    },
+    {
+      "id": "sfxm-015",
+      "gameType": "sound-effects-charades",
+      "category": "Nature",
+      "difficulty": "easy",
+      "prompt": "Logs settling in a wood stove",
+      "familyFriendly": true,
+      "variation": "Environmental sounds"
+    },
+    {
+      "id": "sfxm-016",
+      "gameType": "sound-effects-charades",
+      "category": "Nature",
+      "difficulty": "hard",
+      "prompt": "A blizzard blowing around a cabin",
+      "familyFriendly": true,
+      "variation": "Environmental sounds"
+    },
+    {
+      "id": "sfxm-017",
+      "gameType": "sound-effects-charades",
+      "category": "Places",
+      "difficulty": "easy",
+      "prompt": "A school bell ringing across an empty hall",
+      "familyFriendly": true,
+      "variation": "Environmental sounds"
+    },
+    {
+      "id": "sfxm-018",
+      "gameType": "sound-effects-charades",
+      "category": "Places",
+      "difficulty": "easy",
+      "prompt": "A supermarket freezer door opening",
+      "familyFriendly": true,
+      "variation": "Environmental sounds"
+    },
+    {
+      "id": "sfxm-019",
+      "gameType": "sound-effects-charades",
+      "category": "Places",
+      "difficulty": "medium",
+      "prompt": "An airport conveyor belt starting up",
+      "familyFriendly": true,
+      "variation": "Environmental sounds"
+    },
+    {
+      "id": "sfxm-020",
+      "gameType": "sound-effects-charades",
+      "category": "Places",
+      "difficulty": "hard",
+      "prompt": "A quiet library with one squeaky chair",
+      "familyFriendly": true,
+      "variation": "Environmental sounds"
+    },
+    {
+      "id": "sfxm-021",
+      "gameType": "sound-effects-charades",
+      "category": "Creatures",
+      "difficulty": "easy",
+      "prompt": "A napping cat waking up suddenly",
+      "familyFriendly": true,
+      "variation": "Animal sounds only"
+    },
+    {
+      "id": "sfxm-022",
+      "gameType": "sound-effects-charades",
+      "category": "Creatures",
+      "difficulty": "easy",
+      "prompt": "A rooster missing the sunrise",
+      "familyFriendly": true,
+      "variation": "Animal sounds only"
+    },
+    {
+      "id": "sfxm-023",
+      "gameType": "sound-effects-charades",
+      "category": "Creatures",
+      "difficulty": "easy",
+      "prompt": "A cow that wants to be milked",
+      "familyFriendly": true,
+      "variation": "Animal sounds only"
+    },
+    {
+      "id": "sfxm-024",
+      "gameType": "sound-effects-charades",
+      "category": "Creatures",
+      "difficulty": "medium",
+      "prompt": "A donkey telling a long story",
+      "familyFriendly": true,
+      "variation": "Animal sounds only"
+    },
+    {
+      "id": "sfxm-025",
+      "gameType": "sound-effects-charades",
+      "category": "Creatures",
+      "difficulty": "medium",
+      "prompt": "A frog and a cricket having an argument",
+      "familyFriendly": true,
+      "variation": "Animal sounds only"
+    },
+    {
+      "id": "sfxm-026",
+      "gameType": "sound-effects-charades",
+      "category": "Creatures",
+      "difficulty": "easy",
+      "prompt": "A puppy barking at the hoover",
+      "familyFriendly": true,
+      "variation": "Animal sounds only"
+    },
+    {
+      "id": "sfxm-027",
+      "gameType": "sound-effects-charades",
+      "category": "Creatures",
+      "difficulty": "easy",
+      "prompt": "A seagull stealing a chip",
+      "familyFriendly": true,
+      "variation": "Animal sounds only"
+    },
+    {
+      "id": "sfxm-028",
+      "gameType": "sound-effects-charades",
+      "category": "Creatures",
+      "difficulty": "medium",
+      "prompt": "A woodpecker fixing a tree",
+      "familyFriendly": true,
+      "variation": "Animal sounds only"
+    },
+    {
+      "id": "sfxm-029",
+      "gameType": "sound-effects-charades",
+      "category": "Creatures",
+      "difficulty": "easy",
+      "prompt": "A sheep calling for its friend",
+      "familyFriendly": true,
+      "variation": "Animal sounds only"
+    },
+    {
+      "id": "sfxm-030",
+      "gameType": "sound-effects-charades",
+      "category": "Creatures",
+      "difficulty": "medium",
+      "prompt": "A bumblebee flying home with pollen",
+      "familyFriendly": true,
+      "variation": "Animal sounds only"
+    },
+    {
+      "id": "sfxm-031",
+      "gameType": "sound-effects-charades",
+      "category": "Silly",
+      "difficulty": "easy",
+      "prompt": "A pressure cooker hissing on a stove",
+      "familyFriendly": true,
+      "variation": "No words"
+    },
+    {
+      "id": "sfxm-032",
+      "gameType": "sound-effects-charades",
+      "category": "Silly",
+      "difficulty": "medium",
+      "prompt": "Someone losing at musical chairs",
+      "familyFriendly": true,
+      "variation": "No words"
+    },
+    {
+      "id": "sfxm-033",
+      "gameType": "sound-effects-charades",
+      "category": "Silly",
+      "difficulty": "easy",
+      "prompt": "A tickle that cannot be stopped",
+      "familyFriendly": true,
+      "variation": "No words"
+    },
+    {
+      "id": "sfxm-034",
+      "gameType": "sound-effects-charades",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "prompt": "An ice cream van running out of ice cream",
+      "familyFriendly": true,
+      "variation": "No words"
+    },
+    {
+      "id": "sfxm-035",
+      "gameType": "sound-effects-charades",
+      "category": "Silly",
+      "difficulty": "easy",
+      "prompt": "A balloon letting out air around a room",
+      "familyFriendly": true,
+      "variation": "No words"
+    },
+    {
+      "id": "sfxm-036",
+      "gameType": "sound-effects-charades",
+      "category": "Places",
+      "difficulty": "medium",
+      "prompt": "A siren passing a street",
+      "familyFriendly": true,
+      "variation": "No words"
+    },
+    {
+      "id": "sfxm-037",
+      "gameType": "sound-effects-charades",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "prompt": "Someone biting into a crisp apple",
+      "familyFriendly": true,
+      "variation": "No words"
+    },
+    {
+      "id": "sfxm-038",
+      "gameType": "sound-effects-charades",
+      "category": "Silly",
+      "difficulty": "easy",
+      "prompt": "A rubber duck squeaking in a bath",
+      "familyFriendly": true,
+      "variation": "No words"
+    },
+    {
+      "id": "sfxm-039",
+      "gameType": "sound-effects-charades",
+      "category": "Places",
+      "difficulty": "hard",
+      "prompt": "A door creaking open in a thunderstorm",
+      "familyFriendly": true,
+      "variation": "No words"
+    },
+    {
+      "id": "sfxm-040",
+      "gameType": "sound-effects-charades",
+      "category": "Places",
+      "difficulty": "medium",
+      "prompt": "A crowd counting down the new year",
+      "familyFriendly": true,
+      "variation": "No words"
+    },
+    {
+      "id": "sfxm-041",
+      "gameType": "sound-effects-charades",
+      "category": "Home",
+      "difficulty": "easy",
+      "prompt": "A chef dropping a frying pan",
+      "familyFriendly": true,
+      "variation": "No hands"
+    },
+    {
+      "id": "sfxm-042",
+      "gameType": "sound-effects-charades",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "prompt": "A phone buzzing on a glass table",
+      "familyFriendly": true,
+      "variation": "No hands"
+    },
+    {
+      "id": "sfxm-043",
+      "gameType": "sound-effects-charades",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "prompt": "A snooker ball rolling into a pocket",
+      "familyFriendly": true,
+      "variation": "No hands"
+    },
+    {
+      "id": "sfxm-044",
+      "gameType": "sound-effects-charades",
+      "category": "Home",
+      "difficulty": "hard",
+      "prompt": "A tap dripping in an empty room",
+      "familyFriendly": true,
+      "variation": "No hands"
+    },
+    {
+      "id": "sfxm-045",
+      "gameType": "sound-effects-charades",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "prompt": "A zipper stuck halfway up a coat",
+      "familyFriendly": true,
+      "variation": "No hands"
+    },
+    {
+      "id": "sfxm-046",
+      "gameType": "sound-effects-charades",
+      "category": "Places",
+      "difficulty": "hard",
+      "prompt": "Someone snoring on a train",
+      "familyFriendly": true,
+      "variation": "No hands"
+    },
+    {
+      "id": "sfxm-047",
+      "gameType": "sound-effects-charades",
+      "category": "Sports",
+      "difficulty": "medium",
+      "prompt": "A skateboard rolling down a ramp",
+      "familyFriendly": true,
+      "variation": "No hands"
+    },
+    {
+      "id": "sfxm-048",
+      "gameType": "sound-effects-charades",
+      "category": "Sports",
+      "difficulty": "easy",
+      "prompt": "A skipping rope hitting the ground",
+      "familyFriendly": true,
+      "variation": "No hands"
+    },
+    {
+      "id": "sfxm-049",
+      "gameType": "sound-effects-charades",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "prompt": "A squeaky wheelbarrow being pushed uphill",
+      "familyFriendly": true,
+      "variation": "No hands"
+    },
+    {
+      "id": "sfxm-050",
+      "gameType": "sound-effects-charades",
+      "category": "Nature",
+      "difficulty": "hard",
+      "prompt": "A wind chime in a storm",
+      "familyFriendly": true,
+      "variation": "No hands"
+    },
+    {
+      "id": "hsm-001",
+      "gameType": "human-sculptures",
+      "category": "Silly",
+      "difficulty": "easy",
+      "prompt": "Three people posing as a food pyramid",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-002",
+      "gameType": "human-sculptures",
+      "category": "Silly",
+      "difficulty": "medium",
+      "prompt": "A human bicycle",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-003",
+      "gameType": "human-sculptures",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "prompt": "A camera taking a photo",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-004",
+      "gameType": "human-sculptures",
+      "category": "Silly",
+      "difficulty": "easy",
+      "prompt": "A wobbly tower of pancakes",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-005",
+      "gameType": "human-sculptures",
+      "category": "Sports",
+      "difficulty": "medium",
+      "prompt": "A curling team sweeping the ice",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-006",
+      "gameType": "human-sculptures",
+      "category": "Sports",
+      "difficulty": "hard",
+      "prompt": "The last jump of a showjumping horse",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-007",
+      "gameType": "human-sculptures",
+      "category": "Sports",
+      "difficulty": "medium",
+      "prompt": "A cricket bowler in mid-delivery",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-008",
+      "gameType": "human-sculptures",
+      "category": "Sports",
+      "difficulty": "medium",
+      "prompt": "A figure skater spinning",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-009",
+      "gameType": "human-sculptures",
+      "category": "Action",
+      "difficulty": "easy",
+      "prompt": "A stunt rider jumping over a ramp",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-010",
+      "gameType": "human-sculptures",
+      "category": "Action",
+      "difficulty": "hard",
+      "prompt": "A shipwreck on a rocky coast",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-011",
+      "gameType": "human-sculptures",
+      "category": "Action",
+      "difficulty": "medium",
+      "prompt": "A rocket launching from a launch pad",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-012",
+      "gameType": "human-sculptures",
+      "category": "Action",
+      "difficulty": "medium",
+      "prompt": "A hot air balloon landing in a tree",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-013",
+      "gameType": "human-sculptures",
+      "category": "Places",
+      "difficulty": "easy",
+      "prompt": "A busy bus stop",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-014",
+      "gameType": "human-sculptures",
+      "category": "Places",
+      "difficulty": "medium",
+      "prompt": "A pier stretching into a calm sea",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-015",
+      "gameType": "human-sculptures",
+      "category": "Places",
+      "difficulty": "medium",
+      "prompt": "The clock tower Big Ben",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-016",
+      "gameType": "human-sculptures",
+      "category": "Places",
+      "difficulty": "hard",
+      "prompt": "A bridge with three arches",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-017",
+      "gameType": "human-sculptures",
+      "category": "Music",
+      "difficulty": "medium",
+      "prompt": "A four-piece jazz band",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-018",
+      "gameType": "human-sculptures",
+      "category": "Music",
+      "difficulty": "easy",
+      "prompt": "A brass band marching down a street",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-019",
+      "gameType": "human-sculptures",
+      "category": "Music",
+      "difficulty": "hard",
+      "prompt": "A foot piano being played",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-020",
+      "gameType": "human-sculptures",
+      "category": "Occasions",
+      "difficulty": "easy",
+      "prompt": "A piñata party in a garden",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-021",
+      "gameType": "human-sculptures",
+      "category": "Occasions",
+      "difficulty": "medium",
+      "prompt": "A school sports day race",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-022",
+      "gameType": "human-sculptures",
+      "category": "Occasions",
+      "difficulty": "easy",
+      "prompt": "A sandcastle competition on the beach",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-023",
+      "gameType": "human-sculptures",
+      "category": "Nature",
+      "difficulty": "medium",
+      "prompt": "A waterfall with a bridge across it",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-024",
+      "gameType": "human-sculptures",
+      "category": "Nature",
+      "difficulty": "easy",
+      "prompt": "A windmill in a field",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-025",
+      "gameType": "human-sculptures",
+      "category": "Nature",
+      "difficulty": "hard",
+      "prompt": "A coral reef",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-026",
+      "gameType": "human-sculptures",
+      "category": "Animals",
+      "difficulty": "easy",
+      "prompt": "A kangaroo with a joey",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-027",
+      "gameType": "human-sculptures",
+      "category": "Animals",
+      "difficulty": "medium",
+      "prompt": "A snake charmer with a basket",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-028",
+      "gameType": "human-sculptures",
+      "category": "Animals",
+      "difficulty": "easy",
+      "prompt": "A group of penguins huddled together",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-029",
+      "gameType": "human-sculptures",
+      "category": "Animals",
+      "difficulty": "hard",
+      "prompt": "An eagle catching a fish",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-030",
+      "gameType": "human-sculptures",
+      "category": "Adventure",
+      "difficulty": "medium",
+      "prompt": "A raft on a rolling river",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-031",
+      "gameType": "human-sculptures",
+      "category": "Adventure",
+      "difficulty": "hard",
+      "prompt": "A mountain rescue team",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-032",
+      "gameType": "human-sculptures",
+      "category": "Adventure",
+      "difficulty": "medium",
+      "prompt": "A treetop hideout",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-033",
+      "gameType": "human-sculptures",
+      "category": "Silly",
+      "difficulty": "easy",
+      "prompt": "A selfie with a celebrity",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-034",
+      "gameType": "human-sculptures",
+      "category": "Silly",
+      "difficulty": "easy",
+      "prompt": "A sock puppet show",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-035",
+      "gameType": "human-sculptures",
+      "category": "Silly",
+      "difficulty": "medium",
+      "prompt": "Two statues sharing an umbrella",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-036",
+      "gameType": "human-sculptures",
+      "category": "Silly",
+      "difficulty": "hard",
+      "prompt": "A human pretzel",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-037",
+      "gameType": "human-sculptures",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "prompt": "A hairdresser cutting hair",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-038",
+      "gameType": "human-sculptures",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "prompt": "A queue at a coffee shop",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-039",
+      "gameType": "human-sculptures",
+      "category": "Everyday",
+      "difficulty": "medium",
+      "prompt": "A stack of washing-up",
+      "familyFriendly": true
+    },
+    {
+      "id": "hsm-040",
+      "gameType": "human-sculptures",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "prompt": "A sleeping cat curled on a chair",
+      "familyFriendly": true
+    }
+  ]
+}

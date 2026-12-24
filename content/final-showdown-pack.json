@@ -1,0 +1,1706 @@
+{
+  "pack": "final-showdown-challenge",
+  "version": "1.0.0",
+  "items": [
+    {
+      "id": "fs-001",
+      "gameType": "final-showdown",
+      "category": "Science",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which scientist proposed the three laws of planetary motion?",
+      "choices": [
+        "Johannes Kepler",
+        "Nicolaus Copernicus",
+        "Galileo Galilei",
+        "Tycho Brahe"
+      ],
+      "correctAnswer": "Johannes Kepler",
+      "explanation": "Johannes Kepler showed that planets move in elliptical orbits and set out three laws of planetary motion.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-002",
+      "gameType": "final-showdown",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which Roman emperor legalised Christianity with the Edict of Milan?",
+      "choices": [
+        "Nero",
+        "Constantine the Great",
+        "Julius Caesar",
+        "Augustus"
+      ],
+      "correctAnswer": "Constantine the Great",
+      "explanation": "Constantine the Great agreed the Edict of Milan in AD 313, allowing Christians to practise their faith freely.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-003",
+      "gameType": "final-showdown",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What is the longest river in South America?",
+      "choices": [
+        "Nile",
+        "Paraná",
+        "Amazon",
+        "Orinoco"
+      ],
+      "correctAnswer": "Amazon",
+      "explanation": "The Amazon is the longest river in South America and carries more water than any other river on Earth.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-004",
+      "gameType": "final-showdown",
+      "category": "Art",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who painted ‘The Birth of Venus’?",
+      "choices": [
+        "Leonardo da Vinci",
+        "Michelangelo",
+        "Raphael",
+        "Sandro Botticelli"
+      ],
+      "correctAnswer": "Sandro Botticelli",
+      "explanation": "Sandro Botticelli painted The Birth of Venus in the 1480s. It hangs in the Uffizi Gallery in Florence.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-005",
+      "gameType": "final-showdown",
+      "category": "Literature",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Who wrote the novel ‘One Hundred Years of Solitude’?",
+      "choices": [
+        "Gabriel García Márquez",
+        "Jorge Luis Borges",
+        "Pablo Neruda",
+        "Isabel Allende"
+      ],
+      "correctAnswer": "Gabriel García Márquez",
+      "explanation": "Gabriel García Márquez, a Colombian writer, published One Hundred Years of Solitude in 1967.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-006",
+      "gameType": "final-showdown",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who composed the opera ‘The Magic Flute’?",
+      "choices": [
+        "Ludwig van Beethoven",
+        "Wolfgang Amadeus Mozart",
+        "Giuseppe Verdi",
+        "Richard Wagner"
+      ],
+      "correctAnswer": "Wolfgang Amadeus Mozart",
+      "explanation": "Mozart composed The Magic Flute, which was first performed in 1791.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-007",
+      "gameType": "final-showdown",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who directed the 1960 film ‘Psycho’?",
+      "choices": [
+        "Orson Welles",
+        "Stanley Kubrick",
+        "Alfred Hitchcock",
+        "Billy Wilder"
+      ],
+      "correctAnswer": "Alfred Hitchcock",
+      "explanation": "Alfred Hitchcock directed Psycho, which was released in 1960.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-008",
+      "gameType": "final-showdown",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which science fiction series follows the crew of the starship Enterprise?",
+      "choices": [
+        "Battlestar Galactica",
+        "Firefly",
+        "Stargate",
+        "Star Trek"
+      ],
+      "correctAnswer": "Star Trek",
+      "explanation": "Star Trek follows the crew of the USS Enterprise on its missions across the galaxy.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-009",
+      "gameType": "final-showdown",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which country won the first men’s Football World Cup in 1930?",
+      "choices": [
+        "Uruguay",
+        "Brazil",
+        "Argentina",
+        "Italy"
+      ],
+      "correctAnswer": "Uruguay",
+      "explanation": "Uruguay hosted and won the first men’s FIFA World Cup in 1930, beating Argentina 4–2 in the final.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-010",
+      "gameType": "final-showdown",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What does ‘HTML’ stand for?",
+      "choices": [
+        "HighText Machine Language",
+        "HyperText Markup Language",
+        "Hyperlink Text Management Language",
+        "Home Tool Markup Language"
+      ],
+      "correctAnswer": "HyperText Markup Language",
+      "explanation": "HTML stands for HyperText Markup Language, used to build web pages.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-011",
+      "gameType": "final-showdown",
+      "category": "Maths",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which number is the only even prime number?",
+      "choices": [
+        "1",
+        "0",
+        "2",
+        "4"
+      ],
+      "correctAnswer": "2",
+      "explanation": "2 is prime and the only even prime number. Every other even number can be divided by 2.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-012",
+      "gameType": "final-showdown",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which flower does the vanilla flavouring come from?",
+      "choices": [
+        "Cactus",
+        "Lily",
+        "Palm",
+        "Orchid"
+      ],
+      "correctAnswer": "Orchid",
+      "explanation": "Vanilla comes from the seed pods of a species of orchid.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-013",
+      "gameType": "final-showdown",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which planet is named after the Roman god of the sea?",
+      "choices": [
+        "Neptune",
+        "Jupiter",
+        "Mercury",
+        "Saturn"
+      ],
+      "correctAnswer": "Neptune",
+      "explanation": "Neptune, the eighth planet, is named after the Roman god of the sea.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-014",
+      "gameType": "final-showdown",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which animal often sleeps standing up?",
+      "choices": [
+        "Lion",
+        "Horse",
+        "Dog",
+        "Cat"
+      ],
+      "correctAnswer": "Horse",
+      "explanation": "Horses can rest and sleep while standing up because of a special system of ligaments that locks their legs.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-015",
+      "gameType": "final-showdown",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which subatomic particle has no electric charge?",
+      "choices": [
+        "Proton",
+        "Electron",
+        "Neutron",
+        "Positron"
+      ],
+      "correctAnswer": "Neutron",
+      "explanation": "Neutrons have no electric charge. Protons are positive and electrons are negative.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-016",
+      "gameType": "final-showdown",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Spanish Armada sail against England?",
+      "choices": [
+        "1488",
+        "1608",
+        "1648",
+        "1588"
+      ],
+      "correctAnswer": "1588",
+      "explanation": "The Spanish Armada sailed in 1588 and was defeated by the English fleet and bad weather.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-017",
+      "gameType": "final-showdown",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Lake Titicaca lies on the border of Bolivia and which other country?",
+      "choices": [
+        "Peru",
+        "Chile",
+        "Argentina",
+        "Brazil"
+      ],
+      "correctAnswer": "Peru",
+      "explanation": "Lake Titicaca, the highest large lake in the world, lies on the border of Bolivia and Peru.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-018",
+      "gameType": "final-showdown",
+      "category": "Art",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which artist painted the ‘Campbell’s Soup Cans’ series?",
+      "choices": [
+        "Roy Lichtenstein",
+        "Andy Warhol",
+        "Jackson Pollock",
+        "Mark Rothko"
+      ],
+      "correctAnswer": "Andy Warhol",
+      "explanation": "Andy Warhol’s Campbell’s Soup Cans, made in 1962, became a famous example of Pop Art.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-019",
+      "gameType": "final-showdown",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who wrote the play ‘A Streetcar Named Desire’?",
+      "choices": [
+        "Arthur Miller",
+        "Eugene O’Neill",
+        "Tennessee Williams",
+        "George Bernard Shaw"
+      ],
+      "correctAnswer": "Tennessee Williams",
+      "explanation": "Tennessee Williams wrote A Streetcar Named Desire, which opened on Broadway in 1947.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-020",
+      "gameType": "final-showdown",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which band released the album ‘The Dark Side of the Moon’?",
+      "choices": [
+        "Led Zeppelin",
+        "The Rolling Stones",
+        "Queen",
+        "Pink Floyd"
+      ],
+      "correctAnswer": "Pink Floyd",
+      "explanation": "Pink Floyd released The Dark Side of the Moon in 1973.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-021",
+      "gameType": "final-showdown",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which film features the computer HAL 9000?",
+      "choices": [
+        "2001: A Space Odyssey",
+        "Blade Runner",
+        "Interstellar",
+        "Solaris"
+      ],
+      "correctAnswer": "2001: A Space Odyssey",
+      "explanation": "HAL 9000 is the onboard computer in Stanley Kubrick’s 2001: A Space Odyssey.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-022",
+      "gameType": "final-showdown",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which period drama follows the Crawley family and their servants?",
+      "choices": [
+        "Poldark",
+        "Downton Abbey",
+        "Call the Midwife",
+        "Bridgerton"
+      ],
+      "correctAnswer": "Downton Abbey",
+      "explanation": "Downton Abbey follows the Crawley family and their household in the early 20th century.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-023",
+      "gameType": "final-showdown",
+      "category": "Sports",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "How many players are on a standard men’s field lacrosse team on the field?",
+      "choices": [
+        "9",
+        "11",
+        "10",
+        "12"
+      ],
+      "correctAnswer": "10",
+      "explanation": "A men’s field lacrosse team has 10 players on the field, including one goalkeeper.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-024",
+      "gameType": "final-showdown",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What is the binary representation of the decimal number 5?",
+      "choices": [
+        "110",
+        "100",
+        "111",
+        "101"
+      ],
+      "correctAnswer": "101",
+      "explanation": "In binary, 5 = 4 + 1, which is written as 101.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-025",
+      "gameType": "final-showdown",
+      "category": "Maths",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What is the sum of the interior angles of a pentagon?",
+      "choices": [
+        "540 degrees",
+        "360 degrees",
+        "720 degrees",
+        "180 degrees"
+      ],
+      "correctAnswer": "540 degrees",
+      "explanation": "A pentagon can be split into three triangles, so its interior angles add up to 3 × 180 = 540 degrees.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-026",
+      "gameType": "final-showdown",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which nut is botanically a seed from a pine cone?",
+      "choices": [
+        "Almond",
+        "Pine nut",
+        "Cashew",
+        "Walnut"
+      ],
+      "correctAnswer": "Pine nut",
+      "explanation": "Pine nuts are the edible seeds of pine trees.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-027",
+      "gameType": "final-showdown",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which bird is traditionally a symbol of peace?",
+      "choices": [
+        "Eagle",
+        "Owl",
+        "Dove",
+        "Swan"
+      ],
+      "correctAnswer": "Dove",
+      "explanation": "A white dove is widely used as a symbol of peace.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-028",
+      "gameType": "final-showdown",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which mineral is the hardest on the Mohs scale?",
+      "choices": [
+        "Corundum",
+        "Quartz",
+        "Topaz",
+        "Diamond"
+      ],
+      "correctAnswer": "Diamond",
+      "explanation": "Diamond is number 10 on the Mohs scale, the highest rating for a naturally occurring mineral.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-029",
+      "gameType": "final-showdown",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which pharaoh’s tomb did Howard Carter discover in 1922?",
+      "choices": [
+        "Tutankhamun",
+        "Ramesses II",
+        "Khufu",
+        "Akhenaten"
+      ],
+      "correctAnswer": "Tutankhamun",
+      "explanation": "Howard Carter found the tomb of Tutankhamun in the Valley of the Kings in 1922.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-030",
+      "gameType": "final-showdown",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which African country has the largest population?",
+      "choices": [
+        "Egypt",
+        "Nigeria",
+        "Ethiopia",
+        "South Africa"
+      ],
+      "correctAnswer": "Nigeria",
+      "explanation": "Nigeria has the largest population in Africa, with more than 200 million people.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-031",
+      "gameType": "final-showdown",
+      "category": "Art",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which artist is famous for hanging mobiles and sculptures made of wire and metal?",
+      "choices": [
+        "Henry Moore",
+        "Barbara Hepworth",
+        "Alexander Calder",
+        "Constantin Brâncuși"
+      ],
+      "correctAnswer": "Alexander Calder",
+      "explanation": "Alexander Calder invented the mobile and made many large outdoor sculptures.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-032",
+      "gameType": "final-showdown",
+      "category": "Literature",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which poet wrote ‘The Rime of the Ancient Mariner’?",
+      "choices": [
+        "William Wordsworth",
+        "John Keats",
+        "Lord Byron",
+        "Samuel Taylor Coleridge"
+      ],
+      "correctAnswer": "Samuel Taylor Coleridge",
+      "explanation": "Samuel Taylor Coleridge published The Rime of the Ancient Mariner in 1798.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-033",
+      "gameType": "final-showdown",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which composer wrote the ‘Brandenburg Concertos’?",
+      "choices": [
+        "Johann Sebastian Bach",
+        "Wolfgang Amadeus Mozart",
+        "George Frideric Handel",
+        "Antonio Vivaldi"
+      ],
+      "correctAnswer": "Johann Sebastian Bach",
+      "explanation": "J. S. Bach composed the six Brandenburg Concertos in the early 18th century.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-034",
+      "gameType": "final-showdown",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which film series features the planet Pandora?",
+      "choices": [
+        "Star Wars",
+        "Avatar",
+        "Star Trek",
+        "Dune"
+      ],
+      "correctAnswer": "Avatar",
+      "explanation": "The 2009 film Avatar is set on the moon Pandora.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-035",
+      "gameType": "final-showdown",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which sport is the Thomas Cup contested?",
+      "choices": [
+        "Tennis",
+        "Table tennis",
+        "Badminton",
+        "Squash"
+      ],
+      "correctAnswer": "Badminton",
+      "explanation": "The Thomas Cup is the men’s team world championship in badminton.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-036",
+      "gameType": "final-showdown",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which file extension is used for a compressed archive file?",
+      "choices": [
+        ".txt",
+        ".jpg",
+        ".mp3",
+        ".zip"
+      ],
+      "correctAnswer": ".zip",
+      "explanation": ".zip is a common extension for a compressed archive file, which can hold one or more files.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-037",
+      "gameType": "final-showdown",
+      "category": "Maths",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What is the next number in the Fibonacci sequence after 13?",
+      "choices": [
+        "21",
+        "18",
+        "20",
+        "26"
+      ],
+      "correctAnswer": "21",
+      "explanation": "The Fibonacci sequence begins 1, 1, 2, 3, 5, 8, 13, 21, with each number the sum of the two before it.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-038",
+      "gameType": "final-showdown",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which pasta is shaped like small grains of rice?",
+      "choices": [
+        "Rigatoni",
+        "Orzo",
+        "Penne",
+        "Fusilli"
+      ],
+      "correctAnswer": "Orzo",
+      "explanation": "Orzo is a small pasta shaped like rice.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-039",
+      "gameType": "final-showdown",
+      "category": "Animals",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which frog can survive being frozen and thawed?",
+      "choices": [
+        "Poison dart frog",
+        "Tree frog",
+        "Wood frog",
+        "Bullfrog"
+      ],
+      "correctAnswer": "Wood frog",
+      "explanation": "The North American wood frog can survive freezing during winter and thaw out in spring.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-040",
+      "gameType": "final-showdown",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which part of a plant cell carries out photosynthesis?",
+      "choices": [
+        "Mitochondrion",
+        "Nucleus",
+        "Ribosome",
+        "Chloroplast"
+      ],
+      "correctAnswer": "Chloroplast",
+      "explanation": "Chloroplasts contain chlorophyll, which captures light energy for photosynthesis.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-041",
+      "gameType": "final-showdown",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which treaty ended the First World War in 1919?",
+      "choices": [
+        "Treaty of Versailles",
+        "Treaty of Paris",
+        "Treaty of Utrecht",
+        "Treaty of Tordesillas"
+      ],
+      "correctAnswer": "Treaty of Versailles",
+      "explanation": "The Treaty of Versailles was signed in June 1919, formally ending the First World War.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-042",
+      "gameType": "final-showdown",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which Asian country is made up of more than 17,000 islands?",
+      "choices": [
+        "Philippines",
+        "Indonesia",
+        "Japan",
+        "Maldives"
+      ],
+      "correctAnswer": "Indonesia",
+      "explanation": "Indonesia is the world’s largest archipelago, with more than 17,000 islands.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-043",
+      "gameType": "final-showdown",
+      "category": "Art",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which artist is famous for large colour field paintings made of soft-edged rectangles, such as ‘Orange, Red, Yellow’?",
+      "choices": [
+        "Jackson Pollock",
+        "Piet Mondrian",
+        "Mark Rothko",
+        "Andy Warhol"
+      ],
+      "correctAnswer": "Mark Rothko",
+      "explanation": "Mark Rothko was an abstract painter known for large canvases of glowing colour.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-044",
+      "gameType": "final-showdown",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who wrote ‘The Old Man and the Sea’?",
+      "choices": [
+        "F. Scott Fitzgerald",
+        "John Steinbeck",
+        "William Faulkner",
+        "Ernest Hemingway"
+      ],
+      "correctAnswer": "Ernest Hemingway",
+      "explanation": "Ernest Hemingway wrote The Old Man and the Sea, published in 1952.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-045",
+      "gameType": "final-showdown",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which instrument does Yo-Yo Ma play?",
+      "choices": [
+        "Cello",
+        "Violin",
+        "Piano",
+        "Flute"
+      ],
+      "correctAnswer": "Cello",
+      "explanation": "Yo-Yo Ma is a world-famous cellist.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-046",
+      "gameType": "final-showdown",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which actor played Neo in ‘The Matrix’?",
+      "choices": [
+        "Laurence Fishburne",
+        "Keanu Reeves",
+        "Tom Cruise",
+        "Brad Pitt"
+      ],
+      "correctAnswer": "Keanu Reeves",
+      "explanation": "Keanu Reeves played Neo in The Matrix, released in 1999.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-047",
+      "gameType": "final-showdown",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which Grand Slam tennis tournament is played on clay?",
+      "choices": [
+        "Wimbledon",
+        "US Open",
+        "French Open",
+        "Australian Open"
+      ],
+      "correctAnswer": "French Open",
+      "explanation": "The French Open at Roland Garros is played on clay courts.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-048",
+      "gameType": "final-showdown",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which programming language was created by Guido van Rossum?",
+      "choices": [
+        "Java",
+        "Ruby",
+        "C",
+        "Python"
+      ],
+      "correctAnswer": "Python",
+      "explanation": "Guido van Rossum created Python and released it in 1991.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-049",
+      "gameType": "final-showdown",
+      "category": "Maths",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What is the next prime number after 29?",
+      "choices": [
+        "31",
+        "30",
+        "33",
+        "35"
+      ],
+      "correctAnswer": "31",
+      "explanation": "31 is prime. 30, 33 and 35 are composite numbers.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-050",
+      "gameType": "final-showdown",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which cheese is traditionally used on a pizza Margherita?",
+      "choices": [
+        "Parmesan",
+        "Mozzarella",
+        "Gorgonzola",
+        "Ricotta"
+      ],
+      "correctAnswer": "Mozzarella",
+      "explanation": "A traditional pizza Margherita uses mozzarella, tomato and basil.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-051",
+      "gameType": "final-showdown",
+      "category": "Science",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "What is the study of fungi called?",
+      "choices": [
+        "Entomology",
+        "Botany",
+        "Mycology",
+        "Herpetology"
+      ],
+      "correctAnswer": "Mycology",
+      "explanation": "Mycology is the study of fungi. Entomology is the study of insects.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-052",
+      "gameType": "final-showdown",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who led the Bolsheviks during the Russian Revolution of 1917?",
+      "choices": [
+        "Joseph Stalin",
+        "Leon Trotsky",
+        "Tsar Nicholas II",
+        "Vladimir Lenin"
+      ],
+      "correctAnswer": "Vladimir Lenin",
+      "explanation": "Vladimir Lenin led the Bolsheviks to power in the October Revolution of 1917.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-053",
+      "gameType": "final-showdown",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which is the highest mountain in the Andes?",
+      "choices": [
+        "Aconcagua",
+        "Kilimanjaro",
+        "Denali",
+        "Mount Elbrus"
+      ],
+      "correctAnswer": "Aconcagua",
+      "explanation": "Aconcagua in Argentina is about 6,961 metres high and is the highest mountain outside Asia.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-054",
+      "gameType": "final-showdown",
+      "category": "Art",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who painted ‘The Last Supper’?",
+      "choices": [
+        "Michelangelo",
+        "Leonardo da Vinci",
+        "Raphael",
+        "Caravaggio"
+      ],
+      "correctAnswer": "Leonardo da Vinci",
+      "explanation": "Leonardo da Vinci painted The Last Supper in the late 15th century in Milan.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-055",
+      "gameType": "final-showdown",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which Shakespeare play features the Prince of Denmark?",
+      "choices": [
+        "Macbeth",
+        "Othello",
+        "Hamlet",
+        "King Lear"
+      ],
+      "correctAnswer": "Hamlet",
+      "explanation": "Hamlet is the Prince of Denmark in Shakespeare’s tragedy of the same name.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-056",
+      "gameType": "final-showdown",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which musical features the song ‘Do You Hear the People Sing’?",
+      "choices": [
+        "Wicked",
+        "The Phantom of the Opera",
+        "Chicago",
+        "Les Misérables"
+      ],
+      "correctAnswer": "Les Misérables",
+      "explanation": "Do You Hear the People Sing is a song from the musical Les Misérables, based on Victor Hugo’s novel.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-057",
+      "gameType": "final-showdown",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who directed ‘The Godfather’?",
+      "choices": [
+        "Francis Ford Coppola",
+        "Martin Scorsese",
+        "Steven Spielberg",
+        "George Lucas"
+      ],
+      "correctAnswer": "Francis Ford Coppola",
+      "explanation": "Francis Ford Coppola directed The Godfather, released in 1972.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-058",
+      "gameType": "final-showdown",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "How many points is a drop goal worth in rugby union?",
+      "choices": [
+        "2",
+        "3",
+        "5",
+        "7"
+      ],
+      "correctAnswer": "3",
+      "explanation": "A drop goal in rugby union is worth three points.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-059",
+      "gameType": "final-showdown",
+      "category": "Maths",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What is the square root of 169?",
+      "choices": [
+        "12",
+        "14",
+        "13",
+        "15"
+      ],
+      "correctAnswer": "13",
+      "explanation": "13 × 13 = 169, so the square root of 169 is 13.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-060",
+      "gameType": "final-showdown",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which spice is made from the dried inner bark of a tree?",
+      "choices": [
+        "Nutmeg",
+        "Clove",
+        "Ginger",
+        "Cinnamon"
+      ],
+      "correctAnswer": "Cinnamon",
+      "explanation": "Cinnamon is made from the dried inner bark of cinnamon trees.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-061",
+      "gameType": "final-showdown",
+      "category": "Science",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which scientist developed the first successful polio vaccine?",
+      "choices": [
+        "Jonas Salk",
+        "Albert Sabin",
+        "Louis Pasteur",
+        "Edward Jenner"
+      ],
+      "correctAnswer": "Jonas Salk",
+      "explanation": "Jonas Salk developed the first successful polio vaccine, using killed virus, in 1955. Albert Sabin later made an oral vaccine.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-062",
+      "gameType": "final-showdown",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which structure divided Berlin from 1961 to 1989?",
+      "choices": [
+        "Hadrian’s Wall",
+        "Berlin Wall",
+        "Maginot Line",
+        "Great Wall"
+      ],
+      "correctAnswer": "Berlin Wall",
+      "explanation": "The Berlin Wall was built in 1961 and opened on 9 November 1989.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-063",
+      "gameType": "final-showdown",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which country lies on the Jutland Peninsula?",
+      "choices": [
+        "Norway",
+        "Sweden",
+        "Denmark",
+        "Netherlands"
+      ],
+      "correctAnswer": "Denmark",
+      "explanation": "Denmark is on the Jutland Peninsula, which extends north from Germany.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-064",
+      "gameType": "final-showdown",
+      "category": "Art",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which artist painted the ‘Sunflowers’ series?",
+      "choices": [
+        "Claude Monet",
+        "Paul Gauguin",
+        "Pablo Picasso",
+        "Vincent van Gogh"
+      ],
+      "correctAnswer": "Vincent van Gogh",
+      "explanation": "Vincent van Gogh painted his famous Sunflowers pictures in Arles in 1888 and 1889.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-065",
+      "gameType": "final-showdown",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who wrote the fantasy trilogy ‘His Dark Materials’?",
+      "choices": [
+        "Philip Pullman",
+        "C. S. Lewis",
+        "J. K. Rowling",
+        "Terry Pratchett"
+      ],
+      "correctAnswer": "Philip Pullman",
+      "explanation": "Philip Pullman wrote His Dark Materials, which begins with Northern Lights, also known as The Golden Compass.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-066",
+      "gameType": "final-showdown",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which Irish band was formed in Dublin in 1976 and includes Bono?",
+      "choices": [
+        "The Cranberries",
+        "U2",
+        "Thin Lizzy",
+        "The Boomtown Rats"
+      ],
+      "correctAnswer": "U2",
+      "explanation": "U2 formed in Dublin in 1976. Bono is its lead singer.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-067",
+      "gameType": "final-showdown",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which film features the line ‘Here’s looking at you, kid’?",
+      "choices": [
+        "Gone with the Wind",
+        "Citizen Kane",
+        "Casablanca",
+        "The Maltese Falcon"
+      ],
+      "correctAnswer": "Casablanca",
+      "explanation": "That line is spoken by Humphrey Bogart’s character Rick in Casablanca, released in 1942.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-068",
+      "gameType": "final-showdown",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which country has won the most Summer Olympic gold medals?",
+      "choices": [
+        "Soviet Union",
+        "China",
+        "Great Britain",
+        "United States"
+      ],
+      "correctAnswer": "United States",
+      "explanation": "The United States has won more Summer Olympic gold medals than any other country.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-069",
+      "gameType": "final-showdown",
+      "category": "Maths",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which unit of length is equal to 1,000 metres?",
+      "choices": [
+        "Kilometre",
+        "Centimetre",
+        "Millimetre",
+        "Hectometre"
+      ],
+      "correctAnswer": "Kilometre",
+      "explanation": "One kilometre is equal to 1,000 metres.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-070",
+      "gameType": "final-showdown",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which vegetable is used to make sauerkraut?",
+      "choices": [
+        "Onion",
+        "Cabbage",
+        "Cucumber",
+        "Turnip"
+      ],
+      "correctAnswer": "Cabbage",
+      "explanation": "Sauerkraut is made from cabbage that has been fermented with salt.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-071",
+      "gameType": "final-showdown",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What is the most abundant element in the Sun?",
+      "choices": [
+        "Helium",
+        "Carbon",
+        "Hydrogen",
+        "Oxygen"
+      ],
+      "correctAnswer": "Hydrogen",
+      "explanation": "The Sun is made mostly of hydrogen, which turns into helium through nuclear fusion.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-072",
+      "gameType": "final-showdown",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did the French Revolution begin?",
+      "choices": [
+        "1776",
+        "1804",
+        "1848",
+        "1789"
+      ],
+      "correctAnswer": "1789",
+      "explanation": "The French Revolution began in 1789, when the Bastille was stormed on 14 July.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-073",
+      "gameType": "final-showdown",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which sea lies between Italy and Croatia?",
+      "choices": [
+        "Adriatic Sea",
+        "Tyrrhenian Sea",
+        "Ionian Sea",
+        "Aegean Sea"
+      ],
+      "correctAnswer": "Adriatic Sea",
+      "explanation": "The Adriatic Sea separates the east coast of Italy from Croatia and the western Balkans.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-074",
+      "gameType": "final-showdown",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who wrote ‘The Handmaid’s Tale’?",
+      "choices": [
+        "Toni Morrison",
+        "Margaret Atwood",
+        "Virginia Woolf",
+        "Doris Lessing"
+      ],
+      "correctAnswer": "Margaret Atwood",
+      "explanation": "Margaret Atwood published The Handmaid’s Tale in 1985.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-075",
+      "gameType": "final-showdown",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which French singer is famous for the song ‘La Vie en Rose’?",
+      "choices": [
+        "Dalida",
+        "Juliette Gréco",
+        "Édith Piaf",
+        "Céline Dion"
+      ],
+      "correctAnswer": "Édith Piaf",
+      "explanation": "Édith Piaf recorded La Vie en Rose in 1947.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-076",
+      "gameType": "final-showdown",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who directed the 1941 film ‘Citizen Kane’?",
+      "choices": [
+        "Alfred Hitchcock",
+        "John Ford",
+        "Howard Hawks",
+        "Orson Welles"
+      ],
+      "correctAnswer": "Orson Welles",
+      "explanation": "Orson Welles directed and starred in Citizen Kane, released in 1941.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-077",
+      "gameType": "final-showdown",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In golf, what is a score of two under par on a hole called?",
+      "choices": [
+        "Eagle",
+        "Birdie",
+        "Albatross",
+        "Bogey"
+      ],
+      "correctAnswer": "Eagle",
+      "explanation": "Two strokes under par on a hole is an eagle. Three under par is an albatross.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-078",
+      "gameType": "final-showdown",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which Japanese food is made from fermented soybeans?",
+      "choices": [
+        "Miso",
+        "Natto",
+        "Tofu",
+        "Sushi"
+      ],
+      "correctAnswer": "Natto",
+      "explanation": "Natto is made from whole soybeans fermented with a bacterium. It has a strong flavour and sticky texture.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-079",
+      "gameType": "final-showdown",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Where in the human body are the smallest bones found?",
+      "choices": [
+        "Hand",
+        "Foot",
+        "Ear",
+        "Spine"
+      ],
+      "correctAnswer": "Ear",
+      "explanation": "The three tiny ossicles in the middle ear are the smallest bones in the human body.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-080",
+      "gameType": "final-showdown",
+      "category": "History",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which British monarch gave the first royal Christmas message on radio?",
+      "choices": [
+        "George VI",
+        "Edward VII",
+        "Victoria",
+        "George V"
+      ],
+      "correctAnswer": "George V",
+      "explanation": "King George V broadcast the first royal Christmas message on the radio in 1932.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-081",
+      "gameType": "final-showdown",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which US state is known as the Sunshine State?",
+      "choices": [
+        "Florida",
+        "California",
+        "Texas",
+        "Arizona"
+      ],
+      "correctAnswer": "Florida",
+      "explanation": "Florida is nicknamed the Sunshine State.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-082",
+      "gameType": "final-showdown",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who created the character Jay Gatsby?",
+      "choices": [
+        "Ernest Hemingway",
+        "F. Scott Fitzgerald",
+        "John Steinbeck",
+        "Truman Capote"
+      ],
+      "correctAnswer": "F. Scott Fitzgerald",
+      "explanation": "F. Scott Fitzgerald wrote The Great Gatsby, published in 1925.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-083",
+      "gameType": "final-showdown",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which band recorded the album ‘A Night at the Opera’?",
+      "choices": [
+        "Led Zeppelin",
+        "The Who",
+        "Queen",
+        "The Rolling Stones"
+      ],
+      "correctAnswer": "Queen",
+      "explanation": "Queen released A Night at the Opera in 1975. It includes the song Bohemian Rhapsody.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-084",
+      "gameType": "final-showdown",
+      "category": "Movies",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which actor starred as Rocky Balboa in the Rocky films?",
+      "choices": [
+        "Arnold Schwarzenegger",
+        "Bruce Willis",
+        "Al Pacino",
+        "Sylvester Stallone"
+      ],
+      "correctAnswer": "Sylvester Stallone",
+      "explanation": "Sylvester Stallone wrote and starred in Rocky, released in 1976.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-085",
+      "gameType": "final-showdown",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which boxer became world heavyweight champion at the age of 45?",
+      "choices": [
+        "George Foreman",
+        "Muhammad Ali",
+        "Mike Tyson",
+        "Lennox Lewis"
+      ],
+      "correctAnswer": "George Foreman",
+      "explanation": "George Foreman regained the world heavyweight title in 1994 at the age of 45.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-086",
+      "gameType": "final-showdown",
+      "category": "Food and Drink",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which spice comes from the seed pods of a plant in the ginger family?",
+      "choices": [
+        "Cinnamon",
+        "Cardamom",
+        "Clove",
+        "Nutmeg"
+      ],
+      "correctAnswer": "Cardamom",
+      "explanation": "Cardamom comes from the seed pods of plants in the ginger family, Zingiberaceae.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-087",
+      "gameType": "final-showdown",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which organ in the human body filters blood to make urine?",
+      "choices": [
+        "Liver",
+        "Lungs",
+        "Kidneys",
+        "Stomach"
+      ],
+      "correctAnswer": "Kidneys",
+      "explanation": "The kidneys filter waste from the blood and produce urine.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-088",
+      "gameType": "final-showdown",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which country was the first to give women the right to vote in national elections?",
+      "choices": [
+        "Australia",
+        "United States",
+        "United Kingdom",
+        "New Zealand"
+      ],
+      "correctAnswer": "New Zealand",
+      "explanation": "New Zealand gave women the vote in 1893.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-089",
+      "gameType": "final-showdown",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which South American country has the longest Pacific coastline?",
+      "choices": [
+        "Chile",
+        "Peru",
+        "Colombia",
+        "Ecuador"
+      ],
+      "correctAnswer": "Chile",
+      "explanation": "Chile has a long, narrow Pacific coastline of about 6,400 km.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-090",
+      "gameType": "final-showdown",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who wrote ‘Brave New World’?",
+      "choices": [
+        "George Orwell",
+        "Aldous Huxley",
+        "Ray Bradbury",
+        "H. G. Wells"
+      ],
+      "correctAnswer": "Aldous Huxley",
+      "explanation": "Aldous Huxley published Brave New World in 1932.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-091",
+      "gameType": "final-showdown",
+      "category": "Music",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which composer wrote the ‘New World Symphony’?",
+      "choices": [
+        "Bedřich Smetana",
+        "Johannes Brahms",
+        "Antonín Dvořák",
+        "Gustav Mahler"
+      ],
+      "correctAnswer": "Antonín Dvořák",
+      "explanation": "Antonín Dvořák wrote his Ninth Symphony, From the New World, in 1893 while living in the United States.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-092",
+      "gameType": "final-showdown",
+      "category": "Movies",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "Which film won Best Picture at the 2020 Academy Awards?",
+      "choices": [
+        "1917",
+        "Joker",
+        "Once Upon a Time in Hollywood",
+        "Parasite"
+      ],
+      "correctAnswer": "Parasite",
+      "explanation": "Parasite, directed by Bong Joon-ho, became the first non-English-language film to win the Academy Award for Best Picture.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-093",
+      "gameType": "final-showdown",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which sport uses the terms ‘googly’, ‘yorker’ and ‘maiden over’?",
+      "choices": [
+        "Cricket",
+        "Baseball",
+        "Rounders",
+        "Bowling"
+      ],
+      "correctAnswer": "Cricket",
+      "explanation": "These are all cricket terms. A yorker is a delivery that pitches near the batter’s feet.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-094",
+      "gameType": "final-showdown",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which country is the largest producer of tea in the world?",
+      "choices": [
+        "India",
+        "China",
+        "Kenya",
+        "Sri Lanka"
+      ],
+      "correctAnswer": "China",
+      "explanation": "China is the world’s largest tea producer, followed by India.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-095",
+      "gameType": "final-showdown",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which element has the atomic number 6?",
+      "choices": [
+        "Nitrogen",
+        "Oxygen",
+        "Carbon",
+        "Boron"
+      ],
+      "correctAnswer": "Carbon",
+      "explanation": "Carbon has six protons in its nucleus, so its atomic number is 6.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-096",
+      "gameType": "final-showdown",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who was the last Tsar of Russia?",
+      "choices": [
+        "Alexander II",
+        "Peter III",
+        "Paul I",
+        "Nicholas II"
+      ],
+      "correctAnswer": "Nicholas II",
+      "explanation": "Nicholas II abdicated in 1917 and was executed with his family in 1918.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-097",
+      "gameType": "final-showdown",
+      "category": "Geography",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "What is the capital city of Morocco?",
+      "choices": [
+        "Rabat",
+        "Casablanca",
+        "Marrakesh",
+        "Fez"
+      ],
+      "correctAnswer": "Rabat",
+      "explanation": "Rabat is the capital of Morocco. Casablanca is its largest city.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-098",
+      "gameType": "final-showdown",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Who wrote ‘The Picture of Dorian Gray’?",
+      "choices": [
+        "George Bernard Shaw",
+        "Oscar Wilde",
+        "Charles Dickens",
+        "Thomas Hardy"
+      ],
+      "correctAnswer": "Oscar Wilde",
+      "explanation": "Oscar Wilde wrote The Picture of Dorian Gray, published in 1890.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-099",
+      "gameType": "final-showdown",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which city hosted the Summer Olympics in 1908, 1948 and 2012?",
+      "choices": [
+        "Paris",
+        "Berlin",
+        "London",
+        "Rome"
+      ],
+      "correctAnswer": "London",
+      "explanation": "London is the only city to have hosted the Summer Olympics three times: in 1908, 1948 and 2012.",
+      "familyFriendly": true
+    },
+    {
+      "id": "fs-100",
+      "gameType": "final-showdown",
+      "category": "Food and Drink",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "Which type of rice is traditionally used to make paella?",
+      "choices": [
+        "Basmati",
+        "Jasmine",
+        "Arborio",
+        "Bomba"
+      ],
+      "correctAnswer": "Bomba",
+      "explanation": "Bomba is a short-grain rice from Spain that absorbs a lot of liquid without turning mushy, which makes it ideal for paella.",
+      "familyFriendly": true
+    }
+  ]
+}

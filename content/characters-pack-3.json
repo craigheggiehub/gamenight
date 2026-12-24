@@ -1,0 +1,673 @@
+{
+  "pack": "character-quiz-pack-3",
+  "version": "1.0.0",
+  "items": [
+    {
+      "id": "char-072",
+      "gameType": "character-quiz",
+      "category": "Video Game Characters",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which video game hero wears heavy green armour with a bright green visor and a red chest light?",
+      "choices": [
+        "Doom Slayer",
+        "Commander Shepard",
+        "Arthur Morgan",
+        "Clank"
+      ],
+      "correctAnswer": "Doom Slayer",
+      "explanation": "Doom Slayer wears heavy green armour, a green visor and a glowing red chest panel.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-72.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-073",
+      "gameType": "character-quiz",
+      "category": "Video Game Characters",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which video game hero wears black armour with red stripes and an N7 badge?",
+      "choices": [
+        "Joel",
+        "Commander Shepard",
+        "2B",
+        "Diddy Kong"
+      ],
+      "correctAnswer": "Commander Shepard",
+      "explanation": "Commander Shepard wears black armour with red stripes and the white and red N7 badge.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-73.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-074",
+      "gameType": "character-quiz",
+      "category": "Video Game Characters",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which video game hero is a bearded survivor in a plaid shirt with a backpack?",
+      "choices": [
+        "Ratchet",
+        "Ellie",
+        "Joel",
+        "Tails"
+      ],
+      "correctAnswer": "Joel",
+      "explanation": "Joel is the bearded survivor from The Last of Us, with a plaid shirt and a backpack.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-74.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-075",
+      "gameType": "character-quiz",
+      "category": "Video Game Characters",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which video game hero is a freckled young survivor with red hair and a yellow backpack strap?",
+      "choices": [
+        "Doom Slayer",
+        "Arthur Morgan",
+        "Clank",
+        "Ellie"
+      ],
+      "correctAnswer": "Ellie",
+      "explanation": "Ellie is the freckled, red-haired survivor from The Last of Us, with a yellow backpack strap.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-75.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-076",
+      "gameType": "character-quiz",
+      "category": "Video Game Characters",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which video game cowboy wears a black hat, a red shirt and a leather satchel strap?",
+      "choices": [
+        "Arthur Morgan",
+        "2B",
+        "Diddy Kong",
+        "Commander Shepard"
+      ],
+      "correctAnswer": "Arthur Morgan",
+      "explanation": "Arthur Morgan is the cowboy from Red Dead Redemption 2, in a black hat, red shirt and leather satchel.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-76.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-077",
+      "gameType": "character-quiz",
+      "category": "Video Game Characters",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which video game android has short white hair, a black blindfold and a black dress?",
+      "choices": [
+        "Ratchet",
+        "2B",
+        "Tails",
+        "Joel"
+      ],
+      "correctAnswer": "2B",
+      "explanation": "2B is the android from NieR: Automata, with short white hair, a black blindfold and a black dress.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-77.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-078",
+      "gameType": "character-quiz",
+      "category": "Video Game Characters",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which video game hero is an orange furry mechanic with pointed ears and goggles?",
+      "choices": [
+        "Doom Slayer",
+        "Clank",
+        "Ratchet",
+        "Ellie"
+      ],
+      "correctAnswer": "Ratchet",
+      "explanation": "Ratchet is the orange lombax mechanic with pointed ears, goggles and a wrench.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-78.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-079",
+      "gameType": "character-quiz",
+      "category": "Video Game Characters",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which video game hero is a small silver robot with glowing green eyes and a blue chest light?",
+      "choices": [
+        "Arthur Morgan",
+        "Diddy Kong",
+        "Commander Shepard",
+        "Clank"
+      ],
+      "correctAnswer": "Clank",
+      "explanation": "Clank is the small silver robot with green eyes and a glowing blue light on his chest.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-79.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-080",
+      "gameType": "character-quiz",
+      "category": "Video Game Characters",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which video game character is a small brown monkey with a red cap and a red shirt with yellow stars?",
+      "choices": [
+        "Diddy Kong",
+        "Tails",
+        "Joel",
+        "2B"
+      ],
+      "correctAnswer": "Diddy Kong",
+      "explanation": "Diddy Kong is the brown monkey in a red cap and a red shirt with yellow stars.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-80.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-081",
+      "gameType": "character-quiz",
+      "category": "Video Game Characters",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which video game character is an orange fox with blue eyes, a white muzzle and a white glove?",
+      "choices": [
+        "Doom Slayer",
+        "Tails",
+        "Ellie",
+        "Ratchet"
+      ],
+      "correctAnswer": "Tails",
+      "explanation": "Tails is the orange fox with blue eyes, white gloves and two bushy tails.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-81.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-082",
+      "gameType": "character-quiz",
+      "category": "Film Characters",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which film wizard wears a tall grey hat and has a long grey beard?",
+      "choices": [
+        "Paddington Bear",
+        "Han Solo",
+        "Gandalf",
+        "Princess Leia"
+      ],
+      "correctAnswer": "Gandalf",
+      "explanation": "Gandalf is the wizard from The Lord of the Rings, with a tall grey hat, a long grey beard and a wooden staff.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-82.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-083",
+      "gameType": "character-quiz",
+      "category": "Film Characters",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which film hero is a small hobbit with curly brown hair, a green cloak and a glowing golden ring?",
+      "choices": [
+        "Han Solo",
+        "Neo",
+        "Gandalf",
+        "Frodo Baggins"
+      ],
+      "correctAnswer": "Frodo Baggins",
+      "explanation": "Frodo Baggins is the hobbit from The Lord of the Rings, with curly brown hair, a green cloak and a golden ring.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-83.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-084",
+      "gameType": "character-quiz",
+      "category": "Film Characters",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which film hero has blond hair, a black tunic and a glowing green lightsaber?",
+      "choices": [
+        "Luke Skywalker",
+        "Rocky Balboa",
+        "Frodo Baggins",
+        "Neo"
+      ],
+      "correctAnswer": "Luke Skywalker",
+      "explanation": "Luke Skywalker is the Star Wars hero with blond hair, a black tunic and a green lightsaber.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-84.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-085",
+      "gameType": "character-quiz",
+      "category": "Film Characters",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which film princess has dark hair in two side buns and wears a white dress?",
+      "choices": [
+        "Paddington Bear",
+        "Princess Leia",
+        "Luke Skywalker",
+        "Rocky Balboa"
+      ],
+      "correctAnswer": "Princess Leia",
+      "explanation": "Princess Leia is the Star Wars princess with dark hair in two side buns and a white dress.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-85.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-086",
+      "gameType": "character-quiz",
+      "category": "Film Characters",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which film hero wears a brown jacket over a white shirt and a dark waistcoat?",
+      "choices": [
+        "Princess Leia",
+        "Gandalf",
+        "Han Solo",
+        "Paddington Bear"
+      ],
+      "correctAnswer": "Han Solo",
+      "explanation": "Han Solo is the Star Wars pilot in a brown jacket, white shirt and dark waistcoat, with a blaster.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-86.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-087",
+      "gameType": "character-quiz",
+      "category": "Film Characters",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which film hero wears small black sunglasses and a long black coat?",
+      "choices": [
+        "Gandalf",
+        "Frodo Baggins",
+        "Han Solo",
+        "Neo"
+      ],
+      "correctAnswer": "Neo",
+      "explanation": "Neo is the hero from The Matrix, with small black sunglasses and a long black coat.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-87.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-088",
+      "gameType": "character-quiz",
+      "category": "Film Characters",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which film boxer wears a black hat, a grey hoodie and red boxing gloves?",
+      "choices": [
+        "Rocky Balboa",
+        "Luke Skywalker",
+        "Neo",
+        "Frodo Baggins"
+      ],
+      "correctAnswer": "Rocky Balboa",
+      "explanation": "Rocky Balboa is the boxer in a black hat and grey hoodie with red boxing gloves.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-88.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-089",
+      "gameType": "character-quiz",
+      "category": "Film Characters",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which film bear wears a red hat, a blue duffle coat and carries a brown suitcase?",
+      "choices": [
+        "Princess Leia",
+        "Paddington Bear",
+        "Rocky Balboa",
+        "Luke Skywalker"
+      ],
+      "correctAnswer": "Paddington Bear",
+      "explanation": "Paddington Bear is the bear from Peru with a red hat, a blue duffle coat and a brown suitcase.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-89.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-090",
+      "gameType": "character-quiz",
+      "category": "Pocket Creatures",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which pocket creature is an orange dragon with teal wings and a flame on its tail?",
+      "choices": [
+        "Squirtle",
+        "Meowth",
+        "Charizard",
+        "Snorlax"
+      ],
+      "correctAnswer": "Charizard",
+      "explanation": "Charizard is the orange dragon with teal wings and a flame burning on the tip of its tail.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-90.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-091",
+      "gameType": "character-quiz",
+      "category": "Pocket Creatures",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which pocket creature is a teal-green animal with red eyes and a green plant bulb on its back?",
+      "choices": [
+        "Gengar",
+        "Lucario",
+        "Jigglypuff",
+        "Bulbasaur"
+      ],
+      "correctAnswer": "Bulbasaur",
+      "explanation": "Bulbasaur is the teal-green creature with red eyes and a large green plant bulb on its back.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-91.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-092",
+      "gameType": "character-quiz",
+      "category": "Pocket Creatures",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which pocket creature is a light blue turtle with a brown shell and a curly tail?",
+      "choices": [
+        "Squirtle",
+        "Charizard",
+        "Eevee",
+        "Mewtwo"
+      ],
+      "correctAnswer": "Squirtle",
+      "explanation": "Squirtle is the light blue turtle with a brown shell, a cream belly and a curly tail.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-92.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-093",
+      "gameType": "character-quiz",
+      "category": "Pocket Creatures",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which pocket creature is a round pink ball with pointed ears, big blue eyes and a curl of hair?",
+      "choices": [
+        "Bulbasaur",
+        "Jigglypuff",
+        "Snorlax",
+        "Charmander"
+      ],
+      "correctAnswer": "Jigglypuff",
+      "explanation": "Jigglypuff is the round pink creature with pointed ears, big blue eyes and a curl of hair.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-93.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-094",
+      "gameType": "character-quiz",
+      "category": "Pocket Creatures",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which pocket creature is a brown fox-like animal with tall ears and a fluffy cream collar?",
+      "choices": [
+        "Gengar",
+        "Squirtle",
+        "Eevee",
+        "Meowth"
+      ],
+      "correctAnswer": "Eevee",
+      "explanation": "Eevee is the brown fox-like creature with tall ears, a fluffy cream collar and a bushy tail.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-94.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-095",
+      "gameType": "character-quiz",
+      "category": "Pocket Creatures",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which pocket creature is a huge sleepy blue-green giant with a cream face and belly?",
+      "choices": [
+        "Lucario",
+        "Jigglypuff",
+        "Mewtwo",
+        "Snorlax"
+      ],
+      "correctAnswer": "Snorlax",
+      "explanation": "Snorlax is the huge sleepy blue-green creature with a cream face and belly.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-95.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-096",
+      "gameType": "character-quiz",
+      "category": "Pocket Creatures",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which pocket creature is a round purple ghost with spikes, red eyes and a huge white grin?",
+      "choices": [
+        "Gengar",
+        "Eevee",
+        "Charmander",
+        "Charizard"
+      ],
+      "correctAnswer": "Gengar",
+      "explanation": "Gengar is the round purple ghost with spikes, red eyes and a huge white toothy grin.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-96.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-097",
+      "gameType": "character-quiz",
+      "category": "Pocket Creatures",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which pocket creature is a pale purple feline with purple eyes and a long purple tail?",
+      "choices": [
+        "Snorlax",
+        "Mewtwo",
+        "Meowth",
+        "Bulbasaur"
+      ],
+      "correctAnswer": "Mewtwo",
+      "explanation": "Mewtwo is the pale purple feline with purple eyes, a tube on its neck and a long purple tail.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-97.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-098",
+      "gameType": "character-quiz",
+      "category": "Pocket Creatures",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which pocket creature is a small orange lizard with blue eyes and a flame at the tip of its tail?",
+      "choices": [
+        "Lucario",
+        "Gengar",
+        "Charmander",
+        "Squirtle"
+      ],
+      "correctAnswer": "Charmander",
+      "explanation": "Charmander is the small orange lizard with blue eyes, a cream belly and a flame on its tail.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-98.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-099",
+      "gameType": "character-quiz",
+      "category": "Pocket Creatures",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which pocket creature is a cream cat with a gold coin on its forehead and whiskers?",
+      "choices": [
+        "Jigglypuff",
+        "Mewtwo",
+        "Charizard",
+        "Meowth"
+      ],
+      "correctAnswer": "Meowth",
+      "explanation": "Meowth is the cream cat with a gold coin on its forehead, whiskers and a curled tail.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-99.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    },
+    {
+      "id": "char-100",
+      "gameType": "character-quiz",
+      "category": "Pocket Creatures",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "Which pocket creature is a blue and black jackal with red eyes and steel spikes on its paws?",
+      "choices": [
+        "Lucario",
+        "Charmander",
+        "Bulbasaur",
+        "Eevee"
+      ],
+      "correctAnswer": "Lucario",
+      "explanation": "Lucario is the blue and black jackal with red eyes and steel spikes on its paws and chest.",
+      "media": {
+        "type": "image",
+        "url": "/characters/char-100.svg",
+        "alt": "Cartoon character portrait"
+      },
+      "licence": "Original vector art made for Game Night",
+      "familyFriendly": true
+    }
+  ]
+}

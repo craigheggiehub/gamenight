@@ -243,35 +243,35 @@
     {
       "id": "ooo3-015",
       "gameType": "odd-one-out",
-      "category": "Animals",
+      "category": "Science",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Eagle, Emu, Ostrich, Penguin — which is the odd one out?",
+      "prompt": "Rubber, Aluminium, Copper, Iron — which is the odd one out?",
       "choices": [
-        "Eagle",
-        "Emu",
-        "Ostrich",
-        "Penguin"
+        "Rubber",
+        "Aluminium",
+        "Copper",
+        "Iron"
       ],
-      "correctAnswer": "Eagle",
-      "explanation": "An eagle can fly. The others are flightless birds.",
+      "correctAnswer": "Rubber",
+      "explanation": "Rubber is not a metal. Aluminium, copper and iron are metals.",
       "familyFriendly": true
     },
     {
       "id": "ooo3-016",
       "gameType": "odd-one-out",
-      "category": "Animals",
-      "difficulty": "medium",
+      "category": "Human Body",
+      "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Crocodile, Iguana, Alligator, Caiman — which is the odd one out?",
+      "prompt": "Ear, Eye, Knee, Nose — which is the odd one out?",
       "choices": [
-        "Crocodile",
-        "Iguana",
-        "Alligator",
-        "Caiman"
+        "Ear",
+        "Eye",
+        "Knee",
+        "Nose"
       ],
-      "correctAnswer": "Iguana",
-      "explanation": "An iguana is a lizard. The others are crocodilians.",
+      "correctAnswer": "Knee",
+      "explanation": "A knee is a joint, not a sense organ. You see with your eyes, hear with your ears and smell with your nose.",
       "familyFriendly": true
     },
     {
@@ -447,35 +447,35 @@
     {
       "id": "ooo3-027",
       "gameType": "odd-one-out",
-      "category": "Science",
-      "difficulty": "medium",
+      "category": "People",
+      "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Nucleus, Electron, Neutron, Proton — which is the odd one out?",
+      "prompt": "Einstein, Newton, Curie, Mozart — which is the odd one out?",
       "choices": [
-        "Nucleus",
-        "Electron",
-        "Neutron",
-        "Proton"
+        "Einstein",
+        "Newton",
+        "Curie",
+        "Mozart"
       ],
-      "correctAnswer": "Nucleus",
-      "explanation": "A nucleus is made of protons and neutrons. The others are subatomic particles.",
+      "correctAnswer": "Mozart",
+      "explanation": "Mozart was a composer. Einstein, Newton and Curie were scientists.",
       "familyFriendly": true
     },
     {
       "id": "ooo3-028",
       "gameType": "odd-one-out",
-      "category": "Science",
+      "category": "Technology",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Gold, Quartz, Copper, Silver — which is the odd one out?",
+      "prompt": "Robot, Toaster, Laptop, Bicycle — which is the odd one out?",
       "choices": [
-        "Gold",
-        "Quartz",
-        "Copper",
-        "Silver"
+        "Robot",
+        "Toaster",
+        "Laptop",
+        "Bicycle"
       ],
-      "correctAnswer": "Quartz",
-      "explanation": "Quartz is a mineral, not a metal. The others are metals.",
+      "correctAnswer": "Bicycle",
+      "explanation": "A bicycle uses human power. Robots, toasters and laptops use electricity.",
       "familyFriendly": true
     },
     {
@@ -532,18 +532,18 @@
     {
       "id": "ooo3-032",
       "gameType": "odd-one-out",
-      "category": "Space",
-      "difficulty": "medium",
+      "category": "Food and Drink",
+      "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Mercury, Ceres, Venus, Earth — which is the odd one out?",
+      "prompt": "Pineapple, Banana, Lemon, Potato — which is the odd one out?",
       "choices": [
-        "Mercury",
-        "Ceres",
-        "Venus",
-        "Earth"
+        "Pineapple",
+        "Banana",
+        "Lemon",
+        "Potato"
       ],
-      "correctAnswer": "Ceres",
-      "explanation": "Ceres is a dwarf planet. The others are planets.",
+      "correctAnswer": "Potato",
+      "explanation": "A potato is a vegetable. Pineapple, banana and lemon are fruits.",
       "familyFriendly": true
     },
     {
@@ -634,18 +634,18 @@
     {
       "id": "ooo3-038",
       "gameType": "odd-one-out",
-      "category": "Maths",
+      "category": "Calendar",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "2, 8, 4, 9 — which is the odd one out?",
+      "prompt": "January, March, June, July — which is the odd one out?",
       "choices": [
-        "2",
-        "8",
-        "4",
-        "9"
+        "January",
+        "March",
+        "June",
+        "July"
       ],
-      "correctAnswer": "9",
-      "explanation": "9 is not a power of two and is odd. 2, 4 and 8 are powers of two and are even.",
+      "correctAnswer": "June",
+      "explanation": "June has 30 days. January, March and July each have 31 days.",
       "familyFriendly": true
     },
     {
@@ -821,18 +821,18 @@
     {
       "id": "ooo3-049",
       "gameType": "odd-one-out",
-      "category": "Music",
-      "difficulty": "medium",
+      "category": "Home",
+      "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Flute, Clarinet, Trumpet, Oboe — which is the odd one out?",
+      "prompt": "Teacup, Mug, Glass, Plate — which is the odd one out?",
       "choices": [
-        "Flute",
-        "Clarinet",
-        "Trumpet",
-        "Oboe"
+        "Teacup",
+        "Mug",
+        "Glass",
+        "Plate"
       ],
-      "correctAnswer": "Trumpet",
-      "explanation": "A trumpet is a brass instrument. The others are woodwind instruments.",
+      "correctAnswer": "Plate",
+      "explanation": "A plate is flat and used for serving food. A teacup, mug and glass are drinking vessels.",
       "familyFriendly": true
     },
     {
@@ -940,18 +940,18 @@
     {
       "id": "ooo3-056",
       "gameType": "odd-one-out",
-      "category": "Sports",
+      "category": "Animals",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Tennis, Rugby, Squash, Badminton — which is the odd one out?",
+      "prompt": "Python, Cobra, Viper, Salamander — which is the odd one out?",
       "choices": [
-        "Tennis",
-        "Rugby",
-        "Squash",
-        "Badminton"
+        "Python",
+        "Cobra",
+        "Viper",
+        "Salamander"
       ],
-      "correctAnswer": "Rugby",
-      "explanation": "Rugby is not a racket sport. Tennis, badminton and squash are played with rackets.",
+      "correctAnswer": "Salamander",
+      "explanation": "A salamander is an amphibian. Pythons, cobras and vipers are snakes.",
       "familyFriendly": true
     },
     {
@@ -1008,18 +1008,18 @@
     {
       "id": "ooo3-060",
       "gameType": "odd-one-out",
-      "category": "Sports",
+      "category": "Art and Music",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Silver, Plastic, Gold, Bronze — which is the odd one out?",
+      "prompt": "Painting, Sculpture, Symphony, Drawing — which is the odd one out?",
       "choices": [
-        "Silver",
-        "Plastic",
-        "Gold",
-        "Bronze"
+        "Painting",
+        "Sculpture",
+        "Symphony",
+        "Drawing"
       ],
-      "correctAnswer": "Plastic",
-      "explanation": "Plastic is not a medal. The others are medal colours.",
+      "correctAnswer": "Symphony",
+      "explanation": "A symphony is a piece of music. Paintings, sculptures and drawings are visual art.",
       "familyFriendly": true
     },
     {
@@ -1144,18 +1144,18 @@
     {
       "id": "ooo3-068",
       "gameType": "odd-one-out",
-      "category": "Geography",
+      "category": "Everyday",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Greece, USA, Italy, Spain — which is the odd one out?",
+      "prompt": "Crown, Necklace, Ring, Hammer — which is the odd one out?",
       "choices": [
-        "Greece",
-        "USA",
-        "Italy",
-        "Spain"
+        "Crown",
+        "Necklace",
+        "Ring",
+        "Hammer"
       ],
-      "correctAnswer": "USA",
-      "explanation": "The USA is not in Europe. The others are European countries.",
+      "correctAnswer": "Hammer",
+      "explanation": "A hammer is a tool. A crown, necklace and ring are jewellery.",
       "familyFriendly": true
     },
     {
@@ -1181,15 +1181,15 @@
       "category": "Geography",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Pacific, Atlantic, Indian, Everest — which is the odd one out?",
+      "prompt": "France, Germany, Spain, Tokyo — which is the odd one out?",
       "choices": [
-        "Pacific",
-        "Atlantic",
-        "Indian",
-        "Everest"
+        "France",
+        "Germany",
+        "Spain",
+        "Tokyo"
       ],
-      "correctAnswer": "Everest",
-      "explanation": "Everest is a mountain. The others are oceans.",
+      "correctAnswer": "Tokyo",
+      "explanation": "Tokyo is a city. France, Germany and Spain are countries.",
       "familyFriendly": true
     },
     {
@@ -1212,52 +1212,52 @@
     {
       "id": "ooo3-072",
       "gameType": "odd-one-out",
-      "category": "Geography",
+      "category": "Food and Drink",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Severn, Snowdon, Trent, Thames — which is the odd one out?",
+      "prompt": "Broccoli, Cabbage, Carrot, Cherry — which is the odd one out?",
       "choices": [
-        "Severn",
-        "Snowdon",
-        "Trent",
-        "Thames"
+        "Broccoli",
+        "Cabbage",
+        "Carrot",
+        "Cherry"
       ],
-      "correctAnswer": "Snowdon",
-      "explanation": "Snowdon is a mountain. The others are rivers.",
+      "correctAnswer": "Cherry",
+      "explanation": "A cherry is a fruit. Broccoli, cabbage and carrots are vegetables.",
       "familyFriendly": true
     },
     {
       "id": "ooo3-073",
       "gameType": "odd-one-out",
-      "category": "United Kingdom",
+      "category": "Transport",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Glasgow, Edinburgh, Cardiff, Aberdeen — which is the odd one out?",
+      "prompt": "Bus, Tram, Train, Aeroplane — which is the odd one out?",
       "choices": [
-        "Glasgow",
-        "Edinburgh",
-        "Cardiff",
-        "Aberdeen"
+        "Bus",
+        "Tram",
+        "Train",
+        "Aeroplane"
       ],
-      "correctAnswer": "Cardiff",
-      "explanation": "Cardiff is in Wales. The others are cities in Scotland.",
+      "correctAnswer": "Aeroplane",
+      "explanation": "An aeroplane flies. Buses, trams and trains travel on land.",
       "familyFriendly": true
     },
     {
       "id": "ooo3-074",
       "gameType": "odd-one-out",
-      "category": "Literature",
-      "difficulty": "medium",
+      "category": "Shapes",
+      "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "King Lear, Macbeth, Hamlet, Ulysses — which is the odd one out?",
+      "prompt": "Triangle, Square, Pentagon, Sphere — which is the odd one out?",
       "choices": [
-        "King Lear",
-        "Macbeth",
-        "Hamlet",
-        "Ulysses"
+        "Triangle",
+        "Square",
+        "Pentagon",
+        "Sphere"
       ],
-      "correctAnswer": "Ulysses",
-      "explanation": "Ulysses is a novel by James Joyce. The others are plays by Shakespeare.",
+      "correctAnswer": "Sphere",
+      "explanation": "A sphere is a 3D solid. A triangle, square and pentagon are flat 2D shapes.",
       "familyFriendly": true
     },
     {
@@ -1453,15 +1453,15 @@
       "category": "Everyday",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Postcard, Envelope, Stamp, Kettle — which is the odd one out?",
+      "prompt": "Toaster, Kettle, Candle, Lamp — which is the odd one out?",
       "choices": [
-        "Postcard",
-        "Envelope",
-        "Stamp",
-        "Kettle"
+        "Toaster",
+        "Kettle",
+        "Candle",
+        "Lamp"
       ],
-      "correctAnswer": "Kettle",
-      "explanation": "A kettle is used for boiling water. The others are for sending post.",
+      "correctAnswer": "Candle",
+      "explanation": "A candle burns with a flame. Toasters, kettles and lamps use electricity.",
       "familyFriendly": true
     },
     {
@@ -1501,18 +1501,18 @@
     {
       "id": "ooo3-089",
       "gameType": "odd-one-out",
-      "category": "Everyday",
+      "category": "Art and Music",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Knife, Fork, Kettle, Spoon — which is the odd one out?",
+      "prompt": "Statue, Painting, Song, Sculpture — which is the odd one out?",
       "choices": [
-        "Knife",
-        "Fork",
-        "Kettle",
-        "Spoon"
+        "Statue",
+        "Painting",
+        "Song",
+        "Sculpture"
       ],
-      "correctAnswer": "Kettle",
-      "explanation": "A kettle is not cutlery. The others are used for eating.",
+      "correctAnswer": "Song",
+      "explanation": "A song is music. A statue, painting and sculpture are works of visual art.",
       "familyFriendly": true
     },
     {
@@ -1535,18 +1535,18 @@
     {
       "id": "ooo3-091",
       "gameType": "odd-one-out",
-      "category": "United Kingdom",
+      "category": "Culture",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Snowdon, Severn, Mersey, Thames — which is the odd one out?",
+      "prompt": "Picasso, Monet, Van Gogh, Shakespeare — which is the odd one out?",
       "choices": [
-        "Snowdon",
-        "Severn",
-        "Mersey",
-        "Thames"
+        "Picasso",
+        "Monet",
+        "Van Gogh",
+        "Shakespeare"
       ],
-      "correctAnswer": "Snowdon",
-      "explanation": "Snowdon is a mountain. The others are rivers.",
+      "correctAnswer": "Shakespeare",
+      "explanation": "Shakespeare was a writer. Picasso, Monet and Van Gogh were painters.",
       "familyFriendly": true
     },
     {

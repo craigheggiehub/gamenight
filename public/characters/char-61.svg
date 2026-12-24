@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7f1d1d"/><stop offset="1" stop-color="#b45309"/></linearGradient>
+  <radialGradient id="glow" cx="50%" cy="44%" r="58%"><stop offset="0" stop-color="#fde047" stop-opacity=".62"/><stop offset="1" stop-color="#fde047" stop-opacity="0"/></radialGradient>
+  <linearGradient id="suit" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fef08a"/><stop offset="1" stop-color="#fde047"/></linearGradient>
+</defs>
+<rect width="512" height="512" rx="48" fill="url(#bg)"/>
+<circle cx="256" cy="232" r="238" fill="url(#glow)"/>
+<polygon points="72,64 82,64 74,82 84,82 68,106 74,88 64,88" fill="#fef08a" opacity=".55" transform="rotate(0 72 82)"/><polygon points="438,90 448,90 440,108 450,108 434,132 440,114 430,114" fill="#fef08a" opacity=".55" transform="rotate(24 438 108)"/><polygon points="82,380 92,380 84,398 94,398 78,422 84,404 74,404" fill="#fef08a" opacity=".55" transform="rotate(48 82 398)"/><polygon points="430,352 440,352 432,370 442,370 426,394 432,376 422,376" fill="#fef08a" opacity=".55" transform="rotate(72 430 370)"/><polygon points="410,34 420,34 412,52 422,52 406,76 412,58 402,58" fill="#fef08a" opacity=".55" transform="rotate(96 410 52)"/>
+
+  <path d="M94 512 C104 420 172 384 256 384 C340 384 408 420 418 512 Z" fill="#dc2626" stroke="#7f1d1d" stroke-width="9"/>
+  <path d="M130 512 C140 450 164 420 196 404 L210 512 Z" fill="#991b1b" stroke="#7f1d1d" stroke-width="7"/>
+  <path d="M382 512 C372 450 348 420 316 404 L302 512 Z" fill="#991b1b" stroke="#7f1d1d" stroke-width="7"/>
+  <circle cx="256" cy="462" r="48" fill="#ffffff" stroke="#7f1d1d" stroke-width="8"/>
+  <polygon points="268,428 226,470 250,470 236,500 284,454 258,454" fill="#facc15" stroke="#854d0e" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M136 258 C138 158 190 104 256 104 C322 104 374 158 376 258 C374 326 342 366 308 384 L300 306 C292 282 276 270 256 270 C236 270 220 282 212 306 L204 384 C170 366 138 326 136 258 Z" fill="#dc2626" stroke="#7f1d1d" stroke-width="9"/>
+  <polygon points="142,246 96,218 112,268 130,284" fill="#facc15" stroke="#854d0e" stroke-width="6" stroke-linejoin="round"/>
+  <polygon points="370,246 416,218 400,268 382,284" fill="#facc15" stroke="#854d0e" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M160 236 C180 196 218 180 238 198 C240 222 226 250 204 264 C180 268 164 256 160 236 Z" fill="#ffffff" stroke="#7f1d1d" stroke-width="8"/>
+  <path d="M352 236 C332 196 294 180 274 198 C272 222 286 250 308 264 C332 268 348 256 352 236 Z" fill="#ffffff" stroke="#7f1d1d" stroke-width="8"/>
+  <path d="M214 382 C228 398 284 398 298 382 C292 410 278 426 256 426 C234 426 220 410 214 382 Z" fill="#f5c9a6" stroke="#78350f" stroke-width="7"/>
+  <path d="M224 392 Q256 410 288 392" fill="none" stroke="#9a3412" stroke-width="6" stroke-linecap="round"/>
+  <path d="M154 166 C166 144 178 132 188 124 M358 166 C346 144 334 132 324 124" fill="none" stroke="#fef08a" stroke-width="8" stroke-linecap="round" opacity=".75"/>
+  
+<rect x="12" y="12" width="488" height="488" rx="40" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="4"/>
+</svg>

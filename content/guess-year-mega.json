@@ -1,0 +1,550 @@
+{
+  "pack": "guess-the-year-mega",
+  "version": "1.0.0",
+  "items": [
+    {
+      "id": "gtym-001",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which year did Queen Victoria die?",
+      "choices": [
+        "1901",
+        "1897",
+        "1893",
+        "1889"
+      ],
+      "correctAnswer": "1901",
+      "explanation": "Queen Victoria died on 22 January 1901 at Osborne House on the Isle of Wight.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-002",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did Captain Scott and his team reach the South Pole?",
+      "choices": [
+        "1912",
+        "1908",
+        "1906",
+        "1910"
+      ],
+      "correctAnswer": "1912",
+      "explanation": "Robert Falcon Scott’s party reached the South Pole in January 1912, only to find that Roald Amundsen had arrived first.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-003",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did the BBC begin its first regular radio broadcasts?",
+      "choices": [
+        "1922",
+        "1916",
+        "1920",
+        "1918"
+      ],
+      "correctAnswer": "1922",
+      "explanation": "The British Broadcasting Company began regular radio broadcasts in 1922.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-004",
+      "gameType": "guess-the-year",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did Alexander Fleming discover penicillin?",
+      "choices": [
+        "1928",
+        "1923",
+        "1918",
+        "1913"
+      ],
+      "correctAnswer": "1928",
+      "explanation": "Alexander Fleming noticed that a mould called Penicillium killed bacteria in 1928.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-005",
+      "gameType": "guess-the-year",
+      "category": "Literature",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did Penguin Books publish its first paperbacks?",
+      "choices": [
+        "1935",
+        "1929",
+        "1923",
+        "1917"
+      ],
+      "correctAnswer": "1935",
+      "explanation": "Allen Lane launched Penguin Books in 1935, making good books available for the price of a packet of cigarettes.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-006",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was NATO founded?",
+      "choices": [
+        "1949",
+        "1943",
+        "1940",
+        "1946"
+      ],
+      "correctAnswer": "1949",
+      "explanation": "The North Atlantic Treaty Organization was founded in 1949 by twelve countries.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-007",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Great Smog cover London?",
+      "choices": [
+        "1952",
+        "1940",
+        "1948",
+        "1944"
+      ],
+      "correctAnswer": "1952",
+      "explanation": "A thick smog covered London for several days in December 1952.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-008",
+      "gameType": "guess-the-year",
+      "category": "Science",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year was the first successful kidney transplant carried out?",
+      "choices": [
+        "1954",
+        "1952",
+        "1950",
+        "1948"
+      ],
+      "correctAnswer": "1954",
+      "explanation": "The first successful human organ transplant was a kidney transplant in Boston in 1954.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-009",
+      "gameType": "guess-the-year",
+      "category": "Music",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did Elvis Presley release his first number-one single, Heartbreak Hotel?",
+      "choices": [
+        "1956",
+        "1954",
+        "1952",
+        "1950"
+      ],
+      "correctAnswer": "1956",
+      "explanation": "Heartbreak Hotel was released in 1956 and became Elvis Presley’s first number-one single.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-010",
+      "gameType": "guess-the-year",
+      "category": "Television",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did the first episode of Thunderbirds air on British television?",
+      "choices": [
+        "1965",
+        "1955",
+        "1950",
+        "1960"
+      ],
+      "correctAnswer": "1965",
+      "explanation": "Thunderbirds first appeared on British television in 1965.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-011",
+      "gameType": "guess-the-year",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did Apollo 8 become the first crewed spacecraft to orbit the Moon?",
+      "choices": [
+        "1968",
+        "1950",
+        "1962",
+        "1956"
+      ],
+      "correctAnswer": "1968",
+      "explanation": "Apollo 8 orbited the Moon at Christmas in 1968.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-012",
+      "gameType": "guess-the-year",
+      "category": "Everyday",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which year did Walt Disney World open in Florida?",
+      "choices": [
+        "1971",
+        "1968",
+        "1965",
+        "1962"
+      ],
+      "correctAnswer": "1971",
+      "explanation": "Walt Disney World opened in Florida on 1 October 1971.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-013",
+      "gameType": "guess-the-year",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did Apollo 17 make the last crewed landing on the Moon?",
+      "choices": [
+        "1972",
+        "1968",
+        "1964",
+        "1960"
+      ],
+      "correctAnswer": "1972",
+      "explanation": "Apollo 17 landed on the Moon in December 1972.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-014",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which year did President Richard Nixon resign?",
+      "choices": [
+        "1974",
+        "1970",
+        "1968",
+        "1972"
+      ],
+      "correctAnswer": "1974",
+      "explanation": "Richard Nixon resigned as President of the United States in August 1974.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-015",
+      "gameType": "guess-the-year",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did Concorde begin commercial passenger flights?",
+      "choices": [
+        "1976",
+        "1970",
+        "1974",
+        "1972"
+      ],
+      "correctAnswer": "1976",
+      "explanation": "Concorde began commercial passenger flights in January 1976.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-016",
+      "gameType": "guess-the-year",
+      "category": "United Kingdom",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which year did Margaret Thatcher become Prime Minister?",
+      "choices": [
+        "1979",
+        "1974",
+        "1969",
+        "1964"
+      ],
+      "correctAnswer": "1979",
+      "explanation": "Margaret Thatcher became the UK’s first female Prime Minister in May 1979.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-017",
+      "gameType": "guess-the-year",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which year was the Apple Macintosh computer launched?",
+      "choices": [
+        "1984",
+        "1978",
+        "1972",
+        "1966"
+      ],
+      "correctAnswer": "1984",
+      "explanation": "Apple launched the Macintosh computer in January 1984.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-018",
+      "gameType": "guess-the-year",
+      "category": "Science",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year was the Montreal Protocol signed to protect the ozone layer?",
+      "choices": [
+        "1987",
+        "1981",
+        "1978",
+        "1984"
+      ],
+      "correctAnswer": "1987",
+      "explanation": "The Montreal Protocol was signed in September 1987 to phase out substances that damage the ozone layer.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-019",
+      "gameType": "guess-the-year",
+      "category": "Technology",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was eBay founded?",
+      "choices": [
+        "1995",
+        "1983",
+        "1991",
+        "1987"
+      ],
+      "correctAnswer": "1995",
+      "explanation": "eBay was founded in September 1995, originally under the name AuctionWeb.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-020",
+      "gameType": "guess-the-year",
+      "category": "History",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was the euro launched as a single currency?",
+      "choices": [
+        "1999",
+        "1997",
+        "1995",
+        "1993"
+      ],
+      "correctAnswer": "1999",
+      "explanation": "The euro was launched in 1999 for electronic payments and accounting; coins and notes followed in 2002.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-021",
+      "gameType": "guess-the-year",
+      "category": "Geography",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Indian Ocean earthquake and tsunami cause widespread destruction?",
+      "choices": [
+        "2004",
+        "2002",
+        "2000",
+        "1998"
+      ],
+      "correctAnswer": "2004",
+      "explanation": "A huge earthquake off Sumatra on 26 December 2004 triggered a tsunami across the Indian Ocean.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-022",
+      "gameType": "guess-the-year",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which year was the Nintendo Wii games console released?",
+      "choices": [
+        "2006",
+        "1996",
+        "1991",
+        "2001"
+      ],
+      "correctAnswer": "2006",
+      "explanation": "Nintendo released the Wii in November 2006.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-023",
+      "gameType": "guess-the-year",
+      "category": "Science",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Deepwater Horizon oil spill begin?",
+      "choices": [
+        "2010",
+        "1992",
+        "2004",
+        "1998"
+      ],
+      "correctAnswer": "2010",
+      "explanation": "The Deepwater Horizon oil rig exploded in April 2010, causing a huge oil spill in the Gulf of Mexico.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-024",
+      "gameType": "guess-the-year",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did the final Space Shuttle mission launch?",
+      "choices": [
+        "2011",
+        "2008",
+        "2005",
+        "2002"
+      ],
+      "correctAnswer": "2011",
+      "explanation": "Atlantis flew the final Space Shuttle mission, STS-135, in July 2011.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-025",
+      "gameType": "guess-the-year",
+      "category": "Around the World",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Republic of Ireland vote to legalise same-sex marriage?",
+      "choices": [
+        "2015",
+        "2011",
+        "2007",
+        "2003"
+      ],
+      "correctAnswer": "2015",
+      "explanation": "In May 2015, the Republic of Ireland became the first country to legalise same-sex marriage by popular vote.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-026",
+      "gameType": "guess-the-year",
+      "category": "Technology",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which year was the mobile game Pokémon Go released?",
+      "choices": [
+        "2016",
+        "2012",
+        "2010",
+        "2014"
+      ],
+      "correctAnswer": "2016",
+      "explanation": "Pokémon Go was released for mobile phones in July 2016.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-027",
+      "gameType": "guess-the-year",
+      "category": "Space",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year did the Cassini spacecraft end its mission at Saturn?",
+      "choices": [
+        "2017",
+        "2011",
+        "2015",
+        "2013"
+      ],
+      "correctAnswer": "2017",
+      "explanation": "Cassini deliberately flew into Saturn’s atmosphere in September 2017, ending its mission.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-028",
+      "gameType": "guess-the-year",
+      "category": "Sports",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did England reach the semi-finals of the FIFA World Cup in Russia?",
+      "choices": [
+        "2018",
+        "2013",
+        "2008",
+        "2003"
+      ],
+      "correctAnswer": "2018",
+      "explanation": "England reached the World Cup semi-finals in 2018, losing to Croatia.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-029",
+      "gameType": "guess-the-year",
+      "category": "Science",
+      "difficulty": "hard",
+      "format": "multiple-choice",
+      "prompt": "In which year did astronomers publish the first image of a black hole?",
+      "choices": [
+        "2019",
+        "2013",
+        "2007",
+        "2001"
+      ],
+      "correctAnswer": "2019",
+      "explanation": "The Event Horizon Telescope released the first image of a black hole’s shadow in April 2019.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-030",
+      "gameType": "guess-the-year",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year did SpaceX first launch astronauts to the International Space Station?",
+      "choices": [
+        "2020",
+        "2014",
+        "2011",
+        "2017"
+      ],
+      "correctAnswer": "2020",
+      "explanation": "SpaceX’s Crew Dragon carried astronauts to the International Space Station for the first time in May 2020.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-031",
+      "gameType": "guess-the-year",
+      "category": "Space",
+      "difficulty": "medium",
+      "format": "multiple-choice",
+      "prompt": "In which year was the James Webb Space Telescope launched?",
+      "choices": [
+        "2021",
+        "2009",
+        "2017",
+        "2013"
+      ],
+      "correctAnswer": "2021",
+      "explanation": "The James Webb Space Telescope was launched on 25 December 2021.",
+      "familyFriendly": true
+    },
+    {
+      "id": "gtym-032",
+      "gameType": "guess-the-year",
+      "category": "Sports",
+      "difficulty": "easy",
+      "format": "multiple-choice",
+      "prompt": "In which year did Paris host the Summer Olympic Games?",
+      "choices": [
+        "2024",
+        "2022",
+        "2020",
+        "2018"
+      ],
+      "correctAnswer": "2024",
+      "explanation": "Paris hosted the Summer Olympic Games in 2024.",
+      "familyFriendly": true
+    }
+  ]
+}

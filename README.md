@@ -57,25 +57,27 @@ Want the content admin API? Start with an admin key: `ADMIN_KEY=choose-a-long-ke
 
 | Game | Category | Content | How points work |
 | --- | --- | --- | --- |
-| **Quiz Night** | Quiz | 755 questions: Multiple Choice, True/False, Who Am I? (clues), Higher or Lower, Closest Answer | 10 per correct answer; Who Am I? 15/10/5 by clues; Closest Answer 10 to closest; host can score manually |
-| **Christmas Quiz** | Quiz | 72 festive multiple-choice questions | 10 per correct answer |
-| **Reverse Charades** | Acting | 454 prompts | +1 per correct guess, team rotation |
-| **Christmas Charades** | Acting | 72 random festive prompts | +1 per correct guess, team rotation |
-| **Sound Effects Charades** | Acting | 268 prompts | +1 per correct guess |
-| **Human Sculptures** | Acting | 225 prompts | +3 guessing team, +1 sculpting team |
-| **Telephone Charades** | Acting | 188 prompts | +5 for a correct final guess |
-| **Blankety Blank** | Wordplay | 425 statements | Match the Majority (1 point for each other team that matches you), Match the Panel (challenger +2, panel +1), or Verified survey (import your own sourced data) |
-| **5 Second Challenge** | Quickfire | 356 prompts | Short reading pause (2 s adults, 3 s with kids), then +2 for three answers in 5 seconds |
-| **Rapid Categories** | Quickfire | 438 categories | +1 per valid answer in the time limit |
-| **Odd One Out** | Quiz | 236 questions | 10 per correct answer |
-| **Character Quiz** | Quiz | 42 picture questions: original super heroes, film characters, pocket creatures and video game characters (including Mario, Luigi, Peach, Bowser, Yoshi, Toad, Wario, Waluigi, Rosalina, Princess Daisy, Bowser Jr., Samus Aran, Master Chief, Lara Croft, Kratos, Nathan Drake, Solid Snake and Ezio Auditore) | 10 per correct answer; only the team that was asked can score |
-| **Emoji Decoder** | Quiz | 217 puzzles | 10 per correct answer |
-| **Guess the Year** | Quiz | 180 questions | 10 per correct answer |
-| **Fact or Fiction** | Quiz | 281 statements | 10 per correct answer |
-| **Higher or Lower** | Quiz | 196 questions | 10 per correct answer |
-| **Final Showdown** | Quiz | Derived at runtime from the hardest Quiz Night multiple-choice questions | Wager round: teams risk points before the question is shown; correct wins the wager, wrong loses it |
+| **Quiz Night** | Quiz | 1,000 questions: Multiple Choice, True/False, Who Am I? (clues), Higher or Lower, Closest Answer | 10 per correct answer; Who Am I? 15/10/5 by clues; Closest Answer 10 to closest; host can score manually |
+| **Christmas Quiz** | Quiz | 500 festive multiple-choice questions | 10 per correct answer |
+| **Reverse Charades** | Acting | 500 prompts | +1 per correct guess, team rotation |
+| **Christmas Charades** | Acting | 200 random festive prompts | +1 per correct guess, team rotation |
+| **Sound Effects Charades** | Acting | 300 prompts | +1 per correct guess |
+| **Human Sculptures** | Acting | 250 prompts | +3 guessing team, +1 sculpting team |
+| **Telephone Charades** | Acting | 200 prompts | +5 for a correct final guess |
+| **Blankety Blank** | Wordplay | 500 statements | Match the Majority (1 point for each other team that matches you), Match the Panel (challenger +2, panel +1), or Verified survey (import your own sourced data) |
+| **5 Second Challenge** | Quickfire | 500 categories | Short reading pause (2 s adults, 3 s with kids), then +2 for three answers in 5 seconds |
+| **Rapid Categories** | Quickfire | 500 categories | +1 per valid answer in the time limit |
+| **Odd One Out** | Quiz | 500 puzzles | 10 per correct answer |
+| **Character Quiz** | Quiz | 100 picture questions: original super heroes, film characters, pocket creatures and video game characters (including Mario, Luigi, Peach, Bowser, Samus Aran, Master Chief, Lara Croft and many more) | 10 per correct answer; only the team that was asked can score |
+| **Emoji Decoder** | Quiz | 300 puzzles | 10 per correct answer |
+| **Guess the Year** | Quiz | 200 questions | 10 per correct answer |
+| **Fact or Fiction** | Quiz | 500 statements | 10 per correct answer |
+| **Higher or Lower** | Quiz | 500 questions | 10 per correct answer |
+| **Final Showdown** | Quiz | 100 unique questions | Wager round: teams risk points before the question is shown; correct wins the wager, wrong loses it |
 
-Content totals: **4,405 items** across 19 JSON packs in `content/` (validated by `npm run validate:content`), plus the derived Final Showdown pool. This includes **72 Christmas Quiz questions** and **243 child items** (81 for each age group 5–7, 8–10 and 11–13) in three child packs. British English, answers with explanations, no invented popularity percentages.
+Content totals: **6,893 items** across 33 JSON packs in `content/` (validated by `npm run validate:content`): **6,650 general items** meeting the target for every game, plus **243 child items** (81 for each age group 5–7, 8–10 and 11–13) in three child packs. This includes **500 Christmas Quiz questions** and **100 Character Quiz picture questions**. British English, answers with explanations, no invented popularity percentages.
+
+Every game picks questions at random from its eligible pool. It never repeats a question inside a session until that pool runs out, and it remembers recently used questions across sessions (a cooldown of 40% of the pool) so the same questions do not return for several sessions. When a child is playing, tailored child questions are used first, then unused general questions, before any question can repeat.
 
 ### Platform features
 
@@ -103,7 +105,7 @@ Content totals: **4,405 items** across 19 JSON packs in `content/` (validated by
 ## Project layout
 
 ```
-content/                  18 JSON content packs (4,363 items, including 3 child packs)
+content/                  33 JSON content packs (6,893 items, including 3 child packs)
 docs/                     architecture, schema, permissions, game modules, testing, deployment, progress, limitations
 public/                   manifest.webmanifest, icon.svg, sw.js (service worker), videos/ (3 short show clips), audio/ (optional background-music.mp3)
 scripts/validate-content.ts
@@ -116,7 +118,7 @@ src/
     realtime.ts           RealtimeHub: auth, actions, role-specific broadcasts, private delivery, presence
     app.ts / index.ts     Express REST + admin API + static serving + WS server
     db.ts                 node:sqlite Store (session JSON document + relational mirror tables)
-    content.ts            loader, validator, admin merge, derived Final Showdown, picker
+    content.ts            loader, validator, admin merge, Final Showdown pack (with fallback), picker
     security.ts           token/hash/clean-text helpers
   client/
     pages/                Home, Setup, Host, Display, Join, Admin
@@ -124,7 +126,7 @@ src/
     display/DisplayViews  TV screens for every game, welcome, podium, champion
     lib/                  socket hooks, prefs, sound synth + music, timer sounds, countdown, storage, REST client
     components/           ui primitives, QR code, error boundary
-tests/                    85 automated tests (unit, integration, WebSocket, full acceptance night)
+tests/                    95 automated tests (unit, integration, WebSocket, full acceptance night)
 e2e/                      Playwright mobile smoke test (setup -> choose game -> dialog menu -> start)
 ```
 
@@ -150,9 +152,9 @@ Verified by running:
 
 - `npm run typecheck` → passes.
 - `npm run build` → passes (TypeScript + Vite production bundle).
-- `npm test` → **11 test files, 85 tests passed** (teams/scoring, privacy, all games, timers, play modes, player points, child players, admin overrides, HTTP/WS realtime, full acceptance night with four teams, six games and a TV connection).
+- `npm test` → **11 test files, 95 tests passed** (teams/scoring, privacy, all games, timers, play modes, player points, child players, admin overrides, HTTP/WS realtime, full acceptance night with four teams, six games and a TV connection).
 - `npm run test:e2e` → one Playwright mobile smoke test passed on a 390×844 viewport (Edge/Chromium): setup, recovery code shown, game dialog fits the phone screen with the Start Game footer visible, and the game starts.
-- `npm run validate:content` → 4,363 items accepted, 0 rejected.
+- `npm run validate:content` → 6,893 items accepted, 0 rejected.
 - `npm run dev` started both processes; HTTP 200 from the web app and `/api/health`.
 - **Manual browser smoke test** (desktop Chromium, 23 Dec 2026): created a session through the wizard, added four teams and two players, paired a second browser tab as the TV via the QR link, opened Quiz Night from the library, answered a question and saw the reveal, explanation and +10 sync on both screens; reloaded the TV mid-reveal and the state was restored; ran Reverse Charades pass-and-play (confirm → prompt → hide → return phone → acting) and confirmed the secret prompt never appeared in the TV page text while the turn was running.
 - **Manual browser check of the UX update** (desktop Chromium, 23 Dec 2026): front page and Info page render (creator link points to `https://heggie.netlify.app`); TV opened via the short `/d/<CODE>/<PAIR>` link shows the join QR code and short `/j/<CODE>` link; `/j/<CODE>` pre-fills the code, finds the session and a player joined a team (player view shows their team score); host ⚡ Points panel opened, gave +1 to The Quizmasters and the sheet showed the updated score with undo; no console errors.
@@ -161,7 +163,7 @@ Not verified yet — see [docs/KNOWN_LIMITATIONS.md](docs/KNOWN_LIMITATIONS.md):
 
 - Only one browser smoke test is committed (the mobile setup-to-start flow). Games other than Quiz Night and Reverse Charades were verified through the automated engine, WebSocket and acceptance tests, not by clicking every screen in a browser.
 - Real TV hardware, Google Cast receivers and AirPlay were not tested. There is no Cast receiver app; the TV browser (or casting/mirroring the **TV-safe screen** tab opened from the host panel) is the supported display. Mirroring the host screen itself is **not** secure because it shows host secrets.
-- Content volume is 4,405 items (4,162 general + 243 child items): Character Quiz adds 42 picture questions with original SVG character art in `public/characters/`. There are no audio rounds yet.
+- Content volume is 6,893 items (6,650 general + 243 child items): Character Quiz has 100 picture questions with original SVG character art in `public/characters/`. There are no audio rounds yet.
 - Blankety Blank's *Verified* mode has no bundled survey data (nothing is faked); it needs an imported, sourced survey pack.
 - Mobile Safari / Android Chrome on physical phones were not tested in this environment; layout was checked at a 390×844 viewport.
 

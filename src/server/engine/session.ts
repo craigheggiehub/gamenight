@@ -72,6 +72,7 @@ export class SessionEngine {
   private rng: () => number;
   private sessions = new Map<string, InternalSession>();
   private timers = new Map<string, ReturnType<typeof setTimeout>>();
+  private recentContent = new Map<string, string[]>();
   onChange: ((session: InternalSession) => void) | null = null;
 
   constructor(opts: EngineOptions) {
@@ -79,6 +80,7 @@ export class SessionEngine {
     this.content = opts.content;
     this.now = opts.now ?? (() => Date.now());
     this.rng = opts.rng ?? Math.random;
+    for (const [key, ids] of Object.entries(this.store.loadRecentContent())) this.recentContent.set(key, ids);
   }
 
   // ------------------------------------------------------------------
@@ -542,20 +544,42 @@ export class SessionEngine {
     let privateCounter = 0;
     // Pick unused content. When a child player is in the session, items written for the
     // youngest child's age group are preferred; general family-friendly items are the fallback.
-    const pickFromPool = (pool: ContentItem[]): { item: ContentItem; exhausted: boolean } | null => {
+    const pickFromPool = (pool: ContentItem[], gameTypes: string[]): { item: ContentItem; exhausted: boolean } | null => {
       if (pool.length === 0) return null;
       const band = childAgeBand(session);
-      let preferred = pool;
-      if (band) {
-        const tailored = pool.filter((i) => Array.isArray(i.ageGroups) && i.ageGroups.includes(band));
-        if (tailored.length > 0) preferred = tailored;
-      }
+      const tailored = band ? pool.filter((i) => Array.isArray(i.ageGroups) && i.ageGroups.includes(band)) : [];
+      const tailoredIds = new Set(tailored.map((i) => i.id));
+      const general = tailored.length > 0 ? pool.filter((i) => !tailoredIds.has(i.id)) : pool;
       const used = new Set(session.usedContentIds);
-      const unused = preferred.filter((i) => !used.has(i.id));
-      const candidates = unused.length > 0 ? unused : preferred;
+
+      // Remember recently served items across sessions so questions do not come back
+      // for a while. The cooldown is 40% of the eligible pool for that game.
+      const recentKey = [...gameTypes].sort().join('+');
+      const recentWindow = Math.floor(pool.length * 0.4);
+      const recentList = engine.recentContent.get(recentKey) ?? [];
+      const recent = new Set(recentWindow > 0 ? recentList.slice(-recentWindow) : []);
+
+      const fresh = (items: ContentItem[]) => items.filter((i) => !used.has(i.id) && !recent.has(i.id));
+      const unused = (items: ContentItem[]) => items.filter((i) => !used.has(i.id));
+
+      // Age-tailored items are preferred, then general items. Never repeat a tailored
+      // item while unused general items remain.
+      const tiers =
+        tailored.length > 0
+          ? [fresh(tailored), fresh(general), unused(tailored), unused(general), tailored, general]
+          : [fresh(pool), unused(pool)];
+      tiers.push(pool);
+
+      const candidates = tiers.find((tier) => tier.length > 0) ?? pool;
       const item = candidates[Math.floor(engine.rng() * candidates.length)];
       session.usedContentIds.push(item.id);
-      return { item, exhausted: unused.length === 0 };
+
+      const history = (engine.recentContent.get(recentKey) ?? []).filter((id) => id !== item.id);
+      history.push(item.id);
+      if (history.length > 1000) history.splice(0, history.length - 1000);
+      engine.recentContent.set(recentKey, history);
+      engine.store.recordRecentContent(recentKey, item.id, now);
+      return { item, exhausted: !pool.some((i) => !used.has(i.id)) };
     };
     const runtime: GameRuntime = {
       session,
@@ -568,11 +592,11 @@ export class SessionEngine {
       },
       pickItem(gameType, predicate) {
         const pool = engine.content.byType(gameType).filter((i) => (predicate ? predicate(i) : true));
-        return pickFromPool(pool);
+        return pickFromPool(pool, [gameType]);
       },
       pickItemAny(gameTypes, predicate) {
         const pool = gameTypes.flatMap((t) => engine.content.byType(t)).filter((i) => (predicate ? predicate(i) : true));
-        return pickFromPool(pool);
+        return pickFromPool(pool, gameTypes);
       },
       award(teamId, delta, reason) {
         if (!session.teams.some((t) => t.id === teamId)) return;

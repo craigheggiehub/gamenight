@@ -165,18 +165,19 @@
     {
       "id": "ooo-011",
       "gameType": "odd-one-out",
-      "category": "Space",
-      "difficulty": "medium",
+      "category": "Animals",
+      "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Mercury, Earth, Venus, Titan — which is the odd one out?",
+      "prompt": "Giraffe, Elephant, Penguin, Lion — which is the odd one out?",
       "choices": [
-        "Mercury",
-        "Earth",
-        "Venus",
-        "Titan"
+        "Giraffe",
+        "Elephant",
+        "Penguin",
+        "Lion"
       ],
-      "correctAnswer": "Titan",
-      "explanation": "Titan is a moon of Saturn. The others are planets."
+      "correctAnswer": "Penguin",
+      "explanation": "A penguin is a bird. Giraffes, elephants and lions are mammals.",
+      "familyFriendly": true
     },
     {
       "id": "ooo-012",
@@ -2204,35 +2205,35 @@
     {
       "id": "ooo2-016",
       "gameType": "odd-one-out",
-      "category": "Animals",
+      "category": "Games",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Giraffe, Donkey, Zebra, Horse — which is the odd one out?",
+      "prompt": "Chess, Monopoly, Scrabble, Snap — which is the odd one out?",
       "choices": [
-        "Giraffe",
-        "Donkey",
-        "Zebra",
-        "Horse"
+        "Chess",
+        "Monopoly",
+        "Scrabble",
+        "Snap"
       ],
-      "correctAnswer": "Giraffe",
-      "explanation": "Horses, donkeys and zebras are in the horse family. A giraffe is not.",
+      "correctAnswer": "Snap",
+      "explanation": "Snap is a card game. Chess, Monopoly and Scrabble are board games.",
       "familyFriendly": true
     },
     {
       "id": "ooo2-017",
       "gameType": "odd-one-out",
-      "category": "Animals",
+      "category": "Games",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "Ostrich, Owl, Emu, Penguin — which is the odd one out?",
+      "prompt": "Chess, Draughts, Poker, Scrabble — which is the odd one out?",
       "choices": [
-        "Ostrich",
-        "Owl",
-        "Emu",
-        "Penguin"
+        "Chess",
+        "Draughts",
+        "Poker",
+        "Scrabble"
       ],
-      "correctAnswer": "Owl",
-      "explanation": "Penguins, emus and ostriches cannot fly. Owls can.",
+      "correctAnswer": "Poker",
+      "explanation": "Poker is a card game. Chess, draughts and Scrabble are board games.",
       "familyFriendly": true
     },
     {
@@ -2561,18 +2562,18 @@
     {
       "id": "ooo2-037",
       "gameType": "odd-one-out",
-      "category": "Maths",
+      "category": "Science",
       "difficulty": "easy",
       "format": "multiple-choice",
-      "prompt": "7, 9, 5, 3 — which is the odd one out?",
+      "prompt": "Newton, Watt, Joule, Metre — which is the odd one out?",
       "choices": [
-        "7",
-        "9",
-        "5",
-        "3"
+        "Newton",
+        "Watt",
+        "Joule",
+        "Metre"
       ],
-      "correctAnswer": "9",
-      "explanation": "3, 5 and 7 are prime numbers. 9 is not prime.",
+      "correctAnswer": "Metre",
+      "explanation": "The newton, watt and joule are units named after scientists. The metre is not named after a person.",
       "familyFriendly": true
     },
     {
